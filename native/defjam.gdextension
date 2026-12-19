@@ -1,0 +1,8 @@
+[configuration]
+entry_symbol = "defjam_library_init"
+compatibility_minimum = "4.3"
+reloadable = true
+
+[libraries]
+android.debug.arm64 = "res://bin/android/libdefjam.so"
+android.release.arm64 = "res://bin/android/libdefjam.so"
