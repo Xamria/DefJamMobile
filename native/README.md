@@ -2,24 +2,32 @@
 
 This directory contains the C++17 native module for DefJamMobile.
 
-## Current status
+## Compatibility
 
-The first source skeleton is in place. It is not yet compiled, and no Android shared library is committed.
+The project targets Godot 4.8. Use the official godot-cpp release v10.0.1-stable, which includes Godot 4.8 support. Do not use the old godot-4.3 branch.
 
 ## Dependency
 
-Use the official godot-cpp bindings matching the installed Godot 4 minor version. Clone them into this directory:
+From the repository root:
 
-    git clone --depth 1 --branch godot-4.3 https://github.com/godotengine/godot-cpp.git native/godot-cpp
-
-If the installed editor is a different Godot 4 minor version, use the matching godot-4.x branch instead.
+    git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp
 
 ## Android ARM64 build
 
-Build with the Android NDK and CMake after the matching godot-cpp dependency is present. Copy the resulting shared library to:
+Install Python, SCons, and the Android NDK. Set ANDROID_NDK_ROOT to the NDK directory, then from the repository root run:
 
-    bin/android/libdefjam.so
+    scons platform=android target=template_debug arch=arm64
 
-The extension descriptor is native/defjam.gdextension. Update its library paths if the output location changes.
+The expected debug library path is:
 
-Do not mark the extension as working until an ARM64 Android build has loaded successfully in the Godot editor/runtime.
+    bin/android/libdefjam.android.template_debug.arm64.so
+
+For a release build:
+
+    scons platform=android target=template_release arch=arm64
+
+The extension descriptor lists the matching debug and release library names.
+
+## Current status
+
+The C++ source skeleton and build script are committed, but the Android shared library has not yet been built or loaded on-device. Do not treat the native module as working until that test succeeds.
