@@ -1,0 +1,12 @@
+.godot/
+.import/
+.export/
+.export_presets.cfg
+android/build/
+android/.gradle/
+build/
+*.apk
+*.aab
+*.so
+*.o
+*.a
