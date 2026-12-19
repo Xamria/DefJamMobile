@@ -1,0 +1,6 @@
+# DefJamMobile
+
+Native Android port project for Def Jam: Fight for NY.
+
+Engine: Godot 4 + C++17.
+Target: Android.
