@@ -30,6 +30,9 @@ func _ready() -> void:
     _update_hud()
 
 func _process(delta: float) -> void:
+    if match_over and Input.is_key_pressed(KEY_R):
+        get_tree().reload_current_scene()
+        return
     if match_over:
         return
     p1_attack_timer = maxf(0.0, p1_attack_timer - delta)
@@ -325,5 +328,3 @@ func _touch_button(parent: Node, caption: String, action: String) -> void:
 func _update_hud() -> void:
     p1_bar.value = p1_health
     p2_bar.value = p2_health
-    if Input.is_key_pressed(KEY_R) and match_over:
-        get_tree().reload_current_scene()
