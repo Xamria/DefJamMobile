@@ -199,7 +199,7 @@ class ShpsDecoderTests(unittest.TestCase):
             manifest = extract_type2_textures(source, output)
             png = output / "0000_00.png"
             content = png.read_bytes()
-            self.assertEqual(content[:8], b"\\x89PNG\\r\\n\\x1a\\n")
+            self.assertEqual(content[:8], b"\x89PNG\r\n\x1a\n")
             self.assertEqual(struct.unpack(">II", content[16:24]), (2, 2))
             cursor = 8
             compressed = bytearray()
@@ -213,7 +213,7 @@ class ShpsDecoderTests(unittest.TestCase):
             rows = zlib.decompress(bytes(compressed))
             self.assertEqual(
                 rows,
-                b"\\x00" + bytes((255, 0, 0, 255, 0, 255, 0, 255))
+                b"\x00" + bytes((255, 0, 0, 255, 0, 255, 0, 255))
                 + b"\\x00" + bytes((0, 0, 255, 255, 255, 255, 255, 255)),
             )
             self.assertEqual(manifest["textures_extracted"], 1)
