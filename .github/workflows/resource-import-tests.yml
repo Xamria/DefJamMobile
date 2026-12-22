@@ -15,6 +15,7 @@ on:
     paths:
       - "tools/resource_import.py"
       - "tools/shps_extract.py"
+      - "tools/ea_texture_extract.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
 
