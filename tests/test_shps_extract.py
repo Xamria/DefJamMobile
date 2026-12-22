@@ -80,6 +80,34 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(manifest["shps"]["pl_block_count"], 2)
             self.assertTrue((output / "shps_extract_manifest.json").is_file())
 
+    def test_batch_extracts_nested_ssh_files_and_records_results(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source_root = root / "staged"
+            (source_root / "fighters" / "one").mkdir(parents=True)
+            (source_root / "fighters" / "two").mkdir(parents=True)
+            (source_root / "fighters" / "one" / "a.ssh").write_bytes(
+                literal_refpack(make_shps())
+            )
+            (source_root / "fighters" / "two" / "b.SSH").write_bytes(
+                literal_refpack(make_shps())
+            )
+            output_root = root / "decoded"
+
+            from tools.shps_extract import extract_tree
+            result = extract_tree(source_root, output_root)
+
+            self.assertEqual(result["files_seen"], 2)
+            self.assertEqual(result["files_extracted"], 2)
+            self.assertEqual(result["errors"], [])
+            self.assertTrue(
+                (output_root / "fighters" / "one" / "a" / "a_pl" / "pl01.bin").is_file()
+            )
+            self.assertTrue(
+                (output_root / "fighters" / "two" / "b" / "b_pl" / "pl02.bin").is_file()
+            )
+            self.assertTrue((output_root / "shps_batch_manifest.json").is_file())
+
     def test_refuses_to_overwrite_decoded_output(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
