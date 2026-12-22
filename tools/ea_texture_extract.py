@@ -10,12 +10,20 @@ import zlib
 from pathlib import Path
 from typing import Any
 
-from tools.shps_extract import (
-    ShpsFormatError,
-    decode_refpack,
-    parse_ea_old_shape_entry,
-    parse_shps_entries,
-)
+if __package__:
+    from .shps_extract import (
+        ShpsFormatError,
+        decode_refpack,
+        parse_ea_old_shape_entry,
+        parse_shps_entries,
+    )
+else:  # direct execution as: python tools/ea_texture_extract.py
+    from shps_extract import (
+        ShpsFormatError,
+        decode_refpack,
+        parse_ea_old_shape_entry,
+        parse_shps_entries,
+    )
 
 SHPS_MAGIC = b"SHPS"
 PALETTE_TYPES_RGBA8888 = {33, 59}
