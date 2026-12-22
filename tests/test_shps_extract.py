@@ -85,6 +85,24 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(manifest["shps"]["pl_block_count"], 2)
             self.assertTrue((output / "shps_extract_manifest.json").is_file())
 
+    def test_extracts_short_1312_byte_pl_trailer(self):
+        # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
+        data = bytearray(24 + 8 + 1312)
+        data[:4] = b"G359"
+        struct.pack_into("<II", data, 4, len(data), 1)
+        data[24:28] = b"pl01"
+        struct.pack_into("<I", data, 28, 32)
+        data[32 + 1056:32 + 1060] = b"EAGL"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "short.ssh"
+            original = literal_refpack(bytes(data))
+            source.write_bytes(original)
+            manifest = extract_shps(source, root / "out")
+            eagl = root / "out" / "short_pl" / "pl01.eagl.bin"
+            self.assertEqual(eagl.stat().st_size, 256)
+            self.assertEqual(manifest["pl_blocks"][0]["eagl"]["size"], 256)
+
     def test_batch_extracts_nested_ssh_files_and_records_results(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
