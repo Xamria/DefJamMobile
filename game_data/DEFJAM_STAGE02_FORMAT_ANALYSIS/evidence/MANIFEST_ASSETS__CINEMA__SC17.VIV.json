@@ -1,0 +1,311 @@
+{
+  "container": "ASSETS/CINEMA/SC17.VIV",
+  "magic": "BIGF",
+  "source_size": 32301728,
+  "summary": {
+    "entries": 33,
+    "bytes": 32300982,
+    "written_bytes": 32300982,
+    "duplicate_entries": 0,
+    "verified": 33
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sc17.xml",
+      "offset": 672,
+      "size": 53275,
+      "sha256": "40c356bf5b27d9215ef960339a69835e1235d0ecdc13e861d28696c39e1e4440",
+      "verified": true,
+      "output": "sc17.xml"
+    },
+    {
+      "index": 1,
+      "name": "bg.asf",
+      "offset": 53952,
+      "size": 7425524,
+      "sha256": "a298122c7ed77b4265da0eaf9f0b2700339db185227061e4620b8f8707d39830",
+      "verified": true,
+      "output": "bg.asf"
+    },
+    {
+      "index": 2,
+      "name": "hero_1.asf",
+      "offset": 7479488,
+      "size": 3813208,
+      "sha256": "0d5e0f33302e68be1b57bcb4ca93b83604d691f356c5b649285b5b976270c83b",
+      "verified": true,
+      "output": "hero_1.asf"
+    },
+    {
+      "index": 3,
+      "name": "hero_2.asf",
+      "offset": 11292704,
+      "size": 3813208,
+      "sha256": "867de1c39fc956dc1314c78989218ea98b60dea1fd42f97d037e89a29a4c5e19",
+      "verified": true,
+      "output": "hero_2.asf"
+    },
+    {
+      "index": 4,
+      "name": "hero_3.asf",
+      "offset": 15105920,
+      "size": 3813208,
+      "sha256": "f87710fc02715ca1487f2e6a4082327a655f4a0b9bb83d40b1b320d63d0cde21",
+      "verified": true,
+      "output": "hero_3.asf"
+    },
+    {
+      "index": 5,
+      "name": "hero_4.asf",
+      "offset": 18919136,
+      "size": 3813208,
+      "sha256": "50871a5c7a30de2cc97de86c3676bf0e7f63cdc1df099e053cb1edd62159889f",
+      "verified": true,
+      "output": "hero_4.asf"
+    },
+    {
+      "index": 6,
+      "name": "hero_5.asf",
+      "offset": 22732352,
+      "size": 3813208,
+      "sha256": "79809f4bba42deec695818737ca8b1d3f7518cf1fa43411f393145bdd18c9864",
+      "verified": true,
+      "output": "hero_5.asf"
+    },
+    {
+      "index": 7,
+      "name": "hero_6.asf",
+      "offset": 26545568,
+      "size": 3813208,
+      "sha256": "d12bc47d13c4031b46ec99fd0fb6d67b92a0253fd365c25cc08d0d0499d4ae2d",
+      "verified": true,
+      "output": "hero_6.asf"
+    },
+    {
+      "index": 8,
+      "name": "sc17.pfx",
+      "offset": 30358784,
+      "size": 2503,
+      "sha256": "1cd197f0386fffbf5dbf7ad06e5a97f1ccae17652bc6a25c5908907dcce269cd",
+      "verified": true,
+      "output": "sc17.pfx"
+    },
+    {
+      "index": 9,
+      "name": "crowdanim.o",
+      "offset": 30361296,
+      "size": 83168,
+      "sha256": "6a1bab0def53b46656eaff218d1aba17c5244c731eaaead9c481467147429a94",
+      "verified": true,
+      "output": "crowdanim.o"
+    },
+    {
+      "index": 10,
+      "name": "sc17_01.viv",
+      "offset": 30444464,
+      "size": 109584,
+      "sha256": "0bcf250ad9c81ea2a386d601f30ee3938c0aa347970272e7390341be8b1500f0",
+      "verified": true,
+      "output": "sc17_01.viv"
+    },
+    {
+      "index": 11,
+      "name": "sc17_02.viv",
+      "offset": 30554048,
+      "size": 26976,
+      "sha256": "f7b3523417749c2ad57246c11d6014ba6930ea9ba3a5c7d8288e5e890b8643d0",
+      "verified": true,
+      "output": "sc17_02.viv"
+    },
+    {
+      "index": 12,
+      "name": "sc17_03.viv",
+      "offset": 30581024,
+      "size": 75456,
+      "sha256": "7f75919661ef2904f377c3fbbdc61a0d6a2301fcc91a07d0ca7f829ebf9532a9",
+      "verified": true,
+      "output": "sc17_03.viv"
+    },
+    {
+      "index": 13,
+      "name": "sc17_04.viv",
+      "offset": 30656480,
+      "size": 103120,
+      "sha256": "d7f7c2468e2b4869b02c476329794f37454a55cec80900be70a5256ee0d40e34",
+      "verified": true,
+      "output": "sc17_04.viv"
+    },
+    {
+      "index": 14,
+      "name": "sc17_05.viv",
+      "offset": 30759600,
+      "size": 77168,
+      "sha256": "aa3341c4de8a06a75802ab11116d97ce95b0716d75549d3307c1e3451b36934b",
+      "verified": true,
+      "output": "sc17_05.viv"
+    },
+    {
+      "index": 15,
+      "name": "sc17_06.viv",
+      "offset": 30836768,
+      "size": 93424,
+      "sha256": "86c68ab6b80e9445f4f043c238e4ffc885272435b1c6c795b65b29c3b854d939",
+      "verified": true,
+      "output": "sc17_06.viv"
+    },
+    {
+      "index": 16,
+      "name": "sc17_07.viv",
+      "offset": 30930192,
+      "size": 26320,
+      "sha256": "5cf8fa8642fc225448d689a43e4225328493d8781cb29e777cd9ddaca4048589",
+      "verified": true,
+      "output": "sc17_07.viv"
+    },
+    {
+      "index": 17,
+      "name": "sc17_08.viv",
+      "offset": 30956512,
+      "size": 41632,
+      "sha256": "00db8b01b7d59a8f654270866a85c0b8bb22f3613643ba7901bb712e69a0a371",
+      "verified": true,
+      "output": "sc17_08.viv"
+    },
+    {
+      "index": 18,
+      "name": "sc17_09.viv",
+      "offset": 30998144,
+      "size": 38112,
+      "sha256": "ae4d86caf9b2dfcdfe86f95b77f970bf7f50209cd64e6a3d2be71a4bb6cd8445",
+      "verified": true,
+      "output": "sc17_09.viv"
+    },
+    {
+      "index": 19,
+      "name": "sc17_09b.viv",
+      "offset": 31036256,
+      "size": 19824,
+      "sha256": "6e4154120c08f5d9819bb25938bc4a6e7fb304784f5d2a6fb1d5f7de877c464f",
+      "verified": true,
+      "output": "sc17_09b.viv"
+    },
+    {
+      "index": 20,
+      "name": "sc17_10.viv",
+      "offset": 31056080,
+      "size": 150544,
+      "sha256": "172331789f1d7ed405e151ad5cbd8737608f74c3dce021c4bbd021805c2f9ffe",
+      "verified": true,
+      "output": "sc17_10.viv"
+    },
+    {
+      "index": 21,
+      "name": "sc17_11.viv",
+      "offset": 31206624,
+      "size": 67776,
+      "sha256": "64c04b4d1918d38e8893013577b7661368138299c44a6129b62e8fe7a52b588b",
+      "verified": true,
+      "output": "sc17_11.viv"
+    },
+    {
+      "index": 22,
+      "name": "sc17_12.viv",
+      "offset": 31274400,
+      "size": 90960,
+      "sha256": "d29d572c6b0e600c02add7ae5854d1f3502fb3dce337ff27e2339c80b3fecb67",
+      "verified": true,
+      "output": "sc17_12.viv"
+    },
+    {
+      "index": 23,
+      "name": "sc17_13.viv",
+      "offset": 31365360,
+      "size": 195040,
+      "sha256": "08e36884ed1a7d185d92dbaa4303ca2b6d9f8e41c4d3bb4bdd4230d925200312",
+      "verified": true,
+      "output": "sc17_13.viv"
+    },
+    {
+      "index": 24,
+      "name": "sc17_14.viv",
+      "offset": 31560400,
+      "size": 56272,
+      "sha256": "8161fa32dbdc3f4e4b903f87d7ddca10c1de97c3358ec8194a0be10af40a53cf",
+      "verified": true,
+      "output": "sc17_14.viv"
+    },
+    {
+      "index": 25,
+      "name": "sc17_15.viv",
+      "offset": 31616672,
+      "size": 116048,
+      "sha256": "33109de5fac6ce569d547c411388390d791c4487cd6b21b51a5d9cd6863771cc",
+      "verified": true,
+      "output": "sc17_15.viv"
+    },
+    {
+      "index": 26,
+      "name": "sc17_16.viv",
+      "offset": 31732720,
+      "size": 153808,
+      "sha256": "c92f3370e4644e51b22bac71488ccd8f1132d6e2475f7bdf21580f0fad03dc28",
+      "verified": true,
+      "output": "sc17_16.viv"
+    },
+    {
+      "index": 27,
+      "name": "sc17_17.viv",
+      "offset": 31886528,
+      "size": 35600,
+      "sha256": "f63a64ddaee917333fac65f592d37a0aefffbd40925f8426952d1b8c537ab87a",
+      "verified": true,
+      "output": "sc17_17.viv"
+    },
+    {
+      "index": 28,
+      "name": "sc17_18.viv",
+      "offset": 31922128,
+      "size": 94624,
+      "sha256": "0e6a94a159a49dcc5f4e29dfa3cef59a26972e6073d9a03adc513cebefa7fc27",
+      "verified": true,
+      "output": "sc17_18.viv"
+    },
+    {
+      "index": 29,
+      "name": "sc17_19.viv",
+      "offset": 32016752,
+      "size": 26720,
+      "sha256": "95a145c2a5302f5b0847fbd7b63733ccfb46ab46c798a33208297011c489173d",
+      "verified": true,
+      "output": "sc17_19.viv"
+    },
+    {
+      "index": 30,
+      "name": "sc17_20.viv",
+      "offset": 32043472,
+      "size": 35744,
+      "sha256": "9517aa44d92fe2f5eaa77b8f87234c8c4597fdabec773b1652104124c0217f08",
+      "verified": true,
+      "output": "sc17_20.viv"
+    },
+    {
+      "index": 31,
+      "name": "sc17_21.viv",
+      "offset": 32079216,
+      "size": 100720,
+      "sha256": "caef50c86b34226ab6f22d32401ddb0deb6af3162f03b98e5ecb403644cc36b8",
+      "verified": true,
+      "output": "sc17_21.viv"
+    },
+    {
+      "index": 32,
+      "name": "sc17_22.viv",
+      "offset": 32179936,
+      "size": 121792,
+      "sha256": "30054f5d0e147c47e964a48b87f7c868f70cf59cda5fdd5875972759a7cb0b54",
+      "verified": true,
+      "output": "sc17_22.viv"
+    }
+  ]
+}

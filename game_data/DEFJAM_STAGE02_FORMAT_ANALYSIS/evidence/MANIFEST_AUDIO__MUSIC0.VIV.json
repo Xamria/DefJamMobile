@@ -1,0 +1,266 @@
+{
+  "container": "AUDIO/MUSIC0.VIV",
+  "magic": "BIGF",
+  "source_size": 135024872,
+  "summary": {
+    "entries": 28,
+    "bytes": 135023832,
+    "written_bytes": 135023832,
+    "duplicate_entries": 0,
+    "verified": 28
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "music/amermostwant/loading0.mus",
+      "offset": 1040,
+      "size": 525952,
+      "sha256": "25c2c705b3b47eaecd3e5b3b0aac3eb23a65ec170e597e8bd61de992a108873a",
+      "verified": true,
+      "output": "music/amermostwant/loading0.mus"
+    },
+    {
+      "index": 1,
+      "name": "music/amermostwant/main.mus",
+      "offset": 526992,
+      "size": 18535040,
+      "sha256": "323dd8c9ff2b55832fa9a5a7af34748cfd3335f52dac9ee847bdb765ca944f01",
+      "verified": true,
+      "output": "music/amermostwant/main.mus"
+    },
+    {
+      "index": 2,
+      "name": "music/amermostwant/overlay0.mus",
+      "offset": 19062032,
+      "size": 205632,
+      "sha256": "f431285c99aa397bcfa257d634c628e5a2dca0089475652f4e9456be74918483",
+      "verified": true,
+      "output": "music/amermostwant/overlay0.mus"
+    },
+    {
+      "index": 3,
+      "name": "music/amermostwant/tune.mpf",
+      "offset": 19267664,
+      "size": 16804,
+      "sha256": "5d96338981215633e4bf4c84050deb24ae75d4320c7141cc7a519f6c8405be4f",
+      "verified": true,
+      "output": "music/amermostwant/tune.mpf"
+    },
+    {
+      "index": 4,
+      "name": "music/anythinggoes/loading0.mus",
+      "offset": 19284468,
+      "size": 262528,
+      "sha256": "f4d80d9c658eb564dee553a9bdfccd89b64dfe42218c6075a2d8c9900a6466bb",
+      "verified": true,
+      "output": "music/anythinggoes/loading0.mus"
+    },
+    {
+      "index": 5,
+      "name": "music/anythinggoes/main.mus",
+      "offset": 19546996,
+      "size": 20476416,
+      "sha256": "c352f0912edf95dee24918286543329b7f4ee38bb7feac686b6201125db6d142",
+      "verified": true,
+      "output": "music/anythinggoes/main.mus"
+    },
+    {
+      "index": 6,
+      "name": "music/anythinggoes/overlay0.mus",
+      "offset": 40023412,
+      "size": 172800,
+      "sha256": "6b4a4c69bb4eb4cab7d246b4f6916b6137c67df4b4195966ef09a4383bfa4a79",
+      "verified": true,
+      "output": "music/anythinggoes/overlay0.mus"
+    },
+    {
+      "index": 7,
+      "name": "music/anythinggoes/tune.mpf",
+      "offset": 40196212,
+      "size": 33288,
+      "sha256": "e56e431e4638e9927a945c6a863129a55d6840c9275d50f405a7e3565ece1107",
+      "verified": true,
+      "output": "music/anythinggoes/tune.mpf"
+    },
+    {
+      "index": 8,
+      "name": "music/arewecuttin/loading0.mus",
+      "offset": 40229500,
+      "size": 544000,
+      "sha256": "a9898fcbdd89ac3962121079b3bc7b9bfd6d6fb6fa3e798a3c327deeb283c3fe",
+      "verified": true,
+      "output": "music/arewecuttin/loading0.mus"
+    },
+    {
+      "index": 9,
+      "name": "music/arewecuttin/main.mus",
+      "offset": 40773500,
+      "size": 24928256,
+      "sha256": "ed75b4da849b5c2cde20bde7dcc585efe5b0b4fd9ee0fab8d9d1a426f10f0c64",
+      "verified": true,
+      "output": "music/arewecuttin/main.mus"
+    },
+    {
+      "index": 10,
+      "name": "music/arewecuttin/overlay0.mus",
+      "offset": 65701756,
+      "size": 211968,
+      "sha256": "887f8f0260bc3ec6177e78ac504a2e21ba3128b2c1c73a97566afaf9e710dbae",
+      "verified": true,
+      "output": "music/arewecuttin/overlay0.mus"
+    },
+    {
+      "index": 11,
+      "name": "music/arewecuttin/tune.mpf",
+      "offset": 65913724,
+      "size": 22888,
+      "sha256": "3623b1c10a1e6d797f8995107f19d4eee55bbebede4410880d22f787e2bf3d40",
+      "verified": true,
+      "output": "music/arewecuttin/tune.mpf"
+    },
+    {
+      "index": 12,
+      "name": "music/asiandragon/loading0.mus",
+      "offset": 65936612,
+      "size": 363328,
+      "sha256": "85626ff5b32a2d1b8687dde2ea24ba1163b0d6f4df1fcdf04fd4ae20d3ccf0b0",
+      "verified": true,
+      "output": "music/asiandragon/loading0.mus"
+    },
+    {
+      "index": 13,
+      "name": "music/asiandragon/main.mus",
+      "offset": 66299940,
+      "size": 8133120,
+      "sha256": "d148b6c0c4b28cbcc435f2253c96b19be6394224621c9a02c2d633fbecfb568a",
+      "verified": true,
+      "output": "music/asiandragon/main.mus"
+    },
+    {
+      "index": 14,
+      "name": "music/asiandragon/overlay0.mus",
+      "offset": 74433060,
+      "size": 197376,
+      "sha256": "1e8501aa7369a3694cabf1a7231426c204900b4bdb75234e2252842b2209d6fd",
+      "verified": true,
+      "output": "music/asiandragon/overlay0.mus"
+    },
+    {
+      "index": 15,
+      "name": "music/asiandragon/tune.mpf",
+      "offset": 74630436,
+      "size": 5128,
+      "sha256": "c8ee6178219f07fb0e578ddd92338117e03d7f317a8b439276fdc65d761f15de",
+      "verified": true,
+      "output": "music/asiandragon/tune.mpf"
+    },
+    {
+      "index": 16,
+      "name": "music/beezle/loading0.mus",
+      "offset": 74635564,
+      "size": 457632,
+      "sha256": "13bfe6b45b0819c9fd91240a699c389f85d261be259f1ee4ed754dbd4e0b3e6a",
+      "verified": true,
+      "output": "music/beezle/loading0.mus"
+    },
+    {
+      "index": 17,
+      "name": "music/beezle/main.mus",
+      "offset": 75093196,
+      "size": 20990592,
+      "sha256": "920b1e803efa14527fa1dc1e703fb1fc576afcaf9ed7f16d51d5912f327ed94f",
+      "verified": true,
+      "output": "music/beezle/main.mus"
+    },
+    {
+      "index": 18,
+      "name": "music/beezle/overlay0.mus",
+      "offset": 96083788,
+      "size": 228608,
+      "sha256": "f1c2ac57f42f53a37ebfb4e6c11980ef66d06e8c6dffc88f4ce7fb57734eabe0",
+      "verified": true,
+      "output": "music/beezle/overlay0.mus"
+    },
+    {
+      "index": 19,
+      "name": "music/beezle/tune.mpf",
+      "offset": 96312396,
+      "size": 19140,
+      "sha256": "9e84966fec2b012b0e8d77a2da4df367d8e87dc77daa316f01a361412f4fcff8",
+      "verified": true,
+      "output": "music/beezle/tune.mpf"
+    },
+    {
+      "index": 20,
+      "name": "music/bustoutkast/loading0.mus",
+      "offset": 96331536,
+      "size": 504576,
+      "sha256": "007fa6b8fbe20e83de07e3b6f0e9c393d3e098ec277d92223a8c81897baa9f9b",
+      "verified": true,
+      "output": "music/bustoutkast/loading0.mus"
+    },
+    {
+      "index": 21,
+      "name": "music/bustoutkast/main.mus",
+      "offset": 96836112,
+      "size": 18247040,
+      "sha256": "a81c5529836a7f4886455aa6eb72775df577fe48fd100cafbb3f1c06913bc8a7",
+      "verified": true,
+      "output": "music/bustoutkast/main.mus"
+    },
+    {
+      "index": 22,
+      "name": "music/bustoutkast/overlay0.mus",
+      "offset": 115083152,
+      "size": 202880,
+      "sha256": "5fa921471f85415934c05006f5352e455b0362e213ed7359b34d2683f90bd0a6",
+      "verified": true,
+      "output": "music/bustoutkast/overlay0.mus"
+    },
+    {
+      "index": 23,
+      "name": "music/bustoutkast/tune.mpf",
+      "offset": 115286032,
+      "size": 15124,
+      "sha256": "d79df65acc633aa3b723c75c547561e8b971247fea999f0bea9865f596cf145c",
+      "verified": true,
+      "output": "music/bustoutkast/tune.mpf"
+    },
+    {
+      "index": 24,
+      "name": "music/cnnyessir/loading0.mus",
+      "offset": 115301156,
+      "size": 537216,
+      "sha256": "151e124aa2e123de1059bf0b76a78860123b4319c99269a8676b345062dfd85f",
+      "verified": true,
+      "output": "music/cnnyessir/loading0.mus"
+    },
+    {
+      "index": 25,
+      "name": "music/cnnyessir/main.mus",
+      "offset": 115838372,
+      "size": 18957824,
+      "sha256": "084979ed3a17f9820d9510216baa4e0d4ac297e07172c362e702c36516b02364",
+      "verified": true,
+      "output": "music/cnnyessir/main.mus"
+    },
+    {
+      "index": 26,
+      "name": "music/cnnyessir/overlay0.mus",
+      "offset": 134796196,
+      "size": 210304,
+      "sha256": "61da88d777d6c0a6900603c4f83e653a7ce544b976b4e7d240076a35d51d3c35",
+      "verified": true,
+      "output": "music/cnnyessir/overlay0.mus"
+    },
+    {
+      "index": 27,
+      "name": "music/cnnyessir/tune.mpf",
+      "offset": 135006500,
+      "size": 18372,
+      "sha256": "7703fc9fa8e155eab8aac65f1e061c8daf25ae7df0f0e34c5cc45c5b1ad4caf1",
+      "verified": true,
+      "output": "music/cnnyessir/tune.mpf"
+    }
+  ]
+}

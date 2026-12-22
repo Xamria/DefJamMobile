@@ -1,0 +1,13 @@
+{
+  "checkpoint_containers": 89,
+  "manifests_checked": 89,
+  "entries_checked": 32294,
+  "physical_files_checked": 32287,
+  "duplicate_entries": 7,
+  "verified_bytes": 2908605354,
+  "missing_files": [],
+  "size_errors": [],
+  "hash_errors": [],
+  "manifest_errors": [],
+  "all_checks_passed": true
+}

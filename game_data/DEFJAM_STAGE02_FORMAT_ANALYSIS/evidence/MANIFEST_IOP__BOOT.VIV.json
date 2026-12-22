@@ -1,0 +1,77 @@
+{
+  "container": "IOP/BOOT.VIV",
+  "magic": "BIGF",
+  "source_size": 116448,
+  "summary": {
+    "entries": 7,
+    "bytes": 116054,
+    "written_bytes": 116054,
+    "duplicate_entries": 0,
+    "verified": 7
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sio2man.irx",
+      "offset": 192,
+      "size": 3095,
+      "sha256": "7eb471794389bcc84a1bae381a9fb13d5cf34bf624d019e38d581913a41e1d77",
+      "verified": true,
+      "output": "sio2man.irx"
+    },
+    {
+      "index": 1,
+      "name": "padman.irx",
+      "offset": 3328,
+      "size": 16854,
+      "sha256": "9aa9060caa927b6e7bb7905b935cdfef89f077e600ec23adfbedeff916d0bdc2",
+      "verified": true,
+      "output": "padman.irx"
+    },
+    {
+      "index": 2,
+      "name": "mtapman.irx",
+      "offset": 20224,
+      "size": 5122,
+      "sha256": "5f0f45f85a7e0dd30c2f8393eeacc54092be610745f743179a0f9a4cd5857200",
+      "verified": true,
+      "output": "mtapman.irx"
+    },
+    {
+      "index": 3,
+      "name": "mcman.irx",
+      "offset": 25408,
+      "size": 42919,
+      "sha256": "0bcf87fb347605d79b82ef3e2cf4da0a95836b114cf832b6274d960cfbe16ce4",
+      "verified": true,
+      "output": "mcman.irx"
+    },
+    {
+      "index": 4,
+      "name": "mcserv.irx",
+      "offset": 68352,
+      "size": 3709,
+      "sha256": "683d3167f9489c47c5fab9358d51c6ff3cf7c2f5416e1977ff39c22f2aaf0345",
+      "verified": true,
+      "output": "mcserv.irx"
+    },
+    {
+      "index": 5,
+      "name": "libsd.irx",
+      "offset": 72064,
+      "size": 14627,
+      "sha256": "22dce5d44826aa506fcd7387f60a62c249b06d53d9cb2cdca3c21c3dd8e2fcb1",
+      "verified": true,
+      "output": "libsd.irx"
+    },
+    {
+      "index": 6,
+      "name": "snddrv.irx",
+      "offset": 86720,
+      "size": 29728,
+      "sha256": "78af9a0fae2af23b67c2b764c291c41acbe78bb06afffdec909254e6df3bfe76",
+      "verified": true,
+      "output": "snddrv.irx"
+    }
+  ]
+}

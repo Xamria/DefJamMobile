@@ -1,0 +1,19 @@
+{
+  "stage": 2,
+  "name": "Первичный анализ форматов",
+  "inventory_files": 168,
+  "files_found": 168,
+  "files_analyzed": 168,
+  "errors": 0,
+  "embedded_signatures": 1861,
+  "classification_counts": {
+    "EA BIG container candidate": 89,
+    "TEXT_OR_XML_CANDIDATE": 24,
+    "UNKNOWN_BINARY": 38,
+    "ELF": 15,
+    "Sony VAG audio": 2
+  },
+  "complete": true,
+  "verification_required": true,
+  "note": "Первичный проход. Требуется ручная проверка структур и сигнатур."
+}

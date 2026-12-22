@@ -1,0 +1,104 @@
+{
+  "container": "FONTS/EONTS.VIV",
+  "magic": "BIGF",
+  "source_size": 391236,
+  "summary": {
+    "entries": 10,
+    "bytes": 390305,
+    "written_bytes": 390305,
+    "duplicate_entries": 0,
+    "verified": 10
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "AachenStd-Bold.ttf",
+      "offset": 384,
+      "size": 46032,
+      "sha256": "15766a120724354279b315da174f0f989b2ab38f6938865c7b595fe9cc9d8fd5",
+      "verified": true,
+      "output": "AachenStd-Bold.ttf"
+    },
+    {
+      "index": 1,
+      "name": "EA05_Body.ttf",
+      "offset": 46464,
+      "size": 41286,
+      "sha256": "d0c81b903bc0e2c48e815336816ab942feea89e3a8400a3ca15f0cf0feff8921",
+      "verified": true,
+      "output": "EA05_Body.ttf"
+    },
+    {
+      "index": 2,
+      "name": "Ferro Outline.ttf",
+      "offset": 87808,
+      "size": 38195,
+      "sha256": "b0fc5f1b35e6b9d72be290a7b6d18900f9aff61409da68803598d6ac1a96bc4f",
+      "verified": true,
+      "output": "Ferro Outline.ttf"
+    },
+    {
+      "index": 3,
+      "name": "FERRO___.TTF",
+      "offset": 126080,
+      "size": 45874,
+      "sha256": "b8db06904fa69166db823a1d2fadab1946ff6ffa8b0eed285e8148009f5b2ded",
+      "verified": true,
+      "output": "FERRO___.TTF"
+    },
+    {
+      "index": 4,
+      "name": "SchwartzHand_Bold2.ttf",
+      "offset": 172032,
+      "size": 41980,
+      "sha256": "f96ece64e2506689ac2ef5a8595a97a471f8603466af7d7a7197a41a524a4a95",
+      "verified": true,
+      "output": "SchwartzHand_Bold2.ttf"
+    },
+    {
+      "index": 5,
+      "name": "TeaChest.ttf",
+      "offset": 214016,
+      "size": 33108,
+      "sha256": "362f594c3668914171a3a276d01314543e3ccc2f8898200c7769d3a399beb029",
+      "verified": true,
+      "output": "TeaChest.ttf"
+    },
+    {
+      "index": 6,
+      "name": "TradeBld.ttf",
+      "offset": 247168,
+      "size": 39025,
+      "sha256": "0907296250e5021dd31f3b5dd6827eca0ec87a00a6e9c6143238ce4bafd42745",
+      "verified": true,
+      "output": "TradeBld.ttf"
+    },
+    {
+      "index": 7,
+      "name": "TradeCon.ttf",
+      "offset": 286208,
+      "size": 38041,
+      "sha256": "a4635a369da2eb9f41735e7107fab91012823ed809f50601c9fb5b3f5f146f49",
+      "verified": true,
+      "output": "TradeCon.ttf"
+    },
+    {
+      "index": 8,
+      "name": "TradeGothicBold_Outline.ttf",
+      "offset": 324352,
+      "size": 24200,
+      "sha256": "866403c3000f5b299c115e453763c96bb2a52b716cffa1b257b01ab31d2bae4d",
+      "verified": true,
+      "output": "TradeGothicBold_Outline.ttf"
+    },
+    {
+      "index": 9,
+      "name": "TradeGothicLTStd-BoldExt.ttf",
+      "offset": 348672,
+      "size": 42564,
+      "sha256": "5e36e8d0e2d748e862ba70427d0d58b2f438c35c64747cddae9d5767fd2edc20",
+      "verified": true,
+      "output": "TradeGothicLTStd-BoldExt.ttf"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "containers_found": 89,
+  "containers_completed": 89,
+  "entries_processed_this_run": 32294,
+  "bytes_processed_this_run": 2908720605,
+  "physical_bytes_written_this_run": 2908605354,
+  "duplicate_entries_this_run": 7,
+  "errors_this_run": [],
+  "checkpoint": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/evidence/BIG_EXTRACTION_CHECKPOINT.json",
+  "output": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers"
+}

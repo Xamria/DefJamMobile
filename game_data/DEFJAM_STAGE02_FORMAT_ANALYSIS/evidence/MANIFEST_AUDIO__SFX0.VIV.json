@@ -1,0 +1,662 @@
+{
+  "container": "AUDIO/SFX0.VIV",
+  "magic": "BIGF",
+  "source_size": 59680112,
+  "summary": {
+    "entries": 72,
+    "bytes": 59678108,
+    "written_bytes": 59678108,
+    "duplicate_entries": 0,
+    "verified": 72
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sfx/BsmntSFX.abk",
+      "offset": 2004,
+      "size": 394592,
+      "sha256": "857752b7cc58f994e59725eeff775ae833880e10510426317811f08348c1eab3",
+      "verified": true,
+      "output": "sfx/BsmntSFX.abk"
+    },
+    {
+      "index": 1,
+      "name": "sfx/CaribSFX.abk",
+      "offset": 396596,
+      "size": 339472,
+      "sha256": "3c2a07f61983f7b808bd1d8060278111a84859ed5decc6685fc3821746d9798e",
+      "verified": true,
+      "output": "sfx/CaribSFX.abk"
+    },
+    {
+      "index": 2,
+      "name": "sfx/cctrl.abk",
+      "offset": 736068,
+      "size": 15892,
+      "sha256": "5b088f80f42638139c5fc3ca07a8db598ae96eb339cfc2dade884c71cd781117",
+      "verified": true,
+      "output": "sfx/cctrl.abk"
+    },
+    {
+      "index": 3,
+      "name": "sfx/Chops.abk",
+      "offset": 751960,
+      "size": 7848,
+      "sha256": "fd33551a878ba9449c14994a1b04df34dc3ad2ab927cc9e57c1ec7f752c46436",
+      "verified": true,
+      "output": "sfx/Chops.abk"
+    },
+    {
+      "index": 4,
+      "name": "sfx/ChpShpFX.abk",
+      "offset": 759808,
+      "size": 280028,
+      "sha256": "7e05bed3fa8e8ef352a8788096ac47ee5bdb9375dee8dfd8e3a36b31f405baa8",
+      "verified": true,
+      "output": "sfx/ChpShpFX.abk"
+    },
+    {
+      "index": 5,
+      "name": "sfx/cmed.abk",
+      "offset": 1039836,
+      "size": 799548,
+      "sha256": "92d6d688e98b80943b7c1239e9ebcf545461be01b680a7f169567e8a57bcd954",
+      "verified": true,
+      "output": "sfx/cmed.abk"
+    },
+    {
+      "index": 6,
+      "name": "sfx/cmed.ast",
+      "offset": 1839384,
+      "size": 2331392,
+      "sha256": "074984ddbdda88b156396732f5c3349f64a4f48802af273bd6806266571d04fa",
+      "verified": true,
+      "output": "sfx/cmed.ast"
+    },
+    {
+      "index": 7,
+      "name": "sfx/cmomets.abk",
+      "offset": 4170776,
+      "size": 38680,
+      "sha256": "8ece36a5516991b0d1f1d51efe75d64759cdfbe229e9d544f2bdb732003bdfb1",
+      "verified": true,
+      "output": "sfx/cmomets.abk"
+    },
+    {
+      "index": 8,
+      "name": "sfx/cmomets.ast",
+      "offset": 4209456,
+      "size": 10750976,
+      "sha256": "0ed95020a67607bb1b257eed16e6e6ba26c563c265fc984b3d643baf0bbf327c",
+      "verified": true,
+      "output": "sfx/cmomets.ast"
+    },
+    {
+      "index": 9,
+      "name": "sfx/CnstrSFX.abk",
+      "offset": 14960432,
+      "size": 426204,
+      "sha256": "0a26b0e0e15cbe5adb5d6d07603b2b4bda3fad6c872395711a6d2732a8b673f6",
+      "verified": true,
+      "output": "sfx/CnstrSFX.abk"
+    },
+    {
+      "index": 10,
+      "name": "sfx/crlarge.abk",
+      "offset": 15386636,
+      "size": 1034988,
+      "sha256": "280307d97d245793a63c00e4521963cb1cf392d94491fd829d0ea20b9f622c7d",
+      "verified": true,
+      "output": "sfx/crlarge.abk"
+    },
+    {
+      "index": 11,
+      "name": "sfx/CrwCgeFX.abk",
+      "offset": 16421624,
+      "size": 230352,
+      "sha256": "3778f2aa5eee3b343e9ba621d91b0c7791c0f90fcd19103b9d670e97b6600814",
+      "verified": true,
+      "output": "sfx/CrwCgeFX.abk"
+    },
+    {
+      "index": 12,
+      "name": "sfx/CrwClSFX.abk",
+      "offset": 16651976,
+      "size": 259104,
+      "sha256": "3fccd11610ee8375ee44d00f8f3c83d6dab4c6560f6f3468f831c41ae7eee1e0",
+      "verified": true,
+      "output": "sfx/CrwClSFX.abk"
+    },
+    {
+      "index": 13,
+      "name": "sfx/CrwOfSFX.abk",
+      "offset": 16911080,
+      "size": 536392,
+      "sha256": "a0176980a11d660dabc7d6dd53cfe12dc248581f5885ae3f5aea30c4f70ea2cd",
+      "verified": true,
+      "output": "sfx/CrwOfSFX.abk"
+    },
+    {
+      "index": 14,
+      "name": "sfx/csmall.abk",
+      "offset": 17447472,
+      "size": 990728,
+      "sha256": "ef2650c815fa46346f92ed9dc9e7060e431e296d1a7407b8332a6b7992925f7c",
+      "verified": true,
+      "output": "sfx/csmall.abk"
+    },
+    {
+      "index": 15,
+      "name": "sfx/csmall.ast",
+      "offset": 18438200,
+      "size": 2331392,
+      "sha256": "eed876f2c6d71839d3ba761f540941b613dee37f7f2dc602509f2ada1e513cc6",
+      "verified": true,
+      "output": "sfx/csmall.ast"
+    },
+    {
+      "index": 16,
+      "name": "sfx/csmall_out.abk",
+      "offset": 20769592,
+      "size": 838408,
+      "sha256": "21c6d22e50ffcce7f0a48eed4e7f1926385887d9dcef9cf09bff92f2dd7d30e9",
+      "verified": true,
+      "output": "sfx/csmall_out.abk"
+    },
+    {
+      "index": 17,
+      "name": "sfx/csmall_out.ast",
+      "offset": 21608000,
+      "size": 2617728,
+      "sha256": "36700e06b6e3d25c11ba5f618ce85e6e121f5df944bb9170576211f5e036044b",
+      "verified": true,
+      "output": "sfx/csmall_out.ast"
+    },
+    {
+      "index": 18,
+      "name": "sfx/DefJam2_eventsys.a1c",
+      "offset": 24225728,
+      "size": 3236,
+      "sha256": "5d643cea0b6f12d20dc136fc525cbb65c808404addc38ed50b8c4c811917084a",
+      "verified": true,
+      "output": "sfx/DefJam2_eventsys.a1c"
+    },
+    {
+      "index": 19,
+      "name": "sfx/DefJam2_eventsys.csi",
+      "offset": 24228964,
+      "size": 6812,
+      "sha256": "4bdb0f6ea7e98a80fee66112351faa5627e4d12e8b139126c5621ca5a348892b",
+      "verified": true,
+      "output": "sfx/DefJam2_eventsys.csi"
+    },
+    {
+      "index": 20,
+      "name": "sfx/DMbClub1.abk",
+      "offset": 24235776,
+      "size": 237072,
+      "sha256": "d9c8ff7d4738e7290ce2975fafacc347258b3beeeccda3594820d48655237914",
+      "verified": true,
+      "output": "sfx/DMbClub1.abk"
+    },
+    {
+      "index": 21,
+      "name": "sfx/DMbClub2_Intense.abk",
+      "offset": 24472848,
+      "size": 264384,
+      "sha256": "a2ff8752de98e7c6d9dd92d3ea9d8a4859ef584d8483abd270fadd3bdd7d186a",
+      "verified": true,
+      "output": "sfx/DMbClub2_Intense.abk"
+    },
+    {
+      "index": 22,
+      "name": "sfx/DrgnSFX.abk",
+      "offset": 24737232,
+      "size": 287048,
+      "sha256": "6a34811c644c87a87ff70a0d786b3e6a0a86a25cd0ddb6a454af0e95682b57b3",
+      "verified": true,
+      "output": "sfx/DrgnSFX.abk"
+    },
+    {
+      "index": 23,
+      "name": "sfx/DtpSFX.abk",
+      "offset": 25024280,
+      "size": 236660,
+      "sha256": "7dd13440bd52b0f01dd20292a720d032ecc9d2e97edc59e2f6006147e2e1447d",
+      "verified": true,
+      "output": "sfx/DtpSFX.abk"
+    },
+    {
+      "index": 24,
+      "name": "sfx/Fighter_Big_Hits_Out.abk",
+      "offset": 25260940,
+      "size": 84540,
+      "sha256": "eb4efa1d471ae7ca51337fe70f2179475e4579c55c04f655a7c144318563a5c9",
+      "verified": true,
+      "output": "sfx/Fighter_Big_Hits_Out.abk"
+    },
+    {
+      "index": 25,
+      "name": "sfx/Fighter_Big_Hits_Ring.abk",
+      "offset": 25345480,
+      "size": 65980,
+      "sha256": "f8137b0544f9b933f943a36f466dd994ac2d4e7d0db16d844993ea619574bcb7",
+      "verified": true,
+      "output": "sfx/Fighter_Big_Hits_Ring.abk"
+    },
+    {
+      "index": 26,
+      "name": "sfx/Fighter_Med_Hits_Out.abk",
+      "offset": 25411460,
+      "size": 69044,
+      "sha256": "ce0dec87950feb124ca0ee4405de82462618e9f1a938ec01de41c853359fbbfa",
+      "verified": true,
+      "output": "sfx/Fighter_Med_Hits_Out.abk"
+    },
+    {
+      "index": 27,
+      "name": "sfx/Fighter_Med_Hits_Ring.abk",
+      "offset": 25480504,
+      "size": 67004,
+      "sha256": "6c9054c7450e76ef84a62a6fa883dd763e14fb6988ced496486f17b014a901bc",
+      "verified": true,
+      "output": "sfx/Fighter_Med_Hits_Ring.abk"
+    },
+    {
+      "index": 28,
+      "name": "sfx/Fighter_Small_Hits_Out.abk",
+      "offset": 25547508,
+      "size": 73404,
+      "sha256": "2a6fb1f76fedc1833f9f968112c4ece83add4829d6ca4b6176d41ca832517c96",
+      "verified": true,
+      "output": "sfx/Fighter_Small_Hits_Out.abk"
+    },
+    {
+      "index": 29,
+      "name": "sfx/Fighter_Small_Hits_Ring.abk",
+      "offset": 25620912,
+      "size": 120892,
+      "sha256": "1ebf031f76a43e9a0bf6bbe3baa240a46807be04d4453cd5d8e1f1e59458522d",
+      "verified": true,
+      "output": "sfx/Fighter_Small_Hits_Ring.abk"
+    },
+    {
+      "index": 30,
+      "name": "sfx/fire.abk",
+      "offset": 25741804,
+      "size": 322688,
+      "sha256": "f8742d75791a98e28525df8276b87f847c867526d9629ed146bf4c7a12f48a69",
+      "verified": true,
+      "output": "sfx/fire.abk"
+    },
+    {
+      "index": 31,
+      "name": "sfx/fire.ast",
+      "offset": 26064492,
+      "size": 21367296,
+      "sha256": "e641b6a4a3e5b66b6500b3501654b34ba4ba59dcc24a85e00f7c4aeab9a96178",
+      "verified": true,
+      "output": "sfx/fire.ast"
+    },
+    {
+      "index": 32,
+      "name": "sfx/GargeSFX.abk",
+      "offset": 47431788,
+      "size": 465472,
+      "sha256": "d64f0382c73b44b24e3a878640f1beb96084d4e968fb99289bde4fe80aa078a6",
+      "verified": true,
+      "output": "sfx/GargeSFX.abk"
+    },
+    {
+      "index": 33,
+      "name": "sfx/GntletFX.abk",
+      "offset": 47897260,
+      "size": 261020,
+      "sha256": "ce2a67d740c88d8534c318f04eec43578ce2bfdba2eff7686f48962460d14443",
+      "verified": true,
+      "output": "sfx/GntletFX.abk"
+    },
+    {
+      "index": 34,
+      "name": "sfx/Grunts_AsianGuy.abk",
+      "offset": 48158280,
+      "size": 118768,
+      "sha256": "7c3652e97a5e1ed06a68903def7381df7b1049fc2b7a2d6aa5c5bac000bdb682",
+      "verified": true,
+      "output": "sfx/Grunts_AsianGuy.abk"
+    },
+    {
+      "index": 35,
+      "name": "sfx/Grunts_BBGuy.abk",
+      "offset": 48277048,
+      "size": 116472,
+      "sha256": "67e58eb6ae0f9b86f85b091d691ed021d2708b678c9846e4313ef11fee28eb24",
+      "verified": true,
+      "output": "sfx/Grunts_BBGuy.abk"
+    },
+    {
+      "index": 36,
+      "name": "sfx/Grunts_BGirl.abk",
+      "offset": 48393520,
+      "size": 102656,
+      "sha256": "504935e403c9634ff35707c907ec9087a20ef7522cdfc7c970a9349b37584d9e",
+      "verified": true,
+      "output": "sfx/Grunts_BGirl.abk"
+    },
+    {
+      "index": 37,
+      "name": "sfx/Grunts_Girl1.abk",
+      "offset": 48496176,
+      "size": 123904,
+      "sha256": "e73348ee1c251769ef43d70313e94c2e9fd5f1eef846aa978524e970e78c8c8a",
+      "verified": true,
+      "output": "sfx/Grunts_Girl1.abk"
+    },
+    {
+      "index": 38,
+      "name": "sfx/Grunts_Girl2.abk",
+      "offset": 48620080,
+      "size": 85120,
+      "sha256": "d1a35b0db58a16ed8045180ea3bc19a7c1a90def781617ece66905f5b2ab2898",
+      "verified": true,
+      "output": "sfx/Grunts_Girl2.abk"
+    },
+    {
+      "index": 39,
+      "name": "sfx/Grunts_Girl3_girly.abk",
+      "offset": 48705200,
+      "size": 98944,
+      "sha256": "da557643a44bbf8b842ba48017f494cbc286ee4e786cf034db824d7a3507976b",
+      "verified": true,
+      "output": "sfx/Grunts_Girl3_girly.abk"
+    },
+    {
+      "index": 40,
+      "name": "sfx/Grunts_LatinoGuy.abk",
+      "offset": 48804144,
+      "size": 116088,
+      "sha256": "df1cf4ae261deabee0bc875a17d8a91c0539383d154a50a32e02fcb3d9b9409f",
+      "verified": true,
+      "output": "sfx/Grunts_LatinoGuy.abk"
+    },
+    {
+      "index": 41,
+      "name": "sfx/Grunts_SBGuy.abk",
+      "offset": 48920232,
+      "size": 112504,
+      "sha256": "4cbafa98ebcf3b5f16a4387723f4b12e7a12b2de5d8853f34570cf3ac6dd14c9",
+      "verified": true,
+      "output": "sfx/Grunts_SBGuy.abk"
+    },
+    {
+      "index": 42,
+      "name": "sfx/Grunts_WGuy.abk",
+      "offset": 49032736,
+      "size": 136824,
+      "sha256": "48709f8739896f3929f2c3f041b319cc0bef2a1191ba174658e01ce60586bfdf",
+      "verified": true,
+      "output": "sfx/Grunts_WGuy.abk"
+    },
+    {
+      "index": 43,
+      "name": "sfx/GymSFX.abk",
+      "offset": 49169560,
+      "size": 187272,
+      "sha256": "c1f74376ccedc8b3629b6145f0c7d0af0d83326fb66692837dd98d25c92c7bec",
+      "verified": true,
+      "output": "sfx/GymSFX.abk"
+    },
+    {
+      "index": 44,
+      "name": "sfx/HghtSFX.abk",
+      "offset": 49356832,
+      "size": 317156,
+      "sha256": "0e96ab258ba6c669078203829feb69f23835e638858c366c22c1b4327fc0f362",
+      "verified": true,
+      "output": "sfx/HghtSFX.abk"
+    },
+    {
+      "index": 45,
+      "name": "sfx/InfrnSFX.abk",
+      "offset": 49673988,
+      "size": 415076,
+      "sha256": "aaafdfffe76993674a83fc54272989d30be90852aef246bcee6cf7e2cbfd476c",
+      "verified": true,
+      "output": "sfx/InfrnSFX.abk"
+    },
+    {
+      "index": 46,
+      "name": "sfx/Junk2Sfx.abk",
+      "offset": 50089064,
+      "size": 464132,
+      "sha256": "34e3b6abcc309f004c44405f9ff9882cd21c571d7f04a1fadb083c6513d0c442",
+      "verified": true,
+      "output": "sfx/Junk2Sfx.abk"
+    },
+    {
+      "index": 47,
+      "name": "sfx/JunkSfx.abk",
+      "offset": 50553196,
+      "size": 391020,
+      "sha256": "24b6dc7c80e78681cf5fea81421664569665f03d7041f2c1e85d3b48df891a69",
+      "verified": true,
+      "output": "sfx/JunkSfx.abk"
+    },
+    {
+      "index": 48,
+      "name": "sfx/LimitSFX.abk",
+      "offset": 50944216,
+      "size": 303092,
+      "sha256": "17ea0d126b20409b566e87cf6076d110fdc6e5d6dbc6fd9949bfbf2da7b1adeb",
+      "verified": true,
+      "output": "sfx/LimitSFX.abk"
+    },
+    {
+      "index": 49,
+      "name": "sfx/NIS_KO_DragonHouse.abk",
+      "offset": 51247308,
+      "size": 49456,
+      "sha256": "f78121a735be9fffedf07e0a1956b885c3794ff3a09622023ed14ad607d588e9",
+      "verified": true,
+      "output": "sfx/NIS_KO_DragonHouse.abk"
+    },
+    {
+      "index": 50,
+      "name": "sfx/NIS_KO_Inferno.abk",
+      "offset": 51296764,
+      "size": 676308,
+      "sha256": "c3f6ff71d97146169b9651a4dc70bdd7d064ae60110b292be14004c8fe0152ce",
+      "verified": true,
+      "output": "sfx/NIS_KO_Inferno.abk"
+    },
+    {
+      "index": 51,
+      "name": "sfx/NIS_KO_Subway.abk",
+      "offset": 51973072,
+      "size": 752212,
+      "sha256": "0a73e4551d553ba23bd34291cecdbad03fb0bf5b3912692cfafb65484027fde9",
+      "verified": true,
+      "output": "sfx/NIS_KO_Subway.abk"
+    },
+    {
+      "index": 52,
+      "name": "sfx/NIS_KO_SubwayHit.abk",
+      "offset": 52725284,
+      "size": 2004,
+      "sha256": "1fd53be2262b0bfbd233f79b98718a7068255fd4e85bf7077c14b17b2773aaf5",
+      "verified": true,
+      "output": "sfx/NIS_KO_SubwayHit.abk"
+    },
+    {
+      "index": 53,
+      "name": "sfx/NIS_KO_SubwayHit.ast",
+      "offset": 52727288,
+      "size": 176512,
+      "sha256": "98b12da7c1f612d8333f79e1a999854b54754ace4bf0b4a2ab6633c3a67efc4f",
+      "verified": true,
+      "output": "sfx/NIS_KO_SubwayHit.ast"
+    },
+    {
+      "index": 54,
+      "name": "sfx/NIS_KO_Window.abk",
+      "offset": 52903800,
+      "size": 526932,
+      "sha256": "39c29521388de767dc214589af49c803f3127ee2c3edec8dcd56c5a4acee6ac9",
+      "verified": true,
+      "output": "sfx/NIS_KO_Window.abk"
+    },
+    {
+      "index": 55,
+      "name": "sfx/OldSklFX.abk",
+      "offset": 53430732,
+      "size": 289440,
+      "sha256": "eaa00194e5bf6764809c32dfdf5e77310ad13a177b01001983d2c935a955c962",
+      "verified": true,
+      "output": "sfx/OldSklFX.abk"
+    },
+    {
+      "index": 56,
+      "name": "sfx/PwrPntFX.abk",
+      "offset": 53720172,
+      "size": 295612,
+      "sha256": "33c9e2ed88cee94c0c2c4c57df0c38e76a0a8b0e11d4081c879bbe622b87f2f5",
+      "verified": true,
+      "output": "sfx/PwrPntFX.abk"
+    },
+    {
+      "index": 57,
+      "name": "sfx/randomr.abk",
+      "offset": 54015784,
+      "size": 5144,
+      "sha256": "e12c997bfd924820f2a03fda439791bc4cd3c5c56fa3473391f2d367a171ae48",
+      "verified": true,
+      "output": "sfx/randomr.abk"
+    },
+    {
+      "index": 58,
+      "name": "sfx/randomr.ast",
+      "offset": 54020928,
+      "size": 3984000,
+      "sha256": "8498a75eb31bcfc636e1a3644761fab815d37ee25f6109ee9c17c66b68781e48",
+      "verified": true,
+      "output": "sfx/randomr.ast"
+    },
+    {
+      "index": 59,
+      "name": "sfx/SbwaySFX.abk",
+      "offset": 58004928,
+      "size": 488900,
+      "sha256": "d532f56425bb6327c15dd24e25f22d722fe5c742446f0ca776fdff7dc6fbc956",
+      "verified": true,
+      "output": "sfx/SbwaySFX.abk"
+    },
+    {
+      "index": 60,
+      "name": "sfx/Spec_Ass.abk",
+      "offset": 58493828,
+      "size": 9768,
+      "sha256": "d60bd35c25c7bf58c5ddcf4c792c782061984a0f8ce172deb2179b37d0ac2fff",
+      "verified": true,
+      "output": "sfx/Spec_Ass.abk"
+    },
+    {
+      "index": 61,
+      "name": "sfx/Spec_Boob.abk",
+      "offset": 58503596,
+      "size": 10796,
+      "sha256": "686962b5cea974ae909b907de4d2f00f9a9650293e3d840fcfa7531aa533cc14",
+      "verified": true,
+      "output": "sfx/Spec_Boob.abk"
+    },
+    {
+      "index": 62,
+      "name": "sfx/Spec_Chest.abk",
+      "offset": 58514392,
+      "size": 8492,
+      "sha256": "f2aaa212b3c02073fc5955a84375c5049125749de5446e12d00c3c8ed126de44",
+      "verified": true,
+      "output": "sfx/Spec_Chest.abk"
+    },
+    {
+      "index": 63,
+      "name": "sfx/Spec_Cork.abk",
+      "offset": 58522884,
+      "size": 18712,
+      "sha256": "556786585df3948b4066dcf6305da28ccc0e3923c26528c5a15f932428d81d0c",
+      "verified": true,
+      "output": "sfx/Spec_Cork.abk"
+    },
+    {
+      "index": 64,
+      "name": "sfx/Spec_Kick.abk",
+      "offset": 58541596,
+      "size": 15128,
+      "sha256": "ce9695b1b6b6845c5c5e9e6d311ee1ec3272a56601fdfef01dd8053ca076b305",
+      "verified": true,
+      "output": "sfx/Spec_Kick.abk"
+    },
+    {
+      "index": 65,
+      "name": "sfx/Spec_Punch.abk",
+      "offset": 58556724,
+      "size": 15768,
+      "sha256": "4f6661da528ab1e99e582052664d52a211bb0cdfc72f9ef5c421d7c36a92fe69",
+      "verified": true,
+      "output": "sfx/Spec_Punch.abk"
+    },
+    {
+      "index": 66,
+      "name": "sfx/SumPts.abk",
+      "offset": 58572492,
+      "size": 39948,
+      "sha256": "2be7d29ae2ad16846ada9179374ed63e0ee4ea9a11224f4b8bcde91bed3c0272",
+      "verified": true,
+      "output": "sfx/SumPts.abk"
+    },
+    {
+      "index": 67,
+      "name": "sfx/train.abk",
+      "offset": 58612440,
+      "size": 490008,
+      "sha256": "a94ee711214564b6fa4f2fcacfd3d11a43bc449f7bd08a6ac2cb626fae16ea6f",
+      "verified": true,
+      "output": "sfx/train.abk"
+    },
+    {
+      "index": 68,
+      "name": "sfx/Train_Kill_Female.abk",
+      "offset": 59102448,
+      "size": 27284,
+      "sha256": "c74d0cb691fe24adc195c7b04540e0259f9975de32672e64ad7dfdfe44f9cf1c",
+      "verified": true,
+      "output": "sfx/Train_Kill_Female.abk"
+    },
+    {
+      "index": 69,
+      "name": "sfx/Train_Kill_Male.abk",
+      "offset": 59129732,
+      "size": 24468,
+      "sha256": "60eafd35b0f4debaa62addf7dc18c04a69b805ca9609428aad6fffdc90cfde78",
+      "verified": true,
+      "output": "sfx/Train_Kill_Male.abk"
+    },
+    {
+      "index": 70,
+      "name": "sfx/WCommon1.abk",
+      "offset": 59154200,
+      "size": 196136,
+      "sha256": "ae39829a713ae18ff37310beff6b4bf8db4ab7c916ae2497b48b5f0408e72f0d",
+      "verified": true,
+      "output": "sfx/WCommon1.abk"
+    },
+    {
+      "index": 71,
+      "name": "sfx/WCommon2.abk",
+      "offset": 59350336,
+      "size": 329776,
+      "sha256": "30c50ecf70dbe58ee8ae65b248defd56795f7fc7260932c0e1c5e39583a361f8",
+      "verified": true,
+      "output": "sfx/WCommon2.abk"
+    }
+  ]
+}

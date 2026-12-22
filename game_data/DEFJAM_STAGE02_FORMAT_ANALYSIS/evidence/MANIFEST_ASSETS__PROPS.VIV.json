@@ -1,0 +1,383 @@
+{
+  "container": "ASSETS/PROPS.VIV",
+  "magic": "BIGF",
+  "source_size": 12177808,
+  "summary": {
+    "entries": 41,
+    "bytes": 12176320,
+    "written_bytes": 12176320,
+    "duplicate_entries": 0,
+    "verified": 41
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "assets/PROP_BAT.viv",
+      "offset": 1488,
+      "size": 31904,
+      "sha256": "fb62dcb44963dc77c9a16ab53ee0783e84948047680b4ec4ba4d3819f95061d7",
+      "verified": true,
+      "output": "assets/PROP_BAT.viv"
+    },
+    {
+      "index": 1,
+      "name": "assets/PROP_BLAZECRIBDOOR.viv",
+      "offset": 33392,
+      "size": 151600,
+      "sha256": "45eb20d57f895aa0e23c6e8b3cb6f4d4ffd9080a156ee3c5d060167dadfb6db8",
+      "verified": true,
+      "output": "assets/PROP_BLAZECRIBDOOR.viv"
+    },
+    {
+      "index": 2,
+      "name": "assets/PROP_BULLETCASING.viv",
+      "offset": 184992,
+      "size": 118752,
+      "sha256": "393a69bcd83fb11167ec0d049e0027b259b049da3a47dc5fd3c2193904e0c8a9",
+      "verified": true,
+      "output": "assets/PROP_BULLETCASING.viv"
+    },
+    {
+      "index": 3,
+      "name": "assets/PROP_BULLETHOLEGLASS.viv",
+      "offset": 303744,
+      "size": 206336,
+      "sha256": "749113b9a6ed6a765d9f51ea5693e699e1d8da8d7f070855905125f8b155953b",
+      "verified": true,
+      "output": "assets/PROP_BULLETHOLEGLASS.viv"
+    },
+    {
+      "index": 4,
+      "name": "assets/PROP_BULLETHOLEMETAL.viv",
+      "offset": 510080,
+      "size": 79664,
+      "sha256": "b162ee860fbf3d4256a9ff44b4dcfe7ea92072731e19fc87733a12bda393ecb2",
+      "verified": true,
+      "output": "assets/PROP_BULLETHOLEMETAL.viv"
+    },
+    {
+      "index": 5,
+      "name": "assets/PROP_CHAMPAGNEBOTTLE.viv",
+      "offset": 589744,
+      "size": 80400,
+      "sha256": "e3525c5154a5874fb7ca3bc71d297b6643f864d1687a7b701f440a66961fc54a",
+      "verified": true,
+      "output": "assets/PROP_CHAMPAGNEBOTTLE.viv"
+    },
+    {
+      "index": 6,
+      "name": "assets/PROP_CIGAR.viv",
+      "offset": 670144,
+      "size": 77456,
+      "sha256": "434094670332ff1fa7093fd8ff5efd53d0f707f7d7faae54cfd395877c690420",
+      "verified": true,
+      "output": "assets/PROP_CIGAR.viv"
+    },
+    {
+      "index": 7,
+      "name": "assets/PROP_COATHANGER.viv",
+      "offset": 747600,
+      "size": 159456,
+      "sha256": "88a82a300d4e72cf8fd83889d782b7c32ee160fc43c2fd31adeb65c6aa083014",
+      "verified": true,
+      "output": "assets/PROP_COATHANGER.viv"
+    },
+    {
+      "index": 8,
+      "name": "assets/PROP_COFFEECUP.viv",
+      "offset": 907056,
+      "size": 81872,
+      "sha256": "4a568499b37b8e83ade3cd217df003678cedad88046d51b22646ead682337550",
+      "verified": true,
+      "output": "assets/PROP_COFFEECUP.viv"
+    },
+    {
+      "index": 9,
+      "name": "assets/PROP_CONTROLLERCORD.viv",
+      "offset": 988928,
+      "size": 13360,
+      "sha256": "63c898ef9913abdeeeb88e170c04352a8db337d0f8b549574ce98d91b342e15e",
+      "verified": true,
+      "output": "assets/PROP_CONTROLLERCORD.viv"
+    },
+    {
+      "index": 10,
+      "name": "assets/PROP_CONTROLLER_PS2.viv",
+      "offset": 1002288,
+      "size": 95376,
+      "sha256": "55f743d6253b6a7020dfe5565f6d0861c324deac63202122cbc19f9f864c5f29",
+      "verified": true,
+      "output": "assets/PROP_CONTROLLER_PS2.viv"
+    },
+    {
+      "index": 11,
+      "name": "assets/PROP_CONTROLLER_PS2_GENERIC.viv",
+      "offset": 1097664,
+      "size": 90624,
+      "sha256": "a60f76a28c69e088afc110e6cd930ddc924b9c3f42252d2cc5e91c175af1bda0",
+      "verified": true,
+      "output": "assets/PROP_CONTROLLER_PS2_GENERIC.viv"
+    },
+    {
+      "index": 12,
+      "name": "assets/PROP_CROWSALLEYDOOR.viv",
+      "offset": 1188288,
+      "size": 49312,
+      "sha256": "94a393f39ae9cf60db2528c64787efaad1a1a331b23d026302d95a807b69b4a0",
+      "verified": true,
+      "output": "assets/PROP_CROWSALLEYDOOR.viv"
+    },
+    {
+      "index": 13,
+      "name": "assets/PROP_CROWSCANE.viv",
+      "offset": 1237600,
+      "size": 110528,
+      "sha256": "84b97df02cb40bd0c49f4cea3c68886886f5f81ecba54c9d169ee6189d69dfa0",
+      "verified": true,
+      "output": "assets/PROP_CROWSCANE.viv"
+    },
+    {
+      "index": 14,
+      "name": "assets/PROP_CROWSDAGGER.viv",
+      "offset": 1348128,
+      "size": 95888,
+      "sha256": "48de9cf87d8ba41c28c2cbca4afa9e4b2012ccfebb3ad3b4406e69db2aacfb01",
+      "verified": true,
+      "output": "assets/PROP_CROWSDAGGER.viv"
+    },
+    {
+      "index": 15,
+      "name": "assets/PROP_CROWSSHEAF.viv",
+      "offset": 1444016,
+      "size": 88320,
+      "sha256": "562e111d9d1642647befaf2c9a284e1f860a53c15263b15fa2f222d79cf70596",
+      "verified": true,
+      "output": "assets/PROP_CROWSSHEAF.viv"
+    },
+    {
+      "index": 16,
+      "name": "assets/PROP_GASCAN.viv",
+      "offset": 1532336,
+      "size": 80832,
+      "sha256": "48977486520adbc5b6930089b1860791e39f7f21a9c9a29caa0a3278faca3cf7",
+      "verified": true,
+      "output": "assets/PROP_GASCAN.viv"
+    },
+    {
+      "index": 17,
+      "name": "assets/PROP_HANDCUFFS.viv",
+      "offset": 1613168,
+      "size": 117168,
+      "sha256": "cd175d13573144ddfd3b7b307fe6a1fcf35f297a87e1db739d0635bae823a233",
+      "verified": true,
+      "output": "assets/PROP_HANDCUFFS.viv"
+    },
+    {
+      "index": 18,
+      "name": "assets/PROP_LOCKOFHAIR.viv",
+      "offset": 1730336,
+      "size": 26896,
+      "sha256": "11f3e44e2069f6c7885927fe4b00b54b5ede69dc6e9c5d726737ffa928c102fe",
+      "verified": true,
+      "output": "assets/PROP_LOCKOFHAIR.viv"
+    },
+    {
+      "index": 19,
+      "name": "assets/PROP_LOWRENTMENSROOMDOOR.viv",
+      "offset": 1757232,
+      "size": 141680,
+      "sha256": "ceb9ff6407fba6326f3dac632cf940c1e0f16820a4b169fda752449bcb573959",
+      "verified": true,
+      "output": "assets/PROP_LOWRENTMENSROOMDOOR.viv"
+    },
+    {
+      "index": 20,
+      "name": "assets/PROP_MONEYSTACK.viv",
+      "offset": 1898912,
+      "size": 74064,
+      "sha256": "bcf55c69a849e5752fc19895978ae0067f5a427e71576c32cc20622bee8ea68a",
+      "verified": true,
+      "output": "assets/PROP_MONEYSTACK.viv"
+    },
+    {
+      "index": 21,
+      "name": "assets/PROP_PENDANT.viv",
+      "offset": 1972976,
+      "size": 117344,
+      "sha256": "57d511ee31ac85687506f64fb45298c763ba2bcd1c59cdc83894b0d6d1fabd0d",
+      "verified": true,
+      "output": "assets/PROP_PENDANT.viv"
+    },
+    {
+      "index": 22,
+      "name": "assets/PROP_PISTOL.viv",
+      "offset": 2090320,
+      "size": 93568,
+      "sha256": "56024e8cae132e8bf69998dc4f022b02e9d438f1c7ba32b9899c8e76f7fd8a8a",
+      "verified": true,
+      "output": "assets/PROP_PISTOL.viv"
+    },
+    {
+      "index": 23,
+      "name": "assets/PROP_POOLCUE.viv",
+      "offset": 2183888,
+      "size": 13584,
+      "sha256": "09b7f7faaa22bf2692776c425a2bbee3e23596b38b3124d3caa217ec04cc0c84",
+      "verified": true,
+      "output": "assets/PROP_POOLCUE.viv"
+    },
+    {
+      "index": 24,
+      "name": "assets/PROP_UZI.viv",
+      "offset": 2197472,
+      "size": 102544,
+      "sha256": "901b3c3e9d0773ba7ff310641f1d593e805baa451d487d6342142d5035920363",
+      "verified": true,
+      "output": "assets/PROP_UZI.viv"
+    },
+    {
+      "index": 25,
+      "name": "assets/PROP_ZIPPOLIGHTER.viv",
+      "offset": 2300016,
+      "size": 82848,
+      "sha256": "b33eca646f095fc6b40c323386a1a6a2561762c2f8c6c2d91c73424b258d9072",
+      "verified": true,
+      "output": "assets/PROP_ZIPPOLIGHTER.viv"
+    },
+    {
+      "index": 26,
+      "name": "assets/Zenith_weighted_windowDown.viv",
+      "offset": 2382864,
+      "size": 691872,
+      "sha256": "805092092890cd34c14dc1fad6d8af51522326cb7881d6bca3b1c3ad812d8f49",
+      "verified": true,
+      "output": "assets/Zenith_weighted_windowDown.viv"
+    },
+    {
+      "index": 27,
+      "name": "assets/Zenith_weighted_windowUp.viv",
+      "offset": 3074736,
+      "size": 693728,
+      "sha256": "154dacdd513503387527124029d02ea737b5e43c64adcf83e515760f011f92c8",
+      "verified": true,
+      "output": "assets/Zenith_weighted_windowUp.viv"
+    },
+    {
+      "index": 28,
+      "name": "assets/black_limo.viv",
+      "offset": 3768464,
+      "size": 745696,
+      "sha256": "14d0e3030b21dc802863f5c1433519d96a922a7230fa8d319ff68d1496f41b71",
+      "verified": true,
+      "output": "assets/black_limo.viv"
+    },
+    {
+      "index": 29,
+      "name": "assets/caprice_base.viv",
+      "offset": 4514160,
+      "size": 509712,
+      "sha256": "c7c4b1ef78bef0efe2647aaaddf81d20b7b2f4e5cc50e46fcd19b742eafc47c5",
+      "verified": true,
+      "output": "assets/caprice_base.viv"
+    },
+    {
+      "index": 30,
+      "name": "assets/caprice_break1.viv",
+      "offset": 5023872,
+      "size": 509488,
+      "sha256": "84a6d3bc69ea1e91b1d86b3d9ccb3965e99475165281f4a6ef6006a4bb82993e",
+      "verified": true,
+      "output": "assets/caprice_break1.viv"
+    },
+    {
+      "index": 31,
+      "name": "assets/caprice_break2.viv",
+      "offset": 5533360,
+      "size": 516496,
+      "sha256": "8d9963c3f13720886f31c0aea72888ff55ee9a68989fd8f39a7b7875406896e1",
+      "verified": true,
+      "output": "assets/caprice_break2.viv"
+    },
+    {
+      "index": 32,
+      "name": "assets/copcruiser_presmashed.viv",
+      "offset": 6049856,
+      "size": 706880,
+      "sha256": "b7bf114e52379ac9b1f182b8c92140b2cb1c173da242ee7213b248e468620b9c",
+      "verified": true,
+      "output": "assets/copcruiser_presmashed.viv"
+    },
+    {
+      "index": 33,
+      "name": "assets/copcruiser_smashed.viv",
+      "offset": 6756736,
+      "size": 588144,
+      "sha256": "ffb91f7d0b53104be08fb6dc8d063e9a7600aa5ab4a472b2f3e3bf52eaffe4f3",
+      "verified": true,
+      "output": "assets/copcruiser_smashed.viv"
+    },
+    {
+      "index": 34,
+      "name": "assets/corporal_base.viv",
+      "offset": 7344880,
+      "size": 507888,
+      "sha256": "c7a603c824c42e36460fa3f59b8bb9e498dc2fd0800da9f65595f7a35bdd7e1c",
+      "verified": true,
+      "output": "assets/corporal_base.viv"
+    },
+    {
+      "index": 35,
+      "name": "assets/crowslimo.viv",
+      "offset": 7852768,
+      "size": 548864,
+      "sha256": "8ba487c455d89b9e9388cdbf634595bf4e421281759571bcf90b39ab51053d5e",
+      "verified": true,
+      "output": "assets/crowslimo.viv"
+    },
+    {
+      "index": 36,
+      "name": "assets/damaged_white_limo.viv",
+      "offset": 8401632,
+      "size": 707152,
+      "sha256": "36302477c8a1f603944b6c54b7c39e2370ac4eb0f9e00e8cc83b0719fd4c11d2",
+      "verified": true,
+      "output": "assets/damaged_white_limo.viv"
+    },
+    {
+      "index": 37,
+      "name": "assets/introtruck_base.viv",
+      "offset": 9108784,
+      "size": 536016,
+      "sha256": "0aaec9a71acd67a9220389a9e82bdbda8b7dafa0985545d010d4ba24f303c3fc",
+      "verified": true,
+      "output": "assets/introtruck_base.viv"
+    },
+    {
+      "index": 38,
+      "name": "assets/introtruck_smashed.viv",
+      "offset": 9644800,
+      "size": 600496,
+      "sha256": "f2fd1b79a32f84ad42475c59143890a32a38bd17550005b1a9588d2047a40309",
+      "verified": true,
+      "output": "assets/introtruck_smashed.viv"
+    },
+    {
+      "index": 39,
+      "name": "assets/subwaytrain.viv",
+      "offset": 10245296,
+      "size": 1176672,
+      "sha256": "9af12b18c778faf74d25c88ad1a9a084bafca7a54ee04f309d56a2c9942c2145",
+      "verified": true,
+      "output": "assets/subwaytrain.viv"
+    },
+    {
+      "index": 40,
+      "name": "assets/white_limo.viv",
+      "offset": 11421968,
+      "size": 755840,
+      "sha256": "607067df4d52f33a28645ef5d1aec46a22f43c6d1a94efdff175841486174918",
+      "verified": true,
+      "output": "assets/white_limo.viv"
+    }
+  ]
+}

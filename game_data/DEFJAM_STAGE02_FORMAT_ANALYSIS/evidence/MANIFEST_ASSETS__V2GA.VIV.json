@@ -1,0 +1,203 @@
+{
+  "container": "ASSETS/V2GA.VIV",
+  "magic": "BIGF",
+  "source_size": 52200,
+  "summary": {
+    "entries": 21,
+    "bytes": 51597,
+    "written_bytes": 51597,
+    "duplicate_entries": 0,
+    "verified": 21
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "V2GA_001.o",
+      "offset": 480,
+      "size": 8288,
+      "sha256": "8989ac4d8103f2d2c33152dcce2b12a4c135838ce9ee76778a17d3fdd7688144",
+      "verified": true,
+      "output": "V2GA_001.o"
+    },
+    {
+      "index": 1,
+      "name": "V2GA_001_f.o",
+      "offset": 8768,
+      "size": 401,
+      "sha256": "63416a59023dd86b6ab17fcf044b7a2a83419673d109d9c321f2a192fc18727d",
+      "verified": true,
+      "output": "V2GA_001_f.o"
+    },
+    {
+      "index": 2,
+      "name": "V2GA_001_h.o",
+      "offset": 9184,
+      "size": 367,
+      "sha256": "ed1f75f22f9f9a11581a45add8fd4e760cb762850bc609cb52af662abbbb7fd8",
+      "verified": true,
+      "output": "V2GA_001_h.o"
+    },
+    {
+      "index": 3,
+      "name": "V2GA_011.o",
+      "offset": 9552,
+      "size": 7934,
+      "sha256": "05989cf7870bfbeb71058fa5b72bb43c65a88130b3621785d484593007ddf503",
+      "verified": true,
+      "output": "V2GA_011.o"
+    },
+    {
+      "index": 4,
+      "name": "V2GA_011_f.o",
+      "offset": 17488,
+      "size": 364,
+      "sha256": "ee22b9ef04b7635085734b1d47a31da7599f27715a6ccb75b0b115d3a1f9c357",
+      "verified": true,
+      "output": "V2GA_011_f.o"
+    },
+    {
+      "index": 5,
+      "name": "V2GA_011_h.o",
+      "offset": 17856,
+      "size": 365,
+      "sha256": "0c4de7ea4ef26fff1bf63556f3ba25b0d9eab6cadebec94b7bd2908e8071e94e",
+      "verified": true,
+      "output": "V2GA_011_h.o"
+    },
+    {
+      "index": 6,
+      "name": "V2GA_012.o",
+      "offset": 18224,
+      "size": 7452,
+      "sha256": "3e069f8ebb46a12c11f229d50fa5f1bf1a3cf9ba9e5af8c5b04d2f8b766d90ef",
+      "verified": true,
+      "output": "V2GA_012.o"
+    },
+    {
+      "index": 7,
+      "name": "V2GA_012_f.o",
+      "offset": 25680,
+      "size": 364,
+      "sha256": "48cde2178b028a8d74dd26c96032655f491be1490537d9958fe40b68b16f8052",
+      "verified": true,
+      "output": "V2GA_012_f.o"
+    },
+    {
+      "index": 8,
+      "name": "V2GA_012_h.o",
+      "offset": 26048,
+      "size": 404,
+      "sha256": "4e87273d98a766c91108e99fb276b0e8c70e6e4bb48968e90930702132202374",
+      "verified": true,
+      "output": "V2GA_012_h.o"
+    },
+    {
+      "index": 9,
+      "name": "V2GA_013.o",
+      "offset": 26464,
+      "size": 7037,
+      "sha256": "c555e2ae3dfb2415735adb767bdafcae10b85de21f1f5a77dfea4be43653036f",
+      "verified": true,
+      "output": "V2GA_013.o"
+    },
+    {
+      "index": 10,
+      "name": "V2GA_013_f.o",
+      "offset": 33504,
+      "size": 364,
+      "sha256": "211be1d0bb2347d7bf59d9411dac1d2be8d2db3a5602251b1cf2159bb5fccd50",
+      "verified": true,
+      "output": "V2GA_013_f.o"
+    },
+    {
+      "index": 11,
+      "name": "V2GA_013_h.o",
+      "offset": 33872,
+      "size": 386,
+      "sha256": "0911589373038d7308ca840de6dcfc210b03ac2c3b4457a1f1566ab5fc43167b",
+      "verified": true,
+      "output": "V2GA_013_h.o"
+    },
+    {
+      "index": 12,
+      "name": "V2GA_014.o",
+      "offset": 34272,
+      "size": 6296,
+      "sha256": "98c73816bd5db76a8284e309d3d3b1855f37d76f12441d478e1b93ba2fa3c601",
+      "verified": true,
+      "output": "V2GA_014.o"
+    },
+    {
+      "index": 13,
+      "name": "V2GA_014_f.o",
+      "offset": 40576,
+      "size": 364,
+      "sha256": "a4488f46422231c2f4bbd16375fa67a8d600895aaf31855da73919c9c49167ad",
+      "verified": true,
+      "output": "V2GA_014_f.o"
+    },
+    {
+      "index": 14,
+      "name": "V2GA_014_h.o",
+      "offset": 40944,
+      "size": 385,
+      "sha256": "8bd4152ca851c9fed50f73f8417432e8ae31c44bc4745e6256fe4f9abc51e661",
+      "verified": true,
+      "output": "V2GA_014_h.o"
+    },
+    {
+      "index": 15,
+      "name": "V2GA_015.o",
+      "offset": 41344,
+      "size": 6618,
+      "sha256": "b4eeb3f8d655a34bfe76508b42f679274f00bf07e71c3e942a2da87d73f1d52b",
+      "verified": true,
+      "output": "V2GA_015.o"
+    },
+    {
+      "index": 16,
+      "name": "V2GA_015_f.o",
+      "offset": 47968,
+      "size": 364,
+      "sha256": "3ab6d76bc9a54cdc3d6ac77235fe52896423b076e90ced6ac8e2a8b2669c9ea2",
+      "verified": true,
+      "output": "V2GA_015_f.o"
+    },
+    {
+      "index": 17,
+      "name": "V2GA_015_h.o",
+      "offset": 48336,
+      "size": 365,
+      "sha256": "b298b8e75b9e94263f1faac11cda53fea03e0d4ebc10db01886b839fae10e001",
+      "verified": true,
+      "output": "V2GA_015_h.o"
+    },
+    {
+      "index": 18,
+      "name": "V2GA_001_animation.xml",
+      "offset": 48704,
+      "size": 140,
+      "sha256": "97413e43a577c0a73a01735818a2bea6ab22febec4e7f477562e3c80801077f6",
+      "verified": true,
+      "output": "V2GA_001_animation.xml"
+    },
+    {
+      "index": 19,
+      "name": "V2GA_010_animation.xml",
+      "offset": 48848,
+      "size": 179,
+      "sha256": "cc2673a4fc1b4715ce19f76aae2a30ac66dc65bb78d58580d45bd49f93763217",
+      "verified": true,
+      "output": "V2GA_010_animation.xml"
+    },
+    {
+      "index": 20,
+      "name": "tape.ssh",
+      "offset": 49040,
+      "size": 3160,
+      "sha256": "9f63e2371d3c0b47360b1a9b14fc51f1b42750d79e130c7668641a1ada28f3df",
+      "verified": true,
+      "output": "tape.ssh"
+    }
+  ]
+}

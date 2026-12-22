@@ -1,0 +1,113 @@
+{
+  "container": "ASSETS/CINEMA/SC06.VIV",
+  "magic": "BIGF",
+  "source_size": 4827584,
+  "summary": {
+    "entries": 11,
+    "bytes": 4827322,
+    "written_bytes": 4827322,
+    "duplicate_entries": 0,
+    "verified": 11
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sc06.xml",
+      "offset": 240,
+      "size": 49673,
+      "sha256": "bd5830666986b79156b3aa99267e11f5bf4d99a35f4fe8d5a346c2c92992c14e",
+      "verified": true,
+      "output": "sc06.xml"
+    },
+    {
+      "index": 1,
+      "name": "bg.asf",
+      "offset": 49920,
+      "size": 3495148,
+      "sha256": "c93113fbdcce5f130199859e1e9d2de56a25f57b445cd698b1bbf12ae54bf413",
+      "verified": true,
+      "output": "bg.asf"
+    },
+    {
+      "index": 2,
+      "name": "sc06.pfx",
+      "offset": 3545072,
+      "size": 1701,
+      "sha256": "d025e235a8f8b4ef1da8769d3b4d9959275559b722d908e48b561356c1313c51",
+      "verified": true,
+      "output": "sc06.pfx"
+    },
+    {
+      "index": 3,
+      "name": "crowdanim.o",
+      "offset": 3546784,
+      "size": 92272,
+      "sha256": "e2f3225be6682f3fc6b54d0dced2ae655e47806d730fef557cfc24427ddd3986",
+      "verified": true,
+      "output": "crowdanim.o"
+    },
+    {
+      "index": 4,
+      "name": "sc06_01.viv",
+      "offset": 3639056,
+      "size": 88720,
+      "sha256": "0f7cb6636be367bc19139b18737fc1e4ee5e3a49ce85591a7eb4240d1dccac15",
+      "verified": true,
+      "output": "sc06_01.viv"
+    },
+    {
+      "index": 5,
+      "name": "sc06_02.viv",
+      "offset": 3727776,
+      "size": 91200,
+      "sha256": "5ce53872bad03e0dd230ce38dc2ca6fbe04a46395c88817227b936b04d7d9f34",
+      "verified": true,
+      "output": "sc06_02.viv"
+    },
+    {
+      "index": 6,
+      "name": "sc06_03.viv",
+      "offset": 3818976,
+      "size": 162352,
+      "sha256": "e8c8257ad6b118330f55931e88707ccbce034967a54e993de740fc3d56b4acdd",
+      "verified": true,
+      "output": "sc06_03.viv"
+    },
+    {
+      "index": 7,
+      "name": "sc06_04.viv",
+      "offset": 3981328,
+      "size": 114752,
+      "sha256": "5b785f43a7587261182b77000d19a1e8a8fa49d15c6076869ccf036fdc25153e",
+      "verified": true,
+      "output": "sc06_04.viv"
+    },
+    {
+      "index": 8,
+      "name": "sc06_05.viv",
+      "offset": 4096080,
+      "size": 307184,
+      "sha256": "63db1df6573f934b822c4f9dbbbdda2ce3772a4806b41e223b7cf56a22533d20",
+      "verified": true,
+      "output": "sc06_05.viv"
+    },
+    {
+      "index": 9,
+      "name": "sc06_06.viv",
+      "offset": 4403264,
+      "size": 145648,
+      "sha256": "65edfa001441aa2e539439eb3cf19d7b7171546a670422eeb21cd5e6fb5c8e3c",
+      "verified": true,
+      "output": "sc06_06.viv"
+    },
+    {
+      "index": 10,
+      "name": "sc06_07.viv",
+      "offset": 4548912,
+      "size": 278672,
+      "sha256": "a297459e027440b105007abed8bc24edd2a8aaaad88eb346840662cc0942688b",
+      "verified": true,
+      "output": "sc06_07.viv"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "container": "ASSETS/CINEMA/GF3C.VIV",
+  "magic": "BIGF",
+  "source_size": 2442848,
+  "summary": {
+    "entries": 10,
+    "bytes": 2442537,
+    "written_bytes": 2442537,
+    "duplicate_entries": 0,
+    "verified": 10
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "gf3c.xml",
+      "offset": 208,
+      "size": 1208,
+      "sha256": "b741907fd0721f346b26491361216c05224b16354fe2893c2914016cbde6d21d",
+      "verified": true,
+      "output": "gf3c.xml"
+    },
+    {
+      "index": 1,
+      "name": "bg.asf",
+      "offset": 1424,
+      "size": 585876,
+      "sha256": "2262f9bc26876838b2492bfe6b54d57d1f6e73b9c0f335cb271af03c38781d2a",
+      "verified": true,
+      "output": "bg.asf"
+    },
+    {
+      "index": 2,
+      "name": "hero_1.asf",
+      "offset": 587312,
+      "size": 293652,
+      "sha256": "58e6612c102d8de13e3417c17e3706308803af156a10a7c9bc80a118b5f76d7a",
+      "verified": true,
+      "output": "hero_1.asf"
+    },
+    {
+      "index": 3,
+      "name": "hero_2.asf",
+      "offset": 880976,
+      "size": 293652,
+      "sha256": "29e7eac357659aaf4336bfee17e4051ee95e84c995d0e88853de415683f58558",
+      "verified": true,
+      "output": "hero_2.asf"
+    },
+    {
+      "index": 4,
+      "name": "hero_3.asf",
+      "offset": 1174640,
+      "size": 293652,
+      "sha256": "9c27c761601544ffe000bd28cd5dd44665a4d359882666f6d3e1a84ec6ef744c",
+      "verified": true,
+      "output": "hero_3.asf"
+    },
+    {
+      "index": 5,
+      "name": "hero_4.asf",
+      "offset": 1468304,
+      "size": 293652,
+      "sha256": "6c596c14dc0bd50a0aba402f7d3ee168dcaf3d79cc2d370d2c653442b4dff41f",
+      "verified": true,
+      "output": "hero_4.asf"
+    },
+    {
+      "index": 6,
+      "name": "hero_5.asf",
+      "offset": 1761968,
+      "size": 293652,
+      "sha256": "82db169b113e1b00e08d058c97c9925f0414847a5b714e3d7db7ad6fa3a803de",
+      "verified": true,
+      "output": "hero_5.asf"
+    },
+    {
+      "index": 7,
+      "name": "hero_6.asf",
+      "offset": 2055632,
+      "size": 293652,
+      "sha256": "fd7c86ecca8f63aff2aecdaa8f59c2618a969ef90c66f64a6a35729f7d38ff9d",
+      "verified": true,
+      "output": "hero_6.asf"
+    },
+    {
+      "index": 8,
+      "name": "gf3.pfx",
+      "offset": 2349296,
+      "size": 1365,
+      "sha256": "6359a4e7bc9946aff6d02f8eb7d1291edf84b5f488ad7d7ebe251973f55b90ff",
+      "verified": true,
+      "output": "gf3.pfx"
+    },
+    {
+      "index": 9,
+      "name": "gf3c_01.viv",
+      "offset": 2350672,
+      "size": 92176,
+      "sha256": "969b7f9d7ddedae893bb0fa1b21bc819de766e1c4f5475599035d1c817aefa85",
+      "verified": true,
+      "output": "gf3c_01.viv"
+    }
+  ]
+}

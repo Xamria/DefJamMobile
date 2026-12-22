@@ -1,0 +1,895 @@
+{
+  "completed": {
+    "ASSETS/AI/AI.VIV": {
+      "magic": "BIGF",
+      "source_size": 749311,
+      "source_mtime_ns": 1237297943000000000,
+      "entries": 779,
+      "bytes": 719871,
+      "written": 719871,
+      "duplicates": 0,
+      "output": "ASSETS/AI/AI.VIV.contents"
+    },
+    "ASSETS/BLINGFX.VIV": {
+      "magic": "BIGF",
+      "source_size": 19980,
+      "source_mtime_ns": 1237297943000000000,
+      "entries": 2,
+      "bytes": 19900,
+      "written": 19900,
+      "duplicates": 0,
+      "output": "ASSETS/BLINGFX.VIV.contents"
+    },
+    "ASSETS/CINCROWD.VIV": {
+      "magic": "BIGF",
+      "source_size": 2662800,
+      "source_mtime_ns": 1237297943000000000,
+      "entries": 3,
+      "bytes": 2662577,
+      "written": 2662577,
+      "duplicates": 0,
+      "output": "ASSETS/CINCROWD.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF1A.VIV": {
+      "magic": "BIGF",
+      "source_size": 1182304,
+      "source_mtime_ns": 1237305700000000000,
+      "entries": 10,
+      "bytes": 1182054,
+      "written": 1182054,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF1A.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF1B1.VIV": {
+      "magic": "BIGF",
+      "source_size": 2718512,
+      "source_mtime_ns": 1237305878000000000,
+      "entries": 13,
+      "bytes": 2718151,
+      "written": 2718151,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF1B1.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF1B2.VIV": {
+      "magic": "BIGF",
+      "source_size": 2709440,
+      "source_mtime_ns": 1237309834000000000,
+      "entries": 13,
+      "bytes": 2709079,
+      "written": 2709079,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF1B2.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF1B3.VIV": {
+      "magic": "BIGF",
+      "source_size": 2714848,
+      "source_mtime_ns": 1237312190000000000,
+      "entries": 13,
+      "bytes": 2714478,
+      "written": 2714478,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF1B3.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF1B4.VIV": {
+      "magic": "BIGF",
+      "source_size": 2707168,
+      "source_mtime_ns": 1237312190000000000,
+      "entries": 13,
+      "bytes": 2706801,
+      "written": 2706801,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF1B4.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF1C.VIV": {
+      "magic": "BIGF",
+      "source_size": 5523280,
+      "source_mtime_ns": 1237313905000000000,
+      "entries": 13,
+      "bytes": 5522964,
+      "written": 5522964,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF1C.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF1D.VIV": {
+      "magic": "BIGF",
+      "source_size": 1747680,
+      "source_mtime_ns": 1237299388000000000,
+      "entries": 11,
+      "bytes": 1747381,
+      "written": 1747381,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF1D.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF2A.VIV": {
+      "magic": "BIGF",
+      "source_size": 8768160,
+      "source_mtime_ns": 1237312672000000000,
+      "entries": 14,
+      "bytes": 8767798,
+      "written": 8767798,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF2A.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF2B.VIV": {
+      "magic": "BIGF",
+      "source_size": 6472960,
+      "source_mtime_ns": 1237312672000000000,
+      "entries": 19,
+      "bytes": 6472466,
+      "written": 6472466,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF2B.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF2C.VIV": {
+      "magic": "BIGF",
+      "source_size": 4339520,
+      "source_mtime_ns": 1237306138000000000,
+      "entries": 13,
+      "bytes": 4339183,
+      "written": 4339183,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF2C.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF2D.VIV": {
+      "magic": "BIGF",
+      "source_size": 3412080,
+      "source_mtime_ns": 1237306138000000000,
+      "entries": 10,
+      "bytes": 3411826,
+      "written": 3411826,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF2D.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF2E.VIV": {
+      "magic": "BIGF",
+      "source_size": 1208032,
+      "source_mtime_ns": 1237306138000000000,
+      "entries": 6,
+      "bytes": 1207873,
+      "written": 1207873,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF2E.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF3A.VIV": {
+      "magic": "BIGF",
+      "source_size": 647728,
+      "source_mtime_ns": 1237289487000000000,
+      "entries": 7,
+      "bytes": 647549,
+      "written": 647549,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF3A.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF3B.VIV": {
+      "magic": "BIGF",
+      "source_size": 804320,
+      "source_mtime_ns": 1237289487000000000,
+      "entries": 4,
+      "bytes": 804202,
+      "written": 804202,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF3B.VIV.contents"
+    },
+    "ASSETS/CINEMA/GF3C.VIV": {
+      "magic": "BIGF",
+      "source_size": 2442848,
+      "source_mtime_ns": 1237311303000000000,
+      "entries": 10,
+      "bytes": 2442537,
+      "written": 2442537,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/GF3C.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC00.VIV": {
+      "magic": "BIGF",
+      "source_size": 9924720,
+      "source_mtime_ns": 1237311303000000000,
+      "entries": 31,
+      "bytes": 9924046,
+      "written": 9924046,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC00.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC01.VIV": {
+      "magic": "BIGF",
+      "source_size": 20690512,
+      "source_mtime_ns": 1237302780000000000,
+      "entries": 30,
+      "bytes": 20689859,
+      "written": 20689859,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC01.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC02.VIV": {
+      "magic": "BIGF",
+      "source_size": 10039648,
+      "source_mtime_ns": 1237301188000000000,
+      "entries": 17,
+      "bytes": 10039195,
+      "written": 10039195,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC02.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC03.VIV": {
+      "magic": "BIGF",
+      "source_size": 6320496,
+      "source_mtime_ns": 1237303837000000000,
+      "entries": 22,
+      "bytes": 6320014,
+      "written": 6320014,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC03.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC04.VIV": {
+      "magic": "BIGF",
+      "source_size": 7738800,
+      "source_mtime_ns": 1237311758000000000,
+      "entries": 20,
+      "bytes": 7738351,
+      "written": 7738351,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC04.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC05.VIV": {
+      "magic": "BIGF",
+      "source_size": 34274832,
+      "source_mtime_ns": 1237311982000000000,
+      "entries": 28,
+      "bytes": 34274240,
+      "written": 34274240,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC05.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC06.VIV": {
+      "magic": "BIGF",
+      "source_size": 4827584,
+      "source_mtime_ns": 1237308375000000000,
+      "entries": 11,
+      "bytes": 4827322,
+      "written": 4827322,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC06.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC07A.VIV": {
+      "magic": "BIGF",
+      "source_size": 15274976,
+      "source_mtime_ns": 1237313266000000000,
+      "entries": 22,
+      "bytes": 15274415,
+      "written": 15274415,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC07A.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC07B.VIV": {
+      "magic": "BIGF",
+      "source_size": 50447360,
+      "source_mtime_ns": 1237313266000000000,
+      "entries": 47,
+      "bytes": 50446239,
+      "written": 50446239,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC07B.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC08.VIV": {
+      "magic": "BIGF",
+      "source_size": 17499216,
+      "source_mtime_ns": 1237310157000000000,
+      "entries": 26,
+      "bytes": 17498577,
+      "written": 17498577,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC08.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC09.VIV": {
+      "magic": "BIGF",
+      "source_size": 15986336,
+      "source_mtime_ns": 1237310958000000000,
+      "entries": 23,
+      "bytes": 15985759,
+      "written": 15985759,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC09.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC10.VIV": {
+      "magic": "BIGF",
+      "source_size": 9880240,
+      "source_mtime_ns": 1237302071000000000,
+      "entries": 19,
+      "bytes": 9879771,
+      "written": 9879771,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC10.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC11.VIV": {
+      "magic": "BIGF",
+      "source_size": 14638336,
+      "source_mtime_ns": 1237305914000000000,
+      "entries": 21,
+      "bytes": 14637829,
+      "written": 14637829,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC11.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC12.VIV": {
+      "magic": "BIGF",
+      "source_size": 521024,
+      "source_mtime_ns": 1237305914000000000,
+      "entries": 4,
+      "bytes": 520909,
+      "written": 520909,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC12.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC13.VIV": {
+      "magic": "BIGF",
+      "source_size": 18951792,
+      "source_mtime_ns": 1237306780000000000,
+      "entries": 23,
+      "bytes": 18951244,
+      "written": 18951244,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC13.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC14.VIV": {
+      "magic": "BIGF",
+      "source_size": 17097872,
+      "source_mtime_ns": 1237313651000000000,
+      "entries": 26,
+      "bytes": 17097317,
+      "written": 17097317,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC14.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC15.VIV": {
+      "magic": "BIGF",
+      "source_size": 1715840,
+      "source_mtime_ns": 1237309634000000000,
+      "entries": 7,
+      "bytes": 1715662,
+      "written": 1715662,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC15.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC16.VIV": {
+      "magic": "BIGF",
+      "source_size": 2444000,
+      "source_mtime_ns": 1237287795000000000,
+      "entries": 9,
+      "bytes": 2443769,
+      "written": 2443769,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC16.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC17.VIV": {
+      "magic": "BIGF",
+      "source_size": 32301728,
+      "source_mtime_ns": 1237308532000000000,
+      "entries": 33,
+      "bytes": 32300982,
+      "written": 32300982,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC17.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC18.VIV": {
+      "magic": "BIGF",
+      "source_size": 22680736,
+      "source_mtime_ns": 1237312889000000000,
+      "entries": 31,
+      "bytes": 22680063,
+      "written": 22680063,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC18.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC19.VIV": {
+      "magic": "BIGF",
+      "source_size": 33508992,
+      "source_mtime_ns": 1237313346000000000,
+      "entries": 35,
+      "bytes": 33508213,
+      "written": 33508213,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC19.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC20.VIV": {
+      "magic": "BIGF",
+      "source_size": 23690528,
+      "source_mtime_ns": 1237304753000000000,
+      "entries": 35,
+      "bytes": 23689797,
+      "written": 23689797,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC20.VIV.contents"
+    },
+    "ASSETS/CINEMA/SC21.VIV": {
+      "magic": "BIGF",
+      "source_size": 12721984,
+      "source_mtime_ns": 1237306377000000000,
+      "entries": 16,
+      "bytes": 12721639,
+      "written": 12721639,
+      "duplicates": 0,
+      "output": "ASSETS/CINEMA/SC21.VIV.contents"
+    },
+    "ASSETS/DECALFX.VIV": {
+      "magic": "BIGF",
+      "source_size": 18512,
+      "source_mtime_ns": 1237299915000000000,
+      "entries": 1,
+      "bytes": 18448,
+      "written": 18448,
+      "duplicates": 0,
+      "output": "ASSETS/DECALFX.VIV.contents"
+    },
+    "ASSETS/EHOPS.VIV": {
+      "magic": "BIGF",
+      "source_size": 25980448,
+      "source_mtime_ns": 1237311727000000000,
+      "entries": 52,
+      "bytes": 25979504,
+      "written": 25979504,
+      "duplicates": 0,
+      "output": "ASSETS/EHOPS.VIV.contents"
+    },
+    "ASSETS/EISC.VIV": {
+      "magic": "BIG4",
+      "source_size": 1061835,
+      "source_mtime_ns": 1237298194000000000,
+      "entries": 28,
+      "bytes": 1061057,
+      "written": 1061057,
+      "duplicates": 0,
+      "output": "ASSETS/EISC.VIV.contents"
+    },
+    "ASSETS/FEPOSES.VIV": {
+      "magic": "BIGF",
+      "source_size": 28640,
+      "source_mtime_ns": 1237299222000000000,
+      "entries": 18,
+      "bytes": 28240,
+      "written": 28240,
+      "duplicates": 0,
+      "output": "ASSETS/FEPOSES.VIV.contents"
+    },
+    "ASSETS/ICROWD.VIV": {
+      "magic": "BIGF",
+      "source_size": 322194,
+      "source_mtime_ns": 1237299222000000000,
+      "entries": 14,
+      "bytes": 321807,
+      "written": 321807,
+      "duplicates": 0,
+      "output": "ASSETS/ICROWD.VIV.contents"
+    },
+    "ASSETS/IRRAD/IRRAD.VIV": {
+      "magic": "BIGF",
+      "source_size": 2023712,
+      "source_mtime_ns": 1237299223000000000,
+      "entries": 463,
+      "bytes": 2005281,
+      "written": 2005281,
+      "duplicates": 0,
+      "output": "ASSETS/IRRAD/IRRAD.VIV.contents"
+    },
+    "ASSETS/MISC.VIV": {
+      "magic": "BIG4",
+      "source_size": 1703168,
+      "source_mtime_ns": 1237304849000000000,
+      "entries": 28,
+      "bytes": 1701042,
+      "written": 1701042,
+      "duplicates": 0,
+      "output": "ASSETS/MISC.VIV.contents"
+    },
+    "ASSETS/NIS.VIV": {
+      "magic": "BIGF",
+      "source_size": 9061,
+      "source_mtime_ns": 1237304849000000000,
+      "entries": 32,
+      "bytes": 7856,
+      "written": 7856,
+      "duplicates": 0,
+      "output": "ASSETS/NIS.VIV.contents"
+    },
+    "ASSETS/PROPS.VIV": {
+      "magic": "BIGF",
+      "source_size": 12177808,
+      "source_mtime_ns": 1237313687000000000,
+      "entries": 41,
+      "bytes": 12176320,
+      "written": 12176320,
+      "duplicates": 0,
+      "output": "ASSETS/PROPS.VIV.contents"
+    },
+    "ASSETS/SHOPS.VIV": {
+      "magic": "BIGF",
+      "source_size": 25983616,
+      "source_mtime_ns": 1237313885000000000,
+      "entries": 52,
+      "bytes": 25981232,
+      "written": 25981232,
+      "duplicates": 0,
+      "output": "ASSETS/SHOPS.VIV.contents"
+    },
+    "ASSETS/SUBTITLE.VIV": {
+      "magic": "BIGF",
+      "source_size": 7133,
+      "source_mtime_ns": 1237295990000000000,
+      "entries": 40,
+      "bytes": 5707,
+      "written": 5707,
+      "duplicates": 0,
+      "output": "ASSETS/SUBTITLE.VIV.contents"
+    },
+    "ASSETS/TEXANIM.VIV": {
+      "magic": "BIGF",
+      "source_size": 322279,
+      "source_mtime_ns": 1237295990000000000,
+      "entries": 2,
+      "bytes": 322178,
+      "written": 322178,
+      "duplicates": 0,
+      "output": "ASSETS/TEXANIM.VIV.contents"
+    },
+    "ASSETS/TROPHIES.VIV": {
+      "magic": "BIGF",
+      "source_size": 798432,
+      "source_mtime_ns": 1237295990000000000,
+      "entries": 41,
+      "bytes": 797808,
+      "written": 797808,
+      "duplicates": 0,
+      "output": "ASSETS/TROPHIES.VIV.contents"
+    },
+    "ASSETS/V2BG.VIV": {
+      "magic": "BIGF",
+      "source_size": 50614733,
+      "source_mtime_ns": 1237313320000000000,
+      "entries": 858,
+      "bytes": 50589583,
+      "written": 50589583,
+      "duplicates": 0,
+      "output": "ASSETS/V2BG.VIV.contents"
+    },
+    "ASSETS/V2BG_CIN.VIV": {
+      "magic": "BIGF",
+      "source_size": 56897712,
+      "source_mtime_ns": 1237313416000000000,
+      "entries": 27,
+      "bytes": 56896928,
+      "written": 56896928,
+      "duplicates": 0,
+      "output": "ASSETS/V2BG_CIN.VIV.contents"
+    },
+    "ASSETS/V2CM.VIV": {
+      "magic": "BIGF",
+      "source_size": 1965057,
+      "source_mtime_ns": 1237296262000000000,
+      "entries": 128,
+      "bytes": 1961406,
+      "written": 1961406,
+      "duplicates": 0,
+      "output": "ASSETS/V2CM.VIV.contents"
+    },
+    "ASSETS/V2CP_0.VIV": {
+      "magic": "BIGF",
+      "source_size": 9282398,
+      "source_mtime_ns": 1237303183000000000,
+      "entries": 491,
+      "bytes": 9264979,
+      "written": 9264979,
+      "duplicates": 0,
+      "output": "ASSETS/V2CP_0.VIV.contents"
+    },
+    "ASSETS/V2CP_1.VIV": {
+      "magic": "BIGF",
+      "source_size": 101383672,
+      "source_mtime_ns": 1237312821000000000,
+      "entries": 2201,
+      "bytes": 101298496,
+      "written": 101298496,
+      "duplicates": 0,
+      "output": "ASSETS/V2CP_1.VIV.contents"
+    },
+    "ASSETS/V2CP_2.VIV": {
+      "magic": "BIGF",
+      "source_size": 81486122,
+      "source_mtime_ns": 1237310061000000000,
+      "entries": 2426,
+      "bytes": 81391299,
+      "written": 81391299,
+      "duplicates": 0,
+      "output": "ASSETS/V2CP_2.VIV.contents"
+    },
+    "ASSETS/V2CP_3.VIV": {
+      "magic": "BIGF",
+      "source_size": 26554644,
+      "source_mtime_ns": 1237310678000000000,
+      "entries": 2842,
+      "bytes": 26448449,
+      "written": 26333198,
+      "duplicates": 7,
+      "output": "ASSETS/V2CP_3.VIV.contents"
+    },
+    "ASSETS/V2GA.VIV": {
+      "magic": "BIGF",
+      "source_size": 52200,
+      "source_mtime_ns": 1237296487000000000,
+      "entries": 21,
+      "bytes": 51597,
+      "written": 51597,
+      "duplicates": 0,
+      "output": "ASSETS/V2GA.VIV.contents"
+    },
+    "ASSETS/V2IP.VIV": {
+      "magic": "BIGF",
+      "source_size": 28342285,
+      "source_mtime_ns": 1237313130000000000,
+      "entries": 234,
+      "bytes": 28335478,
+      "written": 28335478,
+      "duplicates": 0,
+      "output": "ASSETS/V2IP.VIV.contents"
+    },
+    "ASSETS/V2IP_CIN.VIV": {
+      "magic": "BIGF",
+      "source_size": 33472256,
+      "source_mtime_ns": 1237312712000000000,
+      "entries": 56,
+      "bytes": 33470608,
+      "written": 33470608,
+      "duplicates": 0,
+      "output": "ASSETS/V2IP_CIN.VIV.contents"
+    },
+    "ASSETS/V2TA.VIV": {
+      "magic": "BIGF",
+      "source_size": 3006186,
+      "source_mtime_ns": 1237306376000000000,
+      "entries": 313,
+      "bytes": 2997357,
+      "written": 2997357,
+      "duplicates": 0,
+      "output": "ASSETS/V2TA.VIV.contents"
+    },
+    "ASSETS/V2WP.VIV": {
+      "magic": "BIGF",
+      "source_size": 1415072,
+      "source_mtime_ns": 1237306377000000000,
+      "entries": 212,
+      "bytes": 1408857,
+      "written": 1408857,
+      "duplicates": 0,
+      "output": "ASSETS/V2WP.VIV.contents"
+    },
+    "AUDIO/MUSIC0.VIV": {
+      "magic": "BIGF",
+      "source_size": 135024872,
+      "source_mtime_ns": 1237312872000000000,
+      "entries": 28,
+      "bytes": 135023832,
+      "written": 135023832,
+      "duplicates": 0,
+      "output": "AUDIO/MUSIC0.VIV.contents"
+    },
+    "AUDIO/MUSIC1.VIV": {
+      "magic": "BIGF",
+      "source_size": 183451780,
+      "source_mtime_ns": 1237313422000000000,
+      "entries": 28,
+      "bytes": 183450848,
+      "written": 183450848,
+      "duplicates": 0,
+      "output": "AUDIO/MUSIC1.VIV.contents"
+    },
+    "AUDIO/MUSIC2.VIV": {
+      "magic": "BIGF",
+      "source_size": 169924824,
+      "source_mtime_ns": 1237313768000000000,
+      "entries": 28,
+      "bytes": 169923876,
+      "written": 169923876,
+      "duplicates": 0,
+      "output": "AUDIO/MUSIC2.VIV.contents"
+    },
+    "AUDIO/MUSIC3.VIV": {
+      "magic": "BIGF",
+      "source_size": 133534308,
+      "source_mtime_ns": 1237313932000000000,
+      "entries": 28,
+      "bytes": 133533384,
+      "written": 133533384,
+      "duplicates": 0,
+      "output": "AUDIO/MUSIC3.VIV.contents"
+    },
+    "AUDIO/MUSIC4.VIV": {
+      "magic": "BIGF",
+      "source_size": 106965448,
+      "source_mtime_ns": 1237313360000000000,
+      "entries": 22,
+      "bytes": 106964656,
+      "written": 106964656,
+      "duplicates": 0,
+      "output": "AUDIO/MUSIC4.VIV.contents"
+    },
+    "AUDIO/SFX0.VIV": {
+      "magic": "BIGF",
+      "source_size": 59680112,
+      "source_mtime_ns": 1237313708000000000,
+      "entries": 72,
+      "bytes": 59678108,
+      "written": 59678108,
+      "duplicates": 0,
+      "output": "AUDIO/SFX0.VIV.contents"
+    },
+    "AUDIO/SFX1.VIV": {
+      "magic": "BIGF",
+      "source_size": 211197492,
+      "source_mtime_ns": 1237313867000000000,
+      "entries": 22,
+      "bytes": 211196932,
+      "written": 211196932,
+      "duplicates": 0,
+      "output": "AUDIO/SFX1.VIV.contents"
+    },
+    "AUDIO/SFX2.VIV": {
+      "magic": "BIGF",
+      "source_size": 215687052,
+      "source_mtime_ns": 1237313821000000000,
+      "entries": 22,
+      "bytes": 215686500,
+      "written": 215686500,
+      "duplicates": 0,
+      "output": "AUDIO/SFX2.VIV.contents"
+    },
+    "AUDIO/SFX3.VIV": {
+      "magic": "BIGF",
+      "source_size": 60742376,
+      "source_mtime_ns": 1237313617000000000,
+      "entries": 4,
+      "bytes": 60742248,
+      "written": 60742248,
+      "duplicates": 0,
+      "output": "AUDIO/SFX3.VIV.contents"
+    },
+    "AUDIO/SPEECH1.VIV": {
+      "magic": "BIGF",
+      "source_size": 184890592,
+      "source_mtime_ns": 1237313841000000000,
+      "entries": 444,
+      "bytes": 184868168,
+      "written": 184868168,
+      "duplicates": 0,
+      "output": "AUDIO/SPEECH1.VIV.contents"
+    },
+    "AUDIO/SPEECH2.VIV": {
+      "magic": "BIGF",
+      "source_size": 147180144,
+      "source_mtime_ns": 1237313259000000000,
+      "entries": 684,
+      "bytes": 147148186,
+      "written": 147148186,
+      "duplicates": 0,
+      "output": "AUDIO/SPEECH2.VIV.contents"
+    },
+    "AUDIO/SPEECH3.VIV": {
+      "magic": "BIGF",
+      "source_size": 44694164,
+      "source_mtime_ns": 1237312154000000000,
+      "entries": 309,
+      "bytes": 44679219,
+      "written": 44679219,
+      "duplicates": 0,
+      "output": "AUDIO/SPEECH3.VIV.contents"
+    },
+    "FONTS/BEFONTS.VIV": {
+      "magic": "BIGF",
+      "source_size": 115200,
+      "source_mtime_ns": 1237301552000000000,
+      "entries": 14,
+      "bytes": 114432,
+      "written": 114432,
+      "duplicates": 0,
+      "output": "FONTS/BEFONTS.VIV.contents"
+    },
+    "FONTS/EEFONTS.VIV": {
+      "magic": "BIGF",
+      "source_size": 114740,
+      "source_mtime_ns": 1237301552000000000,
+      "entries": 14,
+      "bytes": 114432,
+      "written": 114432,
+      "duplicates": 0,
+      "output": "FONTS/EEFONTS.VIV.contents"
+    },
+    "FONTS/EONTS.VIV": {
+      "magic": "BIGF",
+      "source_size": 391236,
+      "source_mtime_ns": 1237301552000000000,
+      "entries": 10,
+      "bytes": 390305,
+      "written": 390305,
+      "duplicates": 0,
+      "output": "FONTS/EONTS.VIV.contents"
+    },
+    "FONTS/FONTS.VIV": {
+      "magic": "BIGF",
+      "source_size": 734080,
+      "source_mtime_ns": 1237309226000000000,
+      "entries": 10,
+      "bytes": 733192,
+      "written": 733192,
+      "duplicates": 0,
+      "output": "FONTS/FONTS.VIV.contents"
+    },
+    "IOP/BOOT.VIV": {
+      "magic": "BIGF",
+      "source_size": 116448,
+      "source_mtime_ns": 1237309226000000000,
+      "entries": 7,
+      "bytes": 116054,
+      "written": 116054,
+      "duplicates": 0,
+      "output": "IOP/BOOT.VIV.contents"
+    },
+    "MOTION/BASE00.VIV": {
+      "magic": "BIGF",
+      "source_size": 2422304,
+      "source_mtime_ns": 1237309226000000000,
+      "entries": 3,
+      "bytes": 2422202,
+      "written": 2422202,
+      "duplicates": 0,
+      "output": "MOTION/BASE00.VIV.contents"
+    },
+    "MOTION/BLAZIN.VIV": {
+      "magic": "BIGF",
+      "source_size": 2879379,
+      "source_mtime_ns": 1237311222000000000,
+      "entries": 329,
+      "bytes": 2870334,
+      "written": 2870334,
+      "duplicates": 0,
+      "output": "MOTION/BLAZIN.VIV.contents"
+    },
+    "MOTION/WRES_ALL.VIV": {
+      "magic": "BIGF",
+      "source_size": 64166308,
+      "source_mtime_ns": 1237313521000000000,
+      "entries": 423,
+      "bytes": 64154509,
+      "written": 64154509,
+      "duplicates": 0,
+      "output": "MOTION/WRES_ALL.VIV.contents"
+    },
+    "MOVIES/MOVIES.VIV": {
+      "magic": "BIGF",
+      "source_size": 52913732,
+      "source_mtime_ns": 1237313665000000000,
+      "entries": 87,
+      "bytes": 52908096,
+      "written": 52908096,
+      "duplicates": 0,
+      "output": "MOVIES/MOVIES.VIV.contents"
+    },
+    "SCREENS/ECREENS.VIV": {
+      "magic": "BIG4",
+      "source_size": 108201858,
+      "source_mtime_ns": 1237313807000000000,
+      "entries": 8798,
+      "bytes": 107482984,
+      "written": 107482984,
+      "duplicates": 0,
+      "output": "SCREENS/ECREENS.VIV.contents"
+    },
+    "SCREENS/SCREENS.VIV": {
+      "magic": "BIG4",
+      "source_size": 127032960,
+      "source_mtime_ns": 1237313603000000000,
+      "entries": 8798,
+      "bytes": 126034689,
+      "written": 126034689,
+      "duplicates": 0,
+      "output": "SCREENS/SCREENS.VIV.contents"
+    }
+  },
+  "errors": []
+}

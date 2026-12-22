@@ -1,0 +1,142 @@
+{
+  "containers": 89,
+  "entries": 32294,
+  "total_uncompressed_bytes": 2908720605,
+  "total_uncompressed_gib": 2.709,
+  "free_bytes": 52890595328,
+  "free_gib": 49.258,
+  "space_sufficient_with_15_percent_margin": true,
+  "unsafe_paths": [],
+  "duplicate_output_paths": {
+    "assets/v2cp_3.viv.contents/v2cp_141_0012_c1.o": [
+      "ASSETS/V2CP_3.VIV::V2CP_141_0012_C1.o",
+      "ASSETS/V2CP_3.VIV::V2CP_141_0012_C1.o"
+    ],
+    "assets/v2cp_3.viv.contents/v2cp_141_0013_c1.o": [
+      "ASSETS/V2CP_3.VIV::V2CP_141_0013_C1.o",
+      "ASSETS/V2CP_3.VIV::V2CP_141_0013_C1.o"
+    ],
+    "assets/v2cp_3.viv.contents/v2cp_141_0014_c1.o": [
+      "ASSETS/V2CP_3.VIV::V2CP_141_0014_C1.o",
+      "ASSETS/V2CP_3.VIV::V2CP_141_0014_C1.o"
+    ],
+    "assets/v2cp_3.viv.contents/v2cp_141_0018_c1.o": [
+      "ASSETS/V2CP_3.VIV::V2CP_141_0018_C1.o",
+      "ASSETS/V2CP_3.VIV::V2CP_141_0018_C1.o"
+    ],
+    "assets/v2cp_3.viv.contents/v2cp_141_0034_c1.o": [
+      "ASSETS/V2CP_3.VIV::V2CP_141_0034_C1.o",
+      "ASSETS/V2CP_3.VIV::V2CP_141_0034_C1.o"
+    ],
+    "assets/v2cp_3.viv.contents/v2cp_141_0035_c1.o": [
+      "ASSETS/V2CP_3.VIV::V2CP_141_0035_C1.o",
+      "ASSETS/V2CP_3.VIV::V2CP_141_0035_C1.o"
+    ],
+    "assets/v2cp_3.viv.contents/v2cp_141_0036_c1.o": [
+      "ASSETS/V2CP_3.VIV::V2CP_141_0036_C1.o",
+      "ASSETS/V2CP_3.VIV::V2CP_141_0036_C1.o"
+    ]
+  },
+  "largest_20": [
+    {
+      "size": 5,
+      "container": "ASSETS/SUBTITLE.VIV",
+      "name": "assets/nis_gf3d.bin"
+    },
+    {
+      "size": 5,
+      "container": "ASSETS/SUBTITLE.VIV",
+      "name": "assets/nis_sc06.bin"
+    },
+    {
+      "size": 5,
+      "container": "ASSETS/SUBTITLE.VIV",
+      "name": "assets/nis_sc15.bin"
+    },
+    {
+      "size": 16,
+      "container": "AUDIO/SPEECH3.VIV",
+      "name": "speech\\FrontEnd\\Sketch_Premade_Confirm.hdr"
+    },
+    {
+      "size": 17,
+      "container": "ASSETS/V2CM.VIV",
+      "name": "animcrA.mnl"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\01_Punch_Kick.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\02_Hard_Punch_Kick.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\03_Light_Grapple_Step_1.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\03_Light_Grapple_Step_2.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\04_Hard_Grapple_Step_1.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\04_Hard_Grapple_Step_2.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\05_Shove.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\06_Block.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\07_Blaze_KO_Step_1.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH3.VIV",
+      "name": "speech\\FrontEnd\\Move_Assignment.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH3.VIV",
+      "name": "speech\\FrontEnd\\Negative.hdr"
+    },
+    {
+      "size": 20,
+      "container": "AUDIO/SPEECH3.VIV",
+      "name": "speech\\FrontEnd\\Sketch_Model_Load.hdr"
+    },
+    {
+      "size": 24,
+      "container": "AUDIO/SPEECH1.VIV",
+      "name": "speech\\Announcer\\CRD_Enviro_Crwd_Post_PWR.hdr"
+    },
+    {
+      "size": 24,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\00_Style_Selection.hdr"
+    },
+    {
+      "size": 24,
+      "container": "AUDIO/SPEECH2.VIV",
+      "name": "speech\\Tutorial\\07_Blaze_KO_Step_2.hdr"
+    }
+  ]
+}

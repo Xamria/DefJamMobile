@@ -1,0 +1,1178 @@
+[
+  {
+    "path": "ASSETS/AI/AI.VIV",
+    "extension": ".viv",
+    "size": 749311,
+    "sha256": "6b91192d87694b10fb00c4d4fd394b0826a6a8034dab909865a4cb4e55ceeb24",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/AKI_CFG.XML",
+    "extension": ".xml",
+    "size": 388,
+    "sha256": "2f9b08cc443902bc1880a8ddf9fb81b42b32a72e64aa6e0240cc1dee46d5b496",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/BLINGFX.VIV",
+    "extension": ".viv",
+    "size": 19980,
+    "sha256": "dae9ac2d48112f61ca5c06a82307ce055ffd73edd0dcc8a3c6142f9aca2373ba",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINCROWD.VIV",
+    "extension": ".viv",
+    "size": 2662800,
+    "sha256": "67f90185967c70ee4398a7e2f5349ecb8e3a92003c07f0b7efbc5df6ab437061",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1A.VIV",
+    "extension": ".viv",
+    "size": 1182304,
+    "sha256": "71e2acfc76850fa814fe89e46780d65d8131d8957d58ce49ba03ab4fc88cebe6",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1B1.VIV",
+    "extension": ".viv",
+    "size": 2718512,
+    "sha256": "0b7ae6b2f76c25214c4fc01abef01dd5b71ed8ee27c3fb9817759a489776fa68",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1B2.VIV",
+    "extension": ".viv",
+    "size": 2709440,
+    "sha256": "ec6ce595c559ac0a6f7df472e7dff8219cc4dfe452dd9903ecaaebc4dcc897d7",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1B3.VIV",
+    "extension": ".viv",
+    "size": 2714848,
+    "sha256": "9f1a8a85940616f55a261d230e6900f43c688d9948e6913eb2e3952d3d3a817c",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1B4.VIV",
+    "extension": ".viv",
+    "size": 2707168,
+    "sha256": "03ff3cdddef1637812a67a8f3fd24fd2d366de1367a3a09f547f9ecb1dcba87d",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1C.VIV",
+    "extension": ".viv",
+    "size": 5523280,
+    "sha256": "12c9f4c814b569356738738a1f73dda52c2b10b69138c4cbac0a167346842c91",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1D.VIV",
+    "extension": ".viv",
+    "size": 1747680,
+    "sha256": "bd054b5656430896cf1e62e029370e9941a593406aac9f186e2320dcf689ccc0",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2A.VIV",
+    "extension": ".viv",
+    "size": 8768160,
+    "sha256": "dcdd2991e09a267316979b31d94ef4bc207d1ad45ea1d040a5b2f8988ff1cf32",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2B.VIV",
+    "extension": ".viv",
+    "size": 6472960,
+    "sha256": "71869935abe41f799b799c7429e24bb80ffa3774cd04d7e1c35a1cbb02735b61",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2C.VIV",
+    "extension": ".viv",
+    "size": 4339520,
+    "sha256": "2db9ef0199f57f25ef62e00fdf9824390972bd8f9674e60855932b6bd3a0b722",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2D.VIV",
+    "extension": ".viv",
+    "size": 3412080,
+    "sha256": "0dc671ddfd7c408cae11b7b357257bc783ffa83c20a6576321a43700ff83b652",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2E.VIV",
+    "extension": ".viv",
+    "size": 1208032,
+    "sha256": "6dba9804b41bf9380a4b9b143e99751f5805d885d6f7ca93f7407c38b1bccb16",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF3A.VIV",
+    "extension": ".viv",
+    "size": 647728,
+    "sha256": "b0632ccc237efad749a3842a86481064ac54f871645df61252b9fa1f41990632",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF3B.VIV",
+    "extension": ".viv",
+    "size": 804320,
+    "sha256": "60b6ab7653db2e8c36e11a05e158602618b199a3063514bf81e1690072f6eadf",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF3C.VIV",
+    "extension": ".viv",
+    "size": 2442848,
+    "sha256": "bb61e00bf85fd3aedfccda3341bad40aad818ac85bed1588fb191b707dcdf405",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC00.VIV",
+    "extension": ".viv",
+    "size": 9924720,
+    "sha256": "0db5cdb9f5d0c9a83039bb99ba1c7bfdf509da754f12011a982f8aee8c7c5387",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC01.VIV",
+    "extension": ".viv",
+    "size": 20690512,
+    "sha256": "979a5636ba94c1478863c282b01502a3df84f6960cdbdd2cecd1cf2f489e458d",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC02.VIV",
+    "extension": ".viv",
+    "size": 10039648,
+    "sha256": "a88100d1aa9d8f8be7cc3bb340fab8bbabb94f06c5c34a5795cc789f04047594",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC03.VIV",
+    "extension": ".viv",
+    "size": 6320496,
+    "sha256": "93b8b08f10ac5843bf2c23182a217309dbe9708391c56d79fd714b88a8ef87ce",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC04.VIV",
+    "extension": ".viv",
+    "size": 7738800,
+    "sha256": "0790d22c2f9502103bf26e8cc6e3dc42b258b298496ac5a282edadc2c44836db",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC05.VIV",
+    "extension": ".viv",
+    "size": 34274832,
+    "sha256": "a3c4402fc30f36acad85b8725dab6595a4da4ecedf22c62b71cc00435000f4fd",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC06.VIV",
+    "extension": ".viv",
+    "size": 4827584,
+    "sha256": "766ce6832dd668802a1428b1af08630f93a392476a526179349f8bc0517c6102",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC07A.VIV",
+    "extension": ".viv",
+    "size": 15274976,
+    "sha256": "133d3b1ee5db96238628b26236067057e5591772ec7da0feda645d768cac4493",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC07B.VIV",
+    "extension": ".viv",
+    "size": 50447360,
+    "sha256": "a05ed69d56133751e6122ef6eee41d939b31032b7d27c621e688f164757a8ffc",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC08.VIV",
+    "extension": ".viv",
+    "size": 17499216,
+    "sha256": "c6f1d99a55b569e5d2389a17a593a58c8a4fad884613e9336822ee119e40e830",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC09.VIV",
+    "extension": ".viv",
+    "size": 15986336,
+    "sha256": "728b5318e06a6334e60194bd4acab32dc0973736afe067f59d179fa1b353be57",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC10.VIV",
+    "extension": ".viv",
+    "size": 9880240,
+    "sha256": "2b34c763b4f3649c35318f6a6dbd97020862465bc99bdd3671404dc9e3219524",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC11.VIV",
+    "extension": ".viv",
+    "size": 14638336,
+    "sha256": "11760860cf584d867db376eec12f0bc243932c621a03d73baad3d48f6eada5e7",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC12.VIV",
+    "extension": ".viv",
+    "size": 521024,
+    "sha256": "f3d10940143a62ee11bb17a4792b1978917d5e1b0d8d17ab1fdbddc43d1f9bfa",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC13.VIV",
+    "extension": ".viv",
+    "size": 18951792,
+    "sha256": "10a12837a6f14627a47cd85d5b84f7b144cac94eb89200c6bcb7f6d7a3c2e99d",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC14.VIV",
+    "extension": ".viv",
+    "size": 17097872,
+    "sha256": "5bea9ebad323fbc5d5b9b5c395730d985d76a286cce7113a2769b45b911e8317",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC15.VIV",
+    "extension": ".viv",
+    "size": 1715840,
+    "sha256": "ffb53bd858eb81007428f14911c5a422398e8ed375d854fd93a4b5766125f1e8",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC16.VIV",
+    "extension": ".viv",
+    "size": 2444000,
+    "sha256": "d5fab1157a93e8fdc13601973997f3416b5944ae38e678a0e9b58a9a7fe92e04",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC17.VIV",
+    "extension": ".viv",
+    "size": 32301728,
+    "sha256": "0c45fb357362b9a507f832f31eb7646b4910048d63fbfbece13a2c9fed490ceb",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC18.VIV",
+    "extension": ".viv",
+    "size": 22680736,
+    "sha256": "97a2d598ee9360e09e1e78cd99e3b666f771c763f94fec5baf8be77ac18c4880",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC19.VIV",
+    "extension": ".viv",
+    "size": 33508992,
+    "sha256": "549171f41097eef0f8f7f97d072c2281a9abfe452b55af37652ee8735bbf68a1",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC20.VIV",
+    "extension": ".viv",
+    "size": 23690528,
+    "sha256": "b34e19a45017e4bb960971295216e7b12a372c827b318d4595b093d0d2ebb3c6",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC21.VIV",
+    "extension": ".viv",
+    "size": 12721984,
+    "sha256": "a1d028acd9cbd7ec716b09155794b06b94a70f66ef92fae122cd9eb84c715c0b",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/COMBS.XML",
+    "extension": ".xml",
+    "size": 31712,
+    "sha256": "da8a695a19f97430c122baf6ac244887e28ee461d02b8cb5248711054fa2a91a",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/DECALFX.VIV",
+    "extension": ".viv",
+    "size": 18512,
+    "sha256": "a34796c3be83e7213ba72e364970ea56e96839eadb502557e407addabef1bcf0",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/DJV2.SOD",
+    "extension": ".sod",
+    "size": 259398,
+    "sha256": "f66c0fae79b9c97339bea98d2241b6324a87dbec97e7409c43e774bfb49fa362",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/EETEXT.LOC",
+    "extension": ".loc",
+    "size": 7152,
+    "sha256": "e66b2a741b84c2a9bbdceea282566b3bd3c6d80a00102d3ec4d0b745e9b45d6b",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/EHOPS.VIV",
+    "extension": ".viv",
+    "size": 25980448,
+    "sha256": "48fa2c508351c8582ed500cf6addeef9bc318de6bb3064017c7f5453b423745b",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/EISC.VIV",
+    "extension": ".viv",
+    "size": 1061835,
+    "sha256": "29d7a115cad8519665fc641460d0fe1b79cf02267bf0f08555c0da1f99d426f3",
+    "signature": "BIG4"
+  },
+  {
+    "path": "ASSETS/EJV2.SOD",
+    "extension": ".sod",
+    "size": 259398,
+    "sha256": "5aabadea5478ee6dff9474fd5777f9613930c99e990b77c0a75305fd2b16048c",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/ENTITY.XML",
+    "extension": ".xml",
+    "size": 91612,
+    "sha256": "5e90612c66a0fa9fb35eb6f28c6fdcc0e1018625239f2a10bc486fa26de1ad13",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/FEPOSES.VIV",
+    "extension": ".viv",
+    "size": 28640,
+    "sha256": "89b0ac7ec8c54ff902178130ac86f5012f8437c23d0fe00afd9e28f316218b4e",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/FETEXT.LOC",
+    "extension": ".loc",
+    "size": 7152,
+    "sha256": "7f1624fa54ae3cf0a1f76a2689d2517d25ed0e139fe98170ffd283c4775dca28",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/GAMECORE.XML",
+    "extension": ".xml",
+    "size": 19632,
+    "sha256": "995336a6bed1f3a989e80972018013456475c9ce171416ecb163b143dbc2f2fa",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/ICROWD.VIV",
+    "extension": ".viv",
+    "size": 322194,
+    "sha256": "7f9b5b95d9e00aade36e5d09af0f237db2287d50737d7ba1bf1ffe1f69acd756",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/IRRAD/IRRAD.VIV",
+    "extension": ".viv",
+    "size": 2023712,
+    "sha256": "6553714cceeb8e438d7ff97a834f6918ab716f3d21e6d1d46a57ccbd5643d863",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/MISC.VIV",
+    "extension": ".viv",
+    "size": 1703168,
+    "sha256": "fc52e71ca87c66877a78c1bc83d0bcd1be3846b19b8961370b2cec4a8e4e2e7d",
+    "signature": "BIG4"
+  },
+  {
+    "path": "ASSETS/NIS.VIV",
+    "extension": ".viv",
+    "size": 9061,
+    "sha256": "ed71a28561c8dde6f357ee02d9602274329cfe7bdc861a4e3034596ac382309d",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/PROPS.VIV",
+    "extension": ".viv",
+    "size": 12177808,
+    "sha256": "736bbc67c3b0114a67a969e4c2f863db1dcd42ca11613f28fe49a88ccb6e8cc7",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/SHOPS.VIV",
+    "extension": ".viv",
+    "size": 25983616,
+    "sha256": "f3290519d4e34f5ed393541a1c391ed45ffa96df0e93c0463b4fbbb8adb77a18",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/SPYCAM/BARBER.SPY",
+    "extension": ".spy",
+    "size": 320,
+    "sha256": "3a9787181e2d48ec42d22be63316fd2f024125fea490acf25674e1b34e87046b",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/SPYCAM/CLOTH.SPY",
+    "extension": ".spy",
+    "size": 494,
+    "sha256": "d8e189caf27158731e02f169b6f9e78f77d551cd0f0d7b49315d5ee0db19a3b5",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/SPYCAM/CRIB.SPY",
+    "extension": ".spy",
+    "size": 2370,
+    "sha256": "798b591f575ba0750b8e9ca1fb807778cd7ef028462def4d87ce237815cf4ef5",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/SPYCAM/CRPLAYER.SPY",
+    "extension": ".spy",
+    "size": 1265,
+    "sha256": "efce3e10e498cc7692b73997ebd9edf4160605b739cb40e8e547ebe238863ea7",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/SPYCAM/DEFAULT.SPY",
+    "extension": ".spy",
+    "size": 1268,
+    "sha256": "f4a1500e19c7dd66af126db0241d6a775b105516675d3adeee83d6dcfec80f36",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/SPYCAM/GYM.SPY",
+    "extension": ".spy",
+    "size": 240,
+    "sha256": "8484ae5a2c36deaf40d4bdf52ff27ed4fd6be6fd6e8ab523a59300d490225c94",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/SPYCAM/JEW.SPY",
+    "extension": ".spy",
+    "size": 1023,
+    "sha256": "4ea2b32251dab7be9686b5fafae849c72837f52cbbdf3d1a24a3e44de92752ca",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/SPYCAM/TATTOO.SPY",
+    "extension": ".spy",
+    "size": 482,
+    "sha256": "f0c78e758a5dbba7273cd8dd86b124de8a54e72200d2afa657fd72c7f106d7d2",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/SUBTITLE.VIV",
+    "extension": ".viv",
+    "size": 7133,
+    "sha256": "07ea755aec3e0c2528d90a2b9aa9b3eae6d8508b1fc35ed43198818082f1c3f2",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/TAUNT.XML",
+    "extension": ".xml",
+    "size": 20257,
+    "sha256": "ed0d4f9e23bd7639e6d4c4bf24c7000ddf55fd060a5ca1e033a1432cbd5e34bd",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "ASSETS/TEXANIM.VIV",
+    "extension": ".viv",
+    "size": 322279,
+    "sha256": "9ae6135136e9ba53e0186bf3452890137abc0a2f3bf1d0f8f6a037e22a98ff6c",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/TINT.SSH",
+    "extension": ".ssh",
+    "size": 34720,
+    "sha256": "d2571cbb280ffad1f9f2be2dde775635290dee7193ede865b525095dc6afaefa",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/TROPHIES.VIV",
+    "extension": ".viv",
+    "size": 798432,
+    "sha256": "7d6baa49d7184261975c3d0c0d5947114180c8af456365dae21c807285b30980",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2BG.VIV",
+    "extension": ".viv",
+    "size": 50614733,
+    "sha256": "091942258bc170cbe1e2b8ff68abbf3192326f93399db522b516504512c95558",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2BG_CIN.VIV",
+    "extension": ".viv",
+    "size": 56897712,
+    "sha256": "fb873018f31ea4107ec44cda1cd2dd7d56eca507cb774c0f3fec0b654cce647a",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2CM.VIV",
+    "extension": ".viv",
+    "size": 1965057,
+    "sha256": "dabe3c499e7ee4ab5ce159737c7fbb39685103c96ca0b0f645337e4bab4f86b3",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2CP_0.VIV",
+    "extension": ".viv",
+    "size": 9282398,
+    "sha256": "5ac1e7535d75ba9c6ab9b772b9303c9363a04bba51a1bb9cf76f8a05dfca2d10",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2CP_1.VIV",
+    "extension": ".viv",
+    "size": 101383672,
+    "sha256": "28692fcf6a5cecf345a6c4ae4dc9a45da5ac427a0eb01e7d64c62f805b5a6aa1",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2CP_2.VIV",
+    "extension": ".viv",
+    "size": 81486122,
+    "sha256": "235047be272db14c6d29159150280a2b2a2ab16299fa6cc9339bc5ec5d2f295a",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2CP_3.VIV",
+    "extension": ".viv",
+    "size": 26554644,
+    "sha256": "8cf4a3642f3263305e52f7722eadb29a9117cfb33036e0f02d4acb184c2414ea",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2GA.VIV",
+    "extension": ".viv",
+    "size": 52200,
+    "sha256": "95ef4d301cca48c8faf81760c69ca3dceeb574952a641ea13999de35021eb30e",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2IP.VIV",
+    "extension": ".viv",
+    "size": 28342285,
+    "sha256": "7d921f24cbcf6fc4884980671ffe6a214796c1410d4e13c6db5cc1a191d1ff3e",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2IP_CIN.VIV",
+    "extension": ".viv",
+    "size": 33472256,
+    "sha256": "9ffbe2d24eeda3601ccfa37e4db48ccd0c03f1f045eda0610178dcdc7b2ba3bf",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2TA.VIV",
+    "extension": ".viv",
+    "size": 3006186,
+    "sha256": "3b2908997d9f90e8553d602467c1cd0d6f03ba459043409c2a42aad870ab90d9",
+    "signature": "BIGF"
+  },
+  {
+    "path": "ASSETS/V2WP.VIV",
+    "extension": ".viv",
+    "size": 1415072,
+    "sha256": "d13f18ca36e245a70256ca6b0eb4fc7f9f7a1e3332970efffc19f5e0d1096f74",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/ANIMTAGS.DAT",
+    "extension": ".dat",
+    "size": 474898,
+    "sha256": "f2b9b1ec64ea81af668c303241043ad33cc656a89b725cc406e171cd253373bb",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "AUDIO/MUSIC0.VIV",
+    "extension": ".viv",
+    "size": 135024872,
+    "sha256": "916b271608f0dea6c33458d8f0dd8510c14633f0a18e4476952cdf8b0f7a512d",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/MUSIC1.VIV",
+    "extension": ".viv",
+    "size": 183451780,
+    "sha256": "38b70af9c830d96c901f2a8acc9141cba27a52c7493f30e5c2837032e81cf286",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/MUSIC2.VIV",
+    "extension": ".viv",
+    "size": 169924824,
+    "sha256": "9c20eca37b0db7eeae2bb733b1252393316763652d852000edf340a74fe0261b",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/MUSIC3.VIV",
+    "extension": ".viv",
+    "size": 133534308,
+    "sha256": "322a744c7dc4a9f1d87a08bb6088811e4da77006938c8a69172b98d1382a034f",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/MUSIC4.VIV",
+    "extension": ".viv",
+    "size": 106965448,
+    "sha256": "a4c30f542c6a3d57adbe877cea485ddb13cc8d1e9cec8e7921e634283a7c3389",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/SFX0.VIV",
+    "extension": ".viv",
+    "size": 59680112,
+    "sha256": "b2c6421015d55f67754b1b75a55517fb60e48a95f5ad7bc6fd079c1f110311c3",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/SFX1.VIV",
+    "extension": ".viv",
+    "size": 211197492,
+    "sha256": "c28dffb7c4c170f00a042cbbd06dc1197378ef09b50e9ce47edeeada9c5fbb76",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/SFX2.VIV",
+    "extension": ".viv",
+    "size": 215687052,
+    "sha256": "216332492eb07773b1091ebf15e69caa69cd9a8fc36e124cee46c7116a223a11",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/SFX3.VIV",
+    "extension": ".viv",
+    "size": 60742376,
+    "sha256": "3e780cf38060e4967506d29663046ab0b40e9f391550da042edb772cfa600f80",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/SPEECH1.VIV",
+    "extension": ".viv",
+    "size": 184890592,
+    "sha256": "0c84b57cd6bcbcc2eae8b8e5c090b14a9c9c120c12299e332179345d469abeec",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/SPEECH2.VIV",
+    "extension": ".viv",
+    "size": 147180144,
+    "sha256": "cf0097e809d72479bcfae048b25c8039d20771e0172c9bf197998d0b1389f1a4",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/SPEECH3.VIV",
+    "extension": ".viv",
+    "size": 44694164,
+    "sha256": "48036b6536244d9b344f00f5b398cf2391053f4ee199dad0b4627d3dafc8fa1b",
+    "signature": "BIGF"
+  },
+  {
+    "path": "AUDIO/TV.TXT",
+    "extension": ".txt",
+    "size": 2690,
+    "sha256": "0aa0fd34d20e3153688bd42ff5e19b1259a427fd732ed26ffa8a1ec151df3929",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "CHARS.XML",
+    "extension": ".xml",
+    "size": 7807,
+    "sha256": "112cfe3066bc88306a9eec3104aa5a18a6a7f22a417335106efce23807d96989",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "FIGHTER.XML",
+    "extension": ".xml",
+    "size": 45931,
+    "sha256": "21ff6088cebeb90bd9cf48285848e23898c094143fc5da8401e8c63371f9d870",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "FONTS/BEFONTS.VIV",
+    "extension": ".viv",
+    "size": 115200,
+    "sha256": "aaded2ad1df59672bef5410a83ff8c1103816b5f08fa6c5a1c4e1985570f1211",
+    "signature": "BIGF"
+  },
+  {
+    "path": "FONTS/EEFONTS.VIV",
+    "extension": ".viv",
+    "size": 114740,
+    "sha256": "94ed0382120efbb5afc6e610dcba29e3ba6b02ee7824a9a5ef9c3b816401f1ef",
+    "signature": "BIGF"
+  },
+  {
+    "path": "FONTS/EONTS.VIV",
+    "extension": ".viv",
+    "size": 391236,
+    "sha256": "197ef58cf1d1bd81de4a77bf35c4935a845a9e5ba6f770a084aec03eb48eaf39",
+    "signature": "BIGF"
+  },
+  {
+    "path": "FONTS/FONTS.VIV",
+    "extension": ".viv",
+    "size": 734080,
+    "sha256": "6d14ff3abc48bf7760414b9e86e21ab106a565eda8d010c551998cd8bea4a389",
+    "signature": "BIGF"
+  },
+  {
+    "path": "GAMEDATA.XML",
+    "extension": ".xml",
+    "size": 9715,
+    "sha256": "685ccd452c1b7ef0d90ddc17f62202bd8fba006a43294c347ce048eeaba72c62",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "GCONFIG.XML",
+    "extension": ".xml",
+    "size": 3190,
+    "sha256": "7f6a496aa0b15e78bdf06aa810e8b27e6ae1c48cdadf41997965a0752bd15186",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "IOP/BOOT.VIV",
+    "extension": ".viv",
+    "size": 116448,
+    "sha256": "b505d934b751c51c7c849289d1bb42e9bcc49f597f82aeb6170f192a88e8a498",
+    "signature": "BIGF"
+  },
+  {
+    "path": "IOP/IOPRP280.IMG",
+    "extension": ".img",
+    "size": 269889,
+    "sha256": "58e8ddcf97b494600bac8df81397a0b51f6dea1eacfc242d56fe2cfdc8339916",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "IOP/LIBSD.IRX",
+    "extension": ".irx",
+    "size": 28605,
+    "sha256": "ab999ee7e9569ebbb7e6214b56e61bee389bff8503ffe668c3bde45a8f701115",
+    "signature": "ELF"
+  },
+  {
+    "path": "IOP/MCMAN.IRX",
+    "extension": ".irx",
+    "size": 95909,
+    "sha256": "80a77fc0434dbb149b9edd0b6a3d21fe48f60df125261e4434f37507637c52d4",
+    "signature": "ELF"
+  },
+  {
+    "path": "IOP/MCSERV.IRX",
+    "extension": ".irx",
+    "size": 7417,
+    "sha256": "459de55a9bf643a288d928ceab5505d76d56280dc4cb05e07853904c8abf39dc",
+    "signature": "ELF"
+  },
+  {
+    "path": "IOP/MTAPMAN.IRX",
+    "extension": ".irx",
+    "size": 11013,
+    "sha256": "1b60007d543c0cb1612ea60f35142e46bd02fc2ec67131ad8a012fb76aa68c7f",
+    "signature": "ELF"
+  },
+  {
+    "path": "IOP/PADMAN.IRX",
+    "extension": ".irx",
+    "size": 43813,
+    "sha256": "1e3c03029df95e86d99aa9f883492e16b21043fdc7d480762f9c589819e0301c",
+    "signature": "ELF"
+  },
+  {
+    "path": "IOP/SIO2MAN.IRX",
+    "extension": ".irx",
+    "size": 6641,
+    "sha256": "8d9513cc55b05578b0bad1e10b89df3a6fcab2798f45f028e50e6889c6ea93d1",
+    "signature": "ELF"
+  },
+  {
+    "path": "IOP/SNDDRV.IRX",
+    "extension": ".irx",
+    "size": 83408,
+    "sha256": "9b869f732c9bfc57dd63029c6a46ebefce7368789973ba3d1fd2f2169a0d8b69",
+    "signature": "ELF"
+  },
+  {
+    "path": "MOTION/BASE00.VIV",
+    "extension": ".viv",
+    "size": 2422304,
+    "sha256": "d89955c79536b1b8dbd9ba1ae3e0e2a60eeeb526c505a72e13749d2ba43f62ae",
+    "signature": "BIGF"
+  },
+  {
+    "path": "MOTION/BLAZIN.VIV",
+    "extension": ".viv",
+    "size": 2879379,
+    "sha256": "c5d5e55806dfa626f511f0fc72274b41eefc07189c0e03112029a8f654186c26",
+    "signature": "BIGF"
+  },
+  {
+    "path": "MOTION/CAMERA.XML",
+    "extension": ".xml",
+    "size": 143489,
+    "sha256": "51e0128de667a108d3f311c0090dcb1fd04f602081ed2141716ff34e62d142f5",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "MOTION/MAIN_ALL.DAT",
+    "extension": ".dat",
+    "size": 282904,
+    "sha256": "f81f89f25d8a7d39a425dc45aead5858be03590873d360d78b65f53e24aa1ed4",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOTION/WRES_ALL.VIV",
+    "extension": ".viv",
+    "size": 64166308,
+    "sha256": "70c82bc919cdec652cc9dd88e24abc5aa04d4b7c0d6a5da5e2238622b3d9fcba",
+    "signature": "BIGF"
+  },
+  {
+    "path": "MOVIES/ATTRACT.MPC",
+    "extension": ".mpc",
+    "size": 24149632,
+    "sha256": "cb1fa3e49a4a75d4d611663223ebbf718899bb32b8d9ab47cd111cced27ec4f4",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/EAGAMES.MPC",
+    "extension": ".mpc",
+    "size": 1860816,
+    "sha256": "aa04a1c10c6601d6e50b04a7c7e24cde91bbfc0a7b4bf8e32a5e8911048a8ec4",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/EXTRA.MPC",
+    "extension": ".mpc",
+    "size": 2108960,
+    "sha256": "63b4f1dea61769b83a5b7181ad6012fcadbcea0c7a190f1e513468c17bcced67",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/INTRO.MPC",
+    "extension": ".mpc",
+    "size": 48302956,
+    "sha256": "6e9cee3b8a3fa58d6bf2f2d64442382b1df2fa084ec90a23725e67b1bd17a995",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/LOAD0.SSH",
+    "extension": ".ssh",
+    "size": 20080,
+    "sha256": "e28672a34590b7fe18567d25d3c294a347ac4310d57c9a67a2a248f47768aab9",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/MOVIES.VIV",
+    "extension": ".viv",
+    "size": 52913732,
+    "sha256": "b72cd56463ecdaf757b77462f780332d1da13fa39cd388fe917974e7a02f02ef",
+    "signature": "BIGF"
+  },
+  {
+    "path": "MOVIES/SOULTRAI.MPC",
+    "extension": ".mpc",
+    "size": 2108960,
+    "sha256": "63b4f1dea61769b83a5b7181ad6012fcadbcea0c7a190f1e513468c17bcced67",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/THX.MPC",
+    "extension": ".mpc",
+    "size": 1366668,
+    "sha256": "ff3a421385e432b22355ddaaa04cad5c9997ce7adb8c2048270c6bdb953c11dc",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "NORG_000.00",
+    "extension": ".00",
+    "size": 2076871,
+    "sha256": "08e1935555c89a0ac8b8a45e5ffda9f1d89d5886b20638f69c0a5f1cee72b4cf",
+    "signature": "ELF"
+  },
+  {
+    "path": "NORG_ENG.00",
+    "extension": ".00",
+    "size": 3139200,
+    "sha256": "94699df30afb3a775ce1f51421d07f3b7e5f39110672121e38f1267a53d2b02d",
+    "signature": "ELF"
+  },
+  {
+    "path": "NORG_RUS.00",
+    "extension": ".00",
+    "size": 3139200,
+    "sha256": "46eba69956b9dd07099b98307a4f93a627f7f3fd910daa891a02d7f02ac590f4",
+    "signature": "ELF"
+  },
+  {
+    "path": "SCEE_DD/CONFIG.DD2",
+    "extension": ".dd2",
+    "size": 2629,
+    "sha256": "983566fc3bab0fb4c2cb6be506a359d72bbe899a49ddcd5bc2ca4321a634119d",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/CREDITS.TXT",
+    "extension": ".txt",
+    "size": 890,
+    "sha256": "625ed009aeb1295bf0bf300975dfcd7a4dce04f83b553450d6d88e7c59c0dc5f",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "SCEE_DD/FRAMES.IPU",
+    "extension": ".ipu",
+    "size": 12210495,
+    "sha256": "9430686f3cfe16fba9b934f5df3b4f9124e1b3e6d90b2163f2060f492a55550b",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/GRAPHICS.DDP",
+    "extension": ".ddp",
+    "size": 1451008,
+    "sha256": "8c4002ef4f831bcf5ba3aacc73009fc9f20a7978d936c772acb4a0582d9354a7",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP15.IMG",
+    "extension": ".img",
+    "size": 82741,
+    "sha256": "d265e934cbe50de4b82d24dc67e629430676dce469890bd41ad3d824cee1485f",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP151.IMG",
+    "extension": ".img",
+    "size": 82917,
+    "sha256": "3499c46a4d2f8d57cda03fe5a96df4eba0b03e831febdd9cffaa9cef7633a6ab",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP153.IMG",
+    "extension": ".img",
+    "size": 82949,
+    "sha256": "71a2304e326b0c87041833119e840f676971d030fc66385d6c1a994063a1986c",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP16.IMG",
+    "extension": ".img",
+    "size": 91909,
+    "sha256": "520d74545b4e24dc25ab0d01c660da271c199080d0834b38a20114caeadc991d",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP165.IMG",
+    "extension": ".img",
+    "size": 98901,
+    "sha256": "9a3f9d337a23c71ade451e95f7fd03e038f4cc4b21d47b3032c57591c83a4557",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP20.IMG",
+    "extension": ".img",
+    "size": 109809,
+    "sha256": "8613460cac02cf87a65f23446b86a04a9072a1faca796b05e1d67b910a31316a",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP202.IMG",
+    "extension": ".img",
+    "size": 110993,
+    "sha256": "e4857da724efb48213d4cb805637b461846767e4dd659905c32d9a007f5f90cc",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP205.IMG",
+    "extension": ".img",
+    "size": 119797,
+    "sha256": "6d8686dbfb862fb52ed0bcaefb83f5e7b8aab224c3d8090cc2eeefce8d4c3402",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP21.IMG",
+    "extension": ".img",
+    "size": 126857,
+    "sha256": "5c82d57a3e81a53e16c665d8d4a99152005060fa6ea327066fe2bd3788a02549",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP211.IMG",
+    "extension": ".img",
+    "size": 129577,
+    "sha256": "58e4dab3fbfd1b564a1bff1d9d62a10063d8c26a342af2198edb0b5623645943",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP213.IMG",
+    "extension": ".img",
+    "size": 129577,
+    "sha256": "70feddff98332f921a66694e7e96bee1b3621ae26fce20c1bc1c8b4aeceb14c6",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP214.IMG",
+    "extension": ".img",
+    "size": 140945,
+    "sha256": "159100085d979334faa8d46f1972ec182d07275cde25d3c8447f7a27f70e9858",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP22.IMG",
+    "extension": ".img",
+    "size": 199257,
+    "sha256": "81395d0a08f32e430bb0345e56f4e78afdcb7f69720cece151372d8ecdce389b",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP221.IMG",
+    "extension": ".img",
+    "size": 196937,
+    "sha256": "1f9a688a105f417e24ade6662e97064fb796b8f7ab86711a567d71f19acc802f",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP222.IMG",
+    "extension": ".img",
+    "size": 198233,
+    "sha256": "8a5d73d02609e902eb7ed15c42c23b2c64da8228b230845cfbff10c650cade41",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP224.IMG",
+    "extension": ".img",
+    "size": 201065,
+    "sha256": "85e0f0209ba5ff3822b33e8669b0796f9bad22f0ed3a588347f51820c8b69582",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP23.IMG",
+    "extension": ".img",
+    "size": 230329,
+    "sha256": "b4e2ec266c27d6224227ae0eda862f58d4ecd9bbdf1edd64dc85c5951bdfaf83",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP230.IMG",
+    "extension": ".img",
+    "size": 230329,
+    "sha256": "b4e2ec266c27d6224227ae0eda862f58d4ecd9bbdf1edd64dc85c5951bdfaf83",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP234.IMG",
+    "extension": ".img",
+    "size": 247641,
+    "sha256": "8fc286a2f18af07184c104511e481a56b7ca4efd937f924f0fe314c46f5155b9",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP24.IMG",
+    "extension": ".img",
+    "size": 251065,
+    "sha256": "1148a989e4f93f8ec23fe43f464f59b933ee49d35311bb4491acbe414559a394",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/LIBSD.IRX",
+    "extension": ".irx",
+    "size": 24677,
+    "sha256": "b644c3621eda067118f382ab9b9a5b75e4520f65d2179a6a9ca667ac06030942",
+    "signature": "ELF"
+  },
+  {
+    "path": "SCEE_DD/MAIN.MAP",
+    "extension": ".map",
+    "size": 148175,
+    "sha256": "3fc4ee8454bc60d85ce89e407ee1ca2802d3127d2dcfed8f0fbd584af957914d",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "SCEE_DD/MUSIC.VAG",
+    "extension": ".vag",
+    "size": 2047168,
+    "sha256": "559c26ff838b6e8b5a48f8a95fbbd016368b5a1e808aa77f50ba50d808500a4b",
+    "signature": "VAG"
+  },
+  {
+    "path": "SCEE_DD/PADMAN.IRX",
+    "extension": ".irx",
+    "size": 43861,
+    "sha256": "95c20e2a77751ba592a0e2cdb6851fa55a90adee09b47a3253b4b9df781d0d9d",
+    "signature": "ELF"
+  },
+  {
+    "path": "SCEE_DD/SCEE_DD.ELF",
+    "extension": ".elf",
+    "size": 2076871,
+    "sha256": "bae94fc00fcfb24c8f18e6cc5e49a6d84153a6a10523cc7eed3ce27c397d692e",
+    "signature": "ELF"
+  },
+  {
+    "path": "SCEE_DD/SDRDRV.IRX",
+    "extension": ".irx",
+    "size": 6977,
+    "sha256": "e82385cf40f89dd905a58230da05c410146bf27f2421322f353e83eb920b13b2",
+    "signature": "ELF"
+  },
+  {
+    "path": "SCEE_DD/SIO2MAN.IRX",
+    "extension": ".irx",
+    "size": 6553,
+    "sha256": "d02dd7bcf83a802c388b6ce1fdd447b4d5c29dcc7ba11000ccd66f8f14714fd6",
+    "signature": "ELF"
+  },
+  {
+    "path": "SCEE_DD/TESTMONO.VAG",
+    "extension": ".vag",
+    "size": 1946288,
+    "sha256": "80ebdaed469685d84f34f8f365e6123f7c32adb73388b4034f082ce3c0ca0d1a",
+    "signature": "VAG"
+  },
+  {
+    "path": "SCREENS/ECREENS.VIV",
+    "extension": ".viv",
+    "size": 108201858,
+    "sha256": "9e94aed143d1682c1403a3c446a23e8e0077591521306dafc378e69ae1e2a943",
+    "signature": "BIG4"
+  },
+  {
+    "path": "SCREENS/FEFLOW.XML",
+    "extension": ".xml",
+    "size": 26988,
+    "sha256": "56316affe9a26f9fd33a004f15db9cad181f76493fb64df8d0fb4187272be61c",
+    "signature": "XML/TEXT CANDIDATE"
+  },
+  {
+    "path": "SCREENS/SCREENS.VIV",
+    "extension": ".viv",
+    "size": 127032960,
+    "sha256": "7c92a80233ba2dec4023193b237433b250ae54db0c60c15f621b9821ea0da412",
+    "signature": "BIG4"
+  },
+  {
+    "path": "SYSTEM.CNF",
+    "extension": ".cnf",
+    "size": 56,
+    "sha256": "775d3d3fe7069a7f0304948a742d0319ff430403cb8054b2bdc13fb9d58eafe6",
+    "signature": "TEXT CANDIDATE"
+  },
+  {
+    "path": "VENUE.XML",
+    "extension": ".xml",
+    "size": 19378,
+    "sha256": "a123b24d427cf8133949d800e889a34977b596d7668f2c5fcfc95ecaf7a28737",
+    "signature": "XML/TEXT CANDIDATE"
+  }
+]

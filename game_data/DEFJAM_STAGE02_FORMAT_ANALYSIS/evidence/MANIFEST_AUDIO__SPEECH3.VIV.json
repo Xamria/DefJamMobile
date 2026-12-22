@@ -1,0 +1,2795 @@
+{
+  "container": "AUDIO/SPEECH3.VIV",
+  "magic": "BIGF",
+  "source_size": 44694164,
+  "summary": {
+    "entries": 309,
+    "bytes": 44679219,
+    "written_bytes": 44679219,
+    "duplicate_entries": 0,
+    "verified": 309
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "speech/FrontEnd/Barber_Cleanup.dat",
+      "offset": 14944,
+      "size": 556800,
+      "sha256": "c5e180f6c37d87af429ec33f5ed0a13fbe6ecce4be0d94fffc4209af3951a40f",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Cleanup.dat"
+    },
+    {
+      "index": 1,
+      "name": "speech/FrontEnd/Barber_Cleanup.hdr",
+      "offset": 571744,
+      "size": 60,
+      "sha256": "25c6f72247d5dc39891a27f0e235eb83f894db98c330f2d48d78460edf1f39aa",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Cleanup.hdr"
+    },
+    {
+      "index": 2,
+      "name": "speech/FrontEnd/Barber_Confirm_Cleanup.dat",
+      "offset": 571804,
+      "size": 188416,
+      "sha256": "8a6cb5209e3a279c2a990422c44111e8ce0e260cb7bc17f8efc54d6b2dac9797",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Confirm_Cleanup.dat"
+    },
+    {
+      "index": 3,
+      "name": "speech/FrontEnd/Barber_Confirm_Cleanup.hdr",
+      "offset": 760220,
+      "size": 40,
+      "sha256": "6a9edba8b3528cdca922683d3094f2e3bbcd01ac660152a6a66b81a37e599d3a",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Confirm_Cleanup.hdr"
+    },
+    {
+      "index": 4,
+      "name": "speech/FrontEnd/Barber_Exit.dat",
+      "offset": 760260,
+      "size": 151040,
+      "sha256": "6a3a790a6cec9f64d37b3e998b8aeabc64aaffff8d5cd7a3088ffed22e89563c",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Exit.dat"
+    },
+    {
+      "index": 5,
+      "name": "speech/FrontEnd/Barber_Exit.hdr",
+      "offset": 911300,
+      "size": 40,
+      "sha256": "8efec60582e53aa80f36752a3ab1b1512d7d7ade25539398e7f5dfbd7cfb50bc",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Exit.hdr"
+    },
+    {
+      "index": 6,
+      "name": "speech/FrontEnd/Barber_Facial_Hairstyle.dat",
+      "offset": 911340,
+      "size": 229376,
+      "sha256": "e3a249a333ca86386576b2ef5fec577b662a2409ddbd780a541c052344b2fa31",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Facial_Hairstyle.dat"
+    },
+    {
+      "index": 7,
+      "name": "speech/FrontEnd/Barber_Facial_Hairstyle.hdr",
+      "offset": 1140716,
+      "size": 40,
+      "sha256": "1f018f16218a9011ee5c06a1ff8dbb521718a7c2186534bd8021cd358f71f6ff",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Facial_Hairstyle.hdr"
+    },
+    {
+      "index": 8,
+      "name": "speech/FrontEnd/Barber_General.dat",
+      "offset": 1140756,
+      "size": 304896,
+      "sha256": "9b54ad135ef251feae7de161ef7c1b9814029ba0c8fdef2284703b820d79c380",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_General.dat"
+    },
+    {
+      "index": 9,
+      "name": "speech/FrontEnd/Barber_General.hdr",
+      "offset": 1445652,
+      "size": 40,
+      "sha256": "5a5305e0356967267ccae6a7895da3593f54f5d6f5bb3b1c569255ed7331b3e7",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_General.hdr"
+    },
+    {
+      "index": 10,
+      "name": "speech/FrontEnd/Barber_Greet01.dat",
+      "offset": 1445692,
+      "size": 178432,
+      "sha256": "e2777954bda87edb77cc5a322f8cd1fbf6da706edaacb5854f01e78711716ae0",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Greet01.dat"
+    },
+    {
+      "index": 11,
+      "name": "speech/FrontEnd/Barber_Greet01.hdr",
+      "offset": 1624124,
+      "size": 44,
+      "sha256": "c7d22cea1ba9a2e0277194b1de4dbcc00a82054cc462344d0ffbc7507ccfe351",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Greet01.hdr"
+    },
+    {
+      "index": 12,
+      "name": "speech/FrontEnd/Barber_Greet02.dat",
+      "offset": 1624168,
+      "size": 1177088,
+      "sha256": "c8b0d6fbf56c549dbf4def56dcad879cfbc540da2d7bbd5827477a4759f65b45",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Greet02.dat"
+    },
+    {
+      "index": 13,
+      "name": "speech/FrontEnd/Barber_Greet02.hdr",
+      "offset": 2801256,
+      "size": 88,
+      "sha256": "59035b43a4fd0ef5881205fd42c3b94785286742806995428e33c151ae5fd411",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Greet02.hdr"
+    },
+    {
+      "index": 14,
+      "name": "speech/FrontEnd/Barber_Hair_Color.dat",
+      "offset": 2801344,
+      "size": 194816,
+      "sha256": "5fe7357081fe802ff71b531164e871658f38f817ee6ff0d02e9d038ba0dc97af",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Hair_Color.dat"
+    },
+    {
+      "index": 15,
+      "name": "speech/FrontEnd/Barber_Hair_Color.hdr",
+      "offset": 2996160,
+      "size": 36,
+      "sha256": "1528cfbfe8b445cb0e8eb43bd285d84cc7cd4ae811a2d00be80335497a6545c3",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Hair_Color.hdr"
+    },
+    {
+      "index": 16,
+      "name": "speech/FrontEnd/Barber_Haircut.dat",
+      "offset": 2996196,
+      "size": 193280,
+      "sha256": "7540fd8ab1b0a6d4929276dc2df751645bce5fafe83aab752160f7900a368e3a",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Haircut.dat"
+    },
+    {
+      "index": 17,
+      "name": "speech/FrontEnd/Barber_Haircut.hdr",
+      "offset": 3189476,
+      "size": 40,
+      "sha256": "a6e001b79193792b732e48da2640eb548723965eb8fdc6ded137103921f89642",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_Haircut.hdr"
+    },
+    {
+      "index": 18,
+      "name": "speech/FrontEnd/Barber_No_Funds.dat",
+      "offset": 3189516,
+      "size": 273152,
+      "sha256": "a69e0100b72ce7fb5fefa9a72cfc201dc1ca7d0ff9d7556c8e1c32f22f0ba58c",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_No_Funds.dat"
+    },
+    {
+      "index": 19,
+      "name": "speech/FrontEnd/Barber_No_Funds.hdr",
+      "offset": 3462668,
+      "size": 40,
+      "sha256": "9596ced9af9733ce2c590a1033f4bf7a469fcd226d5dd88afce505c176cb0c22",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_No_Funds.hdr"
+    },
+    {
+      "index": 20,
+      "name": "speech/FrontEnd/Barber_No_Funds_Cleanup.dat",
+      "offset": 3462708,
+      "size": 2564096,
+      "sha256": "7fe8a77e6ad58909f4154d02613763793fbedd8655b9b6af98434ec2b81c9980",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_No_Funds_Cleanup.dat"
+    },
+    {
+      "index": 21,
+      "name": "speech/FrontEnd/Barber_No_Funds_Cleanup.hdr",
+      "offset": 6026804,
+      "size": 132,
+      "sha256": "4e61ef018ac1eabe3469995bdaefaac19cd3899fa1610e7ba576242b3000719d",
+      "verified": true,
+      "output": "speech/FrontEnd/Barber_No_Funds_Cleanup.hdr"
+    },
+    {
+      "index": 22,
+      "name": "speech/FrontEnd/Clothing_Confirm.dat",
+      "offset": 6026936,
+      "size": 352000,
+      "sha256": "cd9aefaeecc41e09b68748bd55b77b4bb348b9614a38f9d426ab975630a4d6f6",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Confirm.dat"
+    },
+    {
+      "index": 23,
+      "name": "speech/FrontEnd/Clothing_Confirm.hdr",
+      "offset": 6378936,
+      "size": 52,
+      "sha256": "0a8ac0c2618f2ff8c6c299b23d6eb2ac2fb196cb79bd60e48aa91b9fe10b1d5d",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Confirm.hdr"
+    },
+    {
+      "index": 24,
+      "name": "speech/FrontEnd/Clothing_General.dat",
+      "offset": 6378988,
+      "size": 148480,
+      "sha256": "2c40419227a720b40c533f913cebffe93058f68c7fafad4252d272ff305fe0d2",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_General.dat"
+    },
+    {
+      "index": 25,
+      "name": "speech/FrontEnd/Clothing_General.hdr",
+      "offset": 6527468,
+      "size": 32,
+      "sha256": "c55fd7bff1196334725460414f525f32e35419801d8d44e72c0d7b75bbe97b14",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_General.hdr"
+    },
+    {
+      "index": 26,
+      "name": "speech/FrontEnd/Clothing_Greet.dat",
+      "offset": 6527500,
+      "size": 1827328,
+      "sha256": "f83c1d9a6fc82df9da40311e6e8b7b0f264ca931ad51b39b331112408c244168",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Greet.dat"
+    },
+    {
+      "index": 27,
+      "name": "speech/FrontEnd/Clothing_Greet.hdr",
+      "offset": 8354828,
+      "size": 232,
+      "sha256": "cabf3879bf3e5e32327844ab66068fba5c5637a12bc8e6537c285e932b962e30",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Greet.hdr"
+    },
+    {
+      "index": 28,
+      "name": "speech/FrontEnd/Clothing_Item_Select.dat",
+      "offset": 8355060,
+      "size": 432896,
+      "sha256": "9172d5918f203bcf27353a3730564046be474231f5c3e73b15b7f2c80a1b0777",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Item_Select.dat"
+    },
+    {
+      "index": 29,
+      "name": "speech/FrontEnd/Clothing_Item_Select.hdr",
+      "offset": 8787956,
+      "size": 64,
+      "sha256": "b8a21979676f406673b973911c20b8aa8be493e0e8b1a7c5bc66894bdfc6e5bd",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Item_Select.hdr"
+    },
+    {
+      "index": 30,
+      "name": "speech/FrontEnd/Clothing_Not_Enough.dat",
+      "offset": 8788020,
+      "size": 261376,
+      "sha256": "3a5d133fc09466b250120e5c679b2998f0112dca066ab78684b5163dff3c3d5f",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Not_Enough.dat"
+    },
+    {
+      "index": 31,
+      "name": "speech/FrontEnd/Clothing_Not_Enough.hdr",
+      "offset": 9049396,
+      "size": 36,
+      "sha256": "63a10d6f55c57a0fa5c70bc6c3236b07839df829711f414bac6620bb8da9950f",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Not_Enough.hdr"
+    },
+    {
+      "index": 32,
+      "name": "speech/FrontEnd/Clothing_Top_Bottom.dat",
+      "offset": 9049432,
+      "size": 155136,
+      "sha256": "3228b5cc398ffce30438f4ccff42417e767ad16fecb7ad8a13533730d5cc9665",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Top_Bottom.dat"
+    },
+    {
+      "index": 33,
+      "name": "speech/FrontEnd/Clothing_Top_Bottom.hdr",
+      "offset": 9204568,
+      "size": 24,
+      "sha256": "9b20be95b6f788dfce88a0ea4c139999a55f81d2adee1c30d581696a8898c828",
+      "verified": true,
+      "output": "speech/FrontEnd/Clothing_Top_Bottom.hdr"
+    },
+    {
+      "index": 34,
+      "name": "speech/FrontEnd/Insufficient_Points.dat",
+      "offset": 9204592,
+      "size": 386048,
+      "sha256": "b58f74f8cc1404e49b6b7aaf8ee0504ba8f47b15dda99c08ef0468e6f65838a1",
+      "verified": true,
+      "output": "speech/FrontEnd/Insufficient_Points.dat"
+    },
+    {
+      "index": 35,
+      "name": "speech/FrontEnd/Insufficient_Points.hdr",
+      "offset": 9590640,
+      "size": 56,
+      "sha256": "ec2920112b753e9cb06e540be3a506627fae52879bbf1afae08e987cc5bb805a",
+      "verified": true,
+      "output": "speech/FrontEnd/Insufficient_Points.hdr"
+    },
+    {
+      "index": 36,
+      "name": "speech/FrontEnd/Jeweler_Bracelets.dat",
+      "offset": 9590696,
+      "size": 310528,
+      "sha256": "e962f436cd40850c3a3a614058d1a28430e0018c06ae4a57c6126a7092ad1164",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Bracelets.dat"
+    },
+    {
+      "index": 37,
+      "name": "speech/FrontEnd/Jeweler_Bracelets.hdr",
+      "offset": 9901224,
+      "size": 44,
+      "sha256": "b08e92080a8a0256556e9109a247c7d4c3994fe0a1073bd8695a89929b34dca2",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Bracelets.hdr"
+    },
+    {
+      "index": 38,
+      "name": "speech/FrontEnd/Jeweler_Chains.dat",
+      "offset": 9901268,
+      "size": 146944,
+      "sha256": "e75d818149c72aec00d1204663dea128398d7daac5cd24fdafae4caa244555ec",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Chains.dat"
+    },
+    {
+      "index": 39,
+      "name": "speech/FrontEnd/Jeweler_Chains.hdr",
+      "offset": 10048212,
+      "size": 28,
+      "sha256": "7c569d345193c4d9230809e9f75a47eec58c3c3e46aa155624ca87aad2ebb509",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Chains.hdr"
+    },
+    {
+      "index": 40,
+      "name": "speech/FrontEnd/Jeweler_Earrings.dat",
+      "offset": 10048240,
+      "size": 204032,
+      "sha256": "57f099b7d301b21c5b6b274c1153b6a00f63f126561bf65626ec00698628d347",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Earrings.dat"
+    },
+    {
+      "index": 41,
+      "name": "speech/FrontEnd/Jeweler_Earrings.hdr",
+      "offset": 10252272,
+      "size": 32,
+      "sha256": "40dac172b1b7ba8f17eb3e0e5c782c48262088370994842fa7f485f4a7cb6a5a",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Earrings.hdr"
+    },
+    {
+      "index": 42,
+      "name": "speech/FrontEnd/Jeweler_Gen_Items.dat",
+      "offset": 10252304,
+      "size": 489216,
+      "sha256": "8da7a1b5dc49506fc7a3f2861b44a1427a72e24ffefc1ba4e9ea5df0e5226fcc",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Gen_Items.dat"
+    },
+    {
+      "index": 43,
+      "name": "speech/FrontEnd/Jeweler_Gen_Items.hdr",
+      "offset": 10741520,
+      "size": 60,
+      "sha256": "50e1718e6ff58bd5fe58e82ae615e5d0736ad0ef2a1a6092c311d5d2d3b07cb8",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Gen_Items.hdr"
+    },
+    {
+      "index": 44,
+      "name": "speech/FrontEnd/Jeweler_Greetings.dat",
+      "offset": 10741580,
+      "size": 1803776,
+      "sha256": "b3bd0614b1a773ed44f1d7f617fdda55eb62d6b588523703d87879dc8dddecae",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Greetings.dat"
+    },
+    {
+      "index": 45,
+      "name": "speech/FrontEnd/Jeweler_Greetings.hdr",
+      "offset": 12545356,
+      "size": 128,
+      "sha256": "f5a0ebe13556d2e347c7fab911f6725a1f581c349f0e530fc6df9df329118ef7",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Greetings.hdr"
+    },
+    {
+      "index": 46,
+      "name": "speech/FrontEnd/Jeweler_Grills.dat",
+      "offset": 12545484,
+      "size": 903168,
+      "sha256": "323f1e89668e3e9f5734b98e1b9e420cee56e0c793bf98f42b2e0dc1cf3283e1",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Grills.dat"
+    },
+    {
+      "index": 47,
+      "name": "speech/FrontEnd/Jeweler_Grills.hdr",
+      "offset": 13448652,
+      "size": 60,
+      "sha256": "436fdd7426819d1eb38be2bb7e09abf51be7fddc0738db103d1d85ae0af67236",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Grills.hdr"
+    },
+    {
+      "index": 48,
+      "name": "speech/FrontEnd/Jeweler_Item_Confirm.dat",
+      "offset": 13448712,
+      "size": 92672,
+      "sha256": "b8ef0355667ad0db782531f1de6bcb8806fc8fc8a4608adf9a32657662562fc5",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Item_Confirm.dat"
+    },
+    {
+      "index": 49,
+      "name": "speech/FrontEnd/Jeweler_Item_Confirm.hdr",
+      "offset": 13541384,
+      "size": 32,
+      "sha256": "21bf28591e139e8846cd01a8757233b8f94162f9aceca72b20e3d70a1abf11b6",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Item_Confirm.hdr"
+    },
+    {
+      "index": 50,
+      "name": "speech/FrontEnd/Jeweler_Item_Reject.dat",
+      "offset": 13541416,
+      "size": 712192,
+      "sha256": "b4fb9f37ad070fe0ca1b9acdd4f774d1de3b3f594bcac2106328e895f697bf82",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Item_Reject.dat"
+    },
+    {
+      "index": 51,
+      "name": "speech/FrontEnd/Jeweler_Item_Reject.hdr",
+      "offset": 14253608,
+      "size": 76,
+      "sha256": "bf66ddee6ac0a53d31dc710c1def80e320272355f81919b705f428312fbe7df3",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Item_Reject.hdr"
+    },
+    {
+      "index": 52,
+      "name": "speech/FrontEnd/Jeweler_Item_Sold.dat",
+      "offset": 14253684,
+      "size": 262400,
+      "sha256": "bfec85be65a7b48f96e9140f23d630e1d65f94869a077473b697e5a13ebf9449",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Item_Sold.dat"
+    },
+    {
+      "index": 53,
+      "name": "speech/FrontEnd/Jeweler_Item_Sold.hdr",
+      "offset": 14516084,
+      "size": 52,
+      "sha256": "c7ade0e17d6cfec5c7be3c19e0888a23e269e47ea2742d860f8e87932b3c184b",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Item_Sold.hdr"
+    },
+    {
+      "index": 54,
+      "name": "speech/FrontEnd/Jeweler_Pendants.dat",
+      "offset": 14516136,
+      "size": 572928,
+      "sha256": "abc1bdfa9d3f81e81645487342147fa813746aa302a12005c05b64a335aef64a",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Pendants.dat"
+    },
+    {
+      "index": 55,
+      "name": "speech/FrontEnd/Jeweler_Pendants.hdr",
+      "offset": 15089064,
+      "size": 40,
+      "sha256": "922e39d3af70eca4cafdc5b2de894fd13e5398aeb9029babcb96661c4b6a0da5",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Pendants.hdr"
+    },
+    {
+      "index": 56,
+      "name": "speech/FrontEnd/Jeweler_Preview.dat",
+      "offset": 15089104,
+      "size": 197120,
+      "sha256": "3b276a9b9fae3d7955741cd45f86d72fa3218986872f94ab9065b8a2e6a4b416",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Preview.dat"
+    },
+    {
+      "index": 57,
+      "name": "speech/FrontEnd/Jeweler_Preview.hdr",
+      "offset": 15286224,
+      "size": 40,
+      "sha256": "eabe0ed2844aca5038bacb82ab95095fe2ce1f0d731af8bb58cfb0258977ae23",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Preview.hdr"
+    },
+    {
+      "index": 58,
+      "name": "speech/FrontEnd/Jeweler_Rings.dat",
+      "offset": 15286264,
+      "size": 153088,
+      "sha256": "c3fb67d074325b04d5c222860b5d572922328a65ea7595d815afa239021122a0",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Rings.dat"
+    },
+    {
+      "index": 59,
+      "name": "speech/FrontEnd/Jeweler_Rings.hdr",
+      "offset": 15439352,
+      "size": 32,
+      "sha256": "86930bc973f3c13e8cdd7bc02c4bec6d18d76bfed524fc81c56481c56f26cec0",
+      "verified": true,
+      "output": "speech/FrontEnd/Jeweler_Rings.hdr"
+    },
+    {
+      "index": 60,
+      "name": "speech/FrontEnd/Learn_Style.dat",
+      "offset": 15439384,
+      "size": 272640,
+      "sha256": "65ec5508050f4fffcceb9227b29c1ac931c6343f1cffd4acb4099edb49effc20",
+      "verified": true,
+      "output": "speech/FrontEnd/Learn_Style.dat"
+    },
+    {
+      "index": 61,
+      "name": "speech/FrontEnd/Learn_Style.hdr",
+      "offset": 15712024,
+      "size": 40,
+      "sha256": "94ff5635df3d77d8cab1170207ab8b30d14c54bf42affbefdbced37cd380f98d",
+      "verified": true,
+      "output": "speech/FrontEnd/Learn_Style.hdr"
+    },
+    {
+      "index": 62,
+      "name": "speech/FrontEnd/Move_Assignment.dat",
+      "offset": 15712064,
+      "size": 73984,
+      "sha256": "03516fa770443d4111b0a8ed8c533cb74ab19baa75f2c1e7404ad4035ed023d3",
+      "verified": true,
+      "output": "speech/FrontEnd/Move_Assignment.dat"
+    },
+    {
+      "index": 63,
+      "name": "speech/FrontEnd/Move_Assignment.hdr",
+      "offset": 15786048,
+      "size": 20,
+      "sha256": "4f1655a17877eecffda0e6a4782ccaa200c31dc8faeb80c7770c80ed6ebde292",
+      "verified": true,
+      "output": "speech/FrontEnd/Move_Assignment.hdr"
+    },
+    {
+      "index": 64,
+      "name": "speech/FrontEnd/Negative.dat",
+      "offset": 15786068,
+      "size": 64768,
+      "sha256": "3d800a5d3cc439714e352bee72d9527efd74fad22f5970d127056a093b150d1e",
+      "verified": true,
+      "output": "speech/FrontEnd/Negative.dat"
+    },
+    {
+      "index": 65,
+      "name": "speech/FrontEnd/Negative.hdr",
+      "offset": 15850836,
+      "size": 20,
+      "sha256": "415c1abb34bdb9d54ecb2a6fa67d8dfe27fc12b9e4a6c5e1767632d8bc4707e5",
+      "verified": true,
+      "output": "speech/FrontEnd/Negative.hdr"
+    },
+    {
+      "index": 66,
+      "name": "speech/FrontEnd/New_Move_Decline.dat",
+      "offset": 15850856,
+      "size": 172032,
+      "sha256": "24a637c9574cda552443495c066be7ad4d4f3aecf305605e30fb93866829e240",
+      "verified": true,
+      "output": "speech/FrontEnd/New_Move_Decline.dat"
+    },
+    {
+      "index": 67,
+      "name": "speech/FrontEnd/New_Move_Decline.hdr",
+      "offset": 16022888,
+      "size": 36,
+      "sha256": "8b06e3e967357c97049982232fc2e5d16f43f96b236f513e3c35821df0ed87db",
+      "verified": true,
+      "output": "speech/FrontEnd/New_Move_Decline.hdr"
+    },
+    {
+      "index": 68,
+      "name": "speech/FrontEnd/New_Style_Confirmation.dat",
+      "offset": 16022924,
+      "size": 146176,
+      "sha256": "b1e9e5b2160a787ee9296c2cc57a2485f8aba3428018188655c8331ade5268a3",
+      "verified": true,
+      "output": "speech/FrontEnd/New_Style_Confirmation.dat"
+    },
+    {
+      "index": 69,
+      "name": "speech/FrontEnd/New_Style_Confirmation.hdr",
+      "offset": 16169100,
+      "size": 28,
+      "sha256": "f4f1c0372790caf40c7683823ad326679bde556f669eaaf24953e5be5818a2f4",
+      "verified": true,
+      "output": "speech/FrontEnd/New_Style_Confirmation.hdr"
+    },
+    {
+      "index": 70,
+      "name": "speech/FrontEnd/Pick_Move_Confirmation.dat",
+      "offset": 16169128,
+      "size": 172800,
+      "sha256": "2563b8393fcc4b25a4930ec4879b5b848f4a9c651fa1ebcf878bce42c1278cbf",
+      "verified": true,
+      "output": "speech/FrontEnd/Pick_Move_Confirmation.dat"
+    },
+    {
+      "index": 71,
+      "name": "speech/FrontEnd/Pick_Move_Confirmation.hdr",
+      "offset": 16341928,
+      "size": 32,
+      "sha256": "e7c9d0023dfdfd47ee7c97ce9ccf4628759d6697a2b900cfe10947584a1da3d6",
+      "verified": true,
+      "output": "speech/FrontEnd/Pick_Move_Confirmation.hdr"
+    },
+    {
+      "index": 72,
+      "name": "speech/FrontEnd/Pick_Moves_Selection.dat",
+      "offset": 16341960,
+      "size": 219904,
+      "sha256": "ffe0054b33ca107fd200b45bf9caa820c0eb9cf53c276f9e223454929e22c0fd",
+      "verified": true,
+      "output": "speech/FrontEnd/Pick_Moves_Selection.dat"
+    },
+    {
+      "index": 73,
+      "name": "speech/FrontEnd/Pick_Moves_Selection.hdr",
+      "offset": 16561864,
+      "size": 44,
+      "sha256": "5a25a2c23c8b926ff3c149b0c6adcaea9be3dcb0af55e1a754ab8f70081f1ca0",
+      "verified": true,
+      "output": "speech/FrontEnd/Pick_Moves_Selection.hdr"
+    },
+    {
+      "index": 74,
+      "name": "speech/FrontEnd/Sketch_Affirm.dat",
+      "offset": 16561908,
+      "size": 130304,
+      "sha256": "fec772f72cc52bfd5bac131f42b9fbf959d31b42686ed6daff7b208254e00d25",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Affirm.dat"
+    },
+    {
+      "index": 75,
+      "name": "speech/FrontEnd/Sketch_Affirm.hdr",
+      "offset": 16692212,
+      "size": 40,
+      "sha256": "17c3aedee66caea2a4521072460fbc6671c9bacf16ce6d2126c739bc14d2f9d2",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Affirm.hdr"
+    },
+    {
+      "index": 76,
+      "name": "speech/FrontEnd/Sketch_Brows.dat",
+      "offset": 16692252,
+      "size": 150784,
+      "sha256": "2f95fab4e076a365295739523c6bb40b47b3f3acb586eca230f577b94dce0861",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Brows.dat"
+    },
+    {
+      "index": 77,
+      "name": "speech/FrontEnd/Sketch_Brows.hdr",
+      "offset": 16843036,
+      "size": 32,
+      "sha256": "cf55663ea6b895a7e52e69d82594f1906fe04b1b627b659402f2107eab7d5e80",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Brows.hdr"
+    },
+    {
+      "index": 78,
+      "name": "speech/FrontEnd/Sketch_Change.dat",
+      "offset": 16843068,
+      "size": 244992,
+      "sha256": "685b0e65c27212dff97a4603beabaa478fb864898264cd6013997e471db8106f",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Change.dat"
+    },
+    {
+      "index": 79,
+      "name": "speech/FrontEnd/Sketch_Change.hdr",
+      "offset": 17088060,
+      "size": 48,
+      "sha256": "f6189bb6140648ac71cf41fd3bf71d7b349cd14894af84b6c8e3a9f1448220a9",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Change.hdr"
+    },
+    {
+      "index": 80,
+      "name": "speech/FrontEnd/Sketch_Confirm.dat",
+      "offset": 17088108,
+      "size": 182016,
+      "sha256": "92b89b2f6fe2efd6a0b1ff06a9804f04cd131839adb7fdbe83a56443d6677c58",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Confirm.dat"
+    },
+    {
+      "index": 81,
+      "name": "speech/FrontEnd/Sketch_Confirm.hdr",
+      "offset": 17270124,
+      "size": 40,
+      "sha256": "ef3fb3ec3b43e6d1686cd9f7469aa44eb50d9acda004a2eda947fa1219ec80fb",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Confirm.hdr"
+    },
+    {
+      "index": 82,
+      "name": "speech/FrontEnd/Sketch_Ears.dat",
+      "offset": 17270164,
+      "size": 173824,
+      "sha256": "1a04b31cb7c32a4723d5e90f12652b3128c27365e3feb67080f3475d81a2368e",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Ears.dat"
+    },
+    {
+      "index": 83,
+      "name": "speech/FrontEnd/Sketch_Ears.hdr",
+      "offset": 17443988,
+      "size": 36,
+      "sha256": "c3a9b3933f1a9f2c61d6d0fa3119138f11a694e395bab926cf78226227372e18",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Ears.hdr"
+    },
+    {
+      "index": 84,
+      "name": "speech/FrontEnd/Sketch_Eyes.dat",
+      "offset": 17444024,
+      "size": 205312,
+      "sha256": "ef4fb0892cd07afec345b0ce6a6f30236af1413aeb3c89ff91d057b2220fc10b",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Eyes.dat"
+    },
+    {
+      "index": 85,
+      "name": "speech/FrontEnd/Sketch_Eyes.hdr",
+      "offset": 17649336,
+      "size": 40,
+      "sha256": "218afd05900a4008f089e3c5f69a2380e07c2b9efc116c68a7bd285cf44a0cf9",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Eyes.hdr"
+    },
+    {
+      "index": 86,
+      "name": "speech/FrontEnd/Sketch_Face.dat",
+      "offset": 17649376,
+      "size": 302080,
+      "sha256": "6b5970e88bb7dc06d96ed3c29bbfbf428442b6af342f5ad45ba840abb18c1151",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Face.dat"
+    },
+    {
+      "index": 87,
+      "name": "speech/FrontEnd/Sketch_Face.hdr",
+      "offset": 17951456,
+      "size": 44,
+      "sha256": "fd059f476765bafd03ae3e6aa6a65fabdbf34a4b89fd7cdceed75f3bd2710b84",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Face.hdr"
+    },
+    {
+      "index": 88,
+      "name": "speech/FrontEnd/Sketch_Hair.dat",
+      "offset": 17951500,
+      "size": 150784,
+      "sha256": "60dec2f78bf33983139fbd050015fb0f40481250b4b6feeeb33346503dedb458",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Hair.dat"
+    },
+    {
+      "index": 89,
+      "name": "speech/FrontEnd/Sketch_Hair.hdr",
+      "offset": 18102284,
+      "size": 32,
+      "sha256": "3fead07446ce7a6ad2eac6c7664e9a1b090441eb7686eab7975550fd12a02ad9",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Hair.hdr"
+    },
+    {
+      "index": 90,
+      "name": "speech/FrontEnd/Sketch_Lineup.dat",
+      "offset": 18102316,
+      "size": 211968,
+      "sha256": "1ac86050130c12acf7bf17d5936e4546465685a20286fe5a1b2aff59cd4abab0",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Lineup.dat"
+    },
+    {
+      "index": 91,
+      "name": "speech/FrontEnd/Sketch_Lineup.hdr",
+      "offset": 18314284,
+      "size": 36,
+      "sha256": "ba9a66209925d39d6feb038309c59dd99703402b59863eb3b9f7f2e2f8c9fec7",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Lineup.hdr"
+    },
+    {
+      "index": 92,
+      "name": "speech/FrontEnd/Sketch_Lips.dat",
+      "offset": 18314320,
+      "size": 133120,
+      "sha256": "b439686b103fec37cbe380f315fec2f7d5f79f7dbd78f26afdcc93c467f519c5",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Lips.dat"
+    },
+    {
+      "index": 93,
+      "name": "speech/FrontEnd/Sketch_Lips.hdr",
+      "offset": 18447440,
+      "size": 32,
+      "sha256": "48052649413b27ca078a74073fd40d0a17b62c7a098d73d10112b88c64e28633",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Lips.hdr"
+    },
+    {
+      "index": 94,
+      "name": "speech/FrontEnd/Sketch_Model_Load.dat",
+      "offset": 18447472,
+      "size": 57600,
+      "sha256": "b07d5f87eb0af0bd0cd825124f0a783db59137f2086376a1090a1c44868a8015",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Model_Load.dat"
+    },
+    {
+      "index": 95,
+      "name": "speech/FrontEnd/Sketch_Model_Load.hdr",
+      "offset": 18505072,
+      "size": 20,
+      "sha256": "f69399d46a647371ac2fff8adcbb3110ef31ec2c5973d6fc1984d0675940a89f",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Model_Load.hdr"
+    },
+    {
+      "index": 96,
+      "name": "speech/FrontEnd/Sketch_Nose.dat",
+      "offset": 18505092,
+      "size": 193024,
+      "sha256": "838b03ff791618e78fba6b837ca23948d2201314adcb6709dc322dafdbd78166",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Nose.dat"
+    },
+    {
+      "index": 97,
+      "name": "speech/FrontEnd/Sketch_Nose.hdr",
+      "offset": 18698116,
+      "size": 40,
+      "sha256": "6c8ad3e411f16618915160ec4e162927ac07caaef4c0e2f048d977780dd295ab",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Nose.hdr"
+    },
+    {
+      "index": 98,
+      "name": "speech/FrontEnd/Sketch_Open.dat",
+      "offset": 18698156,
+      "size": 114432,
+      "sha256": "c6e02a01a3bb094ed250f2e9edbc9b8fb209e9e7807dfef0209eb9a33ec022df",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Open.dat"
+    },
+    {
+      "index": 99,
+      "name": "speech/FrontEnd/Sketch_Open.hdr",
+      "offset": 18812588,
+      "size": 32,
+      "sha256": "a025e097cc4adfcb85e755643396b3bf1a6b304a6ef9faf31088b93a803db39c",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Open.hdr"
+    },
+    {
+      "index": 100,
+      "name": "speech/FrontEnd/Sketch_Positive.dat",
+      "offset": 18812620,
+      "size": 74752,
+      "sha256": "a89c6d3a9b1942c2dca38f80c164ebbea637f87ee730bd2a1cb7fdb7b4160823",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Positive.dat"
+    },
+    {
+      "index": 101,
+      "name": "speech/FrontEnd/Sketch_Positive.hdr",
+      "offset": 18887372,
+      "size": 24,
+      "sha256": "3391c1f6de91cc072763576f40c23f950880f451ff1d89a5fc9ec55a2370cc65",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Positive.hdr"
+    },
+    {
+      "index": 102,
+      "name": "speech/FrontEnd/Sketch_Premade.dat",
+      "offset": 18887396,
+      "size": 108800,
+      "sha256": "4175a9b894327fe891bf573d1f1394870765b57978684bc7d617bbb5192c095c",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Premade.dat"
+    },
+    {
+      "index": 103,
+      "name": "speech/FrontEnd/Sketch_Premade.hdr",
+      "offset": 18996196,
+      "size": 24,
+      "sha256": "fa3d5531b34dfc193fd708e8b75202a7b0de71eb75385276b9e058a828ff5039",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Premade.hdr"
+    },
+    {
+      "index": 104,
+      "name": "speech/FrontEnd/Sketch_Premade_Confirm.dat",
+      "offset": 18996220,
+      "size": 47104,
+      "sha256": "fd7a5a7bbd9ae8cdde618647e1b1eb3db066e3492396a4efe51eace3e292401d",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Premade_Confirm.dat"
+    },
+    {
+      "index": 105,
+      "name": "speech/FrontEnd/Sketch_Premade_Confirm.hdr",
+      "offset": 19043324,
+      "size": 16,
+      "sha256": "89c7032299b580e26ef5839792c83f8d0aa92708a79aeee9b177e3a473d8be8b",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Premade_Confirm.hdr"
+    },
+    {
+      "index": 106,
+      "name": "speech/FrontEnd/Sketch_Process.dat",
+      "offset": 19043340,
+      "size": 82688,
+      "sha256": "113e9e077d784dfd2f3ae29371b95a158bd8176f0c7f4f33ae05c5f2cf6eac9d",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Process.dat"
+    },
+    {
+      "index": 107,
+      "name": "speech/FrontEnd/Sketch_Process.hdr",
+      "offset": 19126028,
+      "size": 24,
+      "sha256": "e78c71423dcaeae24342b01cae62b0381d868e7e13180d0701a6f943e7a9866f",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Process.hdr"
+    },
+    {
+      "index": 108,
+      "name": "speech/FrontEnd/Sketch_Vitals.dat",
+      "offset": 19126052,
+      "size": 131584,
+      "sha256": "6dec5525082fe39a034577a0d598c8d444442f31482a2fada7e93738001c3fdf",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Vitals.dat"
+    },
+    {
+      "index": 109,
+      "name": "speech/FrontEnd/Sketch_Vitals.hdr",
+      "offset": 19257636,
+      "size": 32,
+      "sha256": "54d5dc311d761d86677d06c640fc51ba0aa07794334d11dad817f50e590496bb",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Vitals.hdr"
+    },
+    {
+      "index": 110,
+      "name": "speech/FrontEnd/Sketch_Voice.dat",
+      "offset": 19257668,
+      "size": 134144,
+      "sha256": "7db0d070804d830ee8f165df1818163229af9d4ce81d2b3ea760d74e92aecbaa",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Voice.dat"
+    },
+    {
+      "index": 111,
+      "name": "speech/FrontEnd/Sketch_Voice.hdr",
+      "offset": 19391812,
+      "size": 28,
+      "sha256": "f17d66646fe5f69ad70833c7c115c0d7cf7015a9dd7da2a1b1acbcb5c7423a22",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Voice.hdr"
+    },
+    {
+      "index": 112,
+      "name": "speech/FrontEnd/Sketch_Voice_Select.dat",
+      "offset": 19391840,
+      "size": 175360,
+      "sha256": "28645ea62ad5127a68ac16cb3b46fa894087097ef81543f8bf5cf9343b8f14bc",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Voice_Select.dat"
+    },
+    {
+      "index": 113,
+      "name": "speech/FrontEnd/Sketch_Voice_Select.hdr",
+      "offset": 19567200,
+      "size": 44,
+      "sha256": "6817c82bf8482b7d8d589816d3acd9ee26ac97a0d6e167ad348982ad5f208ee6",
+      "verified": true,
+      "output": "speech/FrontEnd/Sketch_Voice_Select.hdr"
+    },
+    {
+      "index": 114,
+      "name": "speech/FrontEnd/Sparring.dat",
+      "offset": 19567244,
+      "size": 138240,
+      "sha256": "b5b8791c7d007c0b85a624803cbac9230842d98e9adecf33acefd20bf8efa8e3",
+      "verified": true,
+      "output": "speech/FrontEnd/Sparring.dat"
+    },
+    {
+      "index": 115,
+      "name": "speech/FrontEnd/Sparring.hdr",
+      "offset": 19705484,
+      "size": 40,
+      "sha256": "28fa7a44f18064600fbaee460832f304382c9e11e9b5dab1ec96f13520d1f8c4",
+      "verified": true,
+      "output": "speech/FrontEnd/Sparring.hdr"
+    },
+    {
+      "index": 116,
+      "name": "speech/FrontEnd/Styles_Exceeded.dat",
+      "offset": 19705524,
+      "size": 224000,
+      "sha256": "da0cfba6edbf31b8259e79435b593e524073ebc49d8f9f2873ac14f6006c5d4e",
+      "verified": true,
+      "output": "speech/FrontEnd/Styles_Exceeded.dat"
+    },
+    {
+      "index": 117,
+      "name": "speech/FrontEnd/Styles_Exceeded.hdr",
+      "offset": 19929524,
+      "size": 36,
+      "sha256": "87251ad8dd57bde95cfdda3e67fb81b8f69cb30106a89d1e04e5a73f30a8a8d6",
+      "verified": true,
+      "output": "speech/FrontEnd/Styles_Exceeded.hdr"
+    },
+    {
+      "index": 118,
+      "name": "speech/FrontEnd/Tattoo_Advice.dat",
+      "offset": 19929560,
+      "size": 73728,
+      "sha256": "2f8e38f8edbb5b15869788b57677b51b1beadccd2bff9d46b133c8accdf78c9b",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Advice.dat"
+    },
+    {
+      "index": 119,
+      "name": "speech/FrontEnd/Tattoo_Advice.hdr",
+      "offset": 20003288,
+      "size": 24,
+      "sha256": "9ba6172db14ad6f1fdb55248fb690157724ab7b4567abcd923a8b46ebc080697",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Advice.hdr"
+    },
+    {
+      "index": 120,
+      "name": "speech/FrontEnd/Tattoo_Complete.dat",
+      "offset": 20003312,
+      "size": 310016,
+      "sha256": "82cfb0c04e97d241716efc009e16c6f7cf066f61f09d3bf1f894473ac35a7347",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Complete.dat"
+    },
+    {
+      "index": 121,
+      "name": "speech/FrontEnd/Tattoo_Complete.hdr",
+      "offset": 20313328,
+      "size": 44,
+      "sha256": "eb275221b767aea6d0cc7da0d4b07e019d597cbe6b8add0a07e967d53088730b",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Complete.hdr"
+    },
+    {
+      "index": 122,
+      "name": "speech/FrontEnd/Tattoo_Confirm.dat",
+      "offset": 20313372,
+      "size": 180992,
+      "sha256": "7c59928d27c193378b79ab3a4cd567f2ed8b3773843bb5cc1f7231288fd4bafb",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Confirm.dat"
+    },
+    {
+      "index": 123,
+      "name": "speech/FrontEnd/Tattoo_Confirm.hdr",
+      "offset": 20494364,
+      "size": 36,
+      "sha256": "67a118ba38f984fc7b6cbd292bfd2fef4405afe5a4e7549f1784c6eeaf0f5794",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Confirm.hdr"
+    },
+    {
+      "index": 124,
+      "name": "speech/FrontEnd/Tattoo_Exit.dat",
+      "offset": 20494400,
+      "size": 129280,
+      "sha256": "1839c62721b5bab6c69b68746b7835ef8fc9a4027698539ec2ec47cc7414801a",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Exit.dat"
+    },
+    {
+      "index": 125,
+      "name": "speech/FrontEnd/Tattoo_Exit.hdr",
+      "offset": 20623680,
+      "size": 32,
+      "sha256": "302cf473301c128700a2d8ac35f439e08dbbf23230bfc6bda5712efc8f7e19e4",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Exit.hdr"
+    },
+    {
+      "index": 126,
+      "name": "speech/FrontEnd/Tattoo_General.dat",
+      "offset": 20623712,
+      "size": 164352,
+      "sha256": "d84a87cd140f3d197ed5577b6840f80ff022e30f714f8e16887683176637ef90",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_General.dat"
+    },
+    {
+      "index": 127,
+      "name": "speech/FrontEnd/Tattoo_General.hdr",
+      "offset": 20788064,
+      "size": 32,
+      "sha256": "8b8997f53c1140fbd5d2f91b2dbe3445ae629a923916c2920ecaba09871ec11f",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_General.hdr"
+    },
+    {
+      "index": 128,
+      "name": "speech/FrontEnd/Tattoo_Greet.dat",
+      "offset": 20788096,
+      "size": 98048,
+      "sha256": "6fabea48658b286209b7a6339623348d73f0da51e3655f7b0d5f8738c40be2be",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Greet.dat"
+    },
+    {
+      "index": 129,
+      "name": "speech/FrontEnd/Tattoo_Greet.hdr",
+      "offset": 20886144,
+      "size": 24,
+      "sha256": "533fd4c0dcb35c42240f0db7200079b03bb5c44a28b948a73bdc3996b7cb309d",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Greet.hdr"
+    },
+    {
+      "index": 130,
+      "name": "speech/FrontEnd/Tattoo_New_Tattoo.dat",
+      "offset": 20886168,
+      "size": 69888,
+      "sha256": "9334e63e0d3ed6e67abf54e11df36f85a65c7eb35b564a423a3d550f611eb669",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_New_Tattoo.dat"
+    },
+    {
+      "index": 131,
+      "name": "speech/FrontEnd/Tattoo_New_Tattoo.hdr",
+      "offset": 20956056,
+      "size": 24,
+      "sha256": "97218176885667b459c67da860211d4c9f721e16eb8f3f7dcd72c616fd34a93b",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_New_Tattoo.hdr"
+    },
+    {
+      "index": 132,
+      "name": "speech/FrontEnd/Tattoo_No_Money.dat",
+      "offset": 20956080,
+      "size": 304128,
+      "sha256": "6f05e86b827b91e278b3248c37bdfaf26480def6e5e0e4a893e506c891d32818",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_No_Money.dat"
+    },
+    {
+      "index": 133,
+      "name": "speech/FrontEnd/Tattoo_No_Money.hdr",
+      "offset": 21260208,
+      "size": 40,
+      "sha256": "97ad6f1be37669d665611fc4d934a3421bc5e3fa303158dac6e59ad5b5eb1dd5",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_No_Money.hdr"
+    },
+    {
+      "index": 134,
+      "name": "speech/FrontEnd/Tattoo_Remove.dat",
+      "offset": 21260248,
+      "size": 226816,
+      "sha256": "c23e6dd388ba2158105d78ed0f346a469409b47b629eb49a411ed10b58f22ec0",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Remove.dat"
+    },
+    {
+      "index": 135,
+      "name": "speech/FrontEnd/Tattoo_Remove.hdr",
+      "offset": 21487064,
+      "size": 32,
+      "sha256": "9e60c7c7d9caa89b970665835c7ae89f577d4eba41476643c75e0ae3334d204a",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Remove.hdr"
+    },
+    {
+      "index": 136,
+      "name": "speech/FrontEnd/Tattoo_Remove_Complete.dat",
+      "offset": 21487096,
+      "size": 229120,
+      "sha256": "5fcf5df4f3c2a7881270a175e76be118138aee3a6a2057a75fe2bb7d6c263754",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Remove_Complete.dat"
+    },
+    {
+      "index": 137,
+      "name": "speech/FrontEnd/Tattoo_Remove_Complete.hdr",
+      "offset": 21716216,
+      "size": 36,
+      "sha256": "4a6297a02b296f9c692f7ba7dea83583d9959172367cf6465ebaf8b47bac3831",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Remove_Complete.hdr"
+    },
+    {
+      "index": 138,
+      "name": "speech/FrontEnd/Tattoo_Remove_Confirm.dat",
+      "offset": 21716252,
+      "size": 129792,
+      "sha256": "8b449112ad0943fb52888352540ea75e708f781bfb9ffe6f4b83483879f22bf9",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Remove_Confirm.dat"
+    },
+    {
+      "index": 139,
+      "name": "speech/FrontEnd/Tattoo_Remove_Confirm.hdr",
+      "offset": 21846044,
+      "size": 32,
+      "sha256": "b00c6e07f39d599c215b50c93bb5a4301322e0e5217f4f9302ef13ef26a0f062",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Remove_Confirm.hdr"
+    },
+    {
+      "index": 140,
+      "name": "speech/FrontEnd/Tattoo_Style.dat",
+      "offset": 21846076,
+      "size": 147712,
+      "sha256": "5971f7cb3bd26ab755e16c388e730c0753857c9df5ad7bf449733028cc8013d3",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Style.dat"
+    },
+    {
+      "index": 141,
+      "name": "speech/FrontEnd/Tattoo_Style.hdr",
+      "offset": 21993788,
+      "size": 32,
+      "sha256": "f5abc8fcd4bcd43f4cc79dededed5e165baffaab020516a990744f42378a1546",
+      "verified": true,
+      "output": "speech/FrontEnd/Tattoo_Style.hdr"
+    },
+    {
+      "index": 142,
+      "name": "speech/FrontEnd/Train_Skills_Confirmation.dat",
+      "offset": 21993820,
+      "size": 214016,
+      "sha256": "bbc7c3ed0893c18b345a8899ea44f56c265379c979ea0ad1b7fcf1d212e9438a",
+      "verified": true,
+      "output": "speech/FrontEnd/Train_Skills_Confirmation.dat"
+    },
+    {
+      "index": 143,
+      "name": "speech/FrontEnd/Train_Skills_Confirmation.hdr",
+      "offset": 22207836,
+      "size": 44,
+      "sha256": "9cf27233d59e59a8abbe84e609f4f0800d64e7c22f58548b3f44992295ed9d65",
+      "verified": true,
+      "output": "speech/FrontEnd/Train_Skills_Confirmation.hdr"
+    },
+    {
+      "index": 144,
+      "name": "speech/FrontEnd/Train_Skills_Select.dat",
+      "offset": 22207880,
+      "size": 287488,
+      "sha256": "2f20785d1ad7f280ae89a091f823e7e27886a1c36c19f8b04b449875ba685307",
+      "verified": true,
+      "output": "speech/FrontEnd/Train_Skills_Select.dat"
+    },
+    {
+      "index": 145,
+      "name": "speech/FrontEnd/Train_Skills_Select.hdr",
+      "offset": 22495368,
+      "size": 48,
+      "sha256": "bee7a27c0156eb5601c7fc68d3951067744df9abb7598ed9e6ff9684def223f7",
+      "verified": true,
+      "output": "speech/FrontEnd/Train_Skills_Select.hdr"
+    },
+    {
+      "index": 146,
+      "name": "speech/FrontEnd/eventdat/Events.csi",
+      "offset": 22495416,
+      "size": 2088,
+      "sha256": "6b24d054f3a1679d6a2516da39066f45c126477afc1525dbffdb5e2982335dd8",
+      "verified": true,
+      "output": "speech/FrontEnd/eventdat/Events.csi"
+    },
+    {
+      "index": 147,
+      "name": "speech/FrontEnd/eventdat/Events.evt",
+      "offset": 22497504,
+      "size": 6275,
+      "sha256": "dc40d238b7df7b93fa4131a007e2bb07bbbd425b8061fb251ff60aeaa388c01e",
+      "verified": true,
+      "output": "speech/FrontEnd/eventdat/Events.evt"
+    },
+    {
+      "index": 148,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze01.asf",
+      "offset": 22503780,
+      "size": 219920,
+      "sha256": "0559b73e46644f44a8995e90e4b061a9d940d19424826c8133fe12ec43cf9d79",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze01.asf"
+    },
+    {
+      "index": 149,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze02.asf",
+      "offset": 22723700,
+      "size": 237508,
+      "sha256": "f865887a5b73bccafbe26825a7f957f07ee804fce2007a81372aea5c5e2dcc6b",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze02.asf"
+    },
+    {
+      "index": 150,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze03.asf",
+      "offset": 22961208,
+      "size": 209100,
+      "sha256": "3cec7619dd2fc16a1160dec651a64fd46a7c7fff2a5e740df3ec9a3e01dbf994",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze03.asf"
+    },
+    {
+      "index": 151,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze04.asf",
+      "offset": 23170308,
+      "size": 181592,
+      "sha256": "568438907b1dadb3bdbd2a57918098108f0f308bb291f4f384b54eb682c2331f",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze04.asf"
+    },
+    {
+      "index": 152,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze05.asf",
+      "offset": 23351900,
+      "size": 234652,
+      "sha256": "7fd240cb5c0b2f9e7ef9ee62993863132e307b45851706f91969191b321f8011",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze05.asf"
+    },
+    {
+      "index": 153,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze06.asf",
+      "offset": 23586552,
+      "size": 124848,
+      "sha256": "2e406d32dfd5ad98eb45d438044b452d81fe6f791b92e3fba5188ce9ef647174",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze06.asf"
+    },
+    {
+      "index": 154,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze07.asf",
+      "offset": 23711400,
+      "size": 116220,
+      "sha256": "0277a61b4877709d92e1794e6d5232446a9e3d51513c98d2b1dfa9825f72bc08",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze07.asf"
+    },
+    {
+      "index": 155,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze08.asf",
+      "offset": 23827620,
+      "size": 156068,
+      "sha256": "17483d022bb03d692042868b0f3fe12cbdfb6f1774785a23ff19a81c705763a5",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze08.asf"
+    },
+    {
+      "index": 156,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze09.asf",
+      "offset": 23983688,
+      "size": 131896,
+      "sha256": "13d10a929d5e1ab158d013f7737692a7eca7ab4e4f38cf4727b716fec85fc243",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze09.asf"
+    },
+    {
+      "index": 157,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze10.asf",
+      "offset": 24115584,
+      "size": 174212,
+      "sha256": "758459b6c82c5a989f5f70738acca1876326031bd397b59739d4be5138d80473",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze10.asf"
+    },
+    {
+      "index": 158,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze11.asf",
+      "offset": 24289796,
+      "size": 171388,
+      "sha256": "e9197b971f12ec7e5e7da638812f7108c2f62364b4faef69c8c7ad5cac062f71",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze11.asf"
+    },
+    {
+      "index": 159,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze12.asf",
+      "offset": 24461184,
+      "size": 277328,
+      "sha256": "f7076415d5dc920023a06614b564792d0a8c26c520968671ce0b9e8953721468",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze12.asf"
+    },
+    {
+      "index": 160,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze13.asf",
+      "offset": 24738512,
+      "size": 220492,
+      "sha256": "ac234270c10899c64d99f9f5a879225425da8f149c41702475e6e1190168f623",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze13.asf"
+    },
+    {
+      "index": 161,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze14.asf",
+      "offset": 24959004,
+      "size": 157780,
+      "sha256": "f83f194d44b9a9654d9502e80f938a50bb7c4e3eeb8e05dc2e88d791f24755ba",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze14.asf"
+    },
+    {
+      "index": 162,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze15.asf",
+      "offset": 25116784,
+      "size": 100816,
+      "sha256": "9786f70fd16dc1edf11c2fc039a18b08b2b52b2a8626157d8b6955a4dc9994f1",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze15.asf"
+    },
+    {
+      "index": 163,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze16.asf",
+      "offset": 25217600,
+      "size": 102888,
+      "sha256": "492f588f45906f775fca6a1ceeaa667d9577fed1b5a456b191190b4c94000bc7",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze16.asf"
+    },
+    {
+      "index": 164,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze17.asf",
+      "offset": 25320488,
+      "size": 218088,
+      "sha256": "d99605742c97b984626f45c132e19f1ffbf21f50e3639d78af6a201a7792213d",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze17.asf"
+    },
+    {
+      "index": 165,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze18.asf",
+      "offset": 25538576,
+      "size": 256972,
+      "sha256": "b8c2203eec23aa15910962e6c5669b03ef592e943e4f88463f24b3717789f66d",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze18.asf"
+    },
+    {
+      "index": 166,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze19.asf",
+      "offset": 25795548,
+      "size": 139928,
+      "sha256": "3adccda57df28983af25c01cc57c1f92963520ac9422e0e64e8ec47b9d5fda86",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze19.asf"
+    },
+    {
+      "index": 167,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze20.asf",
+      "offset": 25935476,
+      "size": 270368,
+      "sha256": "7efd810945155b2f6cccc41f83326b6d57d1a11f0b838f4930ce179dbcad0250",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze20.asf"
+    },
+    {
+      "index": 168,
+      "name": "speech/streams/VoiceMail/Blaze/Blaze20a.asf",
+      "offset": 26205844,
+      "size": 273344,
+      "sha256": "291e06618248145f3c0615ba907c39cf550d18dc15a5c74f81e044532548ddb4",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Blaze/Blaze20a.asf"
+    },
+    {
+      "index": 169,
+      "name": "speech/streams/VoiceMail/Crow/Crow01.asf",
+      "offset": 26479188,
+      "size": 155468,
+      "sha256": "5f7f09cd9d05d4ddac96eda4c57dbf63d78fe9d4b70574e28039f2c0b3bc0644",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow01.asf"
+    },
+    {
+      "index": 170,
+      "name": "speech/streams/VoiceMail/Crow/Crow02.asf",
+      "offset": 26634656,
+      "size": 116640,
+      "sha256": "1ac1a140a1f1568d61026a594001600ab31809cae8a47c75bad8c26abe827217",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow02.asf"
+    },
+    {
+      "index": 171,
+      "name": "speech/streams/VoiceMail/Crow/Crow3.asf",
+      "offset": 26751296,
+      "size": 159572,
+      "sha256": "d66b7231c5badb6007044ade87490338e5f957017176f0d746870f4a850e36e7",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow3.asf"
+    },
+    {
+      "index": 172,
+      "name": "speech/streams/VoiceMail/Crow/Crow03.asf",
+      "offset": 26910868,
+      "size": 193132,
+      "sha256": "50f0e271fa483d89cf28612c3de51fed7384775f1df62d5a4a5cbf981bba963e",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow03.asf"
+    },
+    {
+      "index": 173,
+      "name": "speech/streams/VoiceMail/Crow/Crow03a.asf",
+      "offset": 27104000,
+      "size": 129132,
+      "sha256": "8c7f9aab93dc1de761c90ef92cf264173163dc999e37cbfe85a100aacc5710fe",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow03a.asf"
+    },
+    {
+      "index": 174,
+      "name": "speech/streams/VoiceMail/Crow/Crow04.asf",
+      "offset": 27233132,
+      "size": 107004,
+      "sha256": "fb8d8fe1c89752b19e9ab69a746a05d7e57c47052b49a2f57d7187ec0af07893",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow04.asf"
+    },
+    {
+      "index": 175,
+      "name": "speech/streams/VoiceMail/Crow/Crow05.asf",
+      "offset": 27340136,
+      "size": 134244,
+      "sha256": "abefbeb846308653f26e988bad6f495c3038569c874b3c931d688d547ea90e6c",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow05.asf"
+    },
+    {
+      "index": 176,
+      "name": "speech/streams/VoiceMail/Crow/Crow06.asf",
+      "offset": 27474380,
+      "size": 137144,
+      "sha256": "c7032c075a8853c67995dbd7e253583a1879b270c92a32f9a8d28f7e17e73cfc",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow06.asf"
+    },
+    {
+      "index": 177,
+      "name": "speech/streams/VoiceMail/Crow/Crow06a.asf",
+      "offset": 27611524,
+      "size": 122896,
+      "sha256": "06ca9ab7e728e24cf67f28822daa07215757c6ea87169db62ef6495dbcc2ab7f",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow06a.asf"
+    },
+    {
+      "index": 178,
+      "name": "speech/streams/VoiceMail/Crow/Crow06b.asf",
+      "offset": 27734420,
+      "size": 131356,
+      "sha256": "7909d78fe8b09f8c3c5976b61a18feb1874cd215399f0daff67b23a0023c496a",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow06b.asf"
+    },
+    {
+      "index": 179,
+      "name": "speech/streams/VoiceMail/Crow/Crow07.asf",
+      "offset": 27865776,
+      "size": 184372,
+      "sha256": "2899ff794d6aad367ba1bd360ccf3d4672447cb7008772658a7aa474499b2fb8",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow07.asf"
+    },
+    {
+      "index": 180,
+      "name": "speech/streams/VoiceMail/Crow/Crow08.asf",
+      "offset": 28050148,
+      "size": 75756,
+      "sha256": "6f7a1581ee8ccdc75cba3960def1b377b527fe937f3c83230ccc67b607087080",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow08.asf"
+    },
+    {
+      "index": 181,
+      "name": "speech/streams/VoiceMail/Crow/Crow09.asf",
+      "offset": 28125904,
+      "size": 115948,
+      "sha256": "20c3c05698b02fee3974d02801bf18a5f9cc12e64ee2a822cfb722f82bed3848",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow09.asf"
+    },
+    {
+      "index": 182,
+      "name": "speech/streams/VoiceMail/Crow/Crow09a.asf",
+      "offset": 28241852,
+      "size": 131056,
+      "sha256": "1ecb3d021e5f9b1239a09bdfbc45e22ee28f5b2ca6359d445b80e6814b890c70",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow09a.asf"
+    },
+    {
+      "index": 183,
+      "name": "speech/streams/VoiceMail/Crow/Crow10.asf",
+      "offset": 28372908,
+      "size": 129236,
+      "sha256": "e1c63fa2f645fd93309265a2ebd08faef70377d8db68d030ead45ef65c8fbe29",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow10.asf"
+    },
+    {
+      "index": 184,
+      "name": "speech/streams/VoiceMail/Crow/Crow11.asf",
+      "offset": 28502144,
+      "size": 106120,
+      "sha256": "0369dfa75eb03992a966a57f0de22e4b3e5329c9b44db15aa77da7de5a5a9004",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow11.asf"
+    },
+    {
+      "index": 185,
+      "name": "speech/streams/VoiceMail/Crow/Crow12.asf",
+      "offset": 28608264,
+      "size": 117452,
+      "sha256": "3e68e6b2d49886126d0922219f0c2579efe0ccb4f62d69e15f157a2fae2e7009",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow12.asf"
+    },
+    {
+      "index": 186,
+      "name": "speech/streams/VoiceMail/Crow/Crow13.asf",
+      "offset": 28725716,
+      "size": 103972,
+      "sha256": "9ad0e349c7f4c2323c2f8b146ed3d55ef0d92b58c8e9810db02d959d05f2c1aa",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow13.asf"
+    },
+    {
+      "index": 187,
+      "name": "speech/streams/VoiceMail/Crow/Crow14.asf",
+      "offset": 28829688,
+      "size": 154688,
+      "sha256": "ec8d4d6b007125330cb2821d72a6bfd0afca5534a62485c1856f8a916ad02c42",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow14.asf"
+    },
+    {
+      "index": 188,
+      "name": "speech/streams/VoiceMail/Crow/Crow15.asf",
+      "offset": 28984376,
+      "size": 283864,
+      "sha256": "d709d5df44d53c9203d806e2c5b8a9b123bb649ecbbf1046f8f9d0816bc1df71",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow15.asf"
+    },
+    {
+      "index": 189,
+      "name": "speech/streams/VoiceMail/Crow/Crow16.asf",
+      "offset": 29268240,
+      "size": 148132,
+      "sha256": "6c5691d2f3862c4e0eeddddd53f4f58bf8b7390677fa7bfce30efaeea0561def",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow16.asf"
+    },
+    {
+      "index": 190,
+      "name": "speech/streams/VoiceMail/Crow/Crow17.asf",
+      "offset": 29416372,
+      "size": 157240,
+      "sha256": "6248912fcba19ad85547d3533b214ff753850d357501e03d7f0b9c7741ab40f2",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow17.asf"
+    },
+    {
+      "index": 191,
+      "name": "speech/streams/VoiceMail/Crow/Crow17a.asf",
+      "offset": 29573612,
+      "size": 158804,
+      "sha256": "b83ade23999fe2598f11708281c1805b2d1e68735079a7de48c52d87c79c7904",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow17a.asf"
+    },
+    {
+      "index": 192,
+      "name": "speech/streams/VoiceMail/Crow/Crow19.asf",
+      "offset": 29732416,
+      "size": 103264,
+      "sha256": "98a5ea56f7ae547db0601c35f34206d7a829e7f3e9cf7e51db16ba7b5984e512",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow19.asf"
+    },
+    {
+      "index": 193,
+      "name": "speech/streams/VoiceMail/Crow/Crow20.asf",
+      "offset": 29835680,
+      "size": 98768,
+      "sha256": "91d9a4cb826177487943827789422a2226b1c6a69c353505b958cb82fc46f31a",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow20.asf"
+    },
+    {
+      "index": 194,
+      "name": "speech/streams/VoiceMail/Crow/Crow21.asf",
+      "offset": 29934448,
+      "size": 156084,
+      "sha256": "4def5c3f424064bc349dfda9a2ec974e8d9f0bc9433c5382f597943715c7f43f",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Crow/Crow21.asf"
+    },
+    {
+      "index": 195,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob01.asf",
+      "offset": 30090532,
+      "size": 111680,
+      "sha256": "e5e7e50b3afe34494f31bae07c1663505541578ec929308e203fa934e0185ec4",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob01.asf"
+    },
+    {
+      "index": 196,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob02.asf",
+      "offset": 30202212,
+      "size": 111996,
+      "sha256": "d8529b27cad7d8b55a9fe1dceeeb939cbd90afa1fba46f8e21ef541024f4c6ff",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob02.asf"
+    },
+    {
+      "index": 197,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob03.asf",
+      "offset": 30314208,
+      "size": 106152,
+      "sha256": "b5cfd1572f7f1abff9ef4e3197309ed3ee2cbe03c579c335ff4d27778dd7a390",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob03.asf"
+    },
+    {
+      "index": 198,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob04.asf",
+      "offset": 30420360,
+      "size": 100844,
+      "sha256": "c367b7d3ba860ff73ad3659dc97d7b67872b17aaf2dd304da897c2ea91713414",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob04.asf"
+    },
+    {
+      "index": 199,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob05.asf",
+      "offset": 30521204,
+      "size": 74132,
+      "sha256": "447f64b8bc4f119593ede132a90f7a52478d0b21289cf2cc0d032782817913e2",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob05.asf"
+    },
+    {
+      "index": 200,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob10.asf",
+      "offset": 30595336,
+      "size": 127120,
+      "sha256": "150ac3eb280f3aa80ca8a1ed922f12fcf0cc9d96cc1747bbcb368384feaab0f0",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob10.asf"
+    },
+    {
+      "index": 201,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob11.asf",
+      "offset": 30722456,
+      "size": 177024,
+      "sha256": "9590c23d91b66e7dafe7752285f1268a81d4d6fb675fc550d21fe7292192787f",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob11.asf"
+    },
+    {
+      "index": 202,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob12.asf",
+      "offset": 30899480,
+      "size": 87284,
+      "sha256": "ea732ca174239f53f79e54a0c21e733001a3e6832b4bab7d730e4602c337c1cb",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob12.asf"
+    },
+    {
+      "index": 203,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob13.asf",
+      "offset": 30986764,
+      "size": 98560,
+      "sha256": "7d426bad6e23f9242eaa4ab0e9259b190afe7fccd22291dd78d94ff99b12bca2",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob13.asf"
+    },
+    {
+      "index": 204,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob14.asf",
+      "offset": 31085324,
+      "size": 111548,
+      "sha256": "4cdb9b3b70bff966d70b1e56c7a1c0e958ba6963237430cb330e93aec44af274",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob14.asf"
+    },
+    {
+      "index": 205,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob15.asf",
+      "offset": 31196872,
+      "size": 88984,
+      "sha256": "32dafb40aef8aeb19d432e5129d54e59cd7967ccd92d58bf4a1291f30b16392e",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob15.asf"
+    },
+    {
+      "index": 206,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob16.asf",
+      "offset": 31285856,
+      "size": 112312,
+      "sha256": "5bf76551ee10c2a9fa8f604afe9dff661405f1b4942617819726aed48d08495e",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob16.asf"
+    },
+    {
+      "index": 207,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob17.asf",
+      "offset": 31398168,
+      "size": 88292,
+      "sha256": "579a5c97d91ae406dd2d0f028b5ac974fbea24fbd4d072f8410b32f6c154f6c6",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob17.asf"
+    },
+    {
+      "index": 208,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob18.asf",
+      "offset": 31486460,
+      "size": 104284,
+      "sha256": "96de34f0b94c2f34a5fb06ac28a981baa11a9e39901e769df29f6843506ff61d",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob18.asf"
+    },
+    {
+      "index": 209,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob19.asf",
+      "offset": 31590744,
+      "size": 134544,
+      "sha256": "83edf9b286caa7754e11a2baeccbc232c7eee7eb17220ea87979d5fac8246e18",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob19.asf"
+    },
+    {
+      "index": 210,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob20.asf",
+      "offset": 31725288,
+      "size": 110524,
+      "sha256": "b38975fdacae5bb8fabec8ef5134b8c80d70c67c7a1305d0880f96c012188abd",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob20.asf"
+    },
+    {
+      "index": 211,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob21.asf",
+      "offset": 31835812,
+      "size": 111740,
+      "sha256": "9d5dd97f40f845a1470328d440834146470d884adb9a46d205553c8c2c7027f2",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob21.asf"
+    },
+    {
+      "index": 212,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob22.asf",
+      "offset": 31947552,
+      "size": 106016,
+      "sha256": "6e7d0fae5feb664c46605b5493f7f936b395679ded32854c42747bd17acdf7ba",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob22.asf"
+    },
+    {
+      "index": 213,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob23.asf",
+      "offset": 32053568,
+      "size": 163404,
+      "sha256": "237b23d24e7b606c6fbf4c2ca13f0cd4812d845cd944af41576189c27a0460ea",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob23.asf"
+    },
+    {
+      "index": 214,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob24.asf",
+      "offset": 32216972,
+      "size": 108840,
+      "sha256": "cb300269f953f3591b08da3e5ac6ccbe3b0a00a1290251a05fe54a8aa3c39bea",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob24.asf"
+    },
+    {
+      "index": 215,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob25.asf",
+      "offset": 32325812,
+      "size": 129736,
+      "sha256": "bc007f65799df67ad60c38882a8fc5448018af37b5cf7c427a580ee78eb30349",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob25.asf"
+    },
+    {
+      "index": 216,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob26.asf",
+      "offset": 32455548,
+      "size": 80568,
+      "sha256": "ed270b30ceeba3c843e7d93b066f3dfd5a0bd69f4fda74330ede76572d8950c7",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob26.asf"
+    },
+    {
+      "index": 217,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob27.asf",
+      "offset": 32536116,
+      "size": 117784,
+      "sha256": "6857b4458c03f047fb39f839141b5b4beb30960fbb073253930e450ef136f564",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob27.asf"
+    },
+    {
+      "index": 218,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob28.asf",
+      "offset": 32653900,
+      "size": 91780,
+      "sha256": "d94f89c1838e36cb8ecf2a91394763e20731e1be40bc8cb700a2c431c7f6eaf1",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob28.asf"
+    },
+    {
+      "index": 219,
+      "name": "speech/streams/VoiceMail/D-Mob/DMob29.asf",
+      "offset": 32745680,
+      "size": 169580,
+      "sha256": "4ef7a895bae1601e1e14c46fcf11d31fe56390e574a5d186c83fcaf757858899",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/DMob29.asf"
+    },
+    {
+      "index": 220,
+      "name": "speech/streams/VoiceMail/D-Mob/Dmob06.asf",
+      "offset": 32915260,
+      "size": 81588,
+      "sha256": "ced578ef2886764c52b855388e85d167c1878f0c5d25690e69f5e615dbe340b3",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/Dmob06.asf"
+    },
+    {
+      "index": 221,
+      "name": "speech/streams/VoiceMail/D-Mob/Dmob07.asf",
+      "offset": 32996848,
+      "size": 70964,
+      "sha256": "dafa702215798cb450877667b7238826d99fcc6532d9435b0cc6de4638bfe842",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/Dmob07.asf"
+    },
+    {
+      "index": 222,
+      "name": "speech/streams/VoiceMail/D-Mob/Dmob08.asf",
+      "offset": 33067812,
+      "size": 79364,
+      "sha256": "73c4d6f90b2670b2a5e17383b06c4ff0066c5573fad6ab07f40ac1fcace0efdb",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/Dmob08.asf"
+    },
+    {
+      "index": 223,
+      "name": "speech/streams/VoiceMail/D-Mob/Dmob09.asf",
+      "offset": 33147176,
+      "size": 106480,
+      "sha256": "f4505bf384f5170e37b4e0563d169ea66d7b25f1aea3b7b8f2ffb053a0fef15c",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/D-Mob/Dmob09.asf"
+    },
+    {
+      "index": 224,
+      "name": "speech/streams/VoiceMail/Doc/Doc01.asf",
+      "offset": 33253656,
+      "size": 190024,
+      "sha256": "edac9ac5d0ea3b8445ecedbbccae2a8f5dbe43eb37e6ba917ed4b2bff48caa75",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Doc/Doc01.asf"
+    },
+    {
+      "index": 225,
+      "name": "speech/streams/VoiceMail/Doc/Doc02.asf",
+      "offset": 33443680,
+      "size": 306984,
+      "sha256": "0c7d509c7e2d53e34d9fb16e9764df4750547f96bd0b6cde2c291713e3877f1d",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Doc/Doc02.asf"
+    },
+    {
+      "index": 226,
+      "name": "speech/streams/VoiceMail/Doc/Doc03.asf",
+      "offset": 33750664,
+      "size": 220208,
+      "sha256": "c0085c6580cb106ae3f78bdbc12699e8ba5dcfd5313b9c5a59d8eaafb824771c",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Doc/Doc03.asf"
+    },
+    {
+      "index": 227,
+      "name": "speech/streams/VoiceMail/Doc/Doc04.asf",
+      "offset": 33970872,
+      "size": 239252,
+      "sha256": "00e254f70aa4731c7d442f27ac505fc928f082b82fd8d0111d7f3ce3590d7f59",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Doc/Doc04.asf"
+    },
+    {
+      "index": 228,
+      "name": "speech/streams/VoiceMail/Doc/Doc05.asf",
+      "offset": 34210124,
+      "size": 217368,
+      "sha256": "a78e160f9782ec4976de8099e0830c8305bb13bb75cdcb32bcb166840b411e36",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Doc/Doc05.asf"
+    },
+    {
+      "index": 229,
+      "name": "speech/streams/VoiceMail/Doc/Doc06.asf",
+      "offset": 34427492,
+      "size": 114792,
+      "sha256": "f2f1437f2c679d0b1b614f506ccc441219ccaee3fa5311832a82176990963489",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Doc/Doc06.asf"
+    },
+    {
+      "index": 230,
+      "name": "speech/streams/VoiceMail/Doc/Doc07.asf",
+      "offset": 34542284,
+      "size": 179264,
+      "sha256": "5af8fb514c91e1530e21dbaeddb0ee06617aad969ed811d849a0a21a4d1c1b47",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Doc/Doc07.asf"
+    },
+    {
+      "index": 231,
+      "name": "speech/streams/VoiceMail/Doc/Doc07a.asf",
+      "offset": 34721548,
+      "size": 207884,
+      "sha256": "1c02eabe0503bdce92d34cee23a067ca5e69509f993927c360b69437034c015e",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Doc/Doc07a.asf"
+    },
+    {
+      "index": 232,
+      "name": "speech/streams/VoiceMail/Ludacris/Ludacris01.asf",
+      "offset": 34929432,
+      "size": 111604,
+      "sha256": "980065ef4b2574975dbff9b5f4bf26026dac7a73c5d9002e6ce5e5fb080abe14",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Ludacris/Ludacris01.asf"
+    },
+    {
+      "index": 233,
+      "name": "speech/streams/VoiceMail/Ludacris/Ludacris02.asf",
+      "offset": 35041036,
+      "size": 180796,
+      "sha256": "406e5f59732ac38c21232f3c5ee4491c4dcf365d7870da8067cf5050b7bee3f5",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Ludacris/Ludacris02.asf"
+    },
+    {
+      "index": 234,
+      "name": "speech/streams/VoiceMail/Ludacris/Ludacris03.asf",
+      "offset": 35221832,
+      "size": 161644,
+      "sha256": "6e4b352a625453fddf9663114ad83960ffd0b0bc61ed913ca8faa1606ef6c7c9",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Ludacris/Ludacris03.asf"
+    },
+    {
+      "index": 235,
+      "name": "speech/streams/VoiceMail/Ludacris/Ludacris04.asf",
+      "offset": 35383476,
+      "size": 144164,
+      "sha256": "aa7034e22df48383e43971f87d39ea4108abc6e081d77a6054711ba7fe5a7866",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Ludacris/Ludacris04.asf"
+    },
+    {
+      "index": 236,
+      "name": "speech/streams/VoiceMail/Ludacris/Ludacris05.asf",
+      "offset": 35527640,
+      "size": 106692,
+      "sha256": "c8c908384e68f1b09c60ec1656b75b0e50570851a43a5f9f168f2c2b4f7b5c89",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Ludacris/Ludacris05.asf"
+    },
+    {
+      "index": 237,
+      "name": "speech/streams/VoiceMail/Ludacris/Ludacris06.asf",
+      "offset": 35634332,
+      "size": 105400,
+      "sha256": "fd9045180b12a904524bfc17b61e90121cd7b27b68156d61b403e6bc75ab72fb",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Ludacris/Ludacris06.asf"
+    },
+    {
+      "index": 238,
+      "name": "speech/streams/VoiceMail/Magic/Magic01.asf",
+      "offset": 35739732,
+      "size": 268696,
+      "sha256": "0b75a3ce1f9a5da164b28d4669a6b94788bf906be20a76134e1185f421bc6a66",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Magic/Magic01.asf"
+    },
+    {
+      "index": 239,
+      "name": "speech/streams/VoiceMail/Magic/Magic02.asf",
+      "offset": 36008428,
+      "size": 86276,
+      "sha256": "7ea91e96c25f6c35374a47ffb92dd460f383e4aa7f042354127fd725ca5234da",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Magic/Magic02.asf"
+    },
+    {
+      "index": 240,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny01.asf",
+      "offset": 36094704,
+      "size": 95688,
+      "sha256": "b6a60176f9ff9b98b9bcd141ebf4901967e1e72a7c8016c2f49a649308bab2bf",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny01.asf"
+    },
+    {
+      "index": 241,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny02.asf",
+      "offset": 36190392,
+      "size": 95688,
+      "sha256": "c165df8c4d875e435c51146a2c90b72916739fdc40c6b1ee2bca9267fe38e106",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny02.asf"
+    },
+    {
+      "index": 242,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny03.asf",
+      "offset": 36286080,
+      "size": 79272,
+      "sha256": "5addd3a488024d3f8a970c7fb2e71fd891b07ecd6cc128088baf57020f6f0ed5",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny03.asf"
+    },
+    {
+      "index": 243,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny04.asf",
+      "offset": 36365352,
+      "size": 90124,
+      "sha256": "9e8a223e4b517c8d5efee33263537f3f9726a4f86dcd84181ff1374539eee972",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny04.asf"
+    },
+    {
+      "index": 244,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny05.asf",
+      "offset": 36455476,
+      "size": 88368,
+      "sha256": "e6faecdb29859a79643781ff9291203943b12691dd3f9371a07f9c85f7df7503",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny05.asf"
+    },
+    {
+      "index": 245,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny06.asf",
+      "offset": 36543844,
+      "size": 96560,
+      "sha256": "05d52a54f0cba310a5a279324a58e1b0c48d09aa46857af2245737d0c073d094",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny06.asf"
+    },
+    {
+      "index": 246,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny07.asf",
+      "offset": 36640404,
+      "size": 107760,
+      "sha256": "f9fb7baf53d4c8f50c9a9b2fc1ac291b97e752495a56bea0fa5689e83b38fe1f",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny07.asf"
+    },
+    {
+      "index": 247,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny08.asf",
+      "offset": 36748164,
+      "size": 98168,
+      "sha256": "ac363572b23263273e28b884b793e1e26d7398feccd5d9f21e23bd3b09aadb80",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny08.asf"
+    },
+    {
+      "index": 248,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny09.asf",
+      "offset": 36846332,
+      "size": 112584,
+      "sha256": "066d9e11a5d4f5debe0bd1c1044619d2a66c0a4467f719fd8d9b33b58e222ed7",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny09.asf"
+    },
+    {
+      "index": 249,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny10.asf",
+      "offset": 36958916,
+      "size": 95704,
+      "sha256": "8079bcdcfbd7a06d0a7d6bba1fc8717471ce07fcf31186e4f47d86843fd3be40",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny10.asf"
+    },
+    {
+      "index": 250,
+      "name": "speech/streams/VoiceMail/Manny_Tattoo/Manny11.asf",
+      "offset": 37054620,
+      "size": 118056,
+      "sha256": "3ea4042ca4fce523c4c487987e579f0d1695d41b771a1156a9cdbc502a17a1bb",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Manny_Tattoo/Manny11.asf"
+    },
+    {
+      "index": 251,
+      "name": "speech/streams/VoiceMail/Omar/Omar01.asf",
+      "offset": 37172676,
+      "size": 89916,
+      "sha256": "a1d0b34183623b1fa6d1807094912df4d975325a719bb2ceb894062ae0c5819a",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Omar/Omar01.asf"
+    },
+    {
+      "index": 252,
+      "name": "speech/streams/VoiceMail/Omar/Omar02.asf",
+      "offset": 37262592,
+      "size": 66436,
+      "sha256": "0d2dad256b74828360792527211ede525f9b9c261534d6ace38de41aa6ac4556",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Omar/Omar02.asf"
+    },
+    {
+      "index": 253,
+      "name": "speech/streams/VoiceMail/Omar/Omar03.asf",
+      "offset": 37329028,
+      "size": 102512,
+      "sha256": "5b277201a6c77ff71794f33665061c759350259b54243c2f0fdc37e438fb3c91",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Omar/Omar03.asf"
+    },
+    {
+      "index": 254,
+      "name": "speech/streams/VoiceMail/Omar/Omar04.asf",
+      "offset": 37431540,
+      "size": 102048,
+      "sha256": "a53ed69a8cd8f1d4baf5955d06efca7f5acaceb5377182e59251a8299ba48848",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Omar/Omar04.asf"
+    },
+    {
+      "index": 255,
+      "name": "speech/streams/VoiceMail/Omar/Omar05.asf",
+      "offset": 37533588,
+      "size": 127268,
+      "sha256": "fd45608cbdca2804b3e56639b621c020aa26314d7a0bdc294fba8baf20f6d076",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Omar/Omar05.asf"
+    },
+    {
+      "index": 256,
+      "name": "speech/streams/VoiceMail/Omar/Omar06.asf",
+      "offset": 37660856,
+      "size": 133040,
+      "sha256": "124d3361ed592a5ee130ecb597f980ef883c9bd14d3562735c3b77334daa798d",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Omar/Omar06.asf"
+    },
+    {
+      "index": 257,
+      "name": "speech/streams/VoiceMail/Omar/Omar07.asf",
+      "offset": 37793896,
+      "size": 139024,
+      "sha256": "323f14290ef3f1bc9a21a9327d4d2bf33a9002d4949f9813727284c863f19966",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Omar/Omar07.asf"
+    },
+    {
+      "index": 258,
+      "name": "speech/streams/VoiceMail/Rollins_Gym/Rollins01.asf",
+      "offset": 37932920,
+      "size": 75472,
+      "sha256": "c4bd2274012fcbe15b993d40a80476610bb817125ea3b381f4f2eecfdbc43ed1",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Rollins_Gym/Rollins01.asf"
+    },
+    {
+      "index": 259,
+      "name": "speech/streams/VoiceMail/Rollins_Gym/Rollins02.asf",
+      "offset": 38008392,
+      "size": 59312,
+      "sha256": "1f5ae20e9fa68977b3feaedabf52475fbba1f3dadf687d38ac22e5f8b932e75e",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Rollins_Gym/Rollins02.asf"
+    },
+    {
+      "index": 260,
+      "name": "speech/streams/VoiceMail/Rollins_Gym/Rollins03.asf",
+      "offset": 38067704,
+      "size": 87904,
+      "sha256": "3c40895e2f0b05c2eb2961b99e9f42450ca8d1a71d20e9b3d8751d0d7c0f54b9",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Rollins_Gym/Rollins03.asf"
+    },
+    {
+      "index": 261,
+      "name": "speech/streams/VoiceMail/Rollins_Gym/Rollins04.asf",
+      "offset": 38155608,
+      "size": 87104,
+      "sha256": "4fb11a25e2dd544cecfbc2723677c1de901023e54c8798f04555089f528f8786",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Rollins_Gym/Rollins04.asf"
+    },
+    {
+      "index": 262,
+      "name": "speech/streams/VoiceMail/Rollins_Gym/Rollins05.asf",
+      "offset": 38242712,
+      "size": 74692,
+      "sha256": "466402496620cb94fa591febd76522f25a68ddc1e5861b94ba0d4902152d7320",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Rollins_Gym/Rollins05.asf"
+    },
+    {
+      "index": 263,
+      "name": "speech/streams/VoiceMail/Rollins_Gym/Rollins06.asf",
+      "offset": 38317404,
+      "size": 101520,
+      "sha256": "cc020d1d85a27cd5417b0e4ef7448dffb8e4ec28090c183c1b1777f5aee2c3a0",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Rollins_Gym/Rollins06.asf"
+    },
+    {
+      "index": 264,
+      "name": "speech/streams/VoiceMail/Rollins_Gym/Rollins07.asf",
+      "offset": 38418924,
+      "size": 113952,
+      "sha256": "850ac01bebbac84d3ebc9dc483c0262dd6ba8ffe1bf8d96e03d43950b07aeec3",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Rollins_Gym/Rollins07.asf"
+    },
+    {
+      "index": 265,
+      "name": "speech/streams/VoiceMail/Rollins_Gym/Rollins08.asf",
+      "offset": 38532876,
+      "size": 105532,
+      "sha256": "a9be26dc25d4ab9dddf7b8760195ca55e46307dfaa9a7fd5e75016c6afe771c1",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Rollins_Gym/Rollins08.asf"
+    },
+    {
+      "index": 266,
+      "name": "speech/streams/VoiceMail/Sean Paul/SeanPaul01.asf",
+      "offset": 38638408,
+      "size": 136228,
+      "sha256": "04266bac74e57b9d68d9380c1cc5bc93308fb927c80992bc51d69b9ed78c7baf",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Sean Paul/SeanPaul01.asf"
+    },
+    {
+      "index": 267,
+      "name": "speech/streams/VoiceMail/Sean Paul/SeanPaul02.asf",
+      "offset": 38774636,
+      "size": 95116,
+      "sha256": "38646344ed4259459f2d0d0fe1d1f0d7b5e8cf35de606acbd28303687eefa940",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Sean Paul/SeanPaul02.asf"
+    },
+    {
+      "index": 268,
+      "name": "speech/streams/VoiceMail/Sean Paul/SeanPaul03.asf",
+      "offset": 38869752,
+      "size": 168832,
+      "sha256": "a53ae4d8ddfeb6b7c5d3e684b5278415aacf38fb32ba4cad7e8f9dc7b59822b9",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Sean Paul/SeanPaul03.asf"
+    },
+    {
+      "index": 269,
+      "name": "speech/streams/VoiceMail/Snowman_Clothing/Snowman01.asf",
+      "offset": 39038584,
+      "size": 104740,
+      "sha256": "828cd71020bcc5b9e03c52528365c602a9f23bcbbf10f67fcb8a6f443365b7a1",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Snowman_Clothing/Snowman01.asf"
+    },
+    {
+      "index": 270,
+      "name": "speech/streams/VoiceMail/Snowman_Clothing/Snowman02.asf",
+      "offset": 39143324,
+      "size": 137504,
+      "sha256": "b2b1e97ee0f44173534fa50548227307869244fb0cff3f1f69cba8ea1cc32dcb",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Snowman_Clothing/Snowman02.asf"
+    },
+    {
+      "index": 271,
+      "name": "speech/streams/VoiceMail/Snowman_Clothing/Snowman03.asf",
+      "offset": 39280828,
+      "size": 107532,
+      "sha256": "e968083d845656ad4dbe0f643fed15a75615d302e80f3276b38dce5b9fbb7ab0",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Snowman_Clothing/Snowman03.asf"
+    },
+    {
+      "index": 272,
+      "name": "speech/streams/VoiceMail/Snowman_Clothing/Snowman04.asf",
+      "offset": 39388360,
+      "size": 201928,
+      "sha256": "5434de80b0c8bc423d4e45e9e8e80a2bc95680b8ba1d68831ac82c573cdd5b3c",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Snowman_Clothing/Snowman04.asf"
+    },
+    {
+      "index": 273,
+      "name": "speech/streams/VoiceMail/Snowman_Clothing/Snowman05.asf",
+      "offset": 39590288,
+      "size": 98468,
+      "sha256": "d1e81eadb81babadaa56bb78a2276412c8fd7df52f0ef94ec9e495cf6538d953",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Snowman_Clothing/Snowman05.asf"
+    },
+    {
+      "index": 274,
+      "name": "speech/streams/VoiceMail/Snowman_Clothing/Snowman06.asf",
+      "offset": 39688756,
+      "size": 111396,
+      "sha256": "381d7f43cf0ecbf1a8f61fee88fe2df6073f605ca9f28fc67e5098fddf61fac6",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Snowman_Clothing/Snowman06.asf"
+    },
+    {
+      "index": 275,
+      "name": "speech/streams/VoiceMail/Stingray/Stingray01.asf",
+      "offset": 39800152,
+      "size": 125132,
+      "sha256": "5e0d8cea2cbd8b096fb8595cbf90b1698ce95296fd296cfda8048cac435350a4",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Stingray/Stingray01.asf"
+    },
+    {
+      "index": 276,
+      "name": "speech/streams/VoiceMail/Stingray/Stingray03.asf",
+      "offset": 39925284,
+      "size": 126956,
+      "sha256": "62e15c51e8fa054ee9b0d48894eb03474bfc3f07e962a3a591b1b1f0886c9eb5",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Stingray/Stingray03.asf"
+    },
+    {
+      "index": 277,
+      "name": "speech/streams/VoiceMail/Stingray/Stingray04.asf",
+      "offset": 40052240,
+      "size": 125872,
+      "sha256": "08e3d63621bdb608ae9bbc4a88d28d9a86c0865342ae85979c40ff3eb05b0dcd",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Stingray/Stingray04.asf"
+    },
+    {
+      "index": 278,
+      "name": "speech/streams/VoiceMail/Stingray/Stingray06.asf",
+      "offset": 40178112,
+      "size": 158308,
+      "sha256": "32bae9b1b6869c43727f92bf904ba5449276509a4f33cf1b723adf0d2c6cf626",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Stingray/Stingray06.asf"
+    },
+    {
+      "index": 279,
+      "name": "speech/streams/VoiceMail/Stingray/Stingray08.asf",
+      "offset": 40336420,
+      "size": 114688,
+      "sha256": "e349eecc59fa2bce51dfe388d4cf5484373d3d529d2acecdd91d04ee7e720b5c",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Stingray/Stingray08.asf"
+    },
+    {
+      "index": 280,
+      "name": "speech/streams/VoiceMail/Stingray/Stingray09.asf",
+      "offset": 40451108,
+      "size": 136020,
+      "sha256": "804f45c0562c5e03c9d915bf4a0ad80868dedbf5c5ee465063fa92f044efeae1",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Stingray/Stingray09.asf"
+    },
+    {
+      "index": 281,
+      "name": "speech/streams/VoiceMail/Stingray/Stingray10.asf",
+      "offset": 40587128,
+      "size": 173428,
+      "sha256": "9027156b0b338a14cce098331d8d705b0e3463440ca68655d1e069373a0d1b51",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Stingray/Stingray10.asf"
+    },
+    {
+      "index": 282,
+      "name": "speech/streams/VoiceMail/Trejo/Trejo01.asf",
+      "offset": 40760556,
+      "size": 160956,
+      "sha256": "c21c25e4053b24d8ae476dd3b0ab119a23a91a9317dd71d54a6515cf75de15cf",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Trejo/Trejo01.asf"
+    },
+    {
+      "index": 283,
+      "name": "speech/streams/VoiceMail/Trejo/Trejo02.asf",
+      "offset": 40921512,
+      "size": 107308,
+      "sha256": "9d01972807e0ed67ec5b9cdff03ef068ad21842dda1f58238f9c2d228f68b3b8",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Trejo/Trejo02.asf"
+    },
+    {
+      "index": 284,
+      "name": "speech/streams/VoiceMail/Trejo/Trejo03.asf",
+      "offset": 41028820,
+      "size": 115396,
+      "sha256": "e0309cc5ff30910b9d39c40bd99b070d45d766bab101c0c8c520b82fb6952570",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Trejo/Trejo03.asf"
+    },
+    {
+      "index": 285,
+      "name": "speech/streams/VoiceMail/Trejo/Trejo04.asf",
+      "offset": 41144216,
+      "size": 115396,
+      "sha256": "1e0ee20ad410f47e9f1f63349314d6302f0b79e38a451a41545fe183fcbe1e93",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Trejo/Trejo04.asf"
+    },
+    {
+      "index": 286,
+      "name": "speech/streams/VoiceMail/Trejo/Trejo05.asf",
+      "offset": 41259612,
+      "size": 83316,
+      "sha256": "951ef8e7b373134e078397a31562db955098164d16a75fb47e9d0394813b3174",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Trejo/Trejo05.asf"
+    },
+    {
+      "index": 287,
+      "name": "speech/streams/VoiceMail/Trejo/Trejo06.asf",
+      "offset": 41342928,
+      "size": 204860,
+      "sha256": "d99ee21dd7a3bfc42c692a31ae8d62d97ca43a8954a6a1a9f0d47b26e3b5268f",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Trejo/Trejo06.asf"
+    },
+    {
+      "index": 288,
+      "name": "speech/streams/VoiceMail/Trejo/Trejo07.asf",
+      "offset": 41547788,
+      "size": 167688,
+      "sha256": "42a3993b75cc7079989481f130c66f40af8158d96c58ad9bf097282020481318",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Trejo/Trejo07.asf"
+    },
+    {
+      "index": 289,
+      "name": "speech/streams/VoiceMail/Trejo/Trejo08.asf",
+      "offset": 41715476,
+      "size": 229648,
+      "sha256": "11bf7649b2e0d425daeb5bca2116c3f3d66cbbdca26b087c8937c41408fbcb74",
+      "verified": true,
+      "output": "speech/streams/VoiceMail/Trejo/Trejo08.asf"
+    },
+    {
+      "index": 290,
+      "name": "speech/streams/shops/Barbershop1.asf",
+      "offset": 41945124,
+      "size": 78492,
+      "sha256": "10e9e289f68c7206cf03deed5fab4b0bb9adfe733ff0ab13e1d9bcdfe4e4dc2e",
+      "verified": true,
+      "output": "speech/streams/shops/Barbershop1.asf"
+    },
+    {
+      "index": 291,
+      "name": "speech/streams/shops/Barbershop2.asf",
+      "offset": 42023616,
+      "size": 78492,
+      "sha256": "1f2fe9071487448b9d33748211252b62bd5728cafa94833bf94eae50f19fa92a",
+      "verified": true,
+      "output": "speech/streams/shops/Barbershop2.asf"
+    },
+    {
+      "index": 292,
+      "name": "speech/streams/shops/Barbershop3.asf",
+      "offset": 42102108,
+      "size": 78492,
+      "sha256": "616990eff67ceb9eee7fb80873dc7a84915da2505f0be42274e85eb0e70dbffb",
+      "verified": true,
+      "output": "speech/streams/shops/Barbershop3.asf"
+    },
+    {
+      "index": 293,
+      "name": "speech/streams/shops/Clothing_Greet01.asf",
+      "offset": 42180600,
+      "size": 144444,
+      "sha256": "af5cb340f07c3e6e95c748bf5cb06a8abdde75454a0aed3332686d33e6645b65",
+      "verified": true,
+      "output": "speech/streams/shops/Clothing_Greet01.asf"
+    },
+    {
+      "index": 294,
+      "name": "speech/streams/shops/Clothing_Greet02.asf",
+      "offset": 42325044,
+      "size": 144444,
+      "sha256": "18d78b89ac88ae8a68cd31d15d97e2dbaf1d7f112bde86d4c733c90ae970cac6",
+      "verified": true,
+      "output": "speech/streams/shops/Clothing_Greet02.asf"
+    },
+    {
+      "index": 295,
+      "name": "speech/streams/shops/Clothing_Greet03.asf",
+      "offset": 42469488,
+      "size": 143060,
+      "sha256": "fa9c8ba0e8d4a83efe5599578252e1d3aa67323a87af30f7d2a54330df6f0752",
+      "verified": true,
+      "output": "speech/streams/shops/Clothing_Greet03.asf"
+    },
+    {
+      "index": 296,
+      "name": "speech/streams/shops/Gym_Greet01.asf",
+      "offset": 42612548,
+      "size": 266400,
+      "sha256": "2a385623e77e8e5859c6ccef7f5486e5cce80b9825a12b49a585d873283d7c52",
+      "verified": true,
+      "output": "speech/streams/shops/Gym_Greet01.asf"
+    },
+    {
+      "index": 297,
+      "name": "speech/streams/shops/Gym_Greet02.asf",
+      "offset": 42878948,
+      "size": 266400,
+      "sha256": "1dbccdd36f357cb5cd24f40d5d565ae688042d36fd3ab388399b59bab693e848",
+      "verified": true,
+      "output": "speech/streams/shops/Gym_Greet02.asf"
+    },
+    {
+      "index": 298,
+      "name": "speech/streams/shops/Gym_Greet03.asf",
+      "offset": 43145348,
+      "size": 266400,
+      "sha256": "6e48d0b80bc77c4bbbe9137e134b78901bc52eab77eaeb3093fc6ce20729a30d",
+      "verified": true,
+      "output": "speech/streams/shops/Gym_Greet03.asf"
+    },
+    {
+      "index": 299,
+      "name": "speech/streams/shops/Jeweler_Greet01.asf",
+      "offset": 43411748,
+      "size": 125008,
+      "sha256": "7896fc4ade9255e4a182ed15ebec12d86953464808cef064dd3f6c2ef5fa21fd",
+      "verified": true,
+      "output": "speech/streams/shops/Jeweler_Greet01.asf"
+    },
+    {
+      "index": 300,
+      "name": "speech/streams/shops/Jeweler_Greet02.asf",
+      "offset": 43536756,
+      "size": 123700,
+      "sha256": "c132a831a4b8daf378c3ce1e95fc58863208a315822ecc24a989b1159836c749",
+      "verified": true,
+      "output": "speech/streams/shops/Jeweler_Greet02.asf"
+    },
+    {
+      "index": 301,
+      "name": "speech/streams/shops/Jeweler_Greet03.asf",
+      "offset": 43660456,
+      "size": 125008,
+      "sha256": "4b8753e8426bd84f09a65b373f687ec0069cfbadd06cf8d4b4159ebcf9d667c3",
+      "verified": true,
+      "output": "speech/streams/shops/Jeweler_Greet03.asf"
+    },
+    {
+      "index": 302,
+      "name": "speech/streams/shops/Sketch_Greet01.asf",
+      "offset": 43785464,
+      "size": 204424,
+      "sha256": "eb79ea026aa9d9b4fefa9a5c8a9d5d781af6809698b1712e4911631de494c8d1",
+      "verified": true,
+      "output": "speech/streams/shops/Sketch_Greet01.asf"
+    },
+    {
+      "index": 303,
+      "name": "speech/streams/shops/TattooParlor1.asf",
+      "offset": 43989888,
+      "size": 79184,
+      "sha256": "3c61517858aca90c2cf28dba5b6a2cade8640afb80ad0ea8dc86307a281ebd76",
+      "verified": true,
+      "output": "speech/streams/shops/TattooParlor1.asf"
+    },
+    {
+      "index": 304,
+      "name": "speech/streams/shops/TattooParlor2.asf",
+      "offset": 44069072,
+      "size": 78492,
+      "sha256": "47c68374eebbc766fe9b40f4c32fee7faf6b6d6edaa72718c1aa747f12da4cd4",
+      "verified": true,
+      "output": "speech/streams/shops/TattooParlor2.asf"
+    },
+    {
+      "index": 305,
+      "name": "speech/streams/shops/TattooParlor3.asf",
+      "offset": 44147564,
+      "size": 78492,
+      "sha256": "e5a521f239073de164dde7d06b5261c82734c81f21856bd2bba4abbecb9b99d0",
+      "verified": true,
+      "output": "speech/streams/shops/TattooParlor3.asf"
+    },
+    {
+      "index": 306,
+      "name": "speech/streams/shops/Traffic_Greet01.asf",
+      "offset": 44226056,
+      "size": 156036,
+      "sha256": "a50260bbaf0c7a98fa305707a03cf71c0a5b56f6117841b3b0deed4c4790e505",
+      "verified": true,
+      "output": "speech/streams/shops/Traffic_Greet01.asf"
+    },
+    {
+      "index": 307,
+      "name": "speech/streams/shops/Traffic_Greet02.asf",
+      "offset": 44382092,
+      "size": 156036,
+      "sha256": "18ea0ab0439e58fdb58d66c272c19c8ad06a6400475766b28fd151cf6b64f630",
+      "verified": true,
+      "output": "speech/streams/shops/Traffic_Greet02.asf"
+    },
+    {
+      "index": 308,
+      "name": "speech/streams/shops/Traffic_Greet03.asf",
+      "offset": 44538128,
+      "size": 156036,
+      "sha256": "9b832e05415330a102dde462922b56316824ac4b4e2e6b85d1ac3018f9983022",
+      "verified": true,
+      "output": "speech/streams/shops/Traffic_Greet03.asf"
+    }
+  ]
+}

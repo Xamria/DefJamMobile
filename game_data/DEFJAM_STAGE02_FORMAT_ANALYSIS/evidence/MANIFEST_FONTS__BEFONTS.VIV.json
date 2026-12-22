@@ -1,0 +1,140 @@
+{
+  "container": "FONTS/BEFONTS.VIV",
+  "magic": "BIGF",
+  "source_size": 115200,
+  "summary": {
+    "entries": 14,
+    "bytes": 114432,
+    "written_bytes": 114432,
+    "duplicate_entries": 0,
+    "verified": 14
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "lucida10.sfn",
+      "offset": 308,
+      "size": 10944,
+      "sha256": "082436d23620ee1d912e5f0764f3057668f249b6389f1038e565a1c214d5d49c",
+      "verified": true,
+      "output": "lucida10.sfn"
+    },
+    {
+      "index": 1,
+      "name": "trade12.sfn",
+      "offset": 11264,
+      "size": 15936,
+      "sha256": "7dd5f459c68d938011221c7dcc6a7084be3c7888228ace5d9d42abd56af4b27a",
+      "verified": true,
+      "output": "trade12.sfn"
+    },
+    {
+      "index": 2,
+      "name": "TrGth13.sfn",
+      "offset": 27264,
+      "size": 3392,
+      "sha256": "20a02df1a13131aec8666765aeabc3135c7b427f31de124c96203aeec41899d0",
+      "verified": true,
+      "output": "TrGth13.sfn"
+    },
+    {
+      "index": 3,
+      "name": "TrGth19.sfn",
+      "offset": 30720,
+      "size": 4160,
+      "sha256": "aa4ac24aa40508d2dab69d6af59f7845651ea5ddb03937b4bbb9ff43c43020cb",
+      "verified": true,
+      "output": "TrGth19.sfn"
+    },
+    {
+      "index": 4,
+      "name": "TrGth21.sfn",
+      "offset": 34944,
+      "size": 4352,
+      "sha256": "81cda34f5e3b47b388ceeb79c62adbac4d8d057f2985286154c5e65ae8208e7d",
+      "verified": true,
+      "output": "TrGth21.sfn"
+    },
+    {
+      "index": 5,
+      "name": "TrGth28.sfn",
+      "offset": 39296,
+      "size": 7296,
+      "sha256": "33407ed203e21dc9ef28209a745498964eb2ccbe9e6aaf12127f19ae0d11ec1a",
+      "verified": true,
+      "output": "TrGth28.sfn"
+    },
+    {
+      "index": 6,
+      "name": "TrGth32.sfn",
+      "offset": 46592,
+      "size": 5312,
+      "sha256": "6a35964653081dd34b3b39ca11d0b5be1765b9ba2ae657a9fd38469dbf6a9cb5",
+      "verified": true,
+      "output": "TrGth32.sfn"
+    },
+    {
+      "index": 7,
+      "name": "TrGthX7.sfn",
+      "offset": 51968,
+      "size": 1792,
+      "sha256": "68086807f3275c62d054ec1eb8137c2856982f83ea8dd2d4279bbf7f140007de",
+      "verified": true,
+      "output": "TrGthX7.sfn"
+    },
+    {
+      "index": 8,
+      "name": "TrGthX9.sfn",
+      "offset": 53760,
+      "size": 7872,
+      "sha256": "b70760216d6e533cbc7f677bb882722f4123c42b569fbe7437da2e63a8eb2537",
+      "verified": true,
+      "output": "TrGthX9.sfn"
+    },
+    {
+      "index": 9,
+      "name": "TrGthX10.sfn",
+      "offset": 61696,
+      "size": 8448,
+      "sha256": "474578153643aca8d52916a80fbad192d423d491d8ae6d919702f190eb26de65",
+      "verified": true,
+      "output": "TrGthX10.sfn"
+    },
+    {
+      "index": 10,
+      "name": "ferrob.sfn",
+      "offset": 70144,
+      "size": 5056,
+      "sha256": "2a16e7e03c6897775fa713a489022b4a880cfccb4dabe73619bbfe1ff1f70a97",
+      "verified": true,
+      "output": "ferrob.sfn"
+    },
+    {
+      "index": 11,
+      "name": "ErrorMsg.sfn",
+      "offset": 75264,
+      "size": 10688,
+      "sha256": "b9b65f2c4a3368f56e1d81573165ccfb95982750aa24255cc076c5b7834bd81b",
+      "verified": true,
+      "output": "ErrorMsg.sfn"
+    },
+    {
+      "index": 12,
+      "name": "ErrorTit.sfn",
+      "offset": 86016,
+      "size": 11776,
+      "sha256": "ee25fdb1da7e2fed52398e70d90c701ec008f37b128166b04b46299d49b69a7b",
+      "verified": true,
+      "output": "ErrorTit.sfn"
+    },
+    {
+      "index": 13,
+      "name": "Subtitl.sfn",
+      "offset": 97792,
+      "size": 17408,
+      "sha256": "85a6c784b7447876151c4230afd01eefd7c1d0e85e535232d38f9e5359d148ab",
+      "verified": true,
+      "output": "Subtitl.sfn"
+    }
+  ]
+}

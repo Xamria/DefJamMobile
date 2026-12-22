@@ -1,0 +1,16 @@
+[
+  {
+    "sha256": "63b4f1dea61769b83a5b7181ad6012fcadbcea0c7a190f1e513468c17bcced67",
+    "paths": [
+      "MOVIES/EXTRA.MPC",
+      "MOVIES/SOULTRAI.MPC"
+    ]
+  },
+  {
+    "sha256": "b4e2ec266c27d6224227ae0eda862f58d4ecd9bbdf1edd64dc85c5951bdfaf83",
+    "paths": [
+      "SCEE_DD/IOPRP23.IMG",
+      "SCEE_DD/IOPRP230.IMG"
+    ]
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "container": "ASSETS/CINCROWD.VIV",
+  "magic": "BIGF",
+  "source_size": 2662800,
+  "summary": {
+    "entries": 3,
+    "bytes": 2662577,
+    "written_bytes": 2662577,
+    "duplicate_entries": 0,
+    "verified": 3
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "cincrowd.xml",
+      "offset": 128,
+      "size": 18161,
+      "sha256": "ce0f760624693cc8d4b56ea8070e3c6c028d4fe939feea9beef25969a8ea9adb",
+      "verified": true,
+      "output": "cincrowd.xml"
+    },
+    {
+      "index": 1,
+      "name": "crowdmodels.viv",
+      "offset": 18304,
+      "size": 556336,
+      "sha256": "f9e8a29bcb9e5dd4ec7aeb0102fb5150fdf07caefb58ecd1b7e6a4034d9321eb",
+      "verified": true,
+      "output": "crowdmodels.viv"
+    },
+    {
+      "index": 2,
+      "name": "crowdshapes.viv",
+      "offset": 574720,
+      "size": 2088080,
+      "sha256": "8cac1308599864f309d49afac26ca8b9c7d446b3226f9494ab48cc065b865c83",
+      "verified": true,
+      "output": "crowdshapes.viv"
+    }
+  ]
+}

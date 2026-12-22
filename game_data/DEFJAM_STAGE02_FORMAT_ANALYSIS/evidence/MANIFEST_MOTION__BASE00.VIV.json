@@ -1,0 +1,41 @@
+{
+  "container": "MOTION/BASE00.VIV",
+  "magic": "BIGF",
+  "source_size": 2422304,
+  "summary": {
+    "entries": 3,
+    "bytes": 2422202,
+    "written_bytes": 2422202,
+    "duplicate_entries": 0,
+    "verified": 3
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "base00.mnl",
+      "offset": 96,
+      "size": 3690,
+      "sha256": "8ce5a1bad092255d9ea011de62c6238332d9810a3434877bd69179b320c09097",
+      "verified": true,
+      "output": "base00.mnl"
+    },
+    {
+      "index": 1,
+      "name": "base00.ord",
+      "offset": 3792,
+      "size": 2197856,
+      "sha256": "33291cd6387763a65943a01b5052520abc4d46fd5d338ae25902ffc50821570b",
+      "verified": true,
+      "output": "base00.ord"
+    },
+    {
+      "index": 2,
+      "name": "base00.orl",
+      "offset": 2201648,
+      "size": 220656,
+      "sha256": "b3925df5982f17ca750ee15992676f41e9ec41a71958f3c6a5f4fe15bd985a34",
+      "verified": true,
+      "output": "base00.orl"
+    }
+  ]
+}

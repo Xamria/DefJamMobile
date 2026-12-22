@@ -1,0 +1,13 @@
+{
+  "stage": 1,
+  "name": "Full resource inventory",
+  "root": "/storage/emulated/0/Download/Def.Jam.Fight.for.NY_PS2",
+  "files_scanned": 168,
+  "total_bytes": 3024582494,
+  "duplicate_groups": 2,
+  "read_errors": 0,
+  "completed_at": "2026-12-21T00:55:58+0400",
+  "complete": true,
+  "next_stage": 2,
+  "verification_required": true
+}

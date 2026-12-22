@@ -1,0 +1,23 @@
+{
+  "container": "ASSETS/DECALFX.VIV",
+  "magic": "BIGF",
+  "source_size": 18512,
+  "summary": {
+    "entries": 1,
+    "bytes": 18448,
+    "written_bytes": 18448,
+    "duplicate_entries": 0,
+    "verified": 1
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "assets/decal_V2BG_07A.big",
+      "offset": 64,
+      "size": 18448,
+      "sha256": "e8870660f8e6c0f9478239cd68b67ccb4f4fd1d7bfb0d4fabea8201709805768",
+      "verified": true,
+      "output": "assets/decal_V2BG_07A.big"
+    }
+  ]
+}

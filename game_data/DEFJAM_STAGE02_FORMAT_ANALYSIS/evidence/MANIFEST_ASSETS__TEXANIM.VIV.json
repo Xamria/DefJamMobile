@@ -1,0 +1,32 @@
+{
+  "container": "ASSETS/TEXANIM.VIV",
+  "magic": "BIGF",
+  "source_size": 322279,
+  "summary": {
+    "entries": 2,
+    "bytes": 322178,
+    "written_bytes": 322178,
+    "duplicate_entries": 0,
+    "verified": 2
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "assets/ta_V2BG_07a.big",
+      "offset": 96,
+      "size": 320347,
+      "sha256": "741bf8a5156c04c8a079ced4505658fd95927aa9be308dcff6742e78c647c474",
+      "verified": true,
+      "output": "assets/ta_V2BG_07a.big"
+    },
+    {
+      "index": 1,
+      "name": "assets/ta_V2BG_00a.big",
+      "offset": 320448,
+      "size": 1831,
+      "sha256": "00b1502de8a299039b8cb1f38e151baab3c1c7a4233d20a2fd2316296f46bfcc",
+      "verified": true,
+      "output": "assets/ta_V2BG_00a.big"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "container": "ASSETS/CINEMA/GF3B.VIV",
+  "magic": "BIGF",
+  "source_size": 804320,
+  "summary": {
+    "entries": 4,
+    "bytes": 804202,
+    "written_bytes": 804202,
+    "duplicate_entries": 0,
+    "verified": 4
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "gf3b.xml",
+      "offset": 96,
+      "size": 1933,
+      "sha256": "a78efa01ee4cb8abec292694052789c196f7bfdd40b8b9395058c95b0b28e299",
+      "verified": true,
+      "output": "gf3b.xml"
+    },
+    {
+      "index": 1,
+      "name": "bg.asf",
+      "offset": 2032,
+      "size": 697192,
+      "sha256": "3ac4c08ea686a7bbde17e312d4e0d4538daafdd04d761eff7f8ea27fb8490157",
+      "verified": true,
+      "output": "bg.asf"
+    },
+    {
+      "index": 2,
+      "name": "gf3.pfx",
+      "offset": 699232,
+      "size": 1365,
+      "sha256": "6359a4e7bc9946aff6d02f8eb7d1291edf84b5f488ad7d7ebe251973f55b90ff",
+      "verified": true,
+      "output": "gf3.pfx"
+    },
+    {
+      "index": 3,
+      "name": "gf3b_01.viv",
+      "offset": 700608,
+      "size": 103712,
+      "sha256": "69da18fcef7ed946cb8e69afbbb778b9951f632957734924f5fc0abc4cc642e4",
+      "verified": true,
+      "output": "gf3b_01.viv"
+    }
+  ]
+}

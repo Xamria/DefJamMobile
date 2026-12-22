@@ -1,0 +1,892 @@
+[
+  {
+    "path": "ASSETS/AI/AI.VIV",
+    "magic": "BIGF",
+    "actual_size": 749311,
+    "declared_size": 4285401856,
+    "entry_count_candidate": 779,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746ff6e0b000000030b00005e5800005e60000002fa6173736574732f61"
+  },
+  {
+    "path": "ASSETS/BLINGFX.VIV",
+    "magic": "BIGF",
+    "actual_size": 19980,
+    "declared_size": 206438400,
+    "entry_count_candidate": 2,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947460c4e0000000000020000004e0000005000004d206173736574732f62"
+  },
+  {
+    "path": "ASSETS/CINCROWD.VIV",
+    "magic": "BIGF",
+    "actual_size": 2662800,
+    "declared_size": 2426480640,
+    "entry_count_candidate": 3,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474690a12800000000030000005d00000080000046f163696e63726f7764"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1A.VIV",
+    "magic": "BIGF",
+    "actual_size": 1182304,
+    "declared_size": 1611272704,
+    "entry_count_candidate": 10,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746600a12000000000a000000d4000000e0000079e9676631612e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1B1.VIV",
+    "magic": "BIGF",
+    "actual_size": 2718512,
+    "declared_size": 813377792,
+    "entry_count_candidate": 13,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746307b29000000000d0000010e000001100000387e67663162312e786d"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1B2.VIV",
+    "magic": "BIGF",
+    "actual_size": 2709440,
+    "declared_size": 3226937600,
+    "entry_count_candidate": 13,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746c05729000000000d0000010e000001100000395e67663162322e786d"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1B3.VIV",
+    "magic": "BIGF",
+    "actual_size": 2714848,
+    "declared_size": 3765184768,
+    "entry_count_candidate": 13,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e06c29000000000d0000010e0000011000002ce567663162332e786d"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1B4.VIV",
+    "magic": "BIGF",
+    "actual_size": 2707168,
+    "declared_size": 3763218688,
+    "entry_count_candidate": 13,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e04e29000000000d0000010e000001100000347867663162342e786d"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1C.VIV",
+    "magic": "BIGF",
+    "actual_size": 5523280,
+    "declared_size": 1346851840,
+    "entry_count_candidate": 13,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746504754000000000d0000010a000001100000567f676631632e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF1D.VIV",
+    "magic": "BIGF",
+    "actual_size": 1747680,
+    "declared_size": 3769244160,
+    "entry_count_candidate": 11,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e0aa1a000000000b000000e2000000f000002854676631642e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2A.VIV",
+    "magic": "BIGF",
+    "actual_size": 8768160,
+    "declared_size": 2697626880,
+    "entry_count_candidate": 14,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746a0ca85000000000e0000011b0000012000002ecc676632612e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2B.VIV",
+    "magic": "BIGF",
+    "actual_size": 6472960,
+    "declared_size": 12935680,
+    "entry_count_candidate": 19,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474600c56200000000130000017800000180000022b8676632622e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2C.VIV",
+    "magic": "BIGF",
+    "actual_size": 4339520,
+    "declared_size": 1077363200,
+    "entry_count_candidate": 13,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746403742000000000d000001060000011000002961676632632e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2D.VIV",
+    "magic": "BIGF",
+    "actual_size": 3412080,
+    "declared_size": 1880110080,
+    "entry_count_candidate": 10,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746701034000000000a000000c7000000d0000014d4676632642e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF2E.VIV",
+    "magic": "BIGF",
+    "actual_size": 1208032,
+    "declared_size": 3765309952,
+    "entry_count_candidate": 6,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e06e12000000000600000084000000900000219f676632652e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF3A.VIV",
+    "magic": "BIGF",
+    "actual_size": 647728,
+    "declared_size": 820119808,
+    "entry_count_candidate": 7,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474630e209000000000700000098000000a000002080676633612e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF3B.VIV",
+    "magic": "BIGF",
+    "actual_size": 804320,
+    "declared_size": 3762621440,
+    "entry_count_candidate": 4,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e0450c00000000040000005c000000600000078d676633622e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/GF3C.VIV",
+    "magic": "BIGF",
+    "actual_size": 2442848,
+    "declared_size": 1615209728,
+    "entry_count_candidate": 10,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746604625000000000a000000ce000000d0000004b8676633632e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC00.VIV",
+    "magic": "BIGF",
+    "actual_size": 9924720,
+    "declared_size": 1886426880,
+    "entry_count_candidate": 31,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746707097000000001f000002830000029000016743736330302e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC01.VIV",
+    "magic": "BIGF",
+    "actual_size": 20690512,
+    "declared_size": 1354119937,
+    "entry_count_candidate": 30,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474650b63b010000001e000002670000027000006588736330312e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC02.VIV",
+    "magic": "BIGF",
+    "actual_size": 10039648,
+    "declared_size": 1613863168,
+    "entry_count_candidate": 17,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474660319900000000110000015b00000160000025d4736330322e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC03.VIV",
+    "magic": "BIGF",
+    "actual_size": 6320496,
+    "declared_size": 1886478336,
+    "entry_count_candidate": 22,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947467071600000000016000001c7000001d00000fa37736330332e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC04.VIV",
+    "magic": "BIGF",
+    "actual_size": 7738800,
+    "declared_size": 2954196480,
+    "entry_count_candidate": 20,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746b015760000000014000001a4000001b00000521e736330342e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC05.VIV",
+    "magic": "BIGF",
+    "actual_size": 34274832,
+    "declared_size": 285084162,
+    "entry_count_candidate": 28,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474610fe0a020000001c00000230000002300000dab8736330352e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC06.VIV",
+    "magic": "BIGF",
+    "actual_size": 4827584,
+    "declared_size": 3232319744,
+    "entry_count_candidate": 11,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746c0a949000000000b000000e9000000f00000c209736330362e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC07A.VIV",
+    "magic": "BIGF",
+    "actual_size": 15274976,
+    "declared_size": 3759401216,
+    "entry_count_candidate": 22,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e013e90000000016000001b4000001c000010e2b73633037612e786d"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC07B.VIV",
+    "magic": "BIGF",
+    "actual_size": 50447360,
+    "declared_size": 12845315,
+    "entry_count_candidate": 47,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474600c401030000002f000003b3000003c00000b84b73633037622e786d"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC08.VIV",
+    "magic": "BIGF",
+    "actual_size": 17499216,
+    "declared_size": 1342442241,
+    "entry_count_candidate": 26,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474650040b010000001a000002150000022000004c96736330382e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC09.VIV",
+    "magic": "BIGF",
+    "actual_size": 15986336,
+    "declared_size": 2700014336,
+    "entry_count_candidate": 23,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746a0eef30000000017000001d4000001e00000d63e736330392e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC10.VIV",
+    "magic": "BIGF",
+    "actual_size": 9880240,
+    "declared_size": 2965542400,
+    "entry_count_candidate": 19,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746b0c2960000000013000001840000019000008ece736331302e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC11.VIV",
+    "magic": "BIGF",
+    "actual_size": 14638336,
+    "declared_size": 6151936,
+    "entry_count_candidate": 21,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746005ddf0000000015000001ac000001b0000064a4736331312e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC12.VIV",
+    "magic": "BIGF",
+    "actual_size": 521024,
+    "declared_size": 1089668864,
+    "entry_count_candidate": 4,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474640f30700000000040000005d0000006000000490736331322e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC13.VIV",
+    "magic": "BIGF",
+    "actual_size": 18951792,
+    "declared_size": 1882071297,
+    "entry_count_candidate": 23,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746702e210100000017000001d4000001e00000e1cb736331332e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC14.VIV",
+    "magic": "BIGF",
+    "actual_size": 17097872,
+    "declared_size": 2430862337,
+    "entry_count_candidate": 26,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474690e404010000001a0000020f0000021000004a86736331342e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC15.VIV",
+    "magic": "BIGF",
+    "actual_size": 1715840,
+    "declared_size": 2150504960,
+    "entry_count_candidate": 7,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746802e1a000000000700000099000000a0000041d5736331352e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC16.VIV",
+    "magic": "BIGF",
+    "actual_size": 2444000,
+    "declared_size": 3762955520,
+    "entry_count_candidate": 9,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e04a250000000009000000c1000000d00000a6c8736331362e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC17.VIV",
+    "magic": "BIGF",
+    "actual_size": 32301728,
+    "declared_size": 2699226113,
+    "entry_count_candidate": 33,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746a0e2ec01000000210000029c000002a00000d01b736331372e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC18.VIV",
+    "magic": "BIGF",
+    "actual_size": 22680736,
+    "declared_size": 2685688321,
+    "entry_count_candidate": 31,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746a0145a010000001f0000027e0000028000005c7a736331382e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC19.VIV",
+    "magic": "BIGF",
+    "actual_size": 33508992,
+    "declared_size": 2152660737,
+    "entry_count_candidate": 35,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746804eff0100000023000002c5000002d0000069e3736331392e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC20.VIV",
+    "magic": "BIGF",
+    "actual_size": 23690528,
+    "declared_size": 545089793,
+    "entry_count_candidate": 35,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746207d690100000023000002c8000002d00000736c736332302e786d6c"
+  },
+  {
+    "path": "ASSETS/CINEMA/SC21.VIV",
+    "magic": "BIGF",
+    "actual_size": 12721984,
+    "declared_size": 1075823104,
+    "entry_count_candidate": 16,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746401fc20000000010000001470000015000001e5d736332312e786d6c"
+  },
+  {
+    "path": "ASSETS/DECALFX.VIV",
+    "magic": "BIGF",
+    "actual_size": 18512,
+    "declared_size": 1346895872,
+    "entry_count_candidate": 1,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474650480000000000010000003a00000040000048106173736574732f64"
+  },
+  {
+    "path": "ASSETS/EHOPS.VIV",
+    "magic": "BIGF",
+    "actual_size": 25980448,
+    "declared_size": 544115713,
+    "entry_count_candidate": 52,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746206e8c0100000034000003a5000003b00018a8d06261726265722e76"
+  },
+  {
+    "path": "ASSETS/EISC.VIV",
+    "magic": "BIG4",
+    "actual_size": 1061835,
+    "declared_size": 3409121280,
+    "entry_count_candidate": 28,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494734cb3310000000001c000002240000023000006227763273645f312e6f"
+  },
+  {
+    "path": "ASSETS/FEPOSES.VIV",
+    "magic": "BIGF",
+    "actual_size": 28640,
+    "declared_size": 3765370880,
+    "entry_count_candidate": 18,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e06f0000000000120000018900000190000010806665706f73653031"
+  },
+  {
+    "path": "ASSETS/ICROWD.VIV",
+    "magic": "BIGF",
+    "actual_size": 322194,
+    "declared_size": 2464809984,
+    "entry_count_candidate": 14,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474692ea04000000000e0000011b000001200000004c6963726f77643031"
+  },
+  {
+    "path": "ASSETS/IRRAD/IRRAD.VIV",
+    "magic": "BIGF",
+    "actual_size": 2023712,
+    "declared_size": 551624192,
+    "entry_count_candidate": 463,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474620e11e00000001cf00003ab300003ac000000d276173736574732f69"
+  },
+  {
+    "path": "ASSETS/MISC.VIV",
+    "magic": "BIG4",
+    "actual_size": 1703168,
+    "declared_size": 16587008,
+    "entry_count_candidate": 28,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249473400fd19000000001c000002240000023000006227763273645f312e6f"
+  },
+  {
+    "path": "ASSETS/NIS.VIV",
+    "magic": "BIGF",
+    "actual_size": 9061,
+    "declared_size": 1696792576,
+    "entry_count_candidate": 32,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947466523000000000020000003bd000003c0000000b76173736574732f42"
+  },
+  {
+    "path": "ASSETS/PROPS.VIV",
+    "magic": "BIGF",
+    "actual_size": 12177808,
+    "declared_size": 2429663488,
+    "entry_count_candidate": 41,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474690d1b90000000029000005cf000005d000007ca06173736574732f50"
+  },
+  {
+    "path": "ASSETS/SHOPS.VIV",
+    "magic": "BIGF",
+    "actual_size": 25983616,
+    "declared_size": 2155514881,
+    "entry_count_candidate": 52,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746807a8c0100000034000003a5000003b00018a8d06261726265722e76"
+  },
+  {
+    "path": "ASSETS/SUBTITLE.VIV",
+    "magic": "BIGF",
+    "actual_size": 7133,
+    "declared_size": 3709534208,
+    "entry_count_candidate": 40,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746dd1b0000000000280000047e000004800000005d6173736574732f6e"
+  },
+  {
+    "path": "ASSETS/TEXANIM.VIV",
+    "magic": "BIGF",
+    "actual_size": 322279,
+    "declared_size": 3890873344,
+    "entry_count_candidate": 2,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e7ea04000000000200000056000000600004e35b6173736574732f74"
+  },
+  {
+    "path": "ASSETS/TROPHIES.VIV",
+    "magic": "BIGF",
+    "actual_size": 798432,
+    "declared_size": 3761114112,
+    "entry_count_candidate": 41,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e02e0c00000000290000026100000270000068a0626c61636b2e7373"
+  },
+  {
+    "path": "ASSETS/V2BG.VIV",
+    "magic": "BIGF",
+    "actual_size": 50614733,
+    "declared_size": 3444638723,
+    "entry_count_candidate": 858,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746cd5104030000035a000048d7000048e000000448563242475f313035"
+  },
+  {
+    "path": "ASSETS/V2BG_CIN.VIV",
+    "magic": "BIGF",
+    "actual_size": 56897712,
+    "declared_size": 2955961347,
+    "entry_count_candidate": 27,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746b03064030000001b0000030c00000310002878a06173736574732f56"
+  },
+  {
+    "path": "ASSETS/V2CM.VIV",
+    "magic": "BIGF",
+    "actual_size": 1965057,
+    "declared_size": 33299712,
+    "entry_count_candidate": 128,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474601fc1d000000008000000ac200000ad0000067aa4332445f47312e73"
+  },
+  {
+    "path": "ASSETS/V2CP_0.VIV",
+    "magic": "BIGF",
+    "actual_size": 9282398,
+    "declared_size": 1587776768,
+    "entry_count_candidate": 491,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947465ea38d00000001eb000035120000352000007c15637265617465706c"
+  },
+  {
+    "path": "ASSETS/V2CP_1.VIV",
+    "magic": "BIGF",
+    "actual_size": 101383672,
+    "declared_size": 4177332742,
+    "entry_count_candidate": 2201,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746f8fd0a060000089900010c8800010c900000978c563243505f313130"
+  },
+  {
+    "path": "ASSETS/V2CP_2.VIV",
+    "magic": "BIGF",
+    "actual_size": 81486122,
+    "declared_size": 711056132,
+    "entry_count_candidate": 2426,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947462a61db040000097a00012a8500012a9000006fc4563243505f313230"
+  },
+  {
+    "path": "ASSETS/V2CP_3.VIV",
+    "magic": "BIGF",
+    "actual_size": 26554644,
+    "declared_size": 338793729,
+    "entry_count_candidate": 2842,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947461431950100000b1a00014dba00014dc000003cd5563243505f313330"
+  },
+  {
+    "path": "ASSETS/V2GA.VIV",
+    "magic": "BIGF",
+    "actual_size": 52200,
+    "declared_size": 3905617920,
+    "entry_count_candidate": 21,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e8cb000000000015000001d5000001e000002060563247415f303031"
+  },
+  {
+    "path": "ASSETS/V2IP.VIV",
+    "magic": "BIGF",
+    "actual_size": 28342285,
+    "declared_size": 226013185,
+    "entry_count_candidate": 234,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947460d78b001000000ea00001398000013a00002696a563249505f303031"
+  },
+  {
+    "path": "ASSETS/V2IP_CIN.VIV",
+    "magic": "BIGF",
+    "actual_size": 33472256,
+    "declared_size": 12582401,
+    "entry_count_candidate": 56,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474600bffe01000000380000066b000006700008ea606173736574732f56"
+  },
+  {
+    "path": "ASSETS/V2TA.VIV",
+    "magic": "BIGF",
+    "actual_size": 3006186,
+    "declared_size": 3940429056,
+    "entry_count_candidate": 313,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746eade2d0000000139000018eb000018f00000302c43455f323031412e"
+  },
+  {
+    "path": "ASSETS/V2WP.VIV",
+    "magic": "BIGF",
+    "actual_size": 1415072,
+    "declared_size": 2694255872,
+    "entry_count_candidate": 212,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746a0971500000000d4000012160000122000000150563257415f616e69"
+  },
+  {
+    "path": "AUDIO/MUSIC0.VIV",
+    "magic": "BIGF",
+    "actual_size": 135024872,
+    "declared_size": 3897560072,
+    "entry_count_candidate": 28,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e8500c080000001c0000041000000410000806806d757369635c616d"
+  },
+  {
+    "path": "AUDIO/MUSIC1.VIV",
+    "magic": "BIGF",
+    "actual_size": 183451780,
+    "declared_size": 2218848010,
+    "entry_count_candidate": 28,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947468440ef0a0000001c000003a4000003a40003b4d06d757369635c636f"
+  },
+  {
+    "path": "AUDIO/MUSIC2.VIV",
+    "magic": "BIGF",
+    "actual_size": 169924824,
+    "declared_size": 3638042634,
+    "entry_count_candidate": 28,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746d8d8200a0000001c000003b4000003b4000556806d757369635c6c65"
+  },
+  {
+    "path": "AUDIO/MUSIC3.VIV",
+    "magic": "BIGF",
+    "actual_size": 133534308,
+    "declared_size": 1687352583,
+    "entry_count_candidate": 28,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947466492f5070000001c0000039c0000039c000663806d757369635c6e75"
+  },
+  {
+    "path": "AUDIO/MUSIC4.VIV",
+    "magic": "BIGF",
+    "actual_size": 106965448,
+    "declared_size": 3358154758,
+    "entry_count_candidate": 22,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746c8296006000000160000031700000318000000786d757369635c6372"
+  },
+  {
+    "path": "AUDIO/SFX0.VIV",
+    "magic": "BIGF",
+    "actual_size": 59680112,
+    "declared_size": 1889897987,
+    "entry_count_candidate": 72,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474670a58e0300000048000007d1000007d4000605607366785c42736d6e"
+  },
+  {
+    "path": "AUDIO/SFX1.VIV",
+    "magic": "BIGF",
+    "actual_size": 211197492,
+    "declared_size": 882808332,
+    "entry_count_candidate": 22,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746349e960c00000016000002300000023000000c707366785c62736d74"
+  },
+  {
+    "path": "AUDIO/SFX2.VIV",
+    "magic": "BIGF",
+    "actual_size": 215687052,
+    "declared_size": 2350897932,
+    "entry_count_candidate": 22,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "424947468c1fdb0c00000016000002280000022800000d707366785c67617261"
+  },
+  {
+    "path": "AUDIO/SFX3.VIV",
+    "magic": "BIGF",
+    "actual_size": 60742376,
+    "declared_size": 3906641411,
+    "entry_count_candidate": 4,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e8da9e03000000040000007f000000800013ef747366785c46655f53"
+  },
+  {
+    "path": "AUDIO/SPEECH1.VIV",
+    "magic": "BIGF",
+    "actual_size": 184890592,
+    "declared_size": 3761505547,
+    "entry_count_candidate": 444,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e034050b000001bc0000579800005798000935007370656563685c41"
+  },
+  {
+    "path": "AUDIO/SPEECH2.VIV",
+    "magic": "BIGF",
+    "actual_size": 147180144,
+    "declared_size": 1892336904,
+    "entry_count_candidate": 684,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474670cac508000002ac00007cca00007ccc00187e007370656563685c43"
+  },
+  {
+    "path": "AUDIO/SPEECH3.VIV",
+    "magic": "BIGF",
+    "actual_size": 44694164,
+    "declared_size": 2499455234,
+    "entry_count_candidate": 309,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474694faa9020000013500003a5e00003a6000087f007370656563685c46"
+  },
+  {
+    "path": "FONTS/BEFONTS.VIV",
+    "magic": "BIGF",
+    "actual_size": 115200,
+    "declared_size": 12714240,
+    "entry_count_candidate": 14,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474600c201000000000e000001330000013400002ac06c75636964613130"
+  },
+  {
+    "path": "FONTS/EEFONTS.VIV",
+    "magic": "BIGF",
+    "actual_size": 114740,
+    "declared_size": 884998400,
+    "entry_count_candidate": 14,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474634c001000000000e000001330000013400002ac06c75636964613130"
+  },
+  {
+    "path": "FONTS/EONTS.VIV",
+    "magic": "BIGF",
+    "actual_size": 391236,
+    "declared_size": 1157104896,
+    "entry_count_candidate": 10,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474644f805000000000a0000011f000001800000b3d041616368656e5374"
+  },
+  {
+    "path": "FONTS/FONTS.VIV",
+    "magic": "BIGF",
+    "actual_size": 734080,
+    "declared_size": 2150828800,
+    "entry_count_candidate": 10,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474680330b000000000a0000011f0000018000013d9041616368656e5374"
+  },
+  {
+    "path": "IOP/BOOT.VIV",
+    "magic": "BIGF",
+    "actual_size": 116448,
+    "declared_size": 3771072768,
+    "entry_count_candidate": 7,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746e0c60100000000070000009d000000c000000c1773696f326d616e2e"
+  },
+  {
+    "path": "MOTION/BASE00.VIV",
+    "magic": "BIGF",
+    "actual_size": 2422304,
+    "declared_size": 553001984,
+    "entry_count_candidate": 3,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474620f6240000000003000000510000006000000e6a6261736530302e6d"
+  },
+  {
+    "path": "MOTION/BLAZIN.VIV",
+    "magic": "BIGF",
+    "actual_size": 2879379,
+    "declared_size": 2481924864,
+    "entry_count_candidate": 329,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "4249474693ef2b0000000149000019cb000019d000000214626c617a696e2e6d"
+  },
+  {
+    "path": "MOTION/WRES_ALL.VIV",
+    "magic": "BIGF",
+    "actual_size": 64166308,
+    "declared_size": 2753155843,
+    "entry_count_candidate": 423,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746a419d303000001a7000021240000213000000242777265733030312e"
+  },
+  {
+    "path": "MOVIES/MOVIES.VIV",
+    "magic": "BIGF",
+    "actual_size": 52913732,
+    "declared_size": 1147545347,
+    "entry_count_candidate": 87,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494746446627030000005700000c4a00000c800007495c6173736574732f6d"
+  },
+  {
+    "path": "SCREENS/ECREENS.VIV",
+    "magic": "BIG4",
+    "actual_size": 108201858,
+    "declared_size": 2181526278,
+    "entry_count_candidate": 8798,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494734820773060000225e0006b62b0006b6400000301673637265656e732f"
+  },
+  {
+    "path": "SCREENS/SCREENS.VIV",
+    "magic": "BIG4",
+    "actual_size": 127032960,
+    "declared_size": 2153681415,
+    "entry_count_candidate": 8798,
+    "size_matches": false,
+    "count_plausible": true,
+    "header_hex": "42494734805e92070000225e0006b62b0006b6400000301673637265656e732f"
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "container": "ASSETS/CINEMA/GF2D.VIV",
+  "magic": "BIGF",
+  "source_size": 3412080,
+  "summary": {
+    "entries": 10,
+    "bytes": 3411826,
+    "written_bytes": 3411826,
+    "duplicate_entries": 0,
+    "verified": 10
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "gf2d.xml",
+      "offset": 208,
+      "size": 5332,
+      "sha256": "91e17fa0e3330feff4cc7cfcaf58ed0689b0d7508d48f9c4966a72cb3ff06ef5",
+      "verified": true,
+      "output": "gf2d.xml"
+    },
+    {
+      "index": 1,
+      "name": "bg_1.asf",
+      "offset": 5552,
+      "size": 547004,
+      "sha256": "954058e5c5d430025989c3449bd55b91a61db10f209ebb3fb1985ae9717c42e6",
+      "verified": true,
+      "output": "bg_1.asf"
+    },
+    {
+      "index": 2,
+      "name": "bg_2.asf",
+      "offset": 552560,
+      "size": 547004,
+      "sha256": "53f88947bd1e69023aaff89cbef305a4c9e6e95bf45c2b175a38dca99c16fb69",
+      "verified": true,
+      "output": "bg_2.asf"
+    },
+    {
+      "index": 3,
+      "name": "bg_3.asf",
+      "offset": 1099568,
+      "size": 547004,
+      "sha256": "8791e15bc979e8011941de8072b31bd0483f7e6df4f003de6c4cee2641051e43",
+      "verified": true,
+      "output": "bg_3.asf"
+    },
+    {
+      "index": 4,
+      "name": "bg_4.asf",
+      "offset": 1646576,
+      "size": 547004,
+      "sha256": "8b4432ce3cffd9d9077b6d1c2ca15ab3a649ac95a5eb466e2161e78698eff640",
+      "verified": true,
+      "output": "bg_4.asf"
+    },
+    {
+      "index": 5,
+      "name": "bg_5.asf",
+      "offset": 2193584,
+      "size": 547004,
+      "sha256": "b5c19d5c2a6e40ce6eff0a5dc34990f42ebc9515a2fe58892fc44c2a42492c9f",
+      "verified": true,
+      "output": "bg_5.asf"
+    },
+    {
+      "index": 6,
+      "name": "bg_6.asf",
+      "offset": 2740592,
+      "size": 547004,
+      "sha256": "10f8e4d6c361ec5a24fd68d8ee9b9acc5b0c3be6a5d754421a5e28a7dd3627de",
+      "verified": true,
+      "output": "bg_6.asf"
+    },
+    {
+      "index": 7,
+      "name": "gf2.pfx",
+      "offset": 3287600,
+      "size": 1030,
+      "sha256": "1729478b59e139c7d20edc60d21903513008a206d14bb84f50f83635342f6f04",
+      "verified": true,
+      "output": "gf2.pfx"
+    },
+    {
+      "index": 8,
+      "name": "crowdanim.o",
+      "offset": 3288640,
+      "size": 18128,
+      "sha256": "fd24665cc7fb1ff777389c014522d001dbc0cdd67a1503dd5f3345f5556ac267",
+      "verified": true,
+      "output": "crowdanim.o"
+    },
+    {
+      "index": 9,
+      "name": "gf2d_01.viv",
+      "offset": 3306768,
+      "size": 105312,
+      "sha256": "57c708a57afaf56b0742764df4746631a49df1e856c03f733bd6e25a6c780a4d",
+      "verified": true,
+      "output": "gf2d_01.viv"
+    }
+  ]
+}

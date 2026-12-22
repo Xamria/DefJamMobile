@@ -1,0 +1,50 @@
+{
+  "container": "AUDIO/SFX3.VIV",
+  "magic": "BIGF",
+  "source_size": 60742376,
+  "summary": {
+    "entries": 4,
+    "bytes": 60742248,
+    "written_bytes": 60742248,
+    "duplicate_entries": 0,
+    "verified": 4
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sfx/Fe_Sfx_1.abk",
+      "offset": 128,
+      "size": 1306484,
+      "sha256": "538bd08e452959a34df2fac1c1e45dae452a74c90b95b67950183dad44b58fd9",
+      "verified": true,
+      "output": "sfx/Fe_Sfx_1.abk"
+    },
+    {
+      "index": 1,
+      "name": "sfx/Fe_Sfx_Mini.abk",
+      "offset": 1306612,
+      "size": 74356,
+      "sha256": "781ed0e5c367481cea82e7157b4f39b5d7bc6545cc1631bf68c9032dc1dbc6b3",
+      "verified": true,
+      "output": "sfx/Fe_Sfx_Mini.abk"
+    },
+    {
+      "index": 2,
+      "name": "sfx/Fe_Shops.abk",
+      "offset": 1380968,
+      "size": 5760,
+      "sha256": "6bb9c74d44bc1a48ca6e82731e9bfe7c42d75aeec2bd3fe580ba1f25d31d01f3",
+      "verified": true,
+      "output": "sfx/Fe_Shops.abk"
+    },
+    {
+      "index": 3,
+      "name": "sfx/Fe_Shops.ast",
+      "offset": 1386728,
+      "size": 59355648,
+      "sha256": "bb5b01b375cd792801c19a1339c1e6e367cbe3ab17162f06375ff6df6c0fe047",
+      "verified": true,
+      "output": "sfx/Fe_Shops.ast"
+    }
+  ]
+}

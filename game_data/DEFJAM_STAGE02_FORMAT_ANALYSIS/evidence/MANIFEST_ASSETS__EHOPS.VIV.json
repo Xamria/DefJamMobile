@@ -1,0 +1,482 @@
+{
+  "container": "ASSETS/EHOPS.VIV",
+  "magic": "BIGF",
+  "source_size": 25980448,
+  "summary": {
+    "entries": 52,
+    "bytes": 25979504,
+    "written_bytes": 25979504,
+    "duplicate_entries": 0,
+    "verified": 52
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "barber.viv",
+      "offset": 944,
+      "size": 1616080,
+      "sha256": "c89a58a04c9bff177cb44c804cd7c58a4c2bb90681099686d4e3817ab23c5845",
+      "verified": true,
+      "output": "barber.viv"
+    },
+    {
+      "index": 1,
+      "name": "barbertem.viv",
+      "offset": 1617024,
+      "size": 775536,
+      "sha256": "0ba032093ca65137c04e33e980d002868c21ffe54cbf0adc75bc1270e0030d35",
+      "verified": true,
+      "output": "barbertem.viv"
+    },
+    {
+      "index": 2,
+      "name": "cloth.viv",
+      "offset": 2392560,
+      "size": 1651328,
+      "sha256": "abff2564471f1f413f60f7449608eb3a682e7b555b3ae60e04d2d754296652e3",
+      "verified": true,
+      "output": "cloth.viv"
+    },
+    {
+      "index": 3,
+      "name": "clothtem.viv",
+      "offset": 4043888,
+      "size": 740016,
+      "sha256": "1c8aefd420288a81e0086806257113ae6d27ed19256a0d05350d35ecf45d22db",
+      "verified": true,
+      "output": "clothtem.viv"
+    },
+    {
+      "index": 4,
+      "name": "cpanim.viv",
+      "offset": 4783904,
+      "size": 54560,
+      "sha256": "34c73c00e9ed6a7106752dfda6b902677a0538b4d5d0354ab0d531eae6ba626e",
+      "verified": true,
+      "output": "cpanim.viv"
+    },
+    {
+      "index": 5,
+      "name": "crib.viv",
+      "offset": 4838464,
+      "size": 2491120,
+      "sha256": "4516f32573d3322158a5f79f080c67a1490e3936cfe4c5ecd83c699da58b08ff",
+      "verified": true,
+      "output": "crib.viv"
+    },
+    {
+      "index": 6,
+      "name": "gym.viv",
+      "offset": 7329584,
+      "size": 2752016,
+      "sha256": "4baca88f758342bfc7ef948bec7375ac7bed4b9fdc65f1789c564adccbcd24b5",
+      "verified": true,
+      "output": "gym.viv"
+    },
+    {
+      "index": 7,
+      "name": "gymtem.viv",
+      "offset": 10081600,
+      "size": 758016,
+      "sha256": "7e88e048ef4538d007f0f2c0b9e6b20b92b3cc9b0a25ea794394101cfe4876ff",
+      "verified": true,
+      "output": "gymtem.viv"
+    },
+    {
+      "index": 8,
+      "name": "ht01.viv",
+      "offset": 10839616,
+      "size": 83808,
+      "sha256": "26cc39d94a6a51c4d7d5875c6b98802f8d10996cb9fccea6ee94eb65f64b6982",
+      "verified": true,
+      "output": "ht01.viv"
+    },
+    {
+      "index": 9,
+      "name": "ht02.viv",
+      "offset": 10923424,
+      "size": 54736,
+      "sha256": "1acb6da6381e421d4bdac6d9736c3f3c87b8cbb8440b33f739e621b7ecf39af6",
+      "verified": true,
+      "output": "ht02.viv"
+    },
+    {
+      "index": 10,
+      "name": "ht03.viv",
+      "offset": 10978160,
+      "size": 492496,
+      "sha256": "4903d82d1a011e9d84f5325f88fa57d964b4b4af1194a32d04f1283048571abc",
+      "verified": true,
+      "output": "ht03.viv"
+    },
+    {
+      "index": 11,
+      "name": "ht04.viv",
+      "offset": 11470656,
+      "size": 45216,
+      "sha256": "8a8965b32f4683c0c893b3faa680ad442a91b8a141f7442daae0433ca755fd5e",
+      "verified": true,
+      "output": "ht04.viv"
+    },
+    {
+      "index": 12,
+      "name": "ht05.viv",
+      "offset": 11515872,
+      "size": 41120,
+      "sha256": "3d27ee5670306a06584821738de61cd865b28aed69a375715c9cbfeb688717b9",
+      "verified": true,
+      "output": "ht05.viv"
+    },
+    {
+      "index": 13,
+      "name": "ht06.viv",
+      "offset": 11556992,
+      "size": 252544,
+      "sha256": "0739bc4881952a4e254ef6b9d0c9e516adc8b71c533d4a5328e40cddb09ad852",
+      "verified": true,
+      "output": "ht06.viv"
+    },
+    {
+      "index": 14,
+      "name": "ht07.viv",
+      "offset": 11809536,
+      "size": 58368,
+      "sha256": "ebdbafcd7ee057c4062fdcffffa0a50e183c773696b48714e4e29d35a9e8efb7",
+      "verified": true,
+      "output": "ht07.viv"
+    },
+    {
+      "index": 15,
+      "name": "ht08.viv",
+      "offset": 11867904,
+      "size": 58576,
+      "sha256": "3c95f78ee9cbfcaea6e65617b0124cf7ecf2fad2e8207eeccfe40dd1643b24cb",
+      "verified": true,
+      "output": "ht08.viv"
+    },
+    {
+      "index": 16,
+      "name": "ht09.viv",
+      "offset": 11926480,
+      "size": 286416,
+      "sha256": "f85be1a2c17c40b8e85af966e05e21645f276659ad9e4c009a5490ae994e1d64",
+      "verified": true,
+      "output": "ht09.viv"
+    },
+    {
+      "index": 17,
+      "name": "ht10.viv",
+      "offset": 12212896,
+      "size": 105088,
+      "sha256": "67a14f58dedbd550549370c6b4bf56af0b7263695650fab83a5e2e32888465fb",
+      "verified": true,
+      "output": "ht10.viv"
+    },
+    {
+      "index": 18,
+      "name": "ht11.viv",
+      "offset": 12317984,
+      "size": 270688,
+      "sha256": "af626a1d650b959602aa0f8729ee723196027cc66eaa821cd1a39c1db05672b5",
+      "verified": true,
+      "output": "ht11.viv"
+    },
+    {
+      "index": 19,
+      "name": "ht12.viv",
+      "offset": 12588672,
+      "size": 188640,
+      "sha256": "91654cdc14732a6e1b9122f5341c4f0879e1a30c510d06a8f3e8ce26543064fe",
+      "verified": true,
+      "output": "ht12.viv"
+    },
+    {
+      "index": 20,
+      "name": "ht13.viv",
+      "offset": 12777312,
+      "size": 465696,
+      "sha256": "9c33d38b5e0d8dd5be12bc6c30dbed597bb594b2852344a28c43e98227dfa6d0",
+      "verified": true,
+      "output": "ht13.viv"
+    },
+    {
+      "index": 21,
+      "name": "ht14.viv",
+      "offset": 13243008,
+      "size": 448464,
+      "sha256": "7d3a338417685e45247938aae9daa9642064f53ee0d54ec4a088042f51054efa",
+      "verified": true,
+      "output": "ht14.viv"
+    },
+    {
+      "index": 22,
+      "name": "ht15.viv",
+      "offset": 13691472,
+      "size": 508432,
+      "sha256": "7d1b3126b97b8eebaaaf514cc5cccb0e7bdce9911bccaefac340b47fd23c27f7",
+      "verified": true,
+      "output": "ht15.viv"
+    },
+    {
+      "index": 23,
+      "name": "ht16.viv",
+      "offset": 14199904,
+      "size": 117312,
+      "sha256": "17eec26d47dc9f85f424f2ea30c42eb096f7bd64901143cf329dd1d56d6666d3",
+      "verified": true,
+      "output": "ht16.viv"
+    },
+    {
+      "index": 24,
+      "name": "ht17.viv",
+      "offset": 14317216,
+      "size": 492912,
+      "sha256": "0dab1c1aab2d2c79ac58ef3c5df6ecc42b89f752f67e0db0c0030ea1c809bdf7",
+      "verified": true,
+      "output": "ht17.viv"
+    },
+    {
+      "index": 25,
+      "name": "ht18.viv",
+      "offset": 14810128,
+      "size": 575296,
+      "sha256": "36c092baf365877c17c257b52e49baed7e62700ca1ad89f9c651c051f5cd2962",
+      "verified": true,
+      "output": "ht18.viv"
+    },
+    {
+      "index": 26,
+      "name": "ht19.viv",
+      "offset": 15385424,
+      "size": 199408,
+      "sha256": "e7bbbd6e89ad045589e78e02297456edcc332d7ee241087316cf63aa589cbc3e",
+      "verified": true,
+      "output": "ht19.viv"
+    },
+    {
+      "index": 27,
+      "name": "ht20.viv",
+      "offset": 15584832,
+      "size": 150224,
+      "sha256": "dbc4e9c261a6a07c49b7f456a5cb151ccf8d347180e6fa9372894c9e97323473",
+      "verified": true,
+      "output": "ht20.viv"
+    },
+    {
+      "index": 28,
+      "name": "ht21.viv",
+      "offset": 15735056,
+      "size": 365360,
+      "sha256": "6c53b2e3ac3b371ddc1b800179ebb7aa750c244adb9402f6dca42e3c4a8eef54",
+      "verified": true,
+      "output": "ht21.viv"
+    },
+    {
+      "index": 29,
+      "name": "ht22.viv",
+      "offset": 16100416,
+      "size": 396176,
+      "sha256": "526c5de839d2255655438b513991a74441bb6537a4af0514c096a91c7071926f",
+      "verified": true,
+      "output": "ht22.viv"
+    },
+    {
+      "index": 30,
+      "name": "ht23.viv",
+      "offset": 16496592,
+      "size": 398448,
+      "sha256": "2b46db9185162fa02b5b5fe14b55209177657e01b392f0ee6de4f51c46c76429",
+      "verified": true,
+      "output": "ht23.viv"
+    },
+    {
+      "index": 31,
+      "name": "ht24.viv",
+      "offset": 16895040,
+      "size": 257472,
+      "sha256": "7d0511507ff3c1bb28043b57904064646abe13518ac204764f6126e1bf26fcc9",
+      "verified": true,
+      "output": "ht24.viv"
+    },
+    {
+      "index": 32,
+      "name": "ht25.viv",
+      "offset": 17152512,
+      "size": 603264,
+      "sha256": "78f7c57aafb95e7a579038984aa80645ecd49d44b1fefc5c26fb75aa1ecf09dd",
+      "verified": true,
+      "output": "ht25.viv"
+    },
+    {
+      "index": 33,
+      "name": "ht26.viv",
+      "offset": 17755776,
+      "size": 125072,
+      "sha256": "e4afc88c80c8c930fc025111f195cad0e4e3fa6d1c404757602eaf47bfaaf31d",
+      "verified": true,
+      "output": "ht26.viv"
+    },
+    {
+      "index": 34,
+      "name": "ht27.viv",
+      "offset": 17880848,
+      "size": 130368,
+      "sha256": "87d7924e9814822d0b5b6556943d8baf2391244a80a4ee8f699be92967d7fffa",
+      "verified": true,
+      "output": "ht27.viv"
+    },
+    {
+      "index": 35,
+      "name": "ht28.viv",
+      "offset": 18011216,
+      "size": 422752,
+      "sha256": "24b3bb6c38410babd0b72915d1c4c481be678fc6190cefb1787d03b5f3b0a4aa",
+      "verified": true,
+      "output": "ht28.viv"
+    },
+    {
+      "index": 36,
+      "name": "ht29.viv",
+      "offset": 18433968,
+      "size": 359952,
+      "sha256": "93df883fb1f5a78429709e4ebde32a6becda9361ddf0305c90e9d4e130d817be",
+      "verified": true,
+      "output": "ht29.viv"
+    },
+    {
+      "index": 37,
+      "name": "ht30.viv",
+      "offset": 18793920,
+      "size": 185088,
+      "sha256": "b5ce7ae53c721315a185d5d19f25f8bb263991fc146208bc76c9059db2983f01",
+      "verified": true,
+      "output": "ht30.viv"
+    },
+    {
+      "index": 38,
+      "name": "ht31.viv",
+      "offset": 18979008,
+      "size": 127856,
+      "sha256": "431e58b2a6bfc441b12a0eb806a5602be0018231395289a760895c0b4ad81bf2",
+      "verified": true,
+      "output": "ht31.viv"
+    },
+    {
+      "index": 39,
+      "name": "ht32.viv",
+      "offset": 19106864,
+      "size": 138496,
+      "sha256": "6807db6b3f369242581ce19cf42120cb52b9cdd90bc72105d9283486ee1c2fe3",
+      "verified": true,
+      "output": "ht32.viv"
+    },
+    {
+      "index": 40,
+      "name": "ht33.viv",
+      "offset": 19245360,
+      "size": 51520,
+      "sha256": "f2ef6be9e75e190aa965a9a544f813f0dc50126f87e13782e8a3be10f54c7838",
+      "verified": true,
+      "output": "ht33.viv"
+    },
+    {
+      "index": 41,
+      "name": "ht34.viv",
+      "offset": 19296880,
+      "size": 55296,
+      "sha256": "46453153bd93fe154a645d271b60ef891586867e585202a5cf02699b00939428",
+      "verified": true,
+      "output": "ht34.viv"
+    },
+    {
+      "index": 42,
+      "name": "ht35.viv",
+      "offset": 19352176,
+      "size": 110320,
+      "sha256": "444c8e9345bbf3c190037706acfd905a72e61cb2afc9174666c02dd2fa811632",
+      "verified": true,
+      "output": "ht35.viv"
+    },
+    {
+      "index": 43,
+      "name": "ht36.viv",
+      "offset": 19462496,
+      "size": 138880,
+      "sha256": "4511a0daf7302ece2dc470580a44ecaa22db6f9258b62087a5c64009fa63bc15",
+      "verified": true,
+      "output": "ht36.viv"
+    },
+    {
+      "index": 44,
+      "name": "ht37.viv",
+      "offset": 19601376,
+      "size": 183680,
+      "sha256": "d80580f649230e6fdff63872ede28125c825afc531063525ef59d098919a9857",
+      "verified": true,
+      "output": "ht37.viv"
+    },
+    {
+      "index": 45,
+      "name": "ht38.viv",
+      "offset": 19785056,
+      "size": 154160,
+      "sha256": "27ad16d61dc2bafe92bc85637579533713253bc8003b885691bfb644c7f9e698",
+      "verified": true,
+      "output": "ht38.viv"
+    },
+    {
+      "index": 46,
+      "name": "ht39.viv",
+      "offset": 19939216,
+      "size": 105088,
+      "sha256": "69425ac1fcf5f92c599289867c082dfcd99bcf089802a84f97d5ecdf413b8523",
+      "verified": true,
+      "output": "ht39.viv"
+    },
+    {
+      "index": 47,
+      "name": "jew.viv",
+      "offset": 20044304,
+      "size": 2483056,
+      "sha256": "d4c5c305ea1fe599b4a4a06b218ff6b15e9892dd2af830048151ce168aca0f26",
+      "verified": true,
+      "output": "jew.viv"
+    },
+    {
+      "index": 48,
+      "name": "jewtem.viv",
+      "offset": 22527360,
+      "size": 785968,
+      "sha256": "ff9bd3eefe85ce822a2372cebe3ab3fbbb7f0d75b380988350b8887f39c98aee",
+      "verified": true,
+      "output": "jewtem.viv"
+    },
+    {
+      "index": 49,
+      "name": "loader.ssh",
+      "offset": 23313328,
+      "size": 17840,
+      "sha256": "8bfd5c9be30bf55c0baecdc3aeafb9a5337fcc1b5f6c60be07f918e3d665e122",
+      "verified": true,
+      "output": "loader.ssh"
+    },
+    {
+      "index": 50,
+      "name": "tattoo.viv",
+      "offset": 23331168,
+      "size": 1849280,
+      "sha256": "640fc4ae54b4f24ba090311e5b6f942cbf829e93b992f6725e5f8c26cb7fef21",
+      "verified": true,
+      "output": "tattoo.viv"
+    },
+    {
+      "index": 51,
+      "name": "tattootem.viv",
+      "offset": 25180448,
+      "size": 800000,
+      "sha256": "d8ca190ccd0315e14dfd5bcb7bde6d77816695bc5c62a4cdab6e530b3fc0ee1f",
+      "verified": true,
+      "output": "tattootem.viv"
+    }
+  ]
+}

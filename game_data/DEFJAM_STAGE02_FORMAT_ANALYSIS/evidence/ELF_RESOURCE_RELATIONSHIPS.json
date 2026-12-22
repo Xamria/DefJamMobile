@@ -1,0 +1,2882 @@
+{
+  "objects": 82,
+  "errors": [],
+  "relocations_by_symbol_index": {
+    "1": 7096,
+    "11": 105,
+    "12": 89,
+    "10": 105,
+    "5": 85,
+    "6": 65,
+    "2": 84,
+    "13": 44,
+    "8": 22,
+    "7": 31,
+    "3": 16,
+    "9": 60,
+    "14": 4,
+    "4": 2
+  },
+  "zero_symbol_relocations": 0,
+  "nonzero_symbol_relocations": 7808,
+  "most_referenced_named_symbols": [
+    [
+      "__COORD4:::ColourScaleFactor",
+      77
+    ],
+    [
+      "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+      77
+    ],
+    [
+      "ClipTextureDim0__EAGLMicroCode",
+      39
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1204;SHAPENAME=0011,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      7
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1612;SHAPENAME=0018,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      7
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      6
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      6
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0003,1;",
+      6
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=378;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      6
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      5
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      5
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      5
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      5
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1201;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      5
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0013,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1194;SHAPENAME=0022,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1857;SHAPENAME=0023,1;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=325;SHAPENAME=0005,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2471;SHAPENAME=0032,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1553;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2827;SHAPENAME=0010,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2164;SHAPENAME=0017,1;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=280;SHAPENAME=0013,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1299;SHAPENAME=0009,1;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1299;SHAPENAME=0003,1;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=228;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=3036;SHAPENAME=0016,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2373;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1658;SHAPENAME=0014,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1658;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1201;SHAPENAME=0012,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=841;SHAPENAME=0024,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=639;SHAPENAME=0006,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=437;SHAPENAME=0002,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=3242;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=3242;SHAPENAME=0008,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2324;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1916;SHAPENAME=0010,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=182;SHAPENAME=0033,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=3144;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=3042;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2481;SHAPENAME=0021,1;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2481;SHAPENAME=0020,1;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=949;SHAPENAME=0037,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      4
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0040,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      3
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0039,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      3
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      3
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1139;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      3
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0041,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      3
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      3
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=120;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      3
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0003,1;",
+      3
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0001,1;",
+      3
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0000,1;",
+      3
+    ],
+    [
+      "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2569;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+      3
+    ],
+    [
+      "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0026,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+      3
+    ]
+  ],
+  "object_category_counts": {
+    "animation": 43,
+    "graphics": 82,
+    "model": 39,
+    "environment": 39
+  },
+  "object_rows": [
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose01.o",
+      "data_size": 3616,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose01",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 13,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 13,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "77d353a8faff323ae5a4ffae1d2d879de54fded29f62f197d108625618055d9b"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose01_f.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose01",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "2f596879c3d55cb898960c88f1472912601a476aa0f6fd6dc04677285373e665"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose01_h.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose01",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "b3d00ddd692e09417297e303094811c5361c91b385ab91b35da11d9e58ec3d64"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose02.o",
+      "data_size": 2320,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose02",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 13,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 13,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "2f0aef514866527af470ac56ecce9822f2cf37e23a13a9c2dbebcac163c2f37d"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose02_f.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose02",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "7219f67208d7d24f2fb0764ab3b24e7196f960f50a4287d4fcba190cb57bcf3c"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose02_h.o",
+      "data_size": 48,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose02",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 3,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 3,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "ad559415c76103eda01f6c27e6b36161300e4ea7f939bdbb0eeedf709a993c16"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose03.o",
+      "data_size": 2320,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose03",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 13,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 13,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "d705b3ebadad77697eb473ceddb4214611682ed16c00fe88c2b7cd1c7759168f"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose03_f.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose03",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "59dd6af34f22c8ab024f6132d6333476957630cb1a2124eb041ac34f4b4160ca"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose03_h.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose03",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "4be2839890e169fd915b073d4c9e8f981ebbbaad98b9470eaaf5270d580582d4"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose04.o",
+      "data_size": 2320,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose04",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 13,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 13,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "d2d4b7ac34425d0994d31adb930137bc01fc9cd157a51822408fc4f0640b8245"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose04_f.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose04",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "48791988cd15aa972aec2ffca12374395444594706d5e1c16af9a9e10ade7b8d"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose04_h.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose04",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "1eb03c10cf9728f616d98f19629ae911838f52cbd5099a637292a77d0ef93b62"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose05.o",
+      "data_size": 2320,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose05",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 13,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 13,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "3809ad453ed27e2597a7c3f9c5ff0cb7f31f8b905069d00e2840cc1fb6a1c508"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose05_f.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose05",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "8ff122dead9ecb4507def225f1309533e77521b44a8fbce20fd308ac03196479"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/fepose05_h.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::fepose05",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "7eda0243d95d316a3b0e1fc8ab11f4b200dd587d8c760312b48afb213d74e076"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/sketch_cp.o",
+      "data_size": 2320,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::sketch_cp",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 13,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 13,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "25f3740dead14179ac18deb994c19a02e5802c72e2c600a3aafc636ca3bd777b"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/sketch_cp_f.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::sketch_cp",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "4c11471928995d591996d9c10b5c8824fe3d09db34ec21f77e771816681292ec"
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV.contents/sketch_cp_h.o",
+      "data_size": 208,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::sketch_cp",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 12,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 12,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "6d19f3345bda80476cbeecb2b0230f36bb599ffd3e80b7d35463e4b60474cd3e"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t01.o",
+      "data_size": 3024,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t01_branch_env",
+        "__BBOX:::t01_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1139;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1139;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0040,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0039,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 38,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 38,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "9f3cd3161ce5c2b1013bc20fc33a76540fca1be9ee7f7311f51df35dddefba66"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t02.o",
+      "data_size": 5936,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t02_branch_env",
+        "__BBOX:::t02_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=120;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=120;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0041,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 40,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 40,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "00980e4ea3fbb3c3f535ea8ee56f10a57997d141e88fa9041f6ae8352d6a31a6"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t03.o",
+      "data_size": 88672,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0000,1;",
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t03_branch_env",
+        "__BBOX:::t03_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2569;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0001,1;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0013,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0003,1;"
+      ],
+      "relocations": 42,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 42,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "015852966d59b723e9340682094a9b98f499a0c87743ffbcb8f075a1b93eb124"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t04.o",
+      "data_size": 3152,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t04_branch_env",
+        "__BBOX:::t04_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0026,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0025,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 38,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 38,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "3463767fd8dd561d24f029d01b86a68bb9e830dd69ec022a364c876b525f4d04"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t05.o",
+      "data_size": 2720,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t05_branch_env",
+        "__BBOX:::t05_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0028,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0003,1;"
+      ],
+      "relocations": 38,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 38,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "a41f97da9127d7031d5372d1b20f22b564546d113f1bc9bfa8ffcc6885bbda7d"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t06.o",
+      "data_size": 8512,
+      "symbol_count": 11,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t06_branch_env",
+        "__BBOX:::t06_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1194;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1194;SHAPENAME=0022,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 27,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 27,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "18af81af0a5057d401b6b1b7dbd7429b4436cf261017629a4ebd7bc3b2488e64"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t07.o",
+      "data_size": 3296,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t07_branch_env",
+        "__BBOX:::t07_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0030,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0029,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 38,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 38,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "58b9e23e205d63659509a7ee626e8ea42ea995d9da69f28d00bddf1a5386c357"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t08.o",
+      "data_size": 5872,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t08_branch_env",
+        "__BBOX:::t08_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0031,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 40,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 40,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "d114dbfe8bfcee7d8102deb8c2dad877d4ee78978b3070c444ee7171a92d0a21"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t09.o",
+      "data_size": 12080,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t09_branch_env",
+        "__BBOX:::t09_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=378;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0019,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0003,1;"
+      ],
+      "relocations": 42,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 42,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "a8babf7d8179c40737bc56389e695461859894eb2a7950869a8a6e4a5296003e"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t10.o",
+      "data_size": 13408,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t10_branch_env",
+        "__BBOX:::t10_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1857;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1857;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1857;SHAPENAME=0023,1;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1857;SHAPENAME=0003,1;"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "26ebd8ce084607138829be357a22e548dd5245374a3b14af7357e8336073058f"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t11.o",
+      "data_size": 7552,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t11_branch_env",
+        "__BBOX:::t11_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=325;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=325;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=325;SHAPENAME=0005,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=325;SHAPENAME=0003,1;"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "bf949f2e798b54033b2bfda4bf47b91481723a3ff8ab50c60a963bcc1736b4bd"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t12.o",
+      "data_size": 4864,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t12_branch_env",
+        "__BBOX:::t12_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2471;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2471;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2471;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2471;SHAPENAME=0032,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 35,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 35,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "db87170fbc8b36adf1ae6e464f9775825e977b26ef295a0866a5f76950df5b44"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t13.o",
+      "data_size": 15984,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0000,1;",
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t13_branch_env",
+        "__BBOX:::t13_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=378;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0001,1;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0003,1;"
+      ],
+      "relocations": 42,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 42,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "d0c8c4f4af90230a4f75454f4a32c8c2502ca02a5a8c7fee33ab4b2b1d7dc2c3"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t14.o",
+      "data_size": 15008,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1553;SHAPENAME=0000,1;",
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t14_branch_env",
+        "__BBOX:::t14_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1553;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1553;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1553;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "43958f4bc8275730e5a799ed401168d2f0c54d81d73656d98e4a41d5c9bc4235"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t15.o",
+      "data_size": 5184,
+      "symbol_count": 11,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t15_branch_env",
+        "__BBOX:::t15_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2827;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2827;SHAPENAME=0010,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 27,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 27,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "c724a713605fd7d10f9b3ba79d7b4d9d71e855c2ad4d247ab31b979a543127dc"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t16.o",
+      "data_size": 11664,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t16_branch_env",
+        "__BBOX:::t16_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2164;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2164;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2164;SHAPENAME=0017,1;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2164;SHAPENAME=0003,1;"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "76a28c2c31808743d8159ba04397bcfa492966fbda71cd7fb63bffea3138e31d"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t17.o",
+      "data_size": 50256,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t17_branch_env",
+        "__BBOX:::t17_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=280;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=280;SHAPENAME=0001,1;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=280;SHAPENAME=0013,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=280;SHAPENAME=0003,1;"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "5afc3707d0ed967f073597610c0375690f4a7216e902e7bfea30f31c18342297"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t18.o",
+      "data_size": 28608,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t18_branch_env",
+        "__BBOX:::t18_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1299;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1299;SHAPENAME=0001,1;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1299;SHAPENAME=0009,1;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1299;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1299;SHAPENAME=0003,1;"
+      ],
+      "relocations": 43,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 43,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "88f52b7f4d12fb7b944f41c8499abce505cae7a17bfb76f7d15738b594c9a298"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t19.o",
+      "data_size": 9296,
+      "symbol_count": 15,
+      "named_symbols": [
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=228;SHAPENAME=0000,1;",
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t19_branch_env",
+        "__BBOX:::t19_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=228;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=228;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=228;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=228;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=228;SHAPENAME=0002,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 47,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 47,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "806ce1be633fd50115389a00ae0807b824f5255ffa9638cade1e41edbc0852b8"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t20.o",
+      "data_size": 14208,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t20_branch_env",
+        "__BBOX:::t20_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=3036;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3036;SHAPENAME=0016,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3036;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3036;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "b61b2b401235df5b9e18cc3b90da0d58f91989eefd181d0b04cfdee17376bc6c"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t21.o",
+      "data_size": 15616,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2373;SHAPENAME=0000,1;",
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t21_branch_env",
+        "__BBOX:::t21_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2373;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2373;SHAPENAME=0001,1;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2373;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "a9bb8f4a91daa5e5dbe88eb08135e8f265a0c80cd407ebf5f27d5aa9f9a77a20"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t22.o",
+      "data_size": 15840,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t22_branch_env",
+        "__BBOX:::t22_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1658;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1658;SHAPENAME=0014,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1658;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1658;SHAPENAME=0003,1;"
+      ],
+      "relocations": 39,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 39,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "628f912d64a678d3157d2b840c5d39b6b8d808c64cf1f191aa8c089a2c0acedc"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t23.o",
+      "data_size": 7584,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t23_branch_env",
+        "__BBOX:::t23_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1201;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1201;SHAPENAME=0001,1;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1201;SHAPENAME=0012,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1201;SHAPENAME=0003,1;"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "cf6e00ca3c6d8a0dfdb0a88961e37d827b22f20c091a2f6d3b530bd0c84568de"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t24.o",
+      "data_size": 3216,
+      "symbol_count": 11,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t24_branch_env",
+        "__BBOX:::t24_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1201;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1201;SHAPENAME=0007,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 22,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 22,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "5198eb23f5fd30ee297b70a6c0be645e3d6d6383be984f0bfd69edd43fba53ba"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t25.o",
+      "data_size": 10832,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t25_branch_env",
+        "__BBOX:::t25_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=841;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=841;SHAPENAME=0024,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=841;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=841;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "5aa7067167134107a990b962cf983b85ee98ab5dedc7e554d29331911ffb752f"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t26.o",
+      "data_size": 8128,
+      "symbol_count": 11,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t26_branch_env",
+        "__BBOX:::t26_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=639;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=639;SHAPENAME=0006,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 27,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 27,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "cf0cb3f219fc4605d86a5f25ab04681cc9b0672493b08d202bfa83f44b2eed57"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t27.o",
+      "data_size": 5888,
+      "symbol_count": 11,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t27_branch_env",
+        "__BBOX:::t27_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=437;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=437;SHAPENAME=0002,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 27,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 27,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "762f2060186cff2afa3d5edc3e81c7ad864c6798fdb07f120971f40025f8d13a"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t28.o",
+      "data_size": 17728,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t28_branch_env",
+        "__BBOX:::t28_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=3242;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3242;SHAPENAME=0001,1;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3242;SHAPENAME=0008,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3242;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3242;SHAPENAME=0003,1;"
+      ],
+      "relocations": 44,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 44,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "2276f46b8b32efcce67e76f58253e3116ded3397dbdbeb9df6178f4baa817f97"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t29.o",
+      "data_size": 19216,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t29_branch_env",
+        "__BBOX:::t29_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2324;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2324;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2324;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2324;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 37,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 37,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "d2dbeaf93d577d27e29e98dd59bc9c442939b31dd06d943163162947ff205b1e"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t30.o",
+      "data_size": 4112,
+      "symbol_count": 12,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t30_branch_env",
+        "__BBOX:::t30_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1916;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1916;SHAPENAME=0015,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1916;SHAPENAME=0010,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 32,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 32,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "e5f7214b3528bd5f82d8d5a8f02d801603f06f4c17ee229a6ace503a9ad258a6"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t31.o",
+      "data_size": 26432,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t31_branch_env",
+        "__BBOX:::t31_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1204;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1204;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1204;SHAPENAME=0011,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1204;SHAPENAME=0003,1;"
+      ],
+      "relocations": 42,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 42,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "6e8391ed57ba2346231f50dafb871a82102ddd415e079d1c785fb085ee8f5c91"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t32.o",
+      "data_size": 13264,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t32_branch_env",
+        "__BBOX:::t32_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=182;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=182;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=182;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=182;SHAPENAME=0033,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 35,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 35,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "e39513916ba04d866644d2449dd250f6702d7d506b6f6460b00e3cd6920c07d6"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t33.o",
+      "data_size": 3456,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t33_branch_env",
+        "__BBOX:::t33_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=3245;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=3245;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3245;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3245;SHAPENAME=0034,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 32,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 32,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "b93618c0d2a7928b103147155e2bc9773bf7de98edb2914391ab84e93294eeac"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t34.o",
+      "data_size": 6144,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t34_branch_env",
+        "__BBOX:::t34_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=3144;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=3144;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3144;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3144;SHAPENAME=0035,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3144;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 40,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 40,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "0e9fc58699ce3567af1ba5da2b71ee33a4315236268efb8dac047e38e1cb2f97"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t35.o",
+      "data_size": 6144,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t35_branch_env",
+        "__BBOX:::t35_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=3042;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=3042;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3042;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3042;SHAPENAME=0036,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=3042;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 40,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 40,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "39debab46cdacfc6c587a53eb60fefec077851780bad7acee5f5eee64c81f79a"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t36.o",
+      "data_size": 14016,
+      "symbol_count": 15,
+      "named_symbols": [
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2481;SHAPENAME=0000,1;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2481;SHAPENAME=0020,1;",
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t36_branch_env",
+        "__BBOX:::t36_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2481;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2481;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2481;SHAPENAME=0021,1;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=2481;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 48,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 48,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "3675c0f5127c01fe9905cd33228c90a4ea171575a79ce3815f5109433c689a19"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t37.o",
+      "data_size": 18656,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1612;SHAPENAME=0018,1;",
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t37_branch_env",
+        "__BBOX:::t37_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1612;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1612;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1612;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=1612;SHAPENAME=0018,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 46,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 46,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "b13783317803763ff9e364032157c684c57d2552ad2e0ef13b500a3e0b80e7a0"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t38.o",
+      "data_size": 10048,
+      "symbol_count": 13,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t38_branch_env",
+        "__BBOX:::t38_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=949;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=949;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=949;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=949;SHAPENAME=0037,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix"
+      ],
+      "relocations": 35,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 35,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "9f17f80db2705c46d79371ca961a7505e48d3cc2f6f33bb041f5d23ed67fcdf1"
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV.contents/t39.o",
+      "data_size": 2656,
+      "symbol_count": 14,
+      "named_symbols": [
+        "__COORD4:::ColourScaleFactor",
+        "__Model:::t39_branch_env",
+        "__BBOX:::t39_branch_env",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=747;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=747;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4",
+        "ClipTextureDim0__EAGLMicroCode",
+        "ClipTextureDim",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=747;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=747;SHAPENAME=0038,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;",
+        "__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix",
+        "__EAGL::TAR:::RUNTIME_ALLOC::UID=747;SHAPENAME=0003,1;"
+      ],
+      "relocations": 38,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 38,
+      "categories": [
+        "model",
+        "graphics",
+        "environment"
+      ],
+      "data_sha256": "1117c02ebf888c451ce88114b382be2858c161df4afcebc66013dba8abf71ffd"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1A.VIV.contents/crowdanim.o",
+      "data_size": 42160,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 206,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 206,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "adf0a3c6b5fc740c2025115fa58a8a2a57c22a93a055fec517e6cdaa1cea1056"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1B1.VIV.contents/crowdanim.o",
+      "data_size": 32336,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 148,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 148,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "c13b4220441316b9d2386bbbb481f58a9a983ce649cf8ae1de25201edc6ddbad"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1B2.VIV.contents/crowdanim.o",
+      "data_size": 30304,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 133,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 133,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "8d04c837da2cbda2fad69a12fd1bb0e5c16763cff1ee62ce2e4097629a174187"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1B3.VIV.contents/crowdanim.o",
+      "data_size": 22480,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 106,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 106,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "bed909a99bc5a71023ab0ebea3854d4d1953eb87b45fd1bb06229d791bb7cebb"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1B4.VIV.contents/crowdanim.o",
+      "data_size": 29152,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 123,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 123,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "0ba2f125fad90b3c1586af2089fee78a5ab375f992fa564d259e01d430c160bc"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1C.VIV.contents/crowdanim.o",
+      "data_size": 37872,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 194,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 194,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "04cd1144f45cb028a5bf70e8567c7bca9419f729e3362d56bb84ba2cb1772e9a"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1D.VIV.contents/crowdanim.o",
+      "data_size": 18608,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 106,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 106,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "56137c9b5dafb31c8c3206f09953204d747dc4d317465f8c24850b560f4671c0"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2A.VIV.contents/crowdanim.o",
+      "data_size": 22544,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 93,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 93,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "f15d5a70817fe94787c1a6c2d1853870175ff1053a5e5875aa3aad97a73b8dfb"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2B.VIV.contents/crowdanim.o",
+      "data_size": 14704,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 63,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 63,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "84a2753a38517aa39b3bea92d58cad541e833280e6e57156d39cb6490579fa54"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2C.VIV.contents/crowdanim.o",
+      "data_size": 22080,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 93,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 93,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "9bb3221dc15dad0caf703c825ff50831c29a19d6028b73f33d08af25a18327c0"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2D.VIV.contents/crowdanim.o",
+      "data_size": 17120,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 63,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 63,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "fda298a78b331c96d0cae3b470f360841881b1a123921a05b0cdbf5a1fdf4164"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2E.VIV.contents/crowdanim.o",
+      "data_size": 20384,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 78,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 78,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "edad42764d2971a6cc0a6ceb04997725e961ff360e903da818d8ab8dc42aaf9a"
+    },
+    {
+      "path": "ASSETS/CINEMA/GF3A.VIV.contents/crowdanim.o",
+      "data_size": 14832,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 74,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 74,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "6eee3b15278714c0d51c6001e5cf7fde528fb5f2872d68e19fa0821a55602288"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC00.VIV.contents/crowdanim.o",
+      "data_size": 86352,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 418,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 418,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "0e3eac9ed011caf712a33437e710c5e5dd8e422f17463fc85a3c99bad9536770"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC03.VIV.contents/crowdanim.o",
+      "data_size": 82304,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 427,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 427,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "5c68ec413e109c05df1e9ac3f8f26ef53beedfeb91e08f165100590373c4771e"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC05.VIV.contents/crowdanim.o",
+      "data_size": 106768,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 534,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 534,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "5c2faaa868443d10fc89795622a427257815bb75baed2b2ed6d2e985de51ef7b"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC06.VIV.contents/crowdanim.o",
+      "data_size": 87872,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 487,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 487,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "96d19e524f54a1c62606ac8aec2138c142fec70b5ee12adae23abf31a89b185d"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC07A.VIV.contents/crowdanim.o",
+      "data_size": 125584,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 737,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 737,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "01164ecc49d6539530550af16c0cc545d50d971f3e3bc655976987039608cb54"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC09.VIV.contents/crowdanim.o",
+      "data_size": 69264,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 345,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 345,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "0b9d8567c57d3098152cf6e1178023fc9a3d6aa00a0438b1312c6a02fb336228"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC10.VIV.contents/crowdanim.o",
+      "data_size": 55952,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 282,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 282,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "857803f75bcc79ec645bf6faf978eda2a9b3022a3183d08f3da28d662e9b057c"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC11.VIV.contents/crowdanim.o",
+      "data_size": 32512,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 164,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 164,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "07718c4fd743e204a639f494cc2edad406ca2f9b68ee93adbd270113eb5d7a41"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC13.VIV.contents/crowdanim.o",
+      "data_size": 58752,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 305,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 305,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "b218a19e3eef99265755c1074deb60692bfc73403fbe0f116d70d7896e597d1c"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC15.VIV.contents/crowdanim.o",
+      "data_size": 35568,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 152,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 152,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "89771033f3d7b912c5d7fb69da9afb44cc83a871fcef5332eab4737b8eab73de"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC16.VIV.contents/crowdanim.o",
+      "data_size": 79008,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 401,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 401,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "a37777ddae7a5fa471877aca82171b02c7d2bb7ebad634594456282d799f555a"
+    },
+    {
+      "path": "ASSETS/CINEMA/SC17.VIV.contents/crowdanim.o",
+      "data_size": 79392,
+      "symbol_count": 4,
+      "named_symbols": [
+        "__AnimationBank:::crowdbank",
+        "__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4"
+      ],
+      "relocations": 409,
+      "zero_symbol_relocations": 0,
+      "nonzero_symbol_relocations": 409,
+      "categories": [
+        "animation",
+        "graphics"
+      ],
+      "data_sha256": "fb8b9e43d552a2712af944220a5e24cda2f71dfd9a277ad2aab869d8e57907fd"
+    }
+  ],
+  "ord_orl_pairs": 306,
+  "pairs_with_same_stem_o_anywhere": 0,
+  "ord_repeated_blocks": [
+    {
+      "block": "4c4601010100140003030100081c0002",
+      "count": 145,
+      "sample_offset": 8
+    },
+    {
+      "block": "4c4601010100140003030100081c00e1",
+      "count": 126,
+      "sample_offset": 8
+    },
+    {
+      "block": "c0e17f454c4601010100140003030100",
+      "count": 31,
+      "sample_offset": 4
+    },
+    {
+      "block": "f0e17f454c4601010100140003030100",
+      "count": 25,
+      "sample_offset": 4
+    },
+    {
+      "block": "4c460101010014000303010008870000",
+      "count": 24,
+      "sample_offset": 8
+    },
+    {
+      "block": "e0e17f454c4601010100140003030100",
+      "count": 23,
+      "sample_offset": 4
+    },
+    {
+      "block": "20e17f454c4601010100140003030100",
+      "count": 21,
+      "sample_offset": 4
+    },
+    {
+      "block": "90e17f454c4601010100140003030100",
+      "count": 21,
+      "sample_offset": 4
+    },
+    {
+      "block": "50e17f454c4601010100140003030100",
+      "count": 21,
+      "sample_offset": 4
+    },
+    {
+      "block": "80e17f454c4601010100140003030100",
+      "count": 21,
+      "sample_offset": 4
+    },
+    {
+      "block": "00e17f454c4601010100140003030100",
+      "count": 20,
+      "sample_offset": 4
+    },
+    {
+      "block": "a0e17f454c4601010100140003030100",
+      "count": 19,
+      "sample_offset": 4
+    },
+    {
+      "block": "40e17f454c4601010100140003030100",
+      "count": 17,
+      "sample_offset": 4
+    },
+    {
+      "block": "70e17f454c4601010100140003030100",
+      "count": 16,
+      "sample_offset": 4
+    },
+    {
+      "block": "60e17f454c4601010100140003030100",
+      "count": 15,
+      "sample_offset": 4
+    },
+    {
+      "block": "d0e17f454c4601010100140003030100",
+      "count": 14,
+      "sample_offset": 4
+    },
+    {
+      "block": "10e17f454c4601010100140003030100",
+      "count": 14,
+      "sample_offset": 4
+    },
+    {
+      "block": "30e17f454c4601010100140003030100",
+      "count": 14,
+      "sample_offset": 4
+    },
+    {
+      "block": "b0e17f454c4601010100140003030100",
+      "count": 13,
+      "sample_offset": 4
+    },
+    {
+      "block": "10fb0224c0e17f454c46010101001400",
+      "count": 10,
+      "sample_offset": 0
+    },
+    {
+      "block": "0100140003030100081c00e1d0490200",
+      "count": 10,
+      "sample_offset": 12
+    },
+    {
+      "block": "03030100081c00e1d049020000409220",
+      "count": 10,
+      "sample_offset": 16
+    },
+    {
+      "block": "4c4601010100140003030100081c0006",
+      "count": 8,
+      "sample_offset": 8
+    },
+    {
+      "block": "10fb0a0280e17f454c46010101001400",
+      "count": 3,
+      "sample_offset": 0
+    },
+    {
+      "block": "0100140003030100081c00e150910a00",
+      "count": 3,
+      "sample_offset": 12
+    },
+    {
+      "block": "03030100081c00e150910a0000409220",
+      "count": 3,
+      "sample_offset": 16
+    },
+    {
+      "block": "10fb0ba9c0e17f454c46010101001400",
+      "count": 3,
+      "sample_offset": 0
+    },
+    {
+      "block": "0100140003030100081c00e170640c00",
+      "count": 3,
+      "sample_offset": 12
+    },
+    {
+      "block": "03030100081c00e170640c0000409220",
+      "count": 3,
+      "sample_offset": 16
+    },
+    {
+      "block": "10fb002dc0e17f454c46010101001400",
+      "count": 2,
+      "sample_offset": 0
+    }
+  ],
+  "orl_repeated_blocks": [
+    {
+      "block": "64617461002e73687374727461620009",
+      "count": 305,
+      "sample_offset": 8
+    },
+    {
+      "block": "002e7368737472746162000914070a07",
+      "count": 305,
+      "sample_offset": 12
+    },
+    {
+      "block": "737472746162000914070a07796d0f23",
+      "count": 305,
+      "sample_offset": 16
+    },
+    {
+      "block": "00e3002e64617461002e736873747274",
+      "count": 121,
+      "sample_offset": 4
+    },
+    {
+      "block": "10fb000300e3002e64617461002e7368",
+      "count": 104,
+      "sample_offset": 0
+    },
+    {
+      "block": "f0e3002e64617461002e736873747274",
+      "count": 68,
+      "sample_offset": 4
+    },
+    {
+      "block": "10fb0002f0e3002e64617461002e7368",
+      "count": 60,
+      "sample_offset": 0
+    },
+    {
+      "block": "80e3002e64617461002e736873747274",
+      "count": 14,
+      "sample_offset": 4
+    },
+    {
+      "block": "50e3002e64617461002e736873747274",
+      "count": 12,
+      "sample_offset": 4
+    },
+    {
+      "block": "10e3002e64617461002e736873747274",
+      "count": 11,
+      "sample_offset": 4
+    },
+    {
+      "block": "10fb002600e3002e64617461002e7368",
+      "count": 10,
+      "sample_offset": 0
+    },
+    {
+      "block": "70e3002e64617461002e736873747274",
+      "count": 10,
+      "sample_offset": 4
+    },
+    {
+      "block": "b0e3002e64617461002e736873747274",
+      "count": 10,
+      "sample_offset": 4
+    },
+    {
+      "block": "a0e3002e64617461002e736873747274",
+      "count": 9,
+      "sample_offset": 4
+    },
+    {
+      "block": "c0e3002e64617461002e736873747274",
+      "count": 8,
+      "sample_offset": 4
+    },
+    {
+      "block": "20e3002e64617461002e736873747274",
+      "count": 8,
+      "sample_offset": 4
+    },
+    {
+      "block": "40e3002e64617461002e736873747274",
+      "count": 7,
+      "sample_offset": 4
+    },
+    {
+      "block": "90e3002e64617461002e736873747274",
+      "count": 6,
+      "sample_offset": 4
+    },
+    {
+      "block": "30e3002e64617461002e736873747274",
+      "count": 6,
+      "sample_offset": 4
+    },
+    {
+      "block": "60e3002e64617461002e736873747274",
+      "count": 6,
+      "sample_offset": 4
+    },
+    {
+      "block": "e0e3002e64617461002e736873747274",
+      "count": 5,
+      "sample_offset": 4
+    },
+    {
+      "block": "d0e3002e64617461002e736873747274",
+      "count": 4,
+      "sample_offset": 4
+    },
+    {
+      "block": "10fb008fc0e3002e64617461002e7368",
+      "count": 3,
+      "sample_offset": 0
+    },
+    {
+      "block": "10fb007d70e3002e64617461002e7368",
+      "count": 3,
+      "sample_offset": 0
+    },
+    {
+      "block": "10fb00bba0e3002e64617461002e7368",
+      "count": 3,
+      "sample_offset": 0
+    },
+    {
+      "block": "10fb00ba00e3002e64617461002e7368",
+      "count": 2,
+      "sample_offset": 0
+    },
+    {
+      "block": "10fb007fe0e3002e64617461002e7368",
+      "count": 2,
+      "sample_offset": 0
+    },
+    {
+      "block": "10fb009210e3002e64617461002e7368",
+      "count": 2,
+      "sample_offset": 0
+    },
+    {
+      "block": "10fb007890e3002e64617461002e7368",
+      "count": 2,
+      "sample_offset": 0
+    },
+    {
+      "block": "10fb0074c0e3002e64617461002e7368",
+      "count": 2,
+      "sample_offset": 0
+    }
+  ],
+  "pair_samples": [
+    {
+      "name": "base00",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents",
+      "ord": {
+        "size": 2197856,
+        "sha256": "33291cd6387763a65943a01b5052520abc4d46fd5d338ae25902ffc50821570b",
+        "prefix": "7f454c4601010100000000000000000001000800010000000000000000000000",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 220656,
+        "sha256": "b3925df5982f17ca750ee15992676f41e9ec41a71958f3c6a5f4fe15bd985a34",
+        "prefix": "002e64617461002e7368737472746162002e737472746162002e73796d746162",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N0607_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 9722,
+        "sha256": "7613b87b769acdd626fe210edbf4cf97d1f2c146861c05170f957a011dd7c1fa",
+        "prefix": "10fb002920e17f454c4601010100140003030100081c000204302be040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 347,
+        "sha256": "5330ac4db6332330bdc439bc63830dc5939515b6a0674a3533c36ae35b653133",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N0607_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 10458,
+        "sha256": "c0b22b0fd0176aaf760f80ba15add5a736dd7b037e5295f61ea0a0957289787f",
+        "prefix": "10fb002bf0e17f454c46010101001400030301000887000001032ee040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 345,
+        "sha256": "b9e7b0efcef02a27d351df0c417160053eddff40fb3b4a739ad6add38bc835e1",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N0683_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 22867,
+        "sha256": "0640665cd4022a21e145423bea97635a3c6e23ebe5a7f5713c51a16d4ffc25b1",
+        "prefix": "10fb0062e0e17f454c4601010100140003030100081c000204f064e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 340,
+        "sha256": "e9df31ccd9cffb211ff55c7751d55519e74190e9228e11e7ab510212edd35bd6",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N0683_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 23258,
+        "sha256": "a99df171d24aab654143d7c326c9e195b794c4a9cde5cb816a067855e2f797d5",
+        "prefix": "10fb0064f0e17f454c460101010014000303010008870000010367e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 343,
+        "sha256": "2c86469a43a6b1123c59cd0b18b232788b6a3b0b4171e6332566547e4682190e",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06E4_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 7125,
+        "sha256": "35f7c32b9bfa7e2d984fb1b25877cd85302ffd1242367c9cfaf496512db81543",
+        "prefix": "10fb001d90e17f454c4601010100140003030100081c000204a01fe040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 339,
+        "sha256": "f3eb4d94a6306db8d8e995cfe0276bd68d8d0bcb99aa9664ca39b6c27c31ea6b",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06E4_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 7926,
+        "sha256": "eb1354b9891802488c616f49c34633ab95206b2d1868b0c1daff58a8ae95d69a",
+        "prefix": "10fb0020d0e17f454c4601010100140003030100081c000204e022e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 344,
+        "sha256": "05345efe21087b00ecf78bbbbbbe9fc721b7445f2dc0e0858de062dc2d3c2c00",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06E9_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 7492,
+        "sha256": "abaef7e6142056839c9f37ef9034a5e133c56b87698bc423545f3048bf28d3b3",
+        "prefix": "10fb001ff0e17f454c460101010014000303010008870000010322e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 343,
+        "sha256": "ce6defc5657242f3767def01b2669b25c9b28db64191aec6a56a4b80f269066a",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06E9_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 8359,
+        "sha256": "ede7659b8e61dd9b4ba15325f1a4ca6357cc32036e668711898533c2182ad636",
+        "prefix": "10fb0023d0e17f454c4601010100140003030100081c000204e025e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 344,
+        "sha256": "d7f34b44f700b57635f57d570db8160b659a6a1248ec810127aea76351067338",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06F1_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 14508,
+        "sha256": "6fd86a0f3f56f1b1feea5acfd704ada16aab083e06672269d6f3ab1050ec4977",
+        "prefix": "10fb003ed0e17f454c4601010100140003030100081c000204d040e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 335,
+        "sha256": "8d2d9db33c5f003de0721031cae4373b0b9a6570b6509902aa744a19a2e991c6",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06F1_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 10599,
+        "sha256": "ef4df0230ef1363fa04ea11b33085f8e23dd6e4757ceb10842e23ad6b9779d32",
+        "prefix": "10fb002dc0e17f454c4601010100140003030100081c000204d02fe040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 341,
+        "sha256": "294f392ad6628915594bef82af37a7e6957757786517682d43578729732161ae",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06F4_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 32705,
+        "sha256": "506521f17a0ce5c660a72d8250cdcadeb39b61d6eceac0bd38a9223b5e4da62a",
+        "prefix": "10fb0091c0e17f454c4601010100140003030100081c000204c093e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 328,
+        "sha256": "54b7c210e7932a3a3f0e958c349d2a21c862fdfc92d118e228a67aa298611cad",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06F4_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 23666,
+        "sha256": "2f0babe16c2c9654e1456e5441a1754ae1e3f43b4204f157ff9f01908ddbaa7f",
+        "prefix": "10fb006af0e17f454c4601010100140003030100081c000204f06ce040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 332,
+        "sha256": "33feec6b2107f0971beb5057eee79f272f10000012e4c8b55e2f753018be8806",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06G1_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 13396,
+        "sha256": "64eb43d7426a1555abc25c39e0f34c3707209afa1160bd67a66fc8b9a034961e",
+        "prefix": "10fb003d10e17f454c4601010100140003030100081c000204103fe040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 335,
+        "sha256": "3b315a5d52e85c6d5bf13bdd2e8cbacfee4b0ee6a5acaeefff08c4c7bce3a044",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06G1_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 10216,
+        "sha256": "9c3a1753a4c0b22b008394b30ce56c21d694adfab704406c1343c5e81ea6f290",
+        "prefix": "10fb002e70e17f454c4601010100140003030100081c0002048030e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 346,
+        "sha256": "e7858a85736e7f4a4667a6a03a06741bbc108602c2f9e10ecf1d805e0a19e450",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06G3_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 9528,
+        "sha256": "62e7f01918f7caccbb62c9b546211b4b6b7242cc4a53d99aaf70b9a0e94326cb",
+        "prefix": "10fb0027f0e17f454c46010101001400030301000887000001032ae040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 343,
+        "sha256": "b9a2a45d91281377c7dd1754f07bffb7eb69c1612ddbd6c78a970796ffc73a5e",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06G3_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 10511,
+        "sha256": "e8d751150f01607b93900658bde2e71eabc3c511e3a3ff82cc485004a7eca98f",
+        "prefix": "10fb002d00e17f454c4601010100140003030100081c000204102fe040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 340,
+        "sha256": "66dd4c1caa76a66579d08495fb5fb2a682831a1bac6b9985d47cf4596ed06de8",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06G4_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 7260,
+        "sha256": "99f8e734767a2bc793c4f9a58c67ca6c8ccc638f594c2fdbc961690e3fccbe55",
+        "prefix": "10fb001f20e17f454c4601010100140003030100081c0002042021e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 330,
+        "sha256": "9c796bb08d59321ea6cf06904e790289c613678547cdadc27600948f320159ce",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06G4_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 5323,
+        "sha256": "d981cebb93b89bbc99888a5b71f6df5546b6ed022a63705944304c7aa39bd002",
+        "prefix": "10fb0016b0e17f454c4601010100140003030100081c000204c018e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 342,
+        "sha256": "0bf1c9c7ff2d75b0044dd6bdb15607f5bbcc38e3630c38c36633a953356aecb9",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06H2_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 22414,
+        "sha256": "ee6080510eb84bed8610541d3a161c97fe9ad77565539161cbf8583a696aa5c2",
+        "prefix": "10fb006020e17f454c4601010100140003030100081c0002042062e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 336,
+        "sha256": "f9832f351434c009291aefb4f7dc4a41dae902972acf80f01e5052c5f697ceaa",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06H2_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 23027,
+        "sha256": "26f562b944af9c1abcfe76408bd7ffc68723bd75f79e8290fcca3ecd3914b86a",
+        "prefix": "10fb0060b0e17f454c4601010100140003030100081c000204b062e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 335,
+        "sha256": "ee6c09212177d3d0e31af7d1762fe6b88b52de1476fb6d29a4bfaf348edb0b43",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06H3_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 19010,
+        "sha256": "2994dffb71849b5f384e34b18ad2ad772907bf744a35aecb3a2db7927eaad18c",
+        "prefix": "10fb005500e17f454c4601010100140003030100081c0002041057e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 339,
+        "sha256": "0bdc6dc925e8bb9a84dc2acf19c35a407e8132bbcc58486f2921db393ea3b489",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06H3_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 19128,
+        "sha256": "89cd20a6d31b77676c6c5d7db2c96235b23b5015fb5d64d36aca6311d5b3aca9",
+        "prefix": "10fb0056c0e17f454c4601010100140003030100081c000204d058e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 338,
+        "sha256": "f39a8b117474f95d27ee63689eca4fed36c1311ab8d712940eb9714459bc5c24",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06H5_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 10339,
+        "sha256": "a4310a0af06a43930116f1a3e7cd315ff28e35dfd948625028975d4f23215b0a",
+        "prefix": "10fb002d30e17f454c4601010100140003030100081c000204302fe040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 334,
+        "sha256": "7df42612a5319f50a44c7ef36fb81579d7afd833455d5a80e329fca94a4a847b",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06H5_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 7262,
+        "sha256": "c3e7b8ab854826f92e40f919ab3972275628cc4eae03aecd87da0df4136e7e3b",
+        "prefix": "10fb001f50e17f454c4601010100140003030100081c0002046021e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 346,
+        "sha256": "91fde652435dbcab2b85c7ba27707c9e73b5d6e6d6d036d3f1be2487d54b556c",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06i0_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 21980,
+        "sha256": "82e2d6c386ffb2e52bb3134cb5f84bbdc08d2cfe0b0fb7b05536f711711e1093",
+        "prefix": "10fb005f70e17f454c4601010100140003030100081c0002047061e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 333,
+        "sha256": "8c7360183c5d70cbc4e7199a806ef95272b27d05460f462bf069b7de930f834b",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06i0_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 15671,
+        "sha256": "0600cf06ab6f82c6a1fa4f4b7693a4051f4432d6122e0f1390d94ea4b19eac20",
+        "prefix": "10fb0041b0e17f454c4601010100140003030100081c000204c043e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 340,
+        "sha256": "2d5b561ed97b01260a541d8a7a2ff69ede25e9a44114ed4e1fdef6f5b3c2174a",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06I4_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 15823,
+        "sha256": "393a542af53b9c7cfe53a8e2fccc33a59bb64102e2b944e1472611aa9586c765",
+        "prefix": "10fb0042e0e17f454c4601010100140003030100081c000204f044e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 341,
+        "sha256": "d84ca99e9b8ad188011b1f387bd772b318e7429d6f92d04449cf6a62f45ee2fb",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06I4_B",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 16682,
+        "sha256": "e48c7d9aa87feb4a860ac91551f718d3d679a5a667726740dbec175c4e01e9b6",
+        "prefix": "10fb004670e17f454c4601010100140003030100081c0002048048e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 345,
+        "sha256": "b55bcdfdb8503a8cae2a7ee70eda93da7e23d277b29ef111722730d73ffc0383",
+        "prefix": "10fb000300e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    },
+    {
+      "name": "N06I6_A",
+      "directory": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents",
+      "ord": {
+        "size": 39654,
+        "sha256": "29e6020ccc5933c07cb9397c2c1921f408162e2018131463ef6e86c79d158bba",
+        "prefix": "10fb00ae90e17f454c4601010100140003030100081c00020490b0e040922034",
+        "stem_matches_o": []
+      },
+      "orl": {
+        "size": 329,
+        "sha256": "8018b7d374e34864d81f279e347aea5aa820bfc39ec09293272bdad3e92b5a42",
+        "prefix": "10fb0002f0e3002e64617461002e7368737472746162000914070a07796d0f23",
+        "stem_matches_o": []
+      },
+      "same_directory_o": []
+    }
+  ]
+}

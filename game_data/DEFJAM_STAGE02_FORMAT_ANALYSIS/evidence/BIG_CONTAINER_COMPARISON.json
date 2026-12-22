@@ -1,0 +1,206 @@
+[
+  {
+    "file": "MOTION/WRES_ALL.VIV",
+    "magic": "BIGF",
+    "size": 64166308,
+    "size_le": 64166308,
+    "size_be": 2753155843,
+    "count_be": 423,
+    "field_0c_be": 8484,
+    "first_offset": 8496,
+    "first_size": 578,
+    "parsed": 423,
+    "count_matches": true,
+    "all_inside": true,
+    "monotonic": true,
+    "overlaps": [],
+    "errors": [],
+    "first_records": [
+      {
+        "index": 0,
+        "name": "wres001.mnl",
+        "offset": 8496,
+        "size": 578,
+        "end": 9074,
+        "inside": true
+      },
+      {
+        "index": 1,
+        "name": "wres001.ord",
+        "offset": 9088,
+        "size": 710497,
+        "end": 719585,
+        "inside": true
+      },
+      {
+        "index": 2,
+        "name": "wres001.orl",
+        "offset": 719600,
+        "size": 18030,
+        "end": 737630,
+        "inside": true
+      }
+    ],
+    "last_record": {
+      "index": 422,
+      "name": "wres141.orl",
+      "offset": 64154608,
+      "size": 11700,
+      "end": 64166308,
+      "inside": true
+    }
+  },
+  {
+    "file": "AUDIO/MUSIC0.VIV",
+    "magic": "BIGF",
+    "size": 135024872,
+    "size_le": 135024872,
+    "size_be": 3897560072,
+    "count_be": 28,
+    "field_0c_be": 1040,
+    "first_offset": 1040,
+    "first_size": 525952,
+    "parsed": 28,
+    "count_matches": true,
+    "all_inside": true,
+    "monotonic": true,
+    "overlaps": [],
+    "errors": [],
+    "first_records": [
+      {
+        "index": 0,
+        "name": "music\\amermostwant\\loading0.mus",
+        "offset": 1040,
+        "size": 525952,
+        "end": 526992,
+        "inside": true
+      },
+      {
+        "index": 1,
+        "name": "music\\amermostwant\\main.mus",
+        "offset": 526992,
+        "size": 18535040,
+        "end": 19062032,
+        "inside": true
+      },
+      {
+        "index": 2,
+        "name": "music\\amermostwant\\overlay0.mus",
+        "offset": 19062032,
+        "size": 205632,
+        "end": 19267664,
+        "inside": true
+      }
+    ],
+    "last_record": {
+      "index": 27,
+      "name": "music\\cnnyessir\\tune.mpf",
+      "offset": 135006500,
+      "size": 18372,
+      "end": 135024872,
+      "inside": true
+    }
+  },
+  {
+    "file": "SCREENS/SCREENS.VIV",
+    "magic": "BIG4",
+    "size": 127032960,
+    "size_le": 127032960,
+    "size_be": 2153681415,
+    "count_be": 8798,
+    "field_0c_be": 439851,
+    "first_offset": 439872,
+    "first_size": 12310,
+    "parsed": 8798,
+    "count_matches": true,
+    "all_inside": true,
+    "monotonic": true,
+    "overlaps": [],
+    "errors": [],
+    "first_records": [
+      {
+        "index": 0,
+        "name": "screens/beloader.big",
+        "offset": 439872,
+        "size": 12310,
+        "end": 452182,
+        "inside": true
+      },
+      {
+        "index": 1,
+        "name": "screens/demoLoad.big",
+        "offset": 452224,
+        "size": 19584,
+        "end": 471808,
+        "inside": true
+      },
+      {
+        "index": 2,
+        "name": "screens/error.big",
+        "offset": 471808,
+        "size": 6197,
+        "end": 478005,
+        "inside": true
+      }
+    ],
+    "last_record": {
+      "index": 8797,
+      "name": "screens/_art/thumb01.big",
+      "offset": 126862208,
+      "size": 170626,
+      "end": 127032834,
+      "inside": true
+    }
+  },
+  {
+    "file": "ASSETS/EISC.VIV",
+    "magic": "BIG4",
+    "size": 1061835,
+    "size_le": 1061835,
+    "size_be": 3409121280,
+    "count_be": 28,
+    "field_0c_be": 548,
+    "first_offset": 560,
+    "first_size": 25127,
+    "parsed": 28,
+    "count_matches": true,
+    "all_inside": true,
+    "monotonic": true,
+    "overlaps": [],
+    "errors": [],
+    "first_records": [
+      {
+        "index": 0,
+        "name": "v2sd_1.o",
+        "offset": 560,
+        "size": 25127,
+        "end": 25687,
+        "inside": true
+      },
+      {
+        "index": 1,
+        "name": "v2sd_1EA.o",
+        "offset": 25696,
+        "size": 25361,
+        "end": 51057,
+        "inside": true
+      },
+      {
+        "index": 2,
+        "name": "v2sd_2.o",
+        "offset": 51072,
+        "size": 24926,
+        "end": 75998,
+        "inside": true
+      }
+    ],
+    "last_record": {
+      "index": 27,
+      "name": "fspose.o",
+      "offset": 1059648,
+      "size": 2187,
+      "end": 1061835,
+      "inside": true
+    }
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "container": "ASSETS/FEPOSES.VIV",
+  "magic": "BIGF",
+  "source_size": 28640,
+  "summary": {
+    "entries": 18,
+    "bytes": 28240,
+    "written_bytes": 28240,
+    "duplicate_entries": 0,
+    "verified": 18
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "fepose01.o",
+      "offset": 400,
+      "size": 4224,
+      "sha256": "491231ff84a0ee38a455ac001c11ecfd3162de62898206aabc90fc7b2b50c83a",
+      "verified": true,
+      "output": "fepose01.o"
+    },
+    {
+      "index": 1,
+      "name": "fepose01_f.o",
+      "offset": 4624,
+      "size": 800,
+      "sha256": "4918af9e53978f84107624997bca11856765dab70dbf0581775b0bb7c336c7e0",
+      "verified": true,
+      "output": "fepose01_f.o"
+    },
+    {
+      "index": 2,
+      "name": "fepose01_h.o",
+      "offset": 5424,
+      "size": 800,
+      "sha256": "db0b9cc1f70b5cd0ce3f9fd68932542845d72457667b2f7cfe29d4305fd91db3",
+      "verified": true,
+      "output": "fepose01_h.o"
+    },
+    {
+      "index": 3,
+      "name": "fepose02.o",
+      "offset": 6224,
+      "size": 2928,
+      "sha256": "fd472e63e00e5a8205ee04217f8badf738be1787e41e0d7fcb3f3343b42592e3",
+      "verified": true,
+      "output": "fepose02.o"
+    },
+    {
+      "index": 4,
+      "name": "fepose02_f.o",
+      "offset": 9152,
+      "size": 800,
+      "sha256": "b8f23b11b5cef9bf59b58d9fb73fbf0a56884351fd47f41dc49f214cfa52b44c",
+      "verified": true,
+      "output": "fepose02_f.o"
+    },
+    {
+      "index": 5,
+      "name": "fepose02_h.o",
+      "offset": 9952,
+      "size": 576,
+      "sha256": "d226dd393c84fbd323b62dab347b82fd40c581a668da338bc69f392100545e0f",
+      "verified": true,
+      "output": "fepose02_h.o"
+    },
+    {
+      "index": 6,
+      "name": "fepose03.o",
+      "offset": 10528,
+      "size": 2928,
+      "sha256": "0e8bf7df46c633543e4dd3ca13bc243a48056346c23454160c7742f182b699e3",
+      "verified": true,
+      "output": "fepose03.o"
+    },
+    {
+      "index": 7,
+      "name": "fepose03_f.o",
+      "offset": 13456,
+      "size": 800,
+      "sha256": "fb5a77fdc1f5b069db0fdaa192dda670df2f3cbef01caf2646b20b2baee6b8f5",
+      "verified": true,
+      "output": "fepose03_f.o"
+    },
+    {
+      "index": 8,
+      "name": "fepose03_h.o",
+      "offset": 14256,
+      "size": 800,
+      "sha256": "2c6cfbb3acd87360280437953fa7ab4f5b9bfb390e743ba6ce991e2ccae746fc",
+      "verified": true,
+      "output": "fepose03_h.o"
+    },
+    {
+      "index": 9,
+      "name": "fepose04.o",
+      "offset": 15056,
+      "size": 2928,
+      "sha256": "41d3947672020b254e8b346302ebd34f733a7bf2a3edc8b655452689c047b9d5",
+      "verified": true,
+      "output": "fepose04.o"
+    },
+    {
+      "index": 10,
+      "name": "fepose04_f.o",
+      "offset": 17984,
+      "size": 800,
+      "sha256": "905b698572517837973aad2614d013729a459df3b6a4722b96c44f4e6345da1b",
+      "verified": true,
+      "output": "fepose04_f.o"
+    },
+    {
+      "index": 11,
+      "name": "fepose04_h.o",
+      "offset": 18784,
+      "size": 800,
+      "sha256": "c8e85f3b95d2cd4162998283f3123ce30ab850261324f51c09003a3a731747c5",
+      "verified": true,
+      "output": "fepose04_h.o"
+    },
+    {
+      "index": 12,
+      "name": "fepose05.o",
+      "offset": 19584,
+      "size": 2928,
+      "sha256": "cb1b57cd67ff1ba8d467d8b24ad83c22efa987d2b1dc47ae5229770af064acd3",
+      "verified": true,
+      "output": "fepose05.o"
+    },
+    {
+      "index": 13,
+      "name": "fepose05_f.o",
+      "offset": 22512,
+      "size": 800,
+      "sha256": "bc4b1bf7dcf03f09067cad257c6388859baf1bc21f5aaf99c3d6226a9c2d436b",
+      "verified": true,
+      "output": "fepose05_f.o"
+    },
+    {
+      "index": 14,
+      "name": "fepose05_h.o",
+      "offset": 23312,
+      "size": 800,
+      "sha256": "cc6b919c690411318273ede1c407d3dc25e3cc854a8a39291c8ff7eda096c492",
+      "verified": true,
+      "output": "fepose05_h.o"
+    },
+    {
+      "index": 15,
+      "name": "sketch_cp.o",
+      "offset": 24112,
+      "size": 2928,
+      "sha256": "5596cafb3f93ab869cfb00f170d30b77c3df9dd09210b8a11a26f1cca2132f9f",
+      "verified": true,
+      "output": "sketch_cp.o"
+    },
+    {
+      "index": 16,
+      "name": "sketch_cp_f.o",
+      "offset": 27040,
+      "size": 800,
+      "sha256": "6b4a6f0c491f956c51fa3a2ded57289a5c64b10095770d4c1562427985857ae9",
+      "verified": true,
+      "output": "sketch_cp_f.o"
+    },
+    {
+      "index": 17,
+      "name": "sketch_cp_h.o",
+      "offset": 27840,
+      "size": 800,
+      "sha256": "353b35b2076f72698912d2d24386dea7fd1216cef89f9128a5ac8e61a1e980e6",
+      "verified": true,
+      "output": "sketch_cp_h.o"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+[
+  {
+    "path": "ASSETS/DJV2.SOD",
+    "extension": ".sod",
+    "size": 259398,
+    "sha256": "f66c0fae79b9c97339bea98d2241b6324a87dbec97e7409c43e774bfb49fa362",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/EETEXT.LOC",
+    "extension": ".loc",
+    "size": 7152,
+    "sha256": "e66b2a741b84c2a9bbdceea282566b3bd3c6d80a00102d3ec4d0b745e9b45d6b",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/EJV2.SOD",
+    "extension": ".sod",
+    "size": 259398,
+    "sha256": "5aabadea5478ee6dff9474fd5777f9613930c99e990b77c0a75305fd2b16048c",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/FETEXT.LOC",
+    "extension": ".loc",
+    "size": 7152,
+    "sha256": "7f1624fa54ae3cf0a1f76a2689d2517d25ed0e139fe98170ffd283c4775dca28",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "ASSETS/TINT.SSH",
+    "extension": ".ssh",
+    "size": 34720,
+    "sha256": "d2571cbb280ffad1f9f2be2dde775635290dee7193ede865b525095dc6afaefa",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "AUDIO/ANIMTAGS.DAT",
+    "extension": ".dat",
+    "size": 474898,
+    "sha256": "f2b9b1ec64ea81af668c303241043ad33cc656a89b725cc406e171cd253373bb",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "IOP/IOPRP280.IMG",
+    "extension": ".img",
+    "size": 269889,
+    "sha256": "58e8ddcf97b494600bac8df81397a0b51f6dea1eacfc242d56fe2cfdc8339916",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOTION/MAIN_ALL.DAT",
+    "extension": ".dat",
+    "size": 282904,
+    "sha256": "f81f89f25d8a7d39a425dc45aead5858be03590873d360d78b65f53e24aa1ed4",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/ATTRACT.MPC",
+    "extension": ".mpc",
+    "size": 24149632,
+    "sha256": "cb1fa3e49a4a75d4d611663223ebbf718899bb32b8d9ab47cd111cced27ec4f4",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/EAGAMES.MPC",
+    "extension": ".mpc",
+    "size": 1860816,
+    "sha256": "aa04a1c10c6601d6e50b04a7c7e24cde91bbfc0a7b4bf8e32a5e8911048a8ec4",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/EXTRA.MPC",
+    "extension": ".mpc",
+    "size": 2108960,
+    "sha256": "63b4f1dea61769b83a5b7181ad6012fcadbcea0c7a190f1e513468c17bcced67",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/INTRO.MPC",
+    "extension": ".mpc",
+    "size": 48302956,
+    "sha256": "6e9cee3b8a3fa58d6bf2f2d64442382b1df2fa084ec90a23725e67b1bd17a995",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/LOAD0.SSH",
+    "extension": ".ssh",
+    "size": 20080,
+    "sha256": "e28672a34590b7fe18567d25d3c294a347ac4310d57c9a67a2a248f47768aab9",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/SOULTRAI.MPC",
+    "extension": ".mpc",
+    "size": 2108960,
+    "sha256": "63b4f1dea61769b83a5b7181ad6012fcadbcea0c7a190f1e513468c17bcced67",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "MOVIES/THX.MPC",
+    "extension": ".mpc",
+    "size": 1366668,
+    "sha256": "ff3a421385e432b22355ddaaa04cad5c9997ce7adb8c2048270c6bdb953c11dc",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/CONFIG.DD2",
+    "extension": ".dd2",
+    "size": 2629,
+    "sha256": "983566fc3bab0fb4c2cb6be506a359d72bbe899a49ddcd5bc2ca4321a634119d",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/FRAMES.IPU",
+    "extension": ".ipu",
+    "size": 12210495,
+    "sha256": "9430686f3cfe16fba9b934f5df3b4f9124e1b3e6d90b2163f2060f492a55550b",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/GRAPHICS.DDP",
+    "extension": ".ddp",
+    "size": 1451008,
+    "sha256": "8c4002ef4f831bcf5ba3aacc73009fc9f20a7978d936c772acb4a0582d9354a7",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP15.IMG",
+    "extension": ".img",
+    "size": 82741,
+    "sha256": "d265e934cbe50de4b82d24dc67e629430676dce469890bd41ad3d824cee1485f",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP151.IMG",
+    "extension": ".img",
+    "size": 82917,
+    "sha256": "3499c46a4d2f8d57cda03fe5a96df4eba0b03e831febdd9cffaa9cef7633a6ab",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP153.IMG",
+    "extension": ".img",
+    "size": 82949,
+    "sha256": "71a2304e326b0c87041833119e840f676971d030fc66385d6c1a994063a1986c",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP16.IMG",
+    "extension": ".img",
+    "size": 91909,
+    "sha256": "520d74545b4e24dc25ab0d01c660da271c199080d0834b38a20114caeadc991d",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP165.IMG",
+    "extension": ".img",
+    "size": 98901,
+    "sha256": "9a3f9d337a23c71ade451e95f7fd03e038f4cc4b21d47b3032c57591c83a4557",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP20.IMG",
+    "extension": ".img",
+    "size": 109809,
+    "sha256": "8613460cac02cf87a65f23446b86a04a9072a1faca796b05e1d67b910a31316a",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP202.IMG",
+    "extension": ".img",
+    "size": 110993,
+    "sha256": "e4857da724efb48213d4cb805637b461846767e4dd659905c32d9a007f5f90cc",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP205.IMG",
+    "extension": ".img",
+    "size": 119797,
+    "sha256": "6d8686dbfb862fb52ed0bcaefb83f5e7b8aab224c3d8090cc2eeefce8d4c3402",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP21.IMG",
+    "extension": ".img",
+    "size": 126857,
+    "sha256": "5c82d57a3e81a53e16c665d8d4a99152005060fa6ea327066fe2bd3788a02549",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP211.IMG",
+    "extension": ".img",
+    "size": 129577,
+    "sha256": "58e4dab3fbfd1b564a1bff1d9d62a10063d8c26a342af2198edb0b5623645943",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP213.IMG",
+    "extension": ".img",
+    "size": 129577,
+    "sha256": "70feddff98332f921a66694e7e96bee1b3621ae26fce20c1bc1c8b4aeceb14c6",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP214.IMG",
+    "extension": ".img",
+    "size": 140945,
+    "sha256": "159100085d979334faa8d46f1972ec182d07275cde25d3c8447f7a27f70e9858",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP22.IMG",
+    "extension": ".img",
+    "size": 199257,
+    "sha256": "81395d0a08f32e430bb0345e56f4e78afdcb7f69720cece151372d8ecdce389b",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP221.IMG",
+    "extension": ".img",
+    "size": 196937,
+    "sha256": "1f9a688a105f417e24ade6662e97064fb796b8f7ab86711a567d71f19acc802f",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP222.IMG",
+    "extension": ".img",
+    "size": 198233,
+    "sha256": "8a5d73d02609e902eb7ed15c42c23b2c64da8228b230845cfbff10c650cade41",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP224.IMG",
+    "extension": ".img",
+    "size": 201065,
+    "sha256": "85e0f0209ba5ff3822b33e8669b0796f9bad22f0ed3a588347f51820c8b69582",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP23.IMG",
+    "extension": ".img",
+    "size": 230329,
+    "sha256": "b4e2ec266c27d6224227ae0eda862f58d4ecd9bbdf1edd64dc85c5951bdfaf83",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP230.IMG",
+    "extension": ".img",
+    "size": 230329,
+    "sha256": "b4e2ec266c27d6224227ae0eda862f58d4ecd9bbdf1edd64dc85c5951bdfaf83",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP234.IMG",
+    "extension": ".img",
+    "size": 247641,
+    "sha256": "8fc286a2f18af07184c104511e481a56b7ca4efd937f924f0fe314c46f5155b9",
+    "signature": "UNKNOWN BINARY"
+  },
+  {
+    "path": "SCEE_DD/IOPRP24.IMG",
+    "extension": ".img",
+    "size": 251065,
+    "sha256": "1148a989e4f93f8ec23fe43f464f59b933ee49d35311bb4491acbe414559a394",
+    "signature": "UNKNOWN BINARY"
+  }
+]

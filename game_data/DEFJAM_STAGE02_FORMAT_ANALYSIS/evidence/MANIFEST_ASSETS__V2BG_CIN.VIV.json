@@ -1,0 +1,257 @@
+{
+  "container": "ASSETS/V2BG_CIN.VIV",
+  "magic": "BIGF",
+  "source_size": 56897712,
+  "summary": {
+    "entries": 27,
+    "bytes": 56896928,
+    "written_bytes": 56896928,
+    "duplicate_entries": 0,
+    "verified": 27
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "assets/V2BG_01B.viv",
+      "offset": 784,
+      "size": 2652320,
+      "sha256": "4d8099582474fbe17e09efefa343fb0b998c71726b0c1d880bc2762e4be17f1e",
+      "verified": true,
+      "output": "assets/V2BG_01B.viv"
+    },
+    {
+      "index": 1,
+      "name": "assets/V2BG_03A.viv",
+      "offset": 2653104,
+      "size": 2052784,
+      "sha256": "a33f1ac30d78cbe6fdfaf4a96be2fa4e57f8510a02e873d093c0cb770c6d0968",
+      "verified": true,
+      "output": "assets/V2BG_03A.viv"
+    },
+    {
+      "index": 2,
+      "name": "assets/V2BG_04A.viv",
+      "offset": 4705888,
+      "size": 1678464,
+      "sha256": "6828a9634a89303f8d876268eeb44fb5c1434684147b0df2bc69afa51dc84897",
+      "verified": true,
+      "output": "assets/V2BG_04A.viv"
+    },
+    {
+      "index": 3,
+      "name": "assets/V2BG_07A.viv",
+      "offset": 6384352,
+      "size": 2639264,
+      "sha256": "a097de22eaee835136d71f8742eec05f5cfc230fde117f9459a5f90254a71524",
+      "verified": true,
+      "output": "assets/V2BG_07A.viv"
+    },
+    {
+      "index": 4,
+      "name": "assets/V2BG_09A.viv",
+      "offset": 9023616,
+      "size": 2008640,
+      "sha256": "2036b67924ebb7a548e90d11ba20b765821de70fa51ba03f71471d7d151cf26c",
+      "verified": true,
+      "output": "assets/V2BG_09A.viv"
+    },
+    {
+      "index": 5,
+      "name": "assets/V2BG_11A.viv",
+      "offset": 11032256,
+      "size": 1702352,
+      "sha256": "893da5912cd6742c24179d5b20dc12dabb3c9ab48f01cca74d81866a2f435981",
+      "verified": true,
+      "output": "assets/V2BG_11A.viv"
+    },
+    {
+      "index": 6,
+      "name": "assets/V2BG_12A.viv",
+      "offset": 12734608,
+      "size": 2083200,
+      "sha256": "519d43a9eccb9672df88d3a3b0f9f19cb33a1677d9d89497d00e2c0c9060d6dc",
+      "verified": true,
+      "output": "assets/V2BG_12A.viv"
+    },
+    {
+      "index": 7,
+      "name": "assets/V2BG_14A.viv",
+      "offset": 14817808,
+      "size": 1731824,
+      "sha256": "5abba35fcfb82dd59ffea2d3f30cf99e2a06670172a055bf2eeb4b06fef25b2a",
+      "verified": true,
+      "output": "assets/V2BG_14A.viv"
+    },
+    {
+      "index": 8,
+      "name": "assets/V2BG_15A.viv",
+      "offset": 16549632,
+      "size": 1783296,
+      "sha256": "01fdf8f851ccbaabf9e5d2a9d2a7ee3d3c94b291ecb8d350230d90bdaccee669",
+      "verified": true,
+      "output": "assets/V2BG_15A.viv"
+    },
+    {
+      "index": 9,
+      "name": "assets/V2BG_16A.viv",
+      "offset": 18332928,
+      "size": 2722800,
+      "sha256": "b0775457c4e25da80e3f74b0a253c68866e602bc8d15af218f2b1acbe0832fb9",
+      "verified": true,
+      "output": "assets/V2BG_16A.viv"
+    },
+    {
+      "index": 10,
+      "name": "assets/V2BG_17A.viv",
+      "offset": 21055728,
+      "size": 1869136,
+      "sha256": "486ce48ab26ac5366a5dd66f8657f5e3dd995a8e0950ddf29a7568831e6df68a",
+      "verified": true,
+      "output": "assets/V2BG_17A.viv"
+    },
+    {
+      "index": 11,
+      "name": "assets/V2BG_18A.viv",
+      "offset": 22924864,
+      "size": 3348768,
+      "sha256": "b66fb2e4554880f94f304523338aca121a7a53d05192dcff4e83c9b3769ae002",
+      "verified": true,
+      "output": "assets/V2BG_18A.viv"
+    },
+    {
+      "index": 12,
+      "name": "assets/V2BG_20A.viv",
+      "offset": 26273632,
+      "size": 1814640,
+      "sha256": "cb98d36353d303b149599dc2faf56a7e9e30e97883737571bd11002e27045003",
+      "verified": true,
+      "output": "assets/V2BG_20A.viv"
+    },
+    {
+      "index": 13,
+      "name": "assets/V2BG_21A.viv",
+      "offset": 28088272,
+      "size": 1915376,
+      "sha256": "65a2eecd1a662a3b05208ecb8565be2d75e6f01ef33df80224e975d54a3088b5",
+      "verified": true,
+      "output": "assets/V2BG_21A.viv"
+    },
+    {
+      "index": 14,
+      "name": "assets/V2BG_23A.viv",
+      "offset": 30003648,
+      "size": 2174160,
+      "sha256": "fe6d6ad238ae6ad8c97dc0b896affeed4e8a3bee05a95ff6da04bc88508f6c89",
+      "verified": true,
+      "output": "assets/V2BG_23A.viv"
+    },
+    {
+      "index": 15,
+      "name": "assets/V2BG_101.viv",
+      "offset": 32177808,
+      "size": 1134128,
+      "sha256": "04a52bc41aae2820cd50d6e93cf7b58db86a091668f68063fd86f429a291c58f",
+      "verified": true,
+      "output": "assets/V2BG_101.viv"
+    },
+    {
+      "index": 16,
+      "name": "assets/V2BG_102.viv",
+      "offset": 33311936,
+      "size": 858592,
+      "sha256": "f162de092006af11d6d09e078d6ff89d5a1cb49d823c7b9df4c7d471e4b3a2ff",
+      "verified": true,
+      "output": "assets/V2BG_102.viv"
+    },
+    {
+      "index": 17,
+      "name": "assets/V2BG_103.viv",
+      "offset": 34170528,
+      "size": 1781504,
+      "sha256": "d4cb96af78eeb6d2baefb3058e5bdf29d2efbaf58a62a14dd8eb208c31745232",
+      "verified": true,
+      "output": "assets/V2BG_103.viv"
+    },
+    {
+      "index": 18,
+      "name": "assets/V2BG_104.viv",
+      "offset": 35952032,
+      "size": 2351104,
+      "sha256": "57ce5da7723dfab5ba69a3e8fcd9017bd0e1e43fb01259f0f9703fc30bbd1a49",
+      "verified": true,
+      "output": "assets/V2BG_104.viv"
+    },
+    {
+      "index": 19,
+      "name": "assets/V2BG_106.viv",
+      "offset": 38303136,
+      "size": 2070512,
+      "sha256": "0ceac96bc2512c7fb2f0c8c774aa76f05931510037c33499f8cb9130acc83674",
+      "verified": true,
+      "output": "assets/V2BG_106.viv"
+    },
+    {
+      "index": 20,
+      "name": "assets/V2BG_107.viv",
+      "offset": 40373648,
+      "size": 2206704,
+      "sha256": "5103d84de75031481b43ae5391c29e6127fa69d0770cdc1e541f4aed961c8e31",
+      "verified": true,
+      "output": "assets/V2BG_107.viv"
+    },
+    {
+      "index": 21,
+      "name": "assets/V2BG_109.viv",
+      "offset": 42580352,
+      "size": 2898400,
+      "sha256": "134317b101dd8dd2a70e04768f7917b52aed2ce0a6952ff611c84bf0edc6c5db",
+      "verified": true,
+      "output": "assets/V2BG_109.viv"
+    },
+    {
+      "index": 22,
+      "name": "assets/V2BG_111.viv",
+      "offset": 45478752,
+      "size": 3546784,
+      "sha256": "3c6718b94a1044da9a6c92adf8a9bd12c6f8c2da668ac55ed17c6826b34a04a1",
+      "verified": true,
+      "output": "assets/V2BG_111.viv"
+    },
+    {
+      "index": 23,
+      "name": "assets/V2BG_112.viv",
+      "offset": 49025536,
+      "size": 2388528,
+      "sha256": "4900da859fa012dd4a6f5958da1019a48432f5be4364ae8d9ddc434baa31b0bb",
+      "verified": true,
+      "output": "assets/V2BG_112.viv"
+    },
+    {
+      "index": 24,
+      "name": "assets/V2BG_115.viv",
+      "offset": 51414064,
+      "size": 3211248,
+      "sha256": "d159c67c7c7b6651c05ed40c19cd9c179e51ecc667578da8df772eceb863117a",
+      "verified": true,
+      "output": "assets/V2BG_115.viv"
+    },
+    {
+      "index": 25,
+      "name": "assets/V2BG_117.viv",
+      "offset": 54625312,
+      "size": 2140144,
+      "sha256": "292c9938c7337c17c6baca9f3e17d29af7e0b586a63be96a484d3b70c5b4ded3",
+      "verified": true,
+      "output": "assets/V2BG_117.viv"
+    },
+    {
+      "index": 26,
+      "name": "assets/V_ENVALL.ssh",
+      "offset": 56765456,
+      "size": 132256,
+      "sha256": "6fbc77976d3cf6123b0fa1766b2baf93baa453362b2da3dc99a6c45df2cd5557",
+      "verified": true,
+      "output": "assets/V_ENVALL.ssh"
+    }
+  ]
+}

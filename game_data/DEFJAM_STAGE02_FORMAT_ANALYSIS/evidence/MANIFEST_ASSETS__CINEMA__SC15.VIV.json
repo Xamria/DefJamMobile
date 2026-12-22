@@ -1,0 +1,77 @@
+{
+  "container": "ASSETS/CINEMA/SC15.VIV",
+  "magic": "BIGF",
+  "source_size": 1715840,
+  "summary": {
+    "entries": 7,
+    "bytes": 1715662,
+    "written_bytes": 1715662,
+    "duplicate_entries": 0,
+    "verified": 7
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sc15.xml",
+      "offset": 160,
+      "size": 16853,
+      "sha256": "c5d48885918370ff45158460756d7ad1ef652f206b1bab04122d208ccda51f67",
+      "verified": true,
+      "output": "sc15.xml"
+    },
+    {
+      "index": 1,
+      "name": "bg.asf",
+      "offset": 17024,
+      "size": 1199996,
+      "sha256": "52ae24a80e6b15b8f85b85d194daf6bd651cdae3a685d92ae0f0fe80ad5af18d",
+      "verified": true,
+      "output": "bg.asf"
+    },
+    {
+      "index": 2,
+      "name": "sc15.pfx",
+      "offset": 1217024,
+      "size": 1709,
+      "sha256": "d7669d62a84b37dfe04f21085effb8490e84c262ba4ef5f6123aec897ff6f5a8",
+      "verified": true,
+      "output": "sc15.pfx"
+    },
+    {
+      "index": 3,
+      "name": "crowdanim.o",
+      "offset": 1218736,
+      "size": 37280,
+      "sha256": "f6feb11b146151d8891759e8b40d1f3da679a7b91b5678d04cf9b72ba9d3cc2f",
+      "verified": true,
+      "output": "crowdanim.o"
+    },
+    {
+      "index": 4,
+      "name": "sc15_01.viv",
+      "offset": 1256016,
+      "size": 185024,
+      "sha256": "eff01469932f4ee9e3f6b413c95b98ac9b30fd5ac0092b1c00aa426af015d8bf",
+      "verified": true,
+      "output": "sc15_01.viv"
+    },
+    {
+      "index": 5,
+      "name": "sc15_02.viv",
+      "offset": 1441040,
+      "size": 124144,
+      "sha256": "181f0b2f3260fef2bd516e371c824af8e44c895ec14516ab1523407168d8a244",
+      "verified": true,
+      "output": "sc15_02.viv"
+    },
+    {
+      "index": 6,
+      "name": "sc15_03.viv",
+      "offset": 1565184,
+      "size": 150656,
+      "sha256": "d3b80d7d72899dbe02ba944f794260b0833ab8c14f399c949e5c7cef6be251ce",
+      "verified": true,
+      "output": "sc15_03.viv"
+    }
+  ]
+}

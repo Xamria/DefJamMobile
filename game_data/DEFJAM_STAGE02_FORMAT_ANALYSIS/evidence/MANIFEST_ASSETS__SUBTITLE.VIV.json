@@ -1,0 +1,374 @@
+{
+  "container": "ASSETS/SUBTITLE.VIV",
+  "magic": "BIGF",
+  "source_size": 7133,
+  "summary": {
+    "entries": 40,
+    "bytes": 5707,
+    "written_bytes": 5707,
+    "duplicate_entries": 0,
+    "verified": 40
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "assets/nis_gf1a.bin",
+      "offset": 1152,
+      "size": 93,
+      "sha256": "d18aa2cfad5eee9fd7af603d1f7011a9fa0f0311edbb8c85082a7d6a2717078c",
+      "verified": true,
+      "output": "assets/nis_gf1a.bin"
+    },
+    {
+      "index": 1,
+      "name": "assets/nis_gf1b.bin",
+      "offset": 1248,
+      "size": 80,
+      "sha256": "f6a78535ef9c8c74631d9764b015185e0c49cc0e47dc25e7c4b2a95f0a3d89f2",
+      "verified": true,
+      "output": "assets/nis_gf1b.bin"
+    },
+    {
+      "index": 2,
+      "name": "assets/nis_gf1b1.bin",
+      "offset": 1328,
+      "size": 80,
+      "sha256": "f6a78535ef9c8c74631d9764b015185e0c49cc0e47dc25e7c4b2a95f0a3d89f2",
+      "verified": true,
+      "output": "assets/nis_gf1b1.bin"
+    },
+    {
+      "index": 3,
+      "name": "assets/nis_gf1b2.bin",
+      "offset": 1408,
+      "size": 80,
+      "sha256": "f6a78535ef9c8c74631d9764b015185e0c49cc0e47dc25e7c4b2a95f0a3d89f2",
+      "verified": true,
+      "output": "assets/nis_gf1b2.bin"
+    },
+    {
+      "index": 4,
+      "name": "assets/nis_gf1b3.bin",
+      "offset": 1488,
+      "size": 80,
+      "sha256": "f6a78535ef9c8c74631d9764b015185e0c49cc0e47dc25e7c4b2a95f0a3d89f2",
+      "verified": true,
+      "output": "assets/nis_gf1b3.bin"
+    },
+    {
+      "index": 5,
+      "name": "assets/nis_gf1b4.bin",
+      "offset": 1568,
+      "size": 80,
+      "sha256": "f6a78535ef9c8c74631d9764b015185e0c49cc0e47dc25e7c4b2a95f0a3d89f2",
+      "verified": true,
+      "output": "assets/nis_gf1b4.bin"
+    },
+    {
+      "index": 6,
+      "name": "assets/nis_gf1c.bin",
+      "offset": 1648,
+      "size": 79,
+      "sha256": "bece6225054474290d74cbcd72c4d050c3da2a3ee49ddfe00ac24d3b58893df9",
+      "verified": true,
+      "output": "assets/nis_gf1c.bin"
+    },
+    {
+      "index": 7,
+      "name": "assets/nis_gf1d.bin",
+      "offset": 1728,
+      "size": 58,
+      "sha256": "2cd9df759369701ceba648b65aa71040acf71f016cf99adb11b09ef40c0cfdae",
+      "verified": true,
+      "output": "assets/nis_gf1d.bin"
+    },
+    {
+      "index": 8,
+      "name": "assets/nis_gf2a.bin",
+      "offset": 1792,
+      "size": 91,
+      "sha256": "fed0439f2f8ec2f6ab5f1a9faf49175f7abc64ba6958b04d62c632790b06193a",
+      "verified": true,
+      "output": "assets/nis_gf2a.bin"
+    },
+    {
+      "index": 9,
+      "name": "assets/nis_gf2b.bin",
+      "offset": 1888,
+      "size": 85,
+      "sha256": "7465ad250eb7f5ee3bc89d6e7857bdf95970f92b5a981af4f45bbbec120ccc31",
+      "verified": true,
+      "output": "assets/nis_gf2b.bin"
+    },
+    {
+      "index": 10,
+      "name": "assets/nis_gf2c.bin",
+      "offset": 1984,
+      "size": 88,
+      "sha256": "314176dc0f9850f5d757bd7b2a8b391560f43bee002fec78772d269b4d40c1d0",
+      "verified": true,
+      "output": "assets/nis_gf2c.bin"
+    },
+    {
+      "index": 11,
+      "name": "assets/nis_gf2d.bin",
+      "offset": 2080,
+      "size": 58,
+      "sha256": "eab9cef76def961a55f011f64fb648446e99e9e2e63e0d565bf66d06a22ba90a",
+      "verified": true,
+      "output": "assets/nis_gf2d.bin"
+    },
+    {
+      "index": 12,
+      "name": "assets/nis_gf3a.bin",
+      "offset": 2144,
+      "size": 71,
+      "sha256": "e4e53933975ac0e0ac70532ac5228d051006b1cf5ac0a95e745e0db1dc06314c",
+      "verified": true,
+      "output": "assets/nis_gf3a.bin"
+    },
+    {
+      "index": 13,
+      "name": "assets/nis_gf3b.bin",
+      "offset": 2224,
+      "size": 80,
+      "sha256": "aa3dfdc02eac8d661e8c50535e40c829db3f0798c3daaf7140d027fc5dfd12bf",
+      "verified": true,
+      "output": "assets/nis_gf3b.bin"
+    },
+    {
+      "index": 14,
+      "name": "assets/nis_gf3c.bin",
+      "offset": 2304,
+      "size": 80,
+      "sha256": "ef1ab38da83c7174187b6122cddffddad024be3fa2166f46d32c03dcf015d84e",
+      "verified": true,
+      "output": "assets/nis_gf3c.bin"
+    },
+    {
+      "index": 15,
+      "name": "assets/nis_gf3d.bin",
+      "offset": 2384,
+      "size": 5,
+      "sha256": "e256f4e046750dd043760fe7c6b841b115f9a03b5cb43dfb9779018f842e7776",
+      "verified": true,
+      "output": "assets/nis_gf3d.bin"
+    },
+    {
+      "index": 16,
+      "name": "assets/nis_sc00.bin",
+      "offset": 2400,
+      "size": 431,
+      "sha256": "4e5b77dde69c9ae94948b15ec15de9046265c2074433ced4a87b5b1947d6a1cd",
+      "verified": true,
+      "output": "assets/nis_sc00.bin"
+    },
+    {
+      "index": 17,
+      "name": "assets/nis_sc01.bin",
+      "offset": 2832,
+      "size": 279,
+      "sha256": "01ac4ae7e501ca03870c9f40ddbb81202596cdcda96ce1de4a5d380305bd7844",
+      "verified": true,
+      "output": "assets/nis_sc01.bin"
+    },
+    {
+      "index": 18,
+      "name": "assets/nis_sc02.bin",
+      "offset": 3120,
+      "size": 145,
+      "sha256": "b9163247cee908dc9f53f92c322a60e8a15fd90a656094f2d7e9afe6ea941c72",
+      "verified": true,
+      "output": "assets/nis_sc02.bin"
+    },
+    {
+      "index": 19,
+      "name": "assets/nis_sc03.bin",
+      "offset": 3280,
+      "size": 228,
+      "sha256": "b597d7a66561b4f8cd576dc27d4000c576b5bbe7c7b1aa9b62825d08f127e9f8",
+      "verified": true,
+      "output": "assets/nis_sc03.bin"
+    },
+    {
+      "index": 20,
+      "name": "assets/nis_sc04.bin",
+      "offset": 3520,
+      "size": 264,
+      "sha256": "6b772a0b80580f58a102890c168c767e12de6ec30601d69e672d741f2246f863",
+      "verified": true,
+      "output": "assets/nis_sc04.bin"
+    },
+    {
+      "index": 21,
+      "name": "assets/nis_sc05.bin",
+      "offset": 3792,
+      "size": 310,
+      "sha256": "200184687e49c49880cfa9ea9235ac340288b0613061249c214b719345ae4249",
+      "verified": true,
+      "output": "assets/nis_sc05.bin"
+    },
+    {
+      "index": 22,
+      "name": "assets/nis_sc06.bin",
+      "offset": 4112,
+      "size": 5,
+      "sha256": "e256f4e046750dd043760fe7c6b841b115f9a03b5cb43dfb9779018f842e7776",
+      "verified": true,
+      "output": "assets/nis_sc06.bin"
+    },
+    {
+      "index": 23,
+      "name": "assets/nis_sc07.bin",
+      "offset": 4128,
+      "size": 186,
+      "sha256": "857477a5836b4d9c51d2ec87a05b66b56c1f79cb75d5c443bf079e37d084cf0e",
+      "verified": true,
+      "output": "assets/nis_sc07.bin"
+    },
+    {
+      "index": 24,
+      "name": "assets/nis_sc07a.bin",
+      "offset": 4320,
+      "size": 108,
+      "sha256": "d2428c04fab10961362b5877e75188ebc90dfc5b10140029c4d9941197fbc0fa",
+      "verified": true,
+      "output": "assets/nis_sc07a.bin"
+    },
+    {
+      "index": 25,
+      "name": "assets/nis_sc07b.bin",
+      "offset": 4432,
+      "size": 133,
+      "sha256": "551da184031c960eb9866edd2323dc04990242696b285c332dc297fab5b4403c",
+      "verified": true,
+      "output": "assets/nis_sc07b.bin"
+    },
+    {
+      "index": 26,
+      "name": "assets/nis_sc08.bin",
+      "offset": 4576,
+      "size": 296,
+      "sha256": "a677c018e12b32011c185a862dd80441ac5df0f378d535aa5a95ce47a35148b0",
+      "verified": true,
+      "output": "assets/nis_sc08.bin"
+    },
+    {
+      "index": 27,
+      "name": "assets/nis_sc09.bin",
+      "offset": 4880,
+      "size": 210,
+      "sha256": "56884d15ead923f4cf2b84015cf4433498bca11a20ceb79d32a8203731ccc30c",
+      "verified": true,
+      "output": "assets/nis_sc09.bin"
+    },
+    {
+      "index": 28,
+      "name": "assets/nis_sc10.bin",
+      "offset": 5104,
+      "size": 81,
+      "sha256": "417143b332e858d5279374bd5bce37ab983e113a17587b85497bb33c3074eac3",
+      "verified": true,
+      "output": "assets/nis_sc10.bin"
+    },
+    {
+      "index": 29,
+      "name": "assets/nis_sc11.bin",
+      "offset": 5200,
+      "size": 203,
+      "sha256": "1739fbd639a24f887a7f75d0eddf3c8aa2e4f86b7c8652e372df9b9967c56ae1",
+      "verified": true,
+      "output": "assets/nis_sc11.bin"
+    },
+    {
+      "index": 30,
+      "name": "assets/nis_sc12.bin",
+      "offset": 5408,
+      "size": 58,
+      "sha256": "6f53e9ff079adcb675a082682c7363edecc9c4b8768c9576bd619ecd2a693f66",
+      "verified": true,
+      "output": "assets/nis_sc12.bin"
+    },
+    {
+      "index": 31,
+      "name": "assets/nis_sc13.bin",
+      "offset": 5472,
+      "size": 200,
+      "sha256": "a299e019b04bd7c2325329ac6d18791e17fc9e3789d36e956ad794a0522120ac",
+      "verified": true,
+      "output": "assets/nis_sc13.bin"
+    },
+    {
+      "index": 32,
+      "name": "assets/nis_sc14.bin",
+      "offset": 5680,
+      "size": 185,
+      "sha256": "f8c9d1233851bb95dfe4c59e7c803a708c42d9293163673e7e4cdf4d29ab4747",
+      "verified": true,
+      "output": "assets/nis_sc14.bin"
+    },
+    {
+      "index": 33,
+      "name": "assets/nis_sc15.bin",
+      "offset": 5872,
+      "size": 5,
+      "sha256": "e256f4e046750dd043760fe7c6b841b115f9a03b5cb43dfb9779018f842e7776",
+      "verified": true,
+      "output": "assets/nis_sc15.bin"
+    },
+    {
+      "index": 34,
+      "name": "assets/nis_sc16.bin",
+      "offset": 5888,
+      "size": 108,
+      "sha256": "a5857a754ad37f1610b5d0b85ca13e66de9ce34c822a934da07066795da3018d",
+      "verified": true,
+      "output": "assets/nis_sc16.bin"
+    },
+    {
+      "index": 35,
+      "name": "assets/nis_sc17.bin",
+      "offset": 6000,
+      "size": 257,
+      "sha256": "15437822bb205a0089df4a054ccd906384e8bb8f915606960683fe97788dcec1",
+      "verified": true,
+      "output": "assets/nis_sc17.bin"
+    },
+    {
+      "index": 36,
+      "name": "assets/nis_sc18.bin",
+      "offset": 6272,
+      "size": 261,
+      "sha256": "30b4aacad54f6cdce1c24ddd4a0d5b56eb310e45c5278bd1b42cf861774c8adc",
+      "verified": true,
+      "output": "assets/nis_sc18.bin"
+    },
+    {
+      "index": 37,
+      "name": "assets/nis_sc19.bin",
+      "offset": 6544,
+      "size": 212,
+      "sha256": "fdf5430529f3ac9c46e3d07759f340f2a308014d71b35278708c066caf907f08",
+      "verified": true,
+      "output": "assets/nis_sc19.bin"
+    },
+    {
+      "index": 38,
+      "name": "assets/nis_sc20.bin",
+      "offset": 6768,
+      "size": 213,
+      "sha256": "228808f6bef06cf20ab7c4688b8a2bf896534f8891b3be2b27e45fbd67a92a67",
+      "verified": true,
+      "output": "assets/nis_sc20.bin"
+    },
+    {
+      "index": 39,
+      "name": "assets/nis_sc21.bin",
+      "offset": 6992,
+      "size": 141,
+      "sha256": "c33215ccdc3c74270fe260405a6ae75237d006b6c47b439ced507c6fa8556a28",
+      "verified": true,
+      "output": "assets/nis_sc21.bin"
+    }
+  ]
+}

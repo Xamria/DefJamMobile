@@ -1,0 +1,212 @@
+{
+  "container": "AUDIO/SFX2.VIV",
+  "magic": "BIGF",
+  "source_size": 215687052,
+  "summary": {
+    "entries": 22,
+    "bytes": 215686500,
+    "written_bytes": 215686500,
+    "duplicate_entries": 0,
+    "verified": 22
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sfx/garage.abk",
+      "offset": 552,
+      "size": 3440,
+      "sha256": "0a92fa42981dc41ea74105f519048042aa57bab12204c4bb75c4c5af468c243d",
+      "verified": true,
+      "output": "sfx/garage.abk"
+    },
+    {
+      "index": 1,
+      "name": "sfx/garage.ast",
+      "offset": 3992,
+      "size": 21361792,
+      "sha256": "a725f457106416bd99c0ad6dcd11c8d74150184aebe0e80ddb89ac4dcb9bcacf",
+      "verified": true,
+      "output": "sfx/garage.ast"
+    },
+    {
+      "index": 2,
+      "name": "sfx/gauntlet.abk",
+      "offset": 21365784,
+      "size": 3312,
+      "sha256": "f3bebcf69cb5f4fa51df371a1432840a974f32f74f35c9088ab09058083d5fd6",
+      "verified": true,
+      "output": "sfx/gauntlet.abk"
+    },
+    {
+      "index": 3,
+      "name": "sfx/gauntlet.ast",
+      "offset": 21369096,
+      "size": 6160384,
+      "sha256": "279dc7c08fa6d282d6d964759a236af75409be4174f7983cb322191ff356e6a4",
+      "verified": true,
+      "output": "sfx/gauntlet.ast"
+    },
+    {
+      "index": 4,
+      "name": "sfx/gym.abk",
+      "offset": 27529480,
+      "size": 3492,
+      "sha256": "909d0fd213888708754aa9e22839220c5d9dde21292496877bedfe9b1b0065de",
+      "verified": true,
+      "output": "sfx/gym.abk"
+    },
+    {
+      "index": 5,
+      "name": "sfx/gym.ast",
+      "offset": 27532972,
+      "size": 22411392,
+      "sha256": "bb24eacba882d443f440eac3665b3b2c9993cf53b1463fc4dce7d8c777d9d708",
+      "verified": true,
+      "output": "sfx/gym.ast"
+    },
+    {
+      "index": 6,
+      "name": "sfx/heights.abk",
+      "offset": 49944364,
+      "size": 3312,
+      "sha256": "312674a998fecc14cf5783bca494c5ccb3e8b78148c0c7a70f4fb63b096a4696",
+      "verified": true,
+      "output": "sfx/heights.abk"
+    },
+    {
+      "index": 7,
+      "name": "sfx/heights.ast",
+      "offset": 49947676,
+      "size": 21097216,
+      "sha256": "6f18ff641c530654dbf243eaad13be78472c39ba6cea24f598ce8aed50cf1536",
+      "verified": true,
+      "output": "sfx/heights.ast"
+    },
+    {
+      "index": 8,
+      "name": "sfx/junk2Night.abk",
+      "offset": 71044892,
+      "size": 3364,
+      "sha256": "41cd8b0451351cdadc237dbce9d8fa759a0c6327f3b1a633fc184d4af71f5e94",
+      "verified": true,
+      "output": "sfx/junk2Night.abk"
+    },
+    {
+      "index": 9,
+      "name": "sfx/junk2Night.ast",
+      "offset": 71048256,
+      "size": 22077696,
+      "sha256": "ab527d5cab8a53dcc552f22eadb1d8aa838c3f67b174eb768f5b570dc8e06ebc",
+      "verified": true,
+      "output": "sfx/junk2Night.ast"
+    },
+    {
+      "index": 10,
+      "name": "sfx/junkyard.abk",
+      "offset": 93125952,
+      "size": 3440,
+      "sha256": "c6ce37d62e3e92312e77b694f29bfb30fc3346c0815c5aad0fc13a709b53f434",
+      "verified": true,
+      "output": "sfx/junkyard.abk"
+    },
+    {
+      "index": 11,
+      "name": "sfx/junkyard.ast",
+      "offset": 93129392,
+      "size": 22190720,
+      "sha256": "4b59dd59b0c3358d5fb94b0ef3ce7c16a86755f5359188441b5d27da0f04be1f",
+      "verified": true,
+      "output": "sfx/junkyard.ast"
+    },
+    {
+      "index": 12,
+      "name": "sfx/limit.abk",
+      "offset": 115320112,
+      "size": 3312,
+      "sha256": "19e356d66fa1c68014f4c0dbe77dba4384899cd4c7f2e12d01bd413d2adad4d9",
+      "verified": true,
+      "output": "sfx/limit.abk"
+    },
+    {
+      "index": 13,
+      "name": "sfx/limit.ast",
+      "offset": 115323424,
+      "size": 20744704,
+      "sha256": "4c804f712759e56b8f2cb414dbd12980a795a2077965643f09e6ec83acfb645f",
+      "verified": true,
+      "output": "sfx/limit.ast"
+    },
+    {
+      "index": 14,
+      "name": "sfx/murda1.abk",
+      "offset": 136068128,
+      "size": 3316,
+      "sha256": "327303b457082f141f59e4727d30baa0118cd9f50ad7fe2ca2c4a5f9faf9df94",
+      "verified": true,
+      "output": "sfx/murda1.abk"
+    },
+    {
+      "index": 15,
+      "name": "sfx/murda1.ast",
+      "offset": 136071444,
+      "size": 19922816,
+      "sha256": "322db8396f96606ed7b5ac7913282f66c636edcb3ed57a50aa670a5fde76542b",
+      "verified": true,
+      "output": "sfx/murda1.ast"
+    },
+    {
+      "index": 16,
+      "name": "sfx/oldskool.abk",
+      "offset": 155994260,
+      "size": 3312,
+      "sha256": "5bfab1f7f1d70ea791dc27f622ea9f1852a0b8709918cb2cf76baab5234829c5",
+      "verified": true,
+      "output": "sfx/oldskool.abk"
+    },
+    {
+      "index": 17,
+      "name": "sfx/oldskool.ast",
+      "offset": 155997572,
+      "size": 21102720,
+      "sha256": "900939ff363bb52abc18718a752d7db88af27acc66daeff462870dab9e0d11e5",
+      "verified": true,
+      "output": "sfx/oldskool.ast"
+    },
+    {
+      "index": 18,
+      "name": "sfx/powerplant.abk",
+      "offset": 177100292,
+      "size": 3184,
+      "sha256": "622c0c72bdd5c015ec5426e0b0cbb5dae1c78db00766cb26a53f25988d17d23b",
+      "verified": true,
+      "output": "sfx/powerplant.abk"
+    },
+    {
+      "index": 19,
+      "name": "sfx/powerplant.ast",
+      "offset": 177103476,
+      "size": 19629824,
+      "sha256": "cc48d4a6ffc0e295c3f48b61b36d8c2d92a56908c31c9ba275f5df4c5de3a4d2",
+      "verified": true,
+      "output": "sfx/powerplant.ast"
+    },
+    {
+      "index": 20,
+      "name": "sfx/subway.abk",
+      "offset": 196733300,
+      "size": 2584,
+      "sha256": "68d9402a8c41e42b02833cc66be455a6cc46bfbd0f23a65502bd6a8586ed7c38",
+      "verified": true,
+      "output": "sfx/subway.abk"
+    },
+    {
+      "index": 21,
+      "name": "sfx/subway.ast",
+      "offset": 196735884,
+      "size": 18951168,
+      "sha256": "281fbd43da65bc94ae8968ef32873a1228901ed3d8a4c5c837f067211eb3af8c",
+      "verified": true,
+      "output": "sfx/subway.ast"
+    }
+  ]
+}

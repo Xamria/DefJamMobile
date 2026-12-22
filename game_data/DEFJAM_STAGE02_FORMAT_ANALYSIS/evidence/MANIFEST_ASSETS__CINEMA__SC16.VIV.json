@@ -1,0 +1,95 @@
+{
+  "container": "ASSETS/CINEMA/SC16.VIV",
+  "magic": "BIGF",
+  "source_size": 2444000,
+  "summary": {
+    "entries": 9,
+    "bytes": 2443769,
+    "written_bytes": 2443769,
+    "duplicate_entries": 0,
+    "verified": 9
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sc16.xml",
+      "offset": 208,
+      "size": 42696,
+      "sha256": "055be8c8ee6ce3fd91b7977a7a85d018918e5589689d37ef1029310a611832a7",
+      "verified": true,
+      "output": "sc16.xml"
+    },
+    {
+      "index": 1,
+      "name": "bg.asf",
+      "offset": 42912,
+      "size": 1663476,
+      "sha256": "c2007dfb8c81bf8a45431fd3a0ed4554424214dd002d125bcdfe9dc9df218a41",
+      "verified": true,
+      "output": "bg.asf"
+    },
+    {
+      "index": 2,
+      "name": "sc16.pfx",
+      "offset": 1706400,
+      "size": 1085,
+      "sha256": "0ff32f471af87805870cc55a627396ec79fee38bfcacb2a703f35dfbe93d76c2",
+      "verified": true,
+      "output": "sc16.pfx"
+    },
+    {
+      "index": 3,
+      "name": "crowdanim.o",
+      "offset": 1707488,
+      "size": 82720,
+      "sha256": "9784b91ea95afa4ade9ff1c49169ecc45db78ec0dece3a503927fa8e64489edf",
+      "verified": true,
+      "output": "crowdanim.o"
+    },
+    {
+      "index": 4,
+      "name": "sc16_01.viv",
+      "offset": 1790208,
+      "size": 181232,
+      "sha256": "da698cf7a820d4e1fc0fb60c5900df51c366e45a893640153ff6152dd539af7d",
+      "verified": true,
+      "output": "sc16_01.viv"
+    },
+    {
+      "index": 5,
+      "name": "sc16_02.viv",
+      "offset": 1971440,
+      "size": 141968,
+      "sha256": "fb098c7abf9b43b910dce38b5ad84aab4042086d2801a052c4eac0589340ae66",
+      "verified": true,
+      "output": "sc16_02.viv"
+    },
+    {
+      "index": 6,
+      "name": "sc16_03.viv",
+      "offset": 2113408,
+      "size": 35312,
+      "sha256": "311989de260ac8c3941857e79f8e3bd31d71ce40ca8eee37e5ba7d22be381c23",
+      "verified": true,
+      "output": "sc16_03.viv"
+    },
+    {
+      "index": 7,
+      "name": "sc16_04.viv",
+      "offset": 2148720,
+      "size": 126320,
+      "sha256": "23b3eabed3e729f51580291459db4c99d4e786885c1b7acf2d73c0559119b4df",
+      "verified": true,
+      "output": "sc16_04.viv"
+    },
+    {
+      "index": 8,
+      "name": "sc16_05.viv",
+      "offset": 2275040,
+      "size": 168960,
+      "sha256": "57e494b7526fd88c48aaf7a72ce0ee92c5364c6f713b9e916e2ca1e84fe775be",
+      "verified": true,
+      "output": "sc16_05.viv"
+    }
+  ]
+}

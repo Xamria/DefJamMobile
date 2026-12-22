@@ -1,0 +1,50 @@
+{
+  "container": "ASSETS/CINEMA/SC12.VIV",
+  "magic": "BIGF",
+  "source_size": 521024,
+  "summary": {
+    "entries": 4,
+    "bytes": 520909,
+    "written_bytes": 520909,
+    "duplicate_entries": 0,
+    "verified": 4
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "sc12.xml",
+      "offset": 96,
+      "size": 1168,
+      "sha256": "42570f39651c4fc8017734ab14954466fa096f51c1534e8cc74f29a70a900371",
+      "verified": true,
+      "output": "sc12.xml"
+    },
+    {
+      "index": 1,
+      "name": "bg.asf",
+      "offset": 1264,
+      "size": 460648,
+      "sha256": "6de333df549ffb10d1cdb8a627cedf1a0708eca34ee6cae7732c5604fed90020",
+      "verified": true,
+      "output": "bg.asf"
+    },
+    {
+      "index": 2,
+      "name": "sc12.pfx",
+      "offset": 461920,
+      "size": 357,
+      "sha256": "2e6c013b9fcd3b782271d7ac771e0a9e613eea1c1a2559be3b23aec029349d29",
+      "verified": true,
+      "output": "sc12.pfx"
+    },
+    {
+      "index": 3,
+      "name": "sc12_01.viv",
+      "offset": 462288,
+      "size": 58736,
+      "sha256": "fbf616a94c57729341feda60111f81e98723f5e9670d8683fb35c4aa7aa47ade",
+      "verified": true,
+      "output": "sc12_01.viv"
+    }
+  ]
+}

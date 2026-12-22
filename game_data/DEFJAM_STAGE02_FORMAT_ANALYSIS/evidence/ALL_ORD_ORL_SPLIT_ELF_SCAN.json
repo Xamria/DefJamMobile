@@ -1,0 +1,3163 @@
+{
+  "pairs_checked": 306,
+  "status_counts": {
+    "SPLIT_ELF_CONFIRMED": 1,
+    "WRAPPED_OR_CUSTOM": 305
+  },
+  "results": [
+    {
+      "directory": "MOTION/BASE00.VIV.contents",
+      "stem": "base00",
+      "ord_size": 2197856,
+      "orl_size": 220656,
+      "combined_size": 2418512,
+      "elf_at_zero": true,
+      "elf_at_six": false,
+      "status": "SPLIT_ELF_CONFIRMED",
+      "elf_header": {
+        "type": 1,
+        "machine": 8,
+        "version": 1,
+        "section_offset": 2418272,
+        "section_entry_size": 40,
+        "section_count": 6,
+        "string_section_index": 2
+      },
+      "section_table_end": 2418512,
+      "section_table_inside_ord": false,
+      "section_table_inside_combined": true,
+      "sections": [
+        {
+          "index": 0,
+          "name_offset": 0,
+          "type": 0,
+          "offset": 0,
+          "size": 0,
+          "link": 0,
+          "info": 0,
+          "alignment": 0,
+          "entry_size": 0,
+          "inside": true,
+          "name": ""
+        },
+        {
+          "index": 1,
+          "name_offset": 1,
+          "type": 1,
+          "offset": 64,
+          "size": 2197792,
+          "link": 0,
+          "info": 0,
+          "alignment": 16,
+          "entry_size": 0,
+          "inside": true,
+          "name": ".data"
+        },
+        {
+          "index": 2,
+          "name_offset": 7,
+          "type": 3,
+          "offset": 2197856,
+          "size": 48,
+          "link": 0,
+          "info": 0,
+          "alignment": 1,
+          "entry_size": 0,
+          "inside": true,
+          "name": ".shstrtab"
+        },
+        {
+          "index": 3,
+          "name_offset": 17,
+          "type": 3,
+          "offset": 2197904,
+          "size": 80,
+          "link": 0,
+          "info": 0,
+          "alignment": 1,
+          "entry_size": 0,
+          "inside": true,
+          "name": ".strtab"
+        },
+        {
+          "index": 4,
+          "name_offset": 25,
+          "type": 2,
+          "offset": 2197984,
+          "size": 64,
+          "link": 3,
+          "info": 2,
+          "alignment": 4,
+          "entry_size": 16,
+          "inside": true,
+          "name": ".symtab"
+        },
+        {
+          "index": 5,
+          "name_offset": 33,
+          "type": 9,
+          "offset": 2198048,
+          "size": 220216,
+          "link": 4,
+          "info": 1,
+          "alignment": 4,
+          "entry_size": 8,
+          "inside": true,
+          "name": ".rel.data"
+        }
+      ],
+      "section_ranges_valid": true,
+      "section_names_valid": true
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N0607_A",
+      "ord_size": 9722,
+      "orl_size": 347,
+      "combined_size": 10069,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N0607_B",
+      "ord_size": 10458,
+      "orl_size": 345,
+      "combined_size": 10803,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N0683_A",
+      "ord_size": 22867,
+      "orl_size": 340,
+      "combined_size": 23207,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N0683_B",
+      "ord_size": 23258,
+      "orl_size": 343,
+      "combined_size": 23601,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06E4_A",
+      "ord_size": 7125,
+      "orl_size": 339,
+      "combined_size": 7464,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06E4_B",
+      "ord_size": 7926,
+      "orl_size": 344,
+      "combined_size": 8270,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06E9_A",
+      "ord_size": 7492,
+      "orl_size": 343,
+      "combined_size": 7835,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06E9_B",
+      "ord_size": 8359,
+      "orl_size": 344,
+      "combined_size": 8703,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06F1_A",
+      "ord_size": 14508,
+      "orl_size": 335,
+      "combined_size": 14843,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06F1_B",
+      "ord_size": 10599,
+      "orl_size": 341,
+      "combined_size": 10940,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06F4_A",
+      "ord_size": 32705,
+      "orl_size": 328,
+      "combined_size": 33033,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06F4_B",
+      "ord_size": 23666,
+      "orl_size": 332,
+      "combined_size": 23998,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06G1_A",
+      "ord_size": 13396,
+      "orl_size": 335,
+      "combined_size": 13731,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06G1_B",
+      "ord_size": 10216,
+      "orl_size": 346,
+      "combined_size": 10562,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06G3_A",
+      "ord_size": 9528,
+      "orl_size": 343,
+      "combined_size": 9871,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06G3_B",
+      "ord_size": 10511,
+      "orl_size": 340,
+      "combined_size": 10851,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06G4_A",
+      "ord_size": 7260,
+      "orl_size": 330,
+      "combined_size": 7590,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06G4_B",
+      "ord_size": 5323,
+      "orl_size": 342,
+      "combined_size": 5665,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06H2_A",
+      "ord_size": 22414,
+      "orl_size": 336,
+      "combined_size": 22750,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06H2_B",
+      "ord_size": 23027,
+      "orl_size": 335,
+      "combined_size": 23362,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06H3_A",
+      "ord_size": 19010,
+      "orl_size": 339,
+      "combined_size": 19349,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06H3_B",
+      "ord_size": 19128,
+      "orl_size": 338,
+      "combined_size": 19466,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06H5_A",
+      "ord_size": 10339,
+      "orl_size": 334,
+      "combined_size": 10673,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06H5_B",
+      "ord_size": 7262,
+      "orl_size": 346,
+      "combined_size": 7608,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06i0_A",
+      "ord_size": 21980,
+      "orl_size": 333,
+      "combined_size": 22313,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06i0_B",
+      "ord_size": 15671,
+      "orl_size": 340,
+      "combined_size": 16011,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06I4_A",
+      "ord_size": 15823,
+      "orl_size": 341,
+      "combined_size": 16164,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06I4_B",
+      "ord_size": 16682,
+      "orl_size": 345,
+      "combined_size": 17027,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06I6_A",
+      "ord_size": 39654,
+      "orl_size": 329,
+      "combined_size": 39983,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06I6_B",
+      "ord_size": 11224,
+      "orl_size": 346,
+      "combined_size": 11570,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06I9_A",
+      "ord_size": 7235,
+      "orl_size": 342,
+      "combined_size": 7577,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06I9_B",
+      "ord_size": 7312,
+      "orl_size": 338,
+      "combined_size": 7650,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06J0_A",
+      "ord_size": 25475,
+      "orl_size": 330,
+      "combined_size": 25805,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06J0_B",
+      "ord_size": 6368,
+      "orl_size": 340,
+      "combined_size": 6708,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06J1_A",
+      "ord_size": 18584,
+      "orl_size": 343,
+      "combined_size": 18927,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06J1_B",
+      "ord_size": 16400,
+      "orl_size": 346,
+      "combined_size": 16746,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06J3_A",
+      "ord_size": 14422,
+      "orl_size": 340,
+      "combined_size": 14762,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06J3_B",
+      "ord_size": 13871,
+      "orl_size": 340,
+      "combined_size": 14211,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06J8_A",
+      "ord_size": 8123,
+      "orl_size": 341,
+      "combined_size": 8464,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06J8_B",
+      "ord_size": 16909,
+      "orl_size": 342,
+      "combined_size": 17251,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K1_A",
+      "ord_size": 18987,
+      "orl_size": 330,
+      "combined_size": 19317,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K1_B",
+      "ord_size": 14438,
+      "orl_size": 341,
+      "combined_size": 14779,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K2_A",
+      "ord_size": 7900,
+      "orl_size": 343,
+      "combined_size": 8243,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K2_B",
+      "ord_size": 8048,
+      "orl_size": 340,
+      "combined_size": 8388,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K5_A",
+      "ord_size": 5734,
+      "orl_size": 342,
+      "combined_size": 6076,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K5_B",
+      "ord_size": 4948,
+      "orl_size": 341,
+      "combined_size": 5289,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K7_A",
+      "ord_size": 22158,
+      "orl_size": 341,
+      "combined_size": 22499,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K7_B",
+      "ord_size": 36922,
+      "orl_size": 332,
+      "combined_size": 37254,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K8_A",
+      "ord_size": 9560,
+      "orl_size": 343,
+      "combined_size": 9903,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K8_B",
+      "ord_size": 9910,
+      "orl_size": 341,
+      "combined_size": 10251,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K9_A",
+      "ord_size": 10250,
+      "orl_size": 342,
+      "combined_size": 10592,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06K9_B",
+      "ord_size": 10747,
+      "orl_size": 345,
+      "combined_size": 11092,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L1_A",
+      "ord_size": 9977,
+      "orl_size": 343,
+      "combined_size": 10320,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L1_B",
+      "ord_size": 10171,
+      "orl_size": 344,
+      "combined_size": 10515,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L2_A",
+      "ord_size": 31829,
+      "orl_size": 329,
+      "combined_size": 32158,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L2_B",
+      "ord_size": 8007,
+      "orl_size": 340,
+      "combined_size": 8347,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L3_A",
+      "ord_size": 8347,
+      "orl_size": 339,
+      "combined_size": 8686,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L3_B",
+      "ord_size": 7861,
+      "orl_size": 341,
+      "combined_size": 8202,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L4_A",
+      "ord_size": 25544,
+      "orl_size": 332,
+      "combined_size": 25876,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L4_B",
+      "ord_size": 7229,
+      "orl_size": 346,
+      "combined_size": 7575,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L5_A",
+      "ord_size": 5826,
+      "orl_size": 341,
+      "combined_size": 6167,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L5_B",
+      "ord_size": 5190,
+      "orl_size": 343,
+      "combined_size": 5533,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L6_A",
+      "ord_size": 30896,
+      "orl_size": 331,
+      "combined_size": 31227,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L6_B",
+      "ord_size": 28862,
+      "orl_size": 330,
+      "combined_size": 29192,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L7_A",
+      "ord_size": 33493,
+      "orl_size": 330,
+      "combined_size": 33823,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L7_B",
+      "ord_size": 26551,
+      "orl_size": 332,
+      "combined_size": 26883,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L9_A",
+      "ord_size": 9391,
+      "orl_size": 342,
+      "combined_size": 9733,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06L9_B",
+      "ord_size": 9054,
+      "orl_size": 343,
+      "combined_size": 9397,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M1_A",
+      "ord_size": 28573,
+      "orl_size": 335,
+      "combined_size": 28908,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M1_B",
+      "ord_size": 19341,
+      "orl_size": 344,
+      "combined_size": 19685,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M2_A",
+      "ord_size": 48507,
+      "orl_size": 334,
+      "combined_size": 48841,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M2_B",
+      "ord_size": 14222,
+      "orl_size": 346,
+      "combined_size": 14568,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M3_A",
+      "ord_size": 16473,
+      "orl_size": 338,
+      "combined_size": 16811,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M3_B",
+      "ord_size": 12068,
+      "orl_size": 343,
+      "combined_size": 12411,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M4_A",
+      "ord_size": 38159,
+      "orl_size": 334,
+      "combined_size": 38493,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M4_B",
+      "ord_size": 10831,
+      "orl_size": 342,
+      "combined_size": 11173,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M5_A",
+      "ord_size": 11311,
+      "orl_size": 350,
+      "combined_size": 11661,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M5_B",
+      "ord_size": 11962,
+      "orl_size": 345,
+      "combined_size": 12307,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M6_A",
+      "ord_size": 31649,
+      "orl_size": 331,
+      "combined_size": 31980,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M6_B",
+      "ord_size": 13260,
+      "orl_size": 339,
+      "combined_size": 13599,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M7_A",
+      "ord_size": 32674,
+      "orl_size": 326,
+      "combined_size": 33000,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M7_B",
+      "ord_size": 11736,
+      "orl_size": 334,
+      "combined_size": 12070,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M9_A",
+      "ord_size": 8389,
+      "orl_size": 346,
+      "combined_size": 8735,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06M9_B",
+      "ord_size": 8652,
+      "orl_size": 345,
+      "combined_size": 8997,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N1_A",
+      "ord_size": 9835,
+      "orl_size": 344,
+      "combined_size": 10179,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N1_B",
+      "ord_size": 9516,
+      "orl_size": 344,
+      "combined_size": 9860,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N3_A",
+      "ord_size": 32589,
+      "orl_size": 332,
+      "combined_size": 32921,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N3_B",
+      "ord_size": 31903,
+      "orl_size": 331,
+      "combined_size": 32234,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N4_A",
+      "ord_size": 11586,
+      "orl_size": 341,
+      "combined_size": 11927,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N4_B",
+      "ord_size": 11312,
+      "orl_size": 344,
+      "combined_size": 11656,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N5_A",
+      "ord_size": 29129,
+      "orl_size": 331,
+      "combined_size": 29460,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N5_B",
+      "ord_size": 26411,
+      "orl_size": 334,
+      "combined_size": 26745,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N7_A",
+      "ord_size": 16738,
+      "orl_size": 342,
+      "combined_size": 17080,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N7_B",
+      "ord_size": 8732,
+      "orl_size": 343,
+      "combined_size": 9075,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N9_A",
+      "ord_size": 27839,
+      "orl_size": 330,
+      "combined_size": 28169,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06N9_B",
+      "ord_size": 8259,
+      "orl_size": 341,
+      "combined_size": 8600,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O2_A",
+      "ord_size": 30676,
+      "orl_size": 331,
+      "combined_size": 31007,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O2_B",
+      "ord_size": 29705,
+      "orl_size": 329,
+      "combined_size": 30034,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O3_A",
+      "ord_size": 15413,
+      "orl_size": 343,
+      "combined_size": 15756,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O3_B",
+      "ord_size": 14940,
+      "orl_size": 344,
+      "combined_size": 15284,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O4_A",
+      "ord_size": 9624,
+      "orl_size": 343,
+      "combined_size": 9967,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O4_B",
+      "ord_size": 10197,
+      "orl_size": 346,
+      "combined_size": 10543,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O7_A",
+      "ord_size": 15839,
+      "orl_size": 340,
+      "combined_size": 16179,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O7_B",
+      "ord_size": 34617,
+      "orl_size": 331,
+      "combined_size": 34948,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O8_A",
+      "ord_size": 15551,
+      "orl_size": 344,
+      "combined_size": 15895,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O8_B",
+      "ord_size": 15608,
+      "orl_size": 339,
+      "combined_size": 15947,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O9_B",
+      "ord_size": 20184,
+      "orl_size": 341,
+      "combined_size": 20525,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06P1_B",
+      "ord_size": 22984,
+      "orl_size": 331,
+      "combined_size": 23315,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06P2_A",
+      "ord_size": 31783,
+      "orl_size": 331,
+      "combined_size": 32114,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06P3_A",
+      "ord_size": 27028,
+      "orl_size": 330,
+      "combined_size": 27358,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06P3_B",
+      "ord_size": 22040,
+      "orl_size": 331,
+      "combined_size": 22371,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07E2_A",
+      "ord_size": 9868,
+      "orl_size": 334,
+      "combined_size": 10202,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07E2_B",
+      "ord_size": 8422,
+      "orl_size": 343,
+      "combined_size": 8765,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07G1_B",
+      "ord_size": 15132,
+      "orl_size": 332,
+      "combined_size": 15464,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07G3_B",
+      "ord_size": 8159,
+      "orl_size": 346,
+      "combined_size": 8505,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07G6_A",
+      "ord_size": 21041,
+      "orl_size": 335,
+      "combined_size": 21376,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07G6_B",
+      "ord_size": 21198,
+      "orl_size": 337,
+      "combined_size": 21535,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07G9_A",
+      "ord_size": 38186,
+      "orl_size": 330,
+      "combined_size": 38516,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07G9_B",
+      "ord_size": 28147,
+      "orl_size": 329,
+      "combined_size": 28476,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H0_A",
+      "ord_size": 21391,
+      "orl_size": 340,
+      "combined_size": 21731,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H0_B",
+      "ord_size": 20332,
+      "orl_size": 342,
+      "combined_size": 20674,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H4_A",
+      "ord_size": 9941,
+      "orl_size": 344,
+      "combined_size": 10285,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H4_B",
+      "ord_size": 20049,
+      "orl_size": 341,
+      "combined_size": 20390,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H5_A",
+      "ord_size": 41874,
+      "orl_size": 329,
+      "combined_size": 42203,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H5_B",
+      "ord_size": 18495,
+      "orl_size": 341,
+      "combined_size": 18836,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H7_A",
+      "ord_size": 26966,
+      "orl_size": 334,
+      "combined_size": 27300,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H7_B",
+      "ord_size": 13253,
+      "orl_size": 336,
+      "combined_size": 13589,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I1_B",
+      "ord_size": 33820,
+      "orl_size": 331,
+      "combined_size": 34151,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I4_B",
+      "ord_size": 21262,
+      "orl_size": 342,
+      "combined_size": 21604,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I5_A",
+      "ord_size": 9655,
+      "orl_size": 347,
+      "combined_size": 10002,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I5_B",
+      "ord_size": 26223,
+      "orl_size": 333,
+      "combined_size": 26556,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I7_B",
+      "ord_size": 11211,
+      "orl_size": 339,
+      "combined_size": 11550,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I8_A",
+      "ord_size": 10723,
+      "orl_size": 343,
+      "combined_size": 11066,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07J1_A",
+      "ord_size": 11558,
+      "orl_size": 343,
+      "combined_size": 11901,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07J3_A",
+      "ord_size": 9293,
+      "orl_size": 334,
+      "combined_size": 9627,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07J3_B",
+      "ord_size": 25411,
+      "orl_size": 331,
+      "combined_size": 25742,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07J5_B",
+      "ord_size": 7529,
+      "orl_size": 341,
+      "combined_size": 7870,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07J7_A",
+      "ord_size": 14461,
+      "orl_size": 341,
+      "combined_size": 14802,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K3_A",
+      "ord_size": 16520,
+      "orl_size": 345,
+      "combined_size": 16865,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K3_B",
+      "ord_size": 17528,
+      "orl_size": 342,
+      "combined_size": 17870,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K6_A",
+      "ord_size": 10520,
+      "orl_size": 341,
+      "combined_size": 10861,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K7_B",
+      "ord_size": 14905,
+      "orl_size": 337,
+      "combined_size": 15242,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K8_A",
+      "ord_size": 12731,
+      "orl_size": 339,
+      "combined_size": 13070,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K8_B",
+      "ord_size": 12216,
+      "orl_size": 349,
+      "combined_size": 12565,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K9_B",
+      "ord_size": 25365,
+      "orl_size": 339,
+      "combined_size": 25704,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06O9_A",
+      "ord_size": 19737,
+      "orl_size": 342,
+      "combined_size": 20079,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06P1_A",
+      "ord_size": 31162,
+      "orl_size": 334,
+      "combined_size": 31496,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N06P2_B",
+      "ord_size": 28933,
+      "orl_size": 331,
+      "combined_size": 29264,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07G1_A",
+      "ord_size": 11414,
+      "orl_size": 345,
+      "combined_size": 11759,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07G3_A",
+      "ord_size": 7812,
+      "orl_size": 346,
+      "combined_size": 8158,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H9_A",
+      "ord_size": 21353,
+      "orl_size": 335,
+      "combined_size": 21688,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07H9_B",
+      "ord_size": 17778,
+      "orl_size": 333,
+      "combined_size": 18111,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I0_A",
+      "ord_size": 12006,
+      "orl_size": 342,
+      "combined_size": 12348,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I0_B",
+      "ord_size": 12172,
+      "orl_size": 341,
+      "combined_size": 12513,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I1_A",
+      "ord_size": 18528,
+      "orl_size": 331,
+      "combined_size": 18859,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I4_A",
+      "ord_size": 8734,
+      "orl_size": 337,
+      "combined_size": 9071,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I7_A",
+      "ord_size": 11497,
+      "orl_size": 340,
+      "combined_size": 11837,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07I8_B",
+      "ord_size": 38183,
+      "orl_size": 335,
+      "combined_size": 38518,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07J1_B",
+      "ord_size": 10738,
+      "orl_size": 339,
+      "combined_size": 11077,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07J5_A",
+      "ord_size": 7498,
+      "orl_size": 342,
+      "combined_size": 7840,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07J7_B",
+      "ord_size": 14825,
+      "orl_size": 338,
+      "combined_size": 15163,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K6_B",
+      "ord_size": 10250,
+      "orl_size": 346,
+      "combined_size": 10596,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K7_A",
+      "ord_size": 16501,
+      "orl_size": 336,
+      "combined_size": 16837,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/BLAZIN.VIV.contents",
+      "stem": "N07K9_A",
+      "ord_size": 34245,
+      "orl_size": 330,
+      "combined_size": 34575,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres001",
+      "ord_size": 710497,
+      "orl_size": 18030,
+      "combined_size": 728527,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres002",
+      "ord_size": 710497,
+      "orl_size": 18030,
+      "combined_size": 728527,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres003",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres004",
+      "ord_size": 441902,
+      "orl_size": 15576,
+      "combined_size": 457478,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres005",
+      "ord_size": 559161,
+      "orl_size": 13944,
+      "combined_size": 573105,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres006",
+      "ord_size": 559161,
+      "orl_size": 13944,
+      "combined_size": 573105,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres007",
+      "ord_size": 559161,
+      "orl_size": 13944,
+      "combined_size": 573105,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres008",
+      "ord_size": 341304,
+      "orl_size": 12405,
+      "combined_size": 353709,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres009",
+      "ord_size": 341304,
+      "orl_size": 12405,
+      "combined_size": 353709,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres010",
+      "ord_size": 550612,
+      "orl_size": 14193,
+      "combined_size": 564805,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres011",
+      "ord_size": 617355,
+      "orl_size": 20408,
+      "combined_size": 637763,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres012",
+      "ord_size": 325342,
+      "orl_size": 12043,
+      "combined_size": 337385,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres013",
+      "ord_size": 454810,
+      "orl_size": 16998,
+      "combined_size": 471808,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres014",
+      "ord_size": 596900,
+      "orl_size": 21057,
+      "combined_size": 617957,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres015",
+      "ord_size": 516070,
+      "orl_size": 18273,
+      "combined_size": 534343,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres016",
+      "ord_size": 469077,
+      "orl_size": 14048,
+      "combined_size": 483125,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres017",
+      "ord_size": 450832,
+      "orl_size": 13360,
+      "combined_size": 464192,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres018",
+      "ord_size": 581260,
+      "orl_size": 14179,
+      "combined_size": 595439,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres019",
+      "ord_size": 328047,
+      "orl_size": 12403,
+      "combined_size": 340450,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres020",
+      "ord_size": 463655,
+      "orl_size": 12697,
+      "combined_size": 476352,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres021",
+      "ord_size": 612195,
+      "orl_size": 14311,
+      "combined_size": 626506,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres022",
+      "ord_size": 515342,
+      "orl_size": 13835,
+      "combined_size": 529177,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres023",
+      "ord_size": 323039,
+      "orl_size": 11689,
+      "combined_size": 334728,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres024",
+      "ord_size": 460259,
+      "orl_size": 13504,
+      "combined_size": 473763,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres025",
+      "ord_size": 409869,
+      "orl_size": 12788,
+      "combined_size": 422657,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres026",
+      "ord_size": 483360,
+      "orl_size": 13614,
+      "combined_size": 496974,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres027",
+      "ord_size": 369087,
+      "orl_size": 13795,
+      "combined_size": 382882,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres028",
+      "ord_size": 472841,
+      "orl_size": 13001,
+      "combined_size": 485842,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres029",
+      "ord_size": 482715,
+      "orl_size": 18607,
+      "combined_size": 501322,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres030",
+      "ord_size": 351129,
+      "orl_size": 12281,
+      "combined_size": 363410,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres031",
+      "ord_size": 515444,
+      "orl_size": 16942,
+      "combined_size": 532386,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres032",
+      "ord_size": 477576,
+      "orl_size": 17189,
+      "combined_size": 494765,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres033",
+      "ord_size": 455713,
+      "orl_size": 12250,
+      "combined_size": 467963,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres034",
+      "ord_size": 433102,
+      "orl_size": 12971,
+      "combined_size": 446073,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres035",
+      "ord_size": 517074,
+      "orl_size": 13267,
+      "combined_size": 530341,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres036",
+      "ord_size": 519076,
+      "orl_size": 13090,
+      "combined_size": 532166,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres037",
+      "ord_size": 395870,
+      "orl_size": 12180,
+      "combined_size": 408050,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres038",
+      "ord_size": 352025,
+      "orl_size": 13000,
+      "combined_size": 365025,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres039",
+      "ord_size": 389168,
+      "orl_size": 12459,
+      "combined_size": 401627,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres040",
+      "ord_size": 317142,
+      "orl_size": 11908,
+      "combined_size": 329050,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres041",
+      "ord_size": 428375,
+      "orl_size": 13657,
+      "combined_size": 442032,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres042",
+      "ord_size": 407346,
+      "orl_size": 11719,
+      "combined_size": 419065,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres043",
+      "ord_size": 449950,
+      "orl_size": 13305,
+      "combined_size": 463255,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres044",
+      "ord_size": 417047,
+      "orl_size": 11834,
+      "combined_size": 428881,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres045",
+      "ord_size": 368483,
+      "orl_size": 11596,
+      "combined_size": 380079,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres046",
+      "ord_size": 342444,
+      "orl_size": 11577,
+      "combined_size": 354021,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres047",
+      "ord_size": 339515,
+      "orl_size": 11862,
+      "combined_size": 351377,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres048",
+      "ord_size": 343530,
+      "orl_size": 11681,
+      "combined_size": 355211,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres049",
+      "ord_size": 414020,
+      "orl_size": 11367,
+      "combined_size": 425387,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres050",
+      "ord_size": 305407,
+      "orl_size": 11314,
+      "combined_size": 316721,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres051",
+      "ord_size": 656865,
+      "orl_size": 18170,
+      "combined_size": 675035,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres052",
+      "ord_size": 656865,
+      "orl_size": 18170,
+      "combined_size": 675035,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres053",
+      "ord_size": 656865,
+      "orl_size": 18170,
+      "combined_size": 675035,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres054",
+      "ord_size": 409366,
+      "orl_size": 12189,
+      "combined_size": 421555,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres055",
+      "ord_size": 332814,
+      "orl_size": 11945,
+      "combined_size": 344759,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres056",
+      "ord_size": 401609,
+      "orl_size": 11958,
+      "combined_size": 413567,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres057",
+      "ord_size": 394210,
+      "orl_size": 12332,
+      "combined_size": 406542,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres058",
+      "ord_size": 349072,
+      "orl_size": 11098,
+      "combined_size": 360170,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres059",
+      "ord_size": 379356,
+      "orl_size": 11929,
+      "combined_size": 391285,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres060",
+      "ord_size": 512429,
+      "orl_size": 12160,
+      "combined_size": 524589,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres061",
+      "ord_size": 347916,
+      "orl_size": 11116,
+      "combined_size": 359032,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres062",
+      "ord_size": 454530,
+      "orl_size": 14329,
+      "combined_size": 468859,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres063",
+      "ord_size": 420693,
+      "orl_size": 12256,
+      "combined_size": 432949,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres064",
+      "ord_size": 334639,
+      "orl_size": 11325,
+      "combined_size": 345964,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres065",
+      "ord_size": 404016,
+      "orl_size": 12421,
+      "combined_size": 416437,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres066",
+      "ord_size": 387823,
+      "orl_size": 11873,
+      "combined_size": 399696,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres067",
+      "ord_size": 565290,
+      "orl_size": 19283,
+      "combined_size": 584573,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres068",
+      "ord_size": 264348,
+      "orl_size": 10066,
+      "combined_size": 274414,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres069",
+      "ord_size": 282517,
+      "orl_size": 11240,
+      "combined_size": 293757,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres070",
+      "ord_size": 386211,
+      "orl_size": 13443,
+      "combined_size": 399654,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres071",
+      "ord_size": 438007,
+      "orl_size": 16272,
+      "combined_size": 454279,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres072",
+      "ord_size": 452365,
+      "orl_size": 19491,
+      "combined_size": 471856,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres073",
+      "ord_size": 285187,
+      "orl_size": 12524,
+      "combined_size": 297711,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres075",
+      "ord_size": 284286,
+      "orl_size": 12043,
+      "combined_size": 296329,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres076",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres078",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres079",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres082",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres083",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres084",
+      "ord_size": 305407,
+      "orl_size": 11314,
+      "combined_size": 316721,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres085",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres086",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres087",
+      "ord_size": 246484,
+      "orl_size": 8634,
+      "combined_size": 255118,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres088",
+      "ord_size": 283309,
+      "orl_size": 11492,
+      "combined_size": 294801,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres089",
+      "ord_size": 603271,
+      "orl_size": 22898,
+      "combined_size": 626169,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres090",
+      "ord_size": 480573,
+      "orl_size": 16180,
+      "combined_size": 496753,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres091",
+      "ord_size": 463572,
+      "orl_size": 15205,
+      "combined_size": 478777,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres092",
+      "ord_size": 434115,
+      "orl_size": 15562,
+      "combined_size": 449677,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres093",
+      "ord_size": 651618,
+      "orl_size": 20045,
+      "combined_size": 671663,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres094",
+      "ord_size": 626168,
+      "orl_size": 18756,
+      "combined_size": 644924,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres095",
+      "ord_size": 416911,
+      "orl_size": 11463,
+      "combined_size": 428374,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres096",
+      "ord_size": 584983,
+      "orl_size": 14892,
+      "combined_size": 599875,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres098",
+      "ord_size": 259757,
+      "orl_size": 10893,
+      "combined_size": 270650,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres099",
+      "ord_size": 292975,
+      "orl_size": 11481,
+      "combined_size": 304456,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres100",
+      "ord_size": 605533,
+      "orl_size": 22483,
+      "combined_size": 628016,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres102",
+      "ord_size": 431380,
+      "orl_size": 14946,
+      "combined_size": 446326,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres103",
+      "ord_size": 395579,
+      "orl_size": 16419,
+      "combined_size": 411998,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres104",
+      "ord_size": 560115,
+      "orl_size": 20477,
+      "combined_size": 580592,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres105",
+      "ord_size": 590184,
+      "orl_size": 20227,
+      "combined_size": 610411,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres107",
+      "ord_size": 579673,
+      "orl_size": 15293,
+      "combined_size": 594966,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres109",
+      "ord_size": 381322,
+      "orl_size": 15137,
+      "combined_size": 396459,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres110",
+      "ord_size": 417857,
+      "orl_size": 15794,
+      "combined_size": 433651,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres111",
+      "ord_size": 600883,
+      "orl_size": 22156,
+      "combined_size": 623039,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres113",
+      "ord_size": 675423,
+      "orl_size": 19821,
+      "combined_size": 695244,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres114",
+      "ord_size": 413303,
+      "orl_size": 16381,
+      "combined_size": 429684,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres115",
+      "ord_size": 650068,
+      "orl_size": 22015,
+      "combined_size": 672083,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres116",
+      "ord_size": 644699,
+      "orl_size": 20699,
+      "combined_size": 665398,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres117",
+      "ord_size": 451365,
+      "orl_size": 14987,
+      "combined_size": 466352,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres118",
+      "ord_size": 678343,
+      "orl_size": 20600,
+      "combined_size": 698943,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres121",
+      "ord_size": 373847,
+      "orl_size": 11319,
+      "combined_size": 385166,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres123",
+      "ord_size": 726373,
+      "orl_size": 20840,
+      "combined_size": 747213,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres124",
+      "ord_size": 615145,
+      "orl_size": 15156,
+      "combined_size": 630301,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres125",
+      "ord_size": 365813,
+      "orl_size": 12041,
+      "combined_size": 377854,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres126",
+      "ord_size": 636091,
+      "orl_size": 19231,
+      "combined_size": 655322,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres128",
+      "ord_size": 481872,
+      "orl_size": 14159,
+      "combined_size": 496031,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres129",
+      "ord_size": 722903,
+      "orl_size": 18775,
+      "combined_size": 741678,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres130",
+      "ord_size": 462409,
+      "orl_size": 12163,
+      "combined_size": 474572,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres133",
+      "ord_size": 471902,
+      "orl_size": 15527,
+      "combined_size": 487429,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres137",
+      "ord_size": 642950,
+      "orl_size": 20423,
+      "combined_size": 663373,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres138",
+      "ord_size": 614349,
+      "orl_size": 16346,
+      "combined_size": 630695,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres140",
+      "ord_size": 727499,
+      "orl_size": 19513,
+      "combined_size": 747012,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres141",
+      "ord_size": 414760,
+      "orl_size": 11700,
+      "combined_size": 426460,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres074",
+      "ord_size": 278719,
+      "orl_size": 10867,
+      "combined_size": 289586,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres077",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres080",
+      "ord_size": 121224,
+      "orl_size": 3713,
+      "combined_size": 124937,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres081",
+      "ord_size": 299559,
+      "orl_size": 11675,
+      "combined_size": 311234,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres097",
+      "ord_size": 349628,
+      "orl_size": 10612,
+      "combined_size": 360240,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres101",
+      "ord_size": 523584,
+      "orl_size": 15296,
+      "combined_size": 538880,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres106",
+      "ord_size": 365922,
+      "orl_size": 12165,
+      "combined_size": 378087,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres108",
+      "ord_size": 354234,
+      "orl_size": 11913,
+      "combined_size": 366147,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres112",
+      "ord_size": 754944,
+      "orl_size": 20839,
+      "combined_size": 775783,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres119",
+      "ord_size": 483381,
+      "orl_size": 14731,
+      "combined_size": 498112,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres120",
+      "ord_size": 320772,
+      "orl_size": 9365,
+      "combined_size": 330137,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres122",
+      "ord_size": 571395,
+      "orl_size": 17108,
+      "combined_size": 588503,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres127",
+      "ord_size": 654223,
+      "orl_size": 16321,
+      "combined_size": 670544,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres131",
+      "ord_size": 294523,
+      "orl_size": 9346,
+      "combined_size": 303869,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres132",
+      "ord_size": 374173,
+      "orl_size": 11108,
+      "combined_size": 385281,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres134",
+      "ord_size": 613012,
+      "orl_size": 19044,
+      "combined_size": 632056,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres135",
+      "ord_size": 583136,
+      "orl_size": 14841,
+      "combined_size": 597977,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres136",
+      "ord_size": 320995,
+      "orl_size": 11456,
+      "combined_size": 332451,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    },
+    {
+      "directory": "MOTION/WRES_ALL.VIV.contents",
+      "stem": "wres139",
+      "ord_size": 500473,
+      "orl_size": 15181,
+      "combined_size": 515654,
+      "elf_at_zero": false,
+      "elf_at_six": true,
+      "status": "WRAPPED_OR_CUSTOM"
+    }
+  ]
+}

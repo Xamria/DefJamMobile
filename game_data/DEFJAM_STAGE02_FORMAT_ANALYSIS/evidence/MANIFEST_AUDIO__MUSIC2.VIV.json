@@ -1,0 +1,266 @@
+{
+  "container": "AUDIO/MUSIC2.VIV",
+  "magic": "BIGF",
+  "source_size": 169924824,
+  "summary": {
+    "entries": 28,
+    "bytes": 169923876,
+    "written_bytes": 169923876,
+    "duplicate_entries": 0,
+    "verified": 28
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "music/letsgo/loading0.mus",
+      "offset": 948,
+      "size": 349824,
+      "sha256": "783150548859f5229770ba286c8363def3f2484ab39a3d4d073d1b2af3c3f35c",
+      "verified": true,
+      "output": "music/letsgo/loading0.mus"
+    },
+    {
+      "index": 1,
+      "name": "music/letsgo/main.mus",
+      "offset": 350772,
+      "size": 29465344,
+      "sha256": "8d1669a5af767d482873eff4668bee59a923a1a74f92d1ee1d6c9de16a1d8bdc",
+      "verified": true,
+      "output": "music/letsgo/main.mus"
+    },
+    {
+      "index": 2,
+      "name": "music/letsgo/overlay0.mus",
+      "offset": 29816116,
+      "size": 198208,
+      "sha256": "8b009eba1d7653df85ce8ef5c8ad236126fd0fe798c7aa60ffce08d97454331b",
+      "verified": true,
+      "output": "music/letsgo/overlay0.mus"
+    },
+    {
+      "index": 3,
+      "name": "music/letsgo/tune.mpf",
+      "offset": 30014324,
+      "size": 17464,
+      "sha256": "ed7261d25d9313c790577bc36b5c7c2c802b648d419849c6309e450bdd636f24",
+      "verified": true,
+      "output": "music/letsgo/tune.mpf"
+    },
+    {
+      "index": 4,
+      "name": "music/makeithurt/loading0.mus",
+      "offset": 30031788,
+      "size": 198480,
+      "sha256": "17079162664cb1cd38fe786ce735091b13c17ee3cd4386b6358965f348e3497f",
+      "verified": true,
+      "output": "music/makeithurt/loading0.mus"
+    },
+    {
+      "index": 5,
+      "name": "music/makeithurt/main.mus",
+      "offset": 30230268,
+      "size": 26537344,
+      "sha256": "fea91d3d44451855d0981b461ad0b7726c57ef9696de378097710eecc737b4f7",
+      "verified": true,
+      "output": "music/makeithurt/main.mus"
+    },
+    {
+      "index": 6,
+      "name": "music/makeithurt/overlay0.mus",
+      "offset": 56767612,
+      "size": 175488,
+      "sha256": "2529516770264ea32f69fd17ecf8d111e9956c6e3f30eb3ec659098e52cc4ef0",
+      "verified": true,
+      "output": "music/makeithurt/overlay0.mus"
+    },
+    {
+      "index": 7,
+      "name": "music/makeithurt/tune.mpf",
+      "offset": 56943100,
+      "size": 19584,
+      "sha256": "0daab89fa8bd389db068368c8036c2b0466e2098ef92063ef3aff7ba13800622",
+      "verified": true,
+      "output": "music/makeithurt/tune.mpf"
+    },
+    {
+      "index": 8,
+      "name": "music/mamasaid/loading0.mus",
+      "offset": 56962684,
+      "size": 301568,
+      "sha256": "78cf5953e48c13217f4e096a402a7456de2b10ac536b7e62ac2390adf635eb29",
+      "verified": true,
+      "output": "music/mamasaid/loading0.mus"
+    },
+    {
+      "index": 9,
+      "name": "music/mamasaid/main.mus",
+      "offset": 57264252,
+      "size": 28353280,
+      "sha256": "0af4d792464a42d081800bdef7280215d41d35564fd27115df0ffc9013aeba52",
+      "verified": true,
+      "output": "music/mamasaid/main.mus"
+    },
+    {
+      "index": 10,
+      "name": "music/mamasaid/overlay0.mus",
+      "offset": 85617532,
+      "size": 200256,
+      "sha256": "b0e55da00960a2b9e747b5255b734ef66491b9d7e3f228326c0a6d7ad8b901fb",
+      "verified": true,
+      "output": "music/mamasaid/overlay0.mus"
+    },
+    {
+      "index": 11,
+      "name": "music/mamasaid/tune.mpf",
+      "offset": 85817788,
+      "size": 25896,
+      "sha256": "d6e7eabe3396cec703b360c9394f262fe3553a4e0ac6e9e407444ecef99a42d6",
+      "verified": true,
+      "output": "music/mamasaid/tune.mpf"
+    },
+    {
+      "index": 12,
+      "name": "music/manup/loading0.mus",
+      "offset": 85843684,
+      "size": 525952,
+      "sha256": "56cfa16980e66254586bcf49ca6591c549db10111faaec33714e6a176c3267e7",
+      "verified": true,
+      "output": "music/manup/loading0.mus"
+    },
+    {
+      "index": 13,
+      "name": "music/manup/main.mus",
+      "offset": 86369636,
+      "size": 31780224,
+      "sha256": "2eccb0a619171c11a97cbdf9d99c53de6a447614c01cf8c8e2caf90fe93b9815",
+      "verified": true,
+      "output": "music/manup/main.mus"
+    },
+    {
+      "index": 14,
+      "name": "music/manup/overlay0.mus",
+      "offset": 118149860,
+      "size": 203648,
+      "sha256": "b514631f68fee28ecec625c6ec3f039be7064441cb0bd7d47eb4ddfcc6f113ba",
+      "verified": true,
+      "output": "music/manup/overlay0.mus"
+    },
+    {
+      "index": 15,
+      "name": "music/manup/tune.mpf",
+      "offset": 118353508,
+      "size": 22828,
+      "sha256": "68d4e6f2df74ccf22b604fb983b5ec0d897474dba4736c65bfea11ad10ddc6b2",
+      "verified": true,
+      "output": "music/manup/tune.mpf"
+    },
+    {
+      "index": 16,
+      "name": "music/minitrack2/loading0.mus",
+      "offset": 118376336,
+      "size": 366928,
+      "sha256": "732d9bf417cd671d4bf3fc8e9de8919831e2fb590a43c7e13b7127170c6ad1b9",
+      "verified": true,
+      "output": "music/minitrack2/loading0.mus"
+    },
+    {
+      "index": 17,
+      "name": "music/minitrack2/main.mus",
+      "offset": 118743264,
+      "size": 8518912,
+      "sha256": "30be7d18952227ca093bf4f64fba811de0341b8ffbdbf7c7c65a004f72db392a",
+      "verified": true,
+      "output": "music/minitrack2/main.mus"
+    },
+    {
+      "index": 18,
+      "name": "music/minitrack2/overlay0.mus",
+      "offset": 127262176,
+      "size": 197952,
+      "sha256": "8740a038c9108170d662caa03292866f036a7c2e965cfd1c0bb3c9fbaec47405",
+      "verified": true,
+      "output": "music/minitrack2/overlay0.mus"
+    },
+    {
+      "index": 19,
+      "name": "music/minitrack2/tune.mpf",
+      "offset": 127460128,
+      "size": 4920,
+      "sha256": "63c14bdefcf5f464439319126f32136ecbcdfb6ac332025d123ed47e62a6f5ff",
+      "verified": true,
+      "output": "music/minitrack2/tune.mpf"
+    },
+    {
+      "index": 20,
+      "name": "music/mother/loading0.mus",
+      "offset": 127465048,
+      "size": 574544,
+      "sha256": "0e411b2f4f10d131d947107633fd44e922dd44dc993609fcc5a4c89620d5ee6c",
+      "verified": true,
+      "output": "music/mother/loading0.mus"
+    },
+    {
+      "index": 21,
+      "name": "music/mother/main.mus",
+      "offset": 128039592,
+      "size": 18647168,
+      "sha256": "98f1666ff97067679819576cb468dd8d3cffa200a6226c9c4a6a7c8f9b7234e2",
+      "verified": true,
+      "output": "music/mother/main.mus"
+    },
+    {
+      "index": 22,
+      "name": "music/mother/overlay0.mus",
+      "offset": 146686760,
+      "size": 219648,
+      "sha256": "d8c2fbcbe2a51efd988b2e89ac09b2ad323ab4da0146c864202ef719e742e610",
+      "verified": true,
+      "output": "music/mother/overlay0.mus"
+    },
+    {
+      "index": 23,
+      "name": "music/mother/tune.mpf",
+      "offset": 146906408,
+      "size": 12052,
+      "sha256": "46938eb762d705e84a52ad317190d47ae743404a8e346b2da5458dd20b431deb",
+      "verified": true,
+      "output": "music/mother/tune.mpf"
+    },
+    {
+      "index": 24,
+      "name": "music/move/loading0.mus",
+      "offset": 146918460,
+      "size": 461184,
+      "sha256": "66cdf47ff90aed60ae389d022ada0053b8042eef9238d70b806486f2e3d7e55e",
+      "verified": true,
+      "output": "music/move/loading0.mus"
+    },
+    {
+      "index": 25,
+      "name": "music/move/main.mus",
+      "offset": 147379644,
+      "size": 22330624,
+      "sha256": "1c14b71c31a57bc67de5e4fb287e48ac5c428450abb0ab5606bf0929164600be",
+      "verified": true,
+      "output": "music/move/main.mus"
+    },
+    {
+      "index": 26,
+      "name": "music/move/overlay0.mus",
+      "offset": 169710268,
+      "size": 191360,
+      "sha256": "4a412792a0fdcc56bc4280f54525c7462aa547664c93d4cf95c76d599a2cfe6e",
+      "verified": true,
+      "output": "music/move/overlay0.mus"
+    },
+    {
+      "index": 27,
+      "name": "music/move/tune.mpf",
+      "offset": 169901628,
+      "size": 23196,
+      "sha256": "7b428154e5f91c939aee2a8f2f7ac8721eda7fb6208715f17122b6f3b020e7f8",
+      "verified": true,
+      "output": "music/move/tune.mpf"
+    }
+  ]
+}

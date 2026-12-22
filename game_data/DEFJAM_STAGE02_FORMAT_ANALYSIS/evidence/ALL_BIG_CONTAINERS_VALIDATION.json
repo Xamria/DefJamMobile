@@ -1,0 +1,1792 @@
+{
+  "summary": {
+    "containers_found": 89,
+    "valid": 89,
+    "failed": 0,
+    "BIGF": 85,
+    "BIG4": 4,
+    "total_entries": 32294
+  },
+  "containers": [
+    {
+      "path": "ASSETS/AI/AI.VIV",
+      "magic": "BIGF",
+      "size": 749311,
+      "declared_count": 779,
+      "parsed_count": 779,
+      "field_0c": 24152,
+      "first_offset": 24160,
+      "first_size": 762,
+      "last_record": {
+        "name": "assets/ai/trig9999.xml",
+        "offset": 748800,
+        "size": 511,
+        "end": 749311
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/BLINGFX.VIV",
+      "magic": "BIGF",
+      "size": 19980,
+      "declared_count": 2,
+      "parsed_count": 2,
+      "field_0c": 78,
+      "first_offset": 80,
+      "first_size": 19744,
+      "last_record": {
+        "name": "assets/global.bfx",
+        "offset": 19824,
+        "size": 156,
+        "end": 19980
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINCROWD.VIV",
+      "magic": "BIGF",
+      "size": 2662800,
+      "declared_count": 3,
+      "parsed_count": 3,
+      "field_0c": 93,
+      "first_offset": 128,
+      "first_size": 18161,
+      "last_record": {
+        "name": "crowdshapes.viv",
+        "offset": 574720,
+        "size": 2088080,
+        "end": 2662800
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1A.VIV",
+      "magic": "BIGF",
+      "size": 1182304,
+      "declared_count": 10,
+      "parsed_count": 10,
+      "field_0c": 212,
+      "first_offset": 224,
+      "first_size": 31209,
+      "last_record": {
+        "name": "gf1a_06.viv",
+        "offset": 1158688,
+        "size": 23616,
+        "end": 1182304
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1B1.VIV",
+      "magic": "BIGF",
+      "size": 2718512,
+      "declared_count": 13,
+      "parsed_count": 13,
+      "field_0c": 270,
+      "first_offset": 272,
+      "first_size": 14462,
+      "last_record": {
+        "name": "gf1b1_03.viv",
+        "offset": 2700128,
+        "size": 18384,
+        "end": 2718512
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1B2.VIV",
+      "magic": "BIGF",
+      "size": 2709440,
+      "declared_count": 13,
+      "parsed_count": 13,
+      "field_0c": 270,
+      "first_offset": 272,
+      "first_size": 14686,
+      "last_record": {
+        "name": "gf1b2_03.viv",
+        "offset": 2695200,
+        "size": 14240,
+        "end": 2709440
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1B3.VIV",
+      "magic": "BIGF",
+      "size": 2714848,
+      "declared_count": 13,
+      "parsed_count": 13,
+      "field_0c": 270,
+      "first_offset": 272,
+      "first_size": 11493,
+      "last_record": {
+        "name": "gf1b3_03.viv",
+        "offset": 2700608,
+        "size": 14240,
+        "end": 2714848
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1B4.VIV",
+      "magic": "BIGF",
+      "size": 2707168,
+      "declared_count": 13,
+      "parsed_count": 13,
+      "field_0c": 270,
+      "first_offset": 272,
+      "first_size": 13432,
+      "last_record": {
+        "name": "gf1b4_03.viv",
+        "offset": 2692752,
+        "size": 14416,
+        "end": 2707168
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1C.VIV",
+      "magic": "BIGF",
+      "size": 5523280,
+      "declared_count": 13,
+      "parsed_count": 13,
+      "field_0c": 266,
+      "first_offset": 272,
+      "first_size": 22143,
+      "last_record": {
+        "name": "gf1c_03.viv",
+        "offset": 5434432,
+        "size": 88848,
+        "end": 5523280
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF1D.VIV",
+      "magic": "BIGF",
+      "size": 1747680,
+      "declared_count": 11,
+      "parsed_count": 11,
+      "field_0c": 226,
+      "first_offset": 240,
+      "first_size": 10324,
+      "last_record": {
+        "name": "gf1d_01.viv",
+        "offset": 1643200,
+        "size": 104480,
+        "end": 1747680
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2A.VIV",
+      "magic": "BIGF",
+      "size": 8768160,
+      "declared_count": 14,
+      "parsed_count": 14,
+      "field_0c": 283,
+      "first_offset": 288,
+      "first_size": 11980,
+      "last_record": {
+        "name": "gf2a_05.viv",
+        "offset": 8680848,
+        "size": 87312,
+        "end": 8768160
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2B.VIV",
+      "magic": "BIGF",
+      "size": 6472960,
+      "declared_count": 19,
+      "parsed_count": 19,
+      "field_0c": 376,
+      "first_offset": 384,
+      "first_size": 8888,
+      "last_record": {
+        "name": "gf2b_05.viv",
+        "offset": 6446704,
+        "size": 26256,
+        "end": 6472960
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2C.VIV",
+      "magic": "BIGF",
+      "size": 4339520,
+      "declared_count": 13,
+      "parsed_count": 13,
+      "field_0c": 262,
+      "first_offset": 272,
+      "first_size": 10593,
+      "last_record": {
+        "name": "gf2c_05.viv",
+        "offset": 4297152,
+        "size": 42368,
+        "end": 4339520
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2D.VIV",
+      "magic": "BIGF",
+      "size": 3412080,
+      "declared_count": 10,
+      "parsed_count": 10,
+      "field_0c": 199,
+      "first_offset": 208,
+      "first_size": 5332,
+      "last_record": {
+        "name": "gf2d_01.viv",
+        "offset": 3306768,
+        "size": 105312,
+        "end": 3412080
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF2E.VIV",
+      "magic": "BIGF",
+      "size": 1208032,
+      "declared_count": 6,
+      "parsed_count": 6,
+      "field_0c": 132,
+      "first_offset": 144,
+      "first_size": 8607,
+      "last_record": {
+        "name": "gf2e_02.viv",
+        "offset": 1099216,
+        "size": 108816,
+        "end": 1208032
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF3A.VIV",
+      "magic": "BIGF",
+      "size": 647728,
+      "declared_count": 7,
+      "parsed_count": 7,
+      "field_0c": 152,
+      "first_offset": 160,
+      "first_size": 8320,
+      "last_record": {
+        "name": "gf3a_03.viv",
+        "offset": 558400,
+        "size": 89328,
+        "end": 647728
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF3B.VIV",
+      "magic": "BIGF",
+      "size": 804320,
+      "declared_count": 4,
+      "parsed_count": 4,
+      "field_0c": 92,
+      "first_offset": 96,
+      "first_size": 1933,
+      "last_record": {
+        "name": "gf3b_01.viv",
+        "offset": 700608,
+        "size": 103712,
+        "end": 804320
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/GF3C.VIV",
+      "magic": "BIGF",
+      "size": 2442848,
+      "declared_count": 10,
+      "parsed_count": 10,
+      "field_0c": 206,
+      "first_offset": 208,
+      "first_size": 1208,
+      "last_record": {
+        "name": "gf3c_01.viv",
+        "offset": 2350672,
+        "size": 92176,
+        "end": 2442848
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC00.VIV",
+      "magic": "BIGF",
+      "size": 9924720,
+      "declared_count": 31,
+      "parsed_count": 31,
+      "field_0c": 643,
+      "first_offset": 656,
+      "first_size": 91971,
+      "last_record": {
+        "name": "sc00_22.viv",
+        "offset": 9834800,
+        "size": 89920,
+        "end": 9924720
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC01.VIV",
+      "magic": "BIGF",
+      "size": 20690512,
+      "declared_count": 30,
+      "parsed_count": 30,
+      "field_0c": 615,
+      "first_offset": 624,
+      "first_size": 25992,
+      "last_record": {
+        "name": "sc01_15.viv",
+        "offset": 20604768,
+        "size": 85744,
+        "end": 20690512
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC02.VIV",
+      "magic": "BIGF",
+      "size": 10039648,
+      "declared_count": 17,
+      "parsed_count": 17,
+      "field_0c": 347,
+      "first_offset": 352,
+      "first_size": 9684,
+      "last_record": {
+        "name": "sc02_09.viv",
+        "offset": 10001584,
+        "size": 38064,
+        "end": 10039648
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC03.VIV",
+      "magic": "BIGF",
+      "size": 6320496,
+      "declared_count": 22,
+      "parsed_count": 22,
+      "field_0c": 455,
+      "first_offset": 464,
+      "first_size": 64055,
+      "last_record": {
+        "name": "sc03_16.viv",
+        "offset": 6192256,
+        "size": 128240,
+        "end": 6320496
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC04.VIV",
+      "magic": "BIGF",
+      "size": 7738800,
+      "declared_count": 20,
+      "parsed_count": 20,
+      "field_0c": 420,
+      "first_offset": 432,
+      "first_size": 21022,
+      "last_record": {
+        "name": "sc04_14.viv",
+        "offset": 7648368,
+        "size": 90432,
+        "end": 7738800
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC05.VIV",
+      "magic": "BIGF",
+      "size": 34274832,
+      "declared_count": 28,
+      "parsed_count": 28,
+      "field_0c": 560,
+      "first_offset": 560,
+      "first_size": 55992,
+      "last_record": {
+        "name": "sc05_20.viv",
+        "offset": 34201168,
+        "size": 73664,
+        "end": 34274832
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC06.VIV",
+      "magic": "BIGF",
+      "size": 4827584,
+      "declared_count": 11,
+      "parsed_count": 11,
+      "field_0c": 233,
+      "first_offset": 240,
+      "first_size": 49673,
+      "last_record": {
+        "name": "sc06_07.viv",
+        "offset": 4548912,
+        "size": 278672,
+        "end": 4827584
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC07A.VIV",
+      "magic": "BIGF",
+      "size": 15274976,
+      "declared_count": 22,
+      "parsed_count": 22,
+      "field_0c": 436,
+      "first_offset": 448,
+      "first_size": 69163,
+      "last_record": {
+        "name": "sc07_06.viv",
+        "offset": 15092928,
+        "size": 182048,
+        "end": 15274976
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC07B.VIV",
+      "magic": "BIGF",
+      "size": 50447360,
+      "declared_count": 47,
+      "parsed_count": 47,
+      "field_0c": 947,
+      "first_offset": 960,
+      "first_size": 47179,
+      "last_record": {
+        "name": "sc07_28.viv",
+        "offset": 50431408,
+        "size": 15952,
+        "end": 50447360
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC08.VIV",
+      "magic": "BIGF",
+      "size": 17499216,
+      "declared_count": 26,
+      "parsed_count": 26,
+      "field_0c": 533,
+      "first_offset": 544,
+      "first_size": 19606,
+      "last_record": {
+        "name": "sc08_14.viv",
+        "offset": 17357248,
+        "size": 141968,
+        "end": 17499216
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC09.VIV",
+      "magic": "BIGF",
+      "size": 15986336,
+      "declared_count": 23,
+      "parsed_count": 23,
+      "field_0c": 468,
+      "first_offset": 480,
+      "first_size": 54846,
+      "last_record": {
+        "name": "sc09_12.viv",
+        "offset": 15948624,
+        "size": 37712,
+        "end": 15986336
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC10.VIV",
+      "magic": "BIGF",
+      "size": 9880240,
+      "declared_count": 19,
+      "parsed_count": 19,
+      "field_0c": 388,
+      "first_offset": 400,
+      "first_size": 36558,
+      "last_record": {
+        "name": "sc10_08.viv",
+        "offset": 9832992,
+        "size": 47248,
+        "end": 9880240
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC11.VIV",
+      "magic": "BIGF",
+      "size": 14638336,
+      "declared_count": 21,
+      "parsed_count": 21,
+      "field_0c": 428,
+      "first_offset": 432,
+      "first_size": 25764,
+      "last_record": {
+        "name": "sc11_10.viv",
+        "offset": 14539136,
+        "size": 99200,
+        "end": 14638336
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC12.VIV",
+      "magic": "BIGF",
+      "size": 521024,
+      "declared_count": 4,
+      "parsed_count": 4,
+      "field_0c": 93,
+      "first_offset": 96,
+      "first_size": 1168,
+      "last_record": {
+        "name": "sc12_01.viv",
+        "offset": 462288,
+        "size": 58736,
+        "end": 521024
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC13.VIV",
+      "magic": "BIGF",
+      "size": 18951792,
+      "declared_count": 23,
+      "parsed_count": 23,
+      "field_0c": 468,
+      "first_offset": 480,
+      "first_size": 57803,
+      "last_record": {
+        "name": "sc13_12.viv",
+        "offset": 18916256,
+        "size": 35536,
+        "end": 18951792
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC14.VIV",
+      "magic": "BIGF",
+      "size": 17097872,
+      "declared_count": 26,
+      "parsed_count": 26,
+      "field_0c": 527,
+      "first_offset": 528,
+      "first_size": 19078,
+      "last_record": {
+        "name": "sc14_17.viv",
+        "offset": 17013136,
+        "size": 84736,
+        "end": 17097872
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC15.VIV",
+      "magic": "BIGF",
+      "size": 1715840,
+      "declared_count": 7,
+      "parsed_count": 7,
+      "field_0c": 153,
+      "first_offset": 160,
+      "first_size": 16853,
+      "last_record": {
+        "name": "sc15_03.viv",
+        "offset": 1565184,
+        "size": 150656,
+        "end": 1715840
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC16.VIV",
+      "magic": "BIGF",
+      "size": 2444000,
+      "declared_count": 9,
+      "parsed_count": 9,
+      "field_0c": 193,
+      "first_offset": 208,
+      "first_size": 42696,
+      "last_record": {
+        "name": "sc16_05.viv",
+        "offset": 2275040,
+        "size": 168960,
+        "end": 2444000
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC17.VIV",
+      "magic": "BIGF",
+      "size": 32301728,
+      "declared_count": 33,
+      "parsed_count": 33,
+      "field_0c": 668,
+      "first_offset": 672,
+      "first_size": 53275,
+      "last_record": {
+        "name": "sc17_22.viv",
+        "offset": 32179936,
+        "size": 121792,
+        "end": 32301728
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC18.VIV",
+      "magic": "BIGF",
+      "size": 22680736,
+      "declared_count": 31,
+      "parsed_count": 31,
+      "field_0c": 638,
+      "first_offset": 640,
+      "first_size": 23674,
+      "last_record": {
+        "name": "sc18_12.viv",
+        "offset": 22275696,
+        "size": 405040,
+        "end": 22680736
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC19.VIV",
+      "magic": "BIGF",
+      "size": 33508992,
+      "declared_count": 35,
+      "parsed_count": 35,
+      "field_0c": 709,
+      "first_offset": 720,
+      "first_size": 27107,
+      "last_record": {
+        "name": "sc19_25.viv",
+        "offset": 33424704,
+        "size": 84288,
+        "end": 33508992
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC20.VIV",
+      "magic": "BIGF",
+      "size": 23690528,
+      "declared_count": 35,
+      "parsed_count": 35,
+      "field_0c": 712,
+      "first_offset": 720,
+      "first_size": 29548,
+      "last_record": {
+        "name": "sc20_23.viv",
+        "offset": 23662976,
+        "size": 27552,
+        "end": 23690528
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/CINEMA/SC21.VIV",
+      "magic": "BIGF",
+      "size": 12721984,
+      "declared_count": 16,
+      "parsed_count": 16,
+      "field_0c": 327,
+      "first_offset": 336,
+      "first_size": 7773,
+      "last_record": {
+        "name": "sc21_07.viv",
+        "offset": 12624784,
+        "size": 97200,
+        "end": 12721984
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/DECALFX.VIV",
+      "magic": "BIGF",
+      "size": 18512,
+      "declared_count": 1,
+      "parsed_count": 1,
+      "field_0c": 58,
+      "first_offset": 64,
+      "first_size": 18448,
+      "last_record": {
+        "name": "assets/decal_V2BG_07A.big",
+        "offset": 64,
+        "size": 18448,
+        "end": 18512
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/EHOPS.VIV",
+      "magic": "BIGF",
+      "size": 25980448,
+      "declared_count": 52,
+      "parsed_count": 52,
+      "field_0c": 933,
+      "first_offset": 944,
+      "first_size": 1616080,
+      "last_record": {
+        "name": "tattootem.viv",
+        "offset": 25180448,
+        "size": 800000,
+        "end": 25980448
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/EISC.VIV",
+      "magic": "BIG4",
+      "size": 1061835,
+      "declared_count": 28,
+      "parsed_count": 28,
+      "field_0c": 548,
+      "first_offset": 560,
+      "first_size": 25127,
+      "last_record": {
+        "name": "fspose.o",
+        "offset": 1059648,
+        "size": 2187,
+        "end": 1061835
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/FEPOSES.VIV",
+      "magic": "BIGF",
+      "size": 28640,
+      "declared_count": 18,
+      "parsed_count": 18,
+      "field_0c": 393,
+      "first_offset": 400,
+      "first_size": 4224,
+      "last_record": {
+        "name": "sketch_cp_h.o",
+        "offset": 27840,
+        "size": 800,
+        "end": 28640
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/ICROWD.VIV",
+      "magic": "BIGF",
+      "size": 322194,
+      "declared_count": 14,
+      "parsed_count": 14,
+      "field_0c": 283,
+      "first_offset": 288,
+      "first_size": 76,
+      "last_record": {
+        "name": "icl_23A.o",
+        "offset": 316128,
+        "size": 6066,
+        "end": 322194
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/IRRAD/IRRAD.VIV",
+      "magic": "BIGF",
+      "size": 2023712,
+      "declared_count": 463,
+      "parsed_count": 463,
+      "field_0c": 15027,
+      "first_offset": 15040,
+      "first_size": 3367,
+      "last_record": {
+        "name": "assets/irrad/v2bg_114.irr",
+        "offset": 2020224,
+        "size": 3488,
+        "end": 2023712
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/MISC.VIV",
+      "magic": "BIG4",
+      "size": 1703168,
+      "declared_count": 28,
+      "parsed_count": 28,
+      "field_0c": 548,
+      "first_offset": 560,
+      "first_size": 25127,
+      "last_record": {
+        "name": "fspose.o",
+        "offset": 1700864,
+        "size": 2187,
+        "end": 1703051
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/NIS.VIV",
+      "magic": "BIGF",
+      "size": 9061,
+      "declared_count": 32,
+      "parsed_count": 32,
+      "field_0c": 957,
+      "first_offset": 960,
+      "first_size": 183,
+      "last_record": {
+        "name": "assets/Team.xml",
+        "offset": 8768,
+        "size": 293,
+        "end": 9061
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/PROPS.VIV",
+      "magic": "BIGF",
+      "size": 12177808,
+      "declared_count": 41,
+      "parsed_count": 41,
+      "field_0c": 1487,
+      "first_offset": 1488,
+      "first_size": 31904,
+      "last_record": {
+        "name": "assets/white_limo.viv",
+        "offset": 11421968,
+        "size": 755840,
+        "end": 12177808
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/SHOPS.VIV",
+      "magic": "BIGF",
+      "size": 25983616,
+      "declared_count": 52,
+      "parsed_count": 52,
+      "field_0c": 933,
+      "first_offset": 944,
+      "first_size": 1616080,
+      "last_record": {
+        "name": "tattootem.viv",
+        "offset": 25183616,
+        "size": 800000,
+        "end": 25983616
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/SUBTITLE.VIV",
+      "magic": "BIGF",
+      "size": 7133,
+      "declared_count": 40,
+      "parsed_count": 40,
+      "field_0c": 1150,
+      "first_offset": 1152,
+      "first_size": 93,
+      "last_record": {
+        "name": "assets/nis_sc21.bin",
+        "offset": 6992,
+        "size": 141,
+        "end": 7133
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/TEXANIM.VIV",
+      "magic": "BIGF",
+      "size": 322279,
+      "declared_count": 2,
+      "parsed_count": 2,
+      "field_0c": 86,
+      "first_offset": 96,
+      "first_size": 320347,
+      "last_record": {
+        "name": "assets/ta_V2BG_00a.big",
+        "offset": 320448,
+        "size": 1831,
+        "end": 322279
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/TROPHIES.VIV",
+      "magic": "BIGF",
+      "size": 798432,
+      "declared_count": 41,
+      "parsed_count": 41,
+      "field_0c": 609,
+      "first_offset": 624,
+      "first_size": 26784,
+      "last_record": {
+        "name": "trophies.ssh",
+        "offset": 610144,
+        "size": 188288,
+        "end": 798432
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2BG.VIV",
+      "magic": "BIGF",
+      "size": 50614733,
+      "declared_count": 858,
+      "parsed_count": 858,
+      "field_0c": 18647,
+      "first_offset": 18656,
+      "first_size": 1096,
+      "last_record": {
+        "name": "V2SD_17A_B.o",
+        "offset": 50609472,
+        "size": 5261,
+        "end": 50614733
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2BG_CIN.VIV",
+      "magic": "BIGF",
+      "size": 56897712,
+      "declared_count": 27,
+      "parsed_count": 27,
+      "field_0c": 780,
+      "first_offset": 784,
+      "first_size": 2652320,
+      "last_record": {
+        "name": "assets/V_ENVALL.ssh",
+        "offset": 56765456,
+        "size": 132256,
+        "end": 56897712
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2CM.VIV",
+      "magic": "BIGF",
+      "size": 1965057,
+      "declared_count": 128,
+      "parsed_count": 128,
+      "field_0c": 2754,
+      "first_offset": 2768,
+      "first_size": 26538,
+      "last_record": {
+        "name": "animcrA.mnl",
+        "offset": 1965040,
+        "size": 17,
+        "end": 1965057
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2CP_0.VIV",
+      "magic": "BIGF",
+      "size": 9282398,
+      "declared_count": 491,
+      "parsed_count": 491,
+      "field_0c": 13586,
+      "first_offset": 13600,
+      "first_size": 31765,
+      "last_record": {
+        "name": "V2CP_581_0008_C.o",
+        "offset": 9273136,
+        "size": 9262,
+        "end": 9282398
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2CP_1.VIV",
+      "magic": "BIGF",
+      "size": 101383672,
+      "declared_count": 2201,
+      "parsed_count": 2201,
+      "field_0c": 68744,
+      "first_offset": 68752,
+      "first_size": 38796,
+      "last_record": {
+        "name": "V2CP_115_0017_F.o",
+        "offset": 101363984,
+        "size": 19688,
+        "end": 101383672
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2CP_2.VIV",
+      "magic": "BIGF",
+      "size": 81486122,
+      "declared_count": 2426,
+      "parsed_count": 2426,
+      "field_0c": 76421,
+      "first_offset": 76432,
+      "first_size": 28612,
+      "last_record": {
+        "name": "V2CP_123_0025_F.o",
+        "offset": 81469760,
+        "size": 16362,
+        "end": 81486122
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2CP_3.VIV",
+      "magic": "BIGF",
+      "size": 26554644,
+      "declared_count": 2842,
+      "parsed_count": 2842,
+      "field_0c": 85434,
+      "first_offset": 85440,
+      "first_size": 15573,
+      "last_record": {
+        "name": "cp_def3.xml",
+        "offset": 26553936,
+        "size": 708,
+        "end": 26554644
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2GA.VIV",
+      "magic": "BIGF",
+      "size": 52200,
+      "declared_count": 21,
+      "parsed_count": 21,
+      "field_0c": 469,
+      "first_offset": 480,
+      "first_size": 8288,
+      "last_record": {
+        "name": "tape.ssh",
+        "offset": 49040,
+        "size": 3160,
+        "end": 52200
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2IP.VIV",
+      "magic": "BIGF",
+      "size": 28342285,
+      "declared_count": 234,
+      "parsed_count": 234,
+      "field_0c": 5016,
+      "first_offset": 5024,
+      "first_size": 158058,
+      "last_record": {
+        "name": "V2IP_999A_F.o",
+        "offset": 28340720,
+        "size": 1565,
+        "end": 28342285
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2IP_CIN.VIV",
+      "magic": "BIGF",
+      "size": 33472256,
+      "declared_count": 56,
+      "parsed_count": 56,
+      "field_0c": 1643,
+      "first_offset": 1648,
+      "first_size": 584288,
+      "last_record": {
+        "name": "assets/tape.ssh",
+        "offset": 33468768,
+        "size": 3488,
+        "end": 33472256
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2TA.VIV",
+      "magic": "BIGF",
+      "size": 3006186,
+      "declared_count": 313,
+      "parsed_count": 313,
+      "field_0c": 6379,
+      "first_offset": 6384,
+      "first_size": 12332,
+      "last_record": {
+        "name": "HBS2_01.viv",
+        "offset": 3004336,
+        "size": 1850,
+        "end": 3006186
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "ASSETS/V2WP.VIV",
+      "magic": "BIGF",
+      "size": 1415072,
+      "declared_count": 212,
+      "parsed_count": 212,
+      "field_0c": 4630,
+      "first_offset": 4640,
+      "first_size": 336,
+      "last_record": {
+        "name": "V2WP_040A.ssh",
+        "offset": 1409856,
+        "size": 5216,
+        "end": 1415072
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/MUSIC0.VIV",
+      "magic": "BIGF",
+      "size": 135024872,
+      "declared_count": 28,
+      "parsed_count": 28,
+      "field_0c": 1040,
+      "first_offset": 1040,
+      "first_size": 525952,
+      "last_record": {
+        "name": "music\\cnnyessir\\tune.mpf",
+        "offset": 135006500,
+        "size": 18372,
+        "end": 135024872
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/MUSIC1.VIV",
+      "magic": "BIGF",
+      "size": 183451780,
+      "declared_count": 28,
+      "parsed_count": 28,
+      "field_0c": 932,
+      "first_offset": 932,
+      "first_size": 242896,
+      "last_record": {
+        "name": "music\\holler\\tune.mpf",
+        "offset": 183431376,
+        "size": 20404,
+        "end": 183451780
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/MUSIC2.VIV",
+      "magic": "BIGF",
+      "size": 169924824,
+      "declared_count": 28,
+      "parsed_count": 28,
+      "field_0c": 948,
+      "first_offset": 948,
+      "first_size": 349824,
+      "last_record": {
+        "name": "music\\move\\tune.mpf",
+        "offset": 169901628,
+        "size": 23196,
+        "end": 169924824
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/MUSIC3.VIV",
+      "magic": "BIGF",
+      "size": 133534308,
+      "declared_count": 28,
+      "parsed_count": 28,
+      "field_0c": 924,
+      "first_offset": 924,
+      "first_size": 418688,
+      "last_record": {
+        "name": "music\\ricache\\tune.mpf",
+        "offset": 133520180,
+        "size": 14128,
+        "end": 133534308
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/MUSIC4.VIV",
+      "magic": "BIGF",
+      "size": 106965448,
+      "declared_count": 22,
+      "parsed_count": 22,
+      "field_0c": 791,
+      "first_offset": 792,
+      "first_size": 120,
+      "last_record": {
+        "name": "music\\whatshappening\\tune.mpf",
+        "offset": 106945256,
+        "size": 20192,
+        "end": 106965448
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/SFX0.VIV",
+      "magic": "BIGF",
+      "size": 59680112,
+      "declared_count": 72,
+      "parsed_count": 72,
+      "field_0c": 2001,
+      "first_offset": 2004,
+      "first_size": 394592,
+      "last_record": {
+        "name": "sfx\\WCommon2.abk",
+        "offset": 59350336,
+        "size": 329776,
+        "end": 59680112
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/SFX1.VIV",
+      "magic": "BIGF",
+      "size": 211197492,
+      "declared_count": 22,
+      "parsed_count": 22,
+      "field_0c": 560,
+      "first_offset": 560,
+      "first_size": 3184,
+      "last_record": {
+        "name": "sfx\\dtp.ast",
+        "offset": 191010100,
+        "size": 20187392,
+        "end": 211197492
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/SFX2.VIV",
+      "magic": "BIGF",
+      "size": 215687052,
+      "declared_count": 22,
+      "parsed_count": 22,
+      "field_0c": 552,
+      "first_offset": 552,
+      "first_size": 3440,
+      "last_record": {
+        "name": "sfx\\subway.ast",
+        "offset": 196735884,
+        "size": 18951168,
+        "end": 215687052
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/SFX3.VIV",
+      "magic": "BIGF",
+      "size": 60742376,
+      "declared_count": 4,
+      "parsed_count": 4,
+      "field_0c": 127,
+      "first_offset": 128,
+      "first_size": 1306484,
+      "last_record": {
+        "name": "sfx\\Fe_Shops.ast",
+        "offset": 1386728,
+        "size": 59355648,
+        "end": 60742376
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/SPEECH1.VIV",
+      "magic": "BIGF",
+      "size": 184890592,
+      "declared_count": 444,
+      "parsed_count": 444,
+      "field_0c": 22424,
+      "first_offset": 22424,
+      "first_size": 603392,
+      "last_record": {
+        "name": "speech\\Announcer\\eventdat\\Events.evt",
+        "offset": 184881376,
+        "size": 9216,
+        "end": 184890592
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/SPEECH2.VIV",
+      "magic": "BIGF",
+      "size": 147180144,
+      "declared_count": 684,
+      "parsed_count": 684,
+      "field_0c": 31946,
+      "first_offset": 31948,
+      "first_size": 1605120,
+      "last_record": {
+        "name": "speech\\streams\\intro\\538i5.asf",
+        "offset": 147130648,
+        "size": 49496,
+        "end": 147180144
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "AUDIO/SPEECH3.VIV",
+      "magic": "BIGF",
+      "size": 44694164,
+      "declared_count": 309,
+      "parsed_count": 309,
+      "field_0c": 14942,
+      "first_offset": 14944,
+      "first_size": 556800,
+      "last_record": {
+        "name": "speech\\streams\\shops\\Traffic_Greet03.asf",
+        "offset": 44538128,
+        "size": 156036,
+        "end": 44694164
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "FONTS/BEFONTS.VIV",
+      "magic": "BIGF",
+      "size": 115200,
+      "declared_count": 14,
+      "parsed_count": 14,
+      "field_0c": 307,
+      "first_offset": 308,
+      "first_size": 10944,
+      "last_record": {
+        "name": "Subtitl.sfn",
+        "offset": 97792,
+        "size": 17408,
+        "end": 115200
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "FONTS/EEFONTS.VIV",
+      "magic": "BIGF",
+      "size": 114740,
+      "declared_count": 14,
+      "parsed_count": 14,
+      "field_0c": 307,
+      "first_offset": 308,
+      "first_size": 10944,
+      "last_record": {
+        "name": "Subtitl.sfn",
+        "offset": 97332,
+        "size": 17408,
+        "end": 114740
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "FONTS/EONTS.VIV",
+      "magic": "BIGF",
+      "size": 391236,
+      "declared_count": 10,
+      "parsed_count": 10,
+      "field_0c": 287,
+      "first_offset": 384,
+      "first_size": 46032,
+      "last_record": {
+        "name": "TradeGothicLTStd-BoldExt.ttf",
+        "offset": 348672,
+        "size": 42564,
+        "end": 391236
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "FONTS/FONTS.VIV",
+      "magic": "BIGF",
+      "size": 734080,
+      "declared_count": 10,
+      "parsed_count": 10,
+      "field_0c": 287,
+      "first_offset": 384,
+      "first_size": 81296,
+      "last_record": {
+        "name": "TradeGothicLTStd-BoldExt.ttf",
+        "offset": 650752,
+        "size": 83276,
+        "end": 734028
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "IOP/BOOT.VIV",
+      "magic": "BIGF",
+      "size": 116448,
+      "declared_count": 7,
+      "parsed_count": 7,
+      "field_0c": 157,
+      "first_offset": 192,
+      "first_size": 3095,
+      "last_record": {
+        "name": "snddrv.irx",
+        "offset": 86720,
+        "size": 29728,
+        "end": 116448
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "MOTION/BASE00.VIV",
+      "magic": "BIGF",
+      "size": 2422304,
+      "declared_count": 3,
+      "parsed_count": 3,
+      "field_0c": 81,
+      "first_offset": 96,
+      "first_size": 3690,
+      "last_record": {
+        "name": "base00.orl",
+        "offset": 2201648,
+        "size": 220656,
+        "end": 2422304
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "MOTION/BLAZIN.VIV",
+      "magic": "BIGF",
+      "size": 2879379,
+      "declared_count": 329,
+      "parsed_count": 329,
+      "field_0c": 6603,
+      "first_offset": 6608,
+      "first_size": 532,
+      "last_record": {
+        "name": "N07K9_B.orl",
+        "offset": 2879040,
+        "size": 339,
+        "end": 2879379
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "MOTION/WRES_ALL.VIV",
+      "magic": "BIGF",
+      "size": 64166308,
+      "declared_count": 423,
+      "parsed_count": 423,
+      "field_0c": 8484,
+      "first_offset": 8496,
+      "first_size": 578,
+      "last_record": {
+        "name": "wres141.orl",
+        "offset": 64154608,
+        "size": 11700,
+        "end": 64166308
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "MOVIES/MOVIES.VIV",
+      "magic": "BIGF",
+      "size": 52913732,
+      "declared_count": 87,
+      "parsed_count": 87,
+      "field_0c": 3146,
+      "first_offset": 3200,
+      "first_size": 477532,
+      "last_record": {
+        "name": "assets/movies/style05.mpc",
+        "offset": 52214656,
+        "size": 699076,
+        "end": 52913732
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "SCREENS/ECREENS.VIV",
+      "magic": "BIG4",
+      "size": 108201858,
+      "declared_count": 8798,
+      "parsed_count": 8798,
+      "field_0c": 439851,
+      "first_offset": 439872,
+      "first_size": 12310,
+      "last_record": {
+        "name": "screens/_art/thumb01.big",
+        "offset": 108031232,
+        "size": 170626,
+        "end": 108201858
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    },
+    {
+      "path": "SCREENS/SCREENS.VIV",
+      "magic": "BIG4",
+      "size": 127032960,
+      "declared_count": 8798,
+      "parsed_count": 8798,
+      "field_0c": 439851,
+      "first_offset": 439872,
+      "first_size": 12310,
+      "last_record": {
+        "name": "screens/_art/thumb01.big",
+        "offset": 126862208,
+        "size": 170626,
+        "end": 127032834
+      },
+      "monotonic": true,
+      "overlaps": 0,
+      "errors": [],
+      "valid": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "container": "ASSETS/BLINGFX.VIV",
+  "magic": "BIGF",
+  "source_size": 19980,
+  "summary": {
+    "entries": 2,
+    "bytes": 19900,
+    "written_bytes": 19900,
+    "duplicate_entries": 0,
+    "verified": 2
+  },
+  "files": [
+    {
+      "index": 0,
+      "name": "assets/blingtex.ssh",
+      "offset": 80,
+      "size": 19744,
+      "sha256": "f45f90395d06c1791ff27bd347845d464b0eb707da55a5ed7088afac4c6aa806",
+      "verified": true,
+      "output": "assets/blingtex.ssh"
+    },
+    {
+      "index": 1,
+      "name": "assets/global.bfx",
+      "offset": 19824,
+      "size": 156,
+      "sha256": "e43f8f68c39fd8dcc548fb0eb8f84a463628dc98d97b759a3ed04f0b8ef66782",
+      "verified": true,
+      "output": "assets/global.bfx"
+    }
+  ]
+}
