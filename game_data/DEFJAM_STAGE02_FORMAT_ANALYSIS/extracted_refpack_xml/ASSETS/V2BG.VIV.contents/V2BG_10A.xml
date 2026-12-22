@@ -1,0 +1,66 @@
+<? V2BG_10A GAUNTLET CROW ?>
+
+
+<stageenvironment>
+	<?	10A_1	‹à–ÔƒtƒFƒ“ƒX‚P
+	<environmentattack>
+		<name>10A_1</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	10A_2	‹à–Ô‚Ì”à
+	<environmentattack>
+		<name>10A_2</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_10A_A_A1</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+</stageenvironment>
+
+
+<stageweapon>
+	<drop>13A</drop>
+</stageweapon>
+
+<crowdgroup>
+	<crowdgroupnormalnum>9</crowdgroupnormalnum>
+	<crowdgroupreducednum>9</crowdgroupreducednum>
+</crowdgroup>
+
+<crowdsmodelratio>
+	<sex>80,20</sex>
+	<class>40,60</class>
+	<seasonal>60,40</seasonal>
+	<racial>70,30</racial>
+	<brightness>10,50,40</brightness>
+	<temperature>70,30</temperature>
+	<vividness>60,40</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	30	</lowfov>
+	<lowangle>	10	</lowangle>
+	<lowoffset>	-30	</lowoffset>
+	<highfov>	31	</highfov>
+	<highangle>	14	</highangle>
+	<highoffset>	-30	</highoffset>
+	<changepos>	15	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	

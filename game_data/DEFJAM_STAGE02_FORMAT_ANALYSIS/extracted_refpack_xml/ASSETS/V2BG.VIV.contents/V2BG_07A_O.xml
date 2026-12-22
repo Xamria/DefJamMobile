@@ -1,0 +1,95 @@
+<? "c:/DJV2/assets/StageDatas/export/V2BG_07A_objects.xml" ?>
+
+<stageobjects>
+	<object>
+		<name>V2BG_07A</name>
+		<morph>V2BG_07A1</morph>
+		<morph>V2BG_07A2</morph>
+	</object>
+	<object>
+		<name>V2BG_07A_A</name>
+		<alpha>on</alpha>
+		<geometry>base</geometry>
+		<geometry>break1</geometry>
+		<geometry>break2</geometry>
+		<geometry>break3</geometry>
+		<geometry>break4</geometry>
+		<geometry>break5</geometry>
+		<geometry>break6</geometry>
+		<morph>V2BG_07A_A1</morph>
+		<morph>V2BG_07A_A2</morph>
+	</object>
+	<object>
+		<name>V2BG_07A_B</name>
+		<alpha>on</alpha>
+		<geometry>base</geometry>
+		<geometry>break1</geometry>
+		<geometry>break2</geometry>
+		<geometry>break3</geometry>
+		<geometry>break4</geometry>
+		<geometry>break5</geometry>
+		<geometry>break6</geometry>
+		<morph>V2BG_07A_B1</morph>
+		<morph>V2BG_07A_B2</morph>
+	</object>
+	<object>
+		<name>V2BG_07A_C</name>
+		<alpha>on</alpha>
+		<morph>V2BG_07A_C1</morph>
+		<morph>V2BG_07A_C2</morph>
+	</object>
+	<object>
+		<name>V2BG_07A_E</name>
+		<animation>-1</animation>
+	</object>
+</stageobjects>
+
+
+<defaultparticles>
+	<off>fx_fireG1</off>
+	<off>fx_plfire1</off>
+	<off>fx_plfire2</off>
+</defaultparticles>
+
+<infernomatch>
+	<roundfire>
+		<particle>fx_fireG2</particle>
+		<start> 0.0, 0.0, 0.0, 1.0</start>
+		<stop> -1.4, 0.0, 3.5, 0.7</stop>
+		<?scorch0>V2BG_07A_E</scorch0>
+		<?scorch1>V2BG_07A_F</scorch1>
+	</roundfire>
+	<eventobject>V2BG_07A_E</eventobject>
+	<eventparticle>fx_plfire1</eventparticle>
+	<eventparticle>fx_plfire2</eventparticle>
+</infernomatch>
+
+<venueanimation>V2BG_07A</venueanimation>
+
+<? "c:/DJV2/assets/objects/export/V2BG_07A.ea3" ?>
+<guestposition>
+	<counts>1</counts>
+	<guest>
+		<name>guest_01</name>
+		<translate>-18.65,5.50,-77.60</translate>
+		<rotate>0.00,17.60,0.00</rotate>
+	</guest>
+</guestposition>
+<alphaposition>
+	<counts>3</counts>
+	<alpha>
+		<name>alpha_07A_C</name>
+		<translate>0.00,0.00,120.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_07A_A</name>
+		<translate>-30.00,0.00,-30.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_07A_B</name>
+		<translate>30.00,0.00,-30.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+</alphaposition>

@@ -1,0 +1,86 @@
+# ELF symbols, relocations and ORD/ORL analysis
+- ELF objects parsed: 82
+- Parse errors: 0
+- Total symbols: 687
+- Unique named symbols: 245
+- Objects with named symbols: 82
+- Total relocations: 7808
+- Objects with relocations: 82
+- Relocation types: {2: 7808}
+
+## Most common symbol names
+- `__EAGL_TOOLLIB_VERSION:::EAGL_TOOLLIB_VERSION-4`: 82
+- `__COORD4:::ColourScaleFactor`: 39
+- `ClipTextureDim0__EAGLMicroCode`: 39
+- `ClipTextureDim`: 39
+- `__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix`: 39
+- `__AnimationBank:::crowdbank`: 25
+- `__AnimationBank:::fepose01`: 3
+- `__AnimationBank:::fepose02`: 3
+- `__AnimationBank:::fepose03`: 3
+- `__AnimationBank:::fepose04`: 3
+- `__AnimationBank:::fepose05`: 3
+- `__AnimationBank:::sketch_cp`: 3
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 2
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 2
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 2
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 2
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 2
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 2
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=378;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 2
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0003,1;`: 2
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1201;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 2
+- `__Model:::t01_branch_env`: 1
+- `__BBOX:::t01_branch_env`: 1
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1139;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 1
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1139;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0040,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0039,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__Model:::t02_branch_env`: 1
+- `__BBOX:::t02_branch_env`: 1
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=120;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 1
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=120;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0041,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0000,1;`: 1
+- `__Model:::t03_branch_env`: 1
+- `__BBOX:::t03_branch_env`: 1
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2569;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0001,1;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0013,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0003,1;`: 1
+- `__Model:::t04_branch_env`: 1
+- `__BBOX:::t04_branch_env`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0026,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0025,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__Model:::t05_branch_env`: 1
+- `__BBOX:::t05_branch_env`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0028,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0003,1;`: 1
+- `__Model:::t06_branch_env`: 1
+- `__BBOX:::t06_branch_env`: 1
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1194;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1194;SHAPENAME=0022,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__Model:::t07_branch_env`: 1
+- `__BBOX:::t07_branch_env`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0030,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0029,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 1
+- `__Model:::t08_branch_env`: 1
+- `__BBOX:::t08_branch_env`: 1
+
+## Section sizes
+- ``: count=82, min=0, max=0, total=0
+- `.data`: count=82, min=48, max=125584, total=1759728
+- `.shstrtab`: count=82, min=48, max=48, total=3936
+- `.strtab`: count=82, min=80, max=1040, total=34144
+- `.symtab`: count=82, min=64, max=240, total=10992
+- `.rel.data`: count=82, min=24, max=5896, total=62464
+
+## ORD/ORL pairs
+- Pairs: 306
+- ORD sizes: {'count': 306, 'min': 4948, 'median': 33493, 'max': 2197856}
+- ORL sizes: {'count': 306, 'min': 326, 'median': 346, 'max': 220656}
+- ORD prefixes: [('10fb0224c0e17f45', 10), ('10fb0a0280e17f45', 3), ('10fb0ba9c0e17f45', 3), ('10fb002dc0e17f45', 2), ('10fb0027f0e17f45', 2), ('10fb001f20e17f45', 2), ('10fb003f00e17f45', 2), ('10fb003220e17f45', 2), ('10fb002b50e17f45', 2), ('10fb0c8b90e17f45', 2), ('10fb064840e17f45', 2), ('10fb05a550e17f45', 2), ('10fb055540e17f45', 2), ('7f454c4601010100', 1), ('10fb002920e17f45', 1), ('10fb002bf0e17f45', 1), ('10fb0062e0e17f45', 1), ('10fb0064f0e17f45', 1), ('10fb001d90e17f45', 1), ('10fb0020d0e17f45', 1), ('10fb001ff0e17f45', 1), ('10fb0023d0e17f45', 1), ('10fb003ed0e17f45', 1), ('10fb0091c0e17f45', 1), ('10fb006af0e17f45', 1), ('10fb003d10e17f45', 1), ('10fb002e70e17f45', 1), ('10fb002d00e17f45', 1), ('10fb0016b0e17f45', 1), ('10fb006020e17f45', 1)]
+- ORL prefixes: [('10fb000300e3002e', 104), ('10fb0002f0e3002e', 60), ('10fb002600e3002e', 10), ('10fb008fc0e3002e', 3), ('10fb007d70e3002e', 3), ('10fb00bba0e3002e', 3), ('10fb00ba00e3002e', 2), ('10fb007fe0e3002e', 2), ('10fb009210e3002e', 2), ('10fb007890e3002e', 2), ('10fb0074c0e3002e', 2), ('10fb007b20e3002e', 2), ('10fb007280e3002e', 2), ('10fb0074a0e3002e', 2), ('10fb009c20e3002e', 2), ('10fb007880e3002e', 2), ('002e64617461002e', 1), ('10fb00a0d0e3002e', 1), ('10fb009240e3002e', 1), ('10fb00d2c0e3002e', 1), ('10fb007c10e3002e', 1), ('10fb00af70e3002e', 1), ('10fb00d9b0e3002e', 1), ('10fb00bca0e3002e', 1), ('10fb0090b0e3002e', 1), ('10fb008990e3002e', 1), ('10fb008030e3002e', 1), ('10fb0082c0e3002e', 1), ('10fb009380e3002e', 1), ('10fb008e80e3002e', 1)]

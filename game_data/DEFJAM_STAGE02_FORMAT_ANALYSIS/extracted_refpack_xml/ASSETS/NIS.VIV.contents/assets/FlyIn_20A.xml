@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<fly_in>
+	<venue>V2BG_20A</venue>
+	<count>1</count>
+	<animation>
+		<shot>
+			<name>VI_20A11</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_20A13</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_20A14</name>
+		</shot>
+		<shot>
+			<name>VI_20A15</name>
+      <fadeout>14</fadeout>
+		</shot>
+		<shot>
+			<name>VI_20A16</name>
+      <fadeout>14</fadeout>
+		</shot>
+		<shot>
+			<name>VI_20A17</name>
+      <fadeout>15</fadeout>
+		</shot>
+	</animation>
+</fly_in>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?FOR E3 DEMO ONLY?>
+
+<trigger_list>
+	<trigger>
+		<test>BLAZIN</test>
+		<param>0</param>
+		<variety>5</variety>
+		<behavior>Blazin Attack</behavior>
+		<tendency>1</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+	<trigger>
+		<test>OPPBLAZIN</test>
+		<param>0</param>
+		<variety>1</variety>
+		<behavior>Avoid</behavior>
+		<tendency>2</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+	<trigger>
+		<test>OPPWEAPON_USE</test>
+		<param>0</param>
+		<variety>3</variety>
+		<behavior>Counter Attack</behavior>
+		<tendency>0</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+  <trigger>
+		<test>MOMENTUM_GREATER</test>
+		<param>90</param>
+		<variety>1</variety>
+		<behavior>Appeal to Blazin</behavior>
+		<tendency>2</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+	<trigger>
+		<test>MOMENTUM_LESS</test>
+		<param>20</param>
+		<variety>1</variety>
+		<behavior>Aggressive Attack</behavior>
+		<tendency>1</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+	<trigger>
+		<test>HEALTH_GREATER</test>
+		<param>80</param>
+		<variety>2</variety>
+		<behavior>Seek Weapon</behavior>
+		<tendency>1</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+	<?trigger>
+		<test>OPPHEALTH_GREATER</test>
+		<param>30</param>
+		<variety>4</variety>
+		<behavior>Cautious Attack</behavior>
+		<tendency>2</tendency>
+		<Attribute>2</Attribute>
+	</trigger?>
+	<trigger>
+		<test>HEALTH_LESS</test>
+		<param>30</param>
+		<variety>4</variety>
+		<behavior>Counter Attack</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>OPPHEALTH_LESS</test>
+		<param>20</param>
+		<variety>1</variety>
+		<behavior>Setup Sticky Grapple</behavior>
+		<tendency>1</tendency>
+		<Attribute>0</Attribute>
+  </trigger>
+	<trigger>
+		<test>OPPMOMENTUM_GREATER</test>
+		<param>90</param>
+		<variety>1</variety>
+		<behavior>Counter Attack</behavior>
+		<tendency>2</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+	<?trigger>
+		<test>OPPMOMENTUM_LESS</test>
+		<param>90</param>
+		<variety>1</variety>
+		<behavior>Appeal to Blazin</behavior>
+		<tendency>2</tendency>
+		<Attribute>0</Attribute>
+	</trigger?>
+  <trigger>
+		<test>TIME_GREATER</test>
+		<param>180</param>
+		<variety>5</variety>
+		<behavior>Normal</behavior>
+		<tendency>2</tendency>
+		<Attribute>2</Attribute>
+	</trigger>
+	<trigger>
+		<test>TIME_LESS</test>
+		<param>90</param>
+		<variety>1</variety>
+		<behavior>Setup Env. Grapple</behavior>
+		<tendency>1</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+	<trigger>
+		<test>ALWAYS</test>
+		<param>0</param>
+		<variety>1</variety>
+		<behavior>Normal</behavior>
+		<tendency>0</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+</trigger_list>

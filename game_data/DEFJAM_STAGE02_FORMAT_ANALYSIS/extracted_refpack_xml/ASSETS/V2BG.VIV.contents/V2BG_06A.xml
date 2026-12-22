@@ -1,0 +1,107 @@
+<? V2BG_06A LEFRAK REMIX?>
+
+<stageenvironment>
+
+	<?	06A_1	—LŽh“Sü‚ÉŒƒ“Ë
+	<environmentattack>
+		<name>06A_1</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	06A_2	—LŽh“Sü‚ÉŒƒ“Ë
+	<environmentattack>
+		<name>06A_2</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+<?	<?	06A_3A	ƒŒƒ“ƒK‚Ì•Ç	y‚R’iŠKz
+<?	<environmentattack>
+<?		<name>06A_3A</name>
+<?		<weapon>-1,27A,-30,0,30</weapon>
+<?	</environmentattack>
+
+<?	<environmentattack>
+<?		<name>06A_3B</name>
+<?	</environmentattack>
+
+<?	<environmentattack>
+<?		<name>06A_3C</name>
+<?	</environmentattack>
+
+
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>13A</drop>
+
+	<weakcatch>20A</weakcatch>
+	<strongcatch>14C</strongcatch>
+
+	<life>80</life>
+	<life>60</life>
+	<life>40</life>
+	<life>20</life>
+	<life>0</life>
+
+	<time>2,20</time>
+
+	<pass>10B,10</pass>
+	<pass>17C,10</pass>
+	<pass>25A,60</pass>
+	<pass>27A,10</pass>
+	<pass>28A,10</pass>
+
+	<limit>3</limit>
+
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>8</crowdgroupnormalnum>
+	<crowdgroupreducednum>8</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>70,30</sex>
+	<class>0,100</class>
+	<seasonal>20,80</seasonal>
+	<racial>100,0</racial>
+	<brightness>30,50,20</brightness>
+	<temperature>70,30</temperature>
+	<vividness>40,60</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	33	</lowfov>
+	<lowangle>	18	</lowangle>
+	<lowoffset>	-30	</lowoffset>
+	<highfov>	35	</highfov>
+	<highangle>	32	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	12	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+

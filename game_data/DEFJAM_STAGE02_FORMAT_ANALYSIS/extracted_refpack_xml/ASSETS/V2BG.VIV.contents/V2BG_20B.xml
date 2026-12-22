@@ -1,0 +1,55 @@
+<? V2BG_20B THE LIMIT CLUB INTENCE ?>
+
+
+<stageweapon>
+	<drop>01A</drop>
+
+	<weakcatch>30A</weakcatch>
+	<strongcatch>22A</strongcatch>
+
+	<life>75</life>
+	<life>50</life>
+	<life>25</life>
+
+	<time>2,20</time>
+
+	<pass>01A</pass>
+	<pass>01B</pass>
+	<pass>29A</pass>
+	<pass>30A</pass>
+</stageweapon>
+
+
+
+<crowdsmodelratio>
+	<sex>80,20</sex>
+	<class>10,90</class>
+	<seasonal>50,50</seasonal>
+	<racial>50,50</racial>
+	<brightness>30,20,50</brightness>
+	<temperature>50,50</temperature>
+	<vividness>40,60</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<fov>45.0</fov>
+	<lowangle>-25.0</lowangle>
+	<highangle>-35.0</highangle>
+	<changepos>15.0</changepos>
+</camera>	
+

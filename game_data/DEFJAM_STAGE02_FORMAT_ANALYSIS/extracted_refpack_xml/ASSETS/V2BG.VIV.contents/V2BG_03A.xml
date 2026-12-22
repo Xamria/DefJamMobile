@@ -1,0 +1,163 @@
+<? V2BG_03A POWERPLANT ?>
+
+
+
+	<?	<?	03A_1	金網フェンス１：左側（通電中）
+	<?	<environmentattack>
+	<?		<name>03A_1</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	03A_2	金網フェンス２：左側（停電中）
+	<environmentattack>
+		<name>03A_2</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	<?	03A_3	金網フェンス３：右側（通電中）
+	<?	<environmentattack>
+	<?		<name>03A_3</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	03A_4	金網フェンス４：右側（停電中）
+	<environmentattack>
+		<name>03A_4</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+<stageweapon>
+  	<weakcatch>29A</weakcatch>
+  	<strongcatch>02A</strongcatch>
+  	
+	<drop>13A</drop>
+
+	<life>75</life>
+	<life>50</life>
+	<life>25</life>
+
+	<time>2,20</time>
+<?	<time>1,1</time>
+
+	<pass>07A,10</pass>
+	<pass>08A,40</pass>
+	<pass>10B,30</pass>
+	<pass>28A,20</pass>
+
+
+<?	<pass>	01A	</pass>
+<?	<pass>	02A	</pass>
+<?	<pass>	03A	</pass>
+<?	<pass>	04A	</pass>
+<?	<pass>	05A	</pass>
+<?	<pass>	06A	</pass>
+<?	<pass>	07A	</pass>
+<?	<pass>	08A	</pass>
+<?	<pass>	09A	</pass>
+<?	<pass>	10A	</pass>
+
+<?	<pass>	11A	</pass>
+<?	<pass>	12A	</pass>
+<?	<pass>	13A	</pass>
+<?	<pass>	14A	</pass>
+<?	<pass>	15A	</pass>
+<?	<pass>	16A	</pass>
+<?	<pass>	17A	</pass>
+<?	<pass>	18A	</pass>
+<?	<pass>	19A	</pass>
+<?	<pass>	20A	</pass>
+
+<?	<pass>	21A	</pass>
+<?	<pass>	22A	</pass>
+<?	<pass>	23A	</pass>
+<?	<pass>	24A	</pass>
+<?	<pass>	25A	</pass>
+<?	<pass>	26A	</pass>
+<?	<pass>	27A	</pass>
+<?	<pass>	28A	</pass>
+<?	<pass>	29A	</pass>
+<?	<pass>	30A	</pass>
+
+<?	<pass>	01B	</pass>
+<?	<pass>	02B	</pass>
+<?	<pass>	03B	</pass>
+<?	<pass>	04B	</pass>
+<?	<pass>	05B	</pass>
+<?	<pass>	06B	</pass>
+<?	<pass>	07B	</pass>
+<?	<pass>	08B	</pass>
+<?	<pass>	10B	</pass>
+<?	<pass>	11B	</pass>
+
+<?	<pass>	12B	</pass>
+<?	<pass>	14B	</pass>
+<?	<pass>	15B	</pass>
+<?	<pass>	16B	</pass>
+<?	<pass>	17B	</pass>
+<?	<pass>	20B	</pass>
+<?	<pass>	25B	</pass>
+<?	<pass>	11C	</pass>
+<?	<pass>	14C	</pass>
+<?	<pass>	15C	</pass>
+<?	<pass>	16C	</pass>
+
+<?	<pass>	17C	</pass>
+<?	<pass>	11D	</pass>
+
+
+<?	<limit>16</limit>
+	<limit>3</limit>
+
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>8</crowdgroupnormalnum>
+	<crowdgroupreducednum>8</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>80,20</sex>
+	<class>20,80</class>
+	<seasonal>60,40</seasonal>
+	<racial>50,50</racial>
+	<brightness>40,20,40</brightness>
+	<temperature>0,100</temperature>
+	<vividness>20,80</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+<camera>	
+	<lowfov>	33	</lowfov>
+	<lowangle>	14	</lowangle>
+	<lowoffset>	-30	</lowoffset>
+	<highfov>	35	</highfov>
+	<highangle>	30	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	23	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+

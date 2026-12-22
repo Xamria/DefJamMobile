@@ -1,0 +1,17 @@
+<? V2BG_16A CROW'S ALLEY ?>
+
+<stageweapon>
+	<drop>15A</drop>
+	<drop>07A</drop>
+	<drop>16C</drop>
+	<drop>13A</drop>
+</stageweapon>
+
+
+<camera>	
+	<fov>45.0</fov>
+	<lowangle>-25.0</lowangle>
+	<highangle>-35.0</highangle>
+	<changepos>15.0</changepos>
+</camera>	
+

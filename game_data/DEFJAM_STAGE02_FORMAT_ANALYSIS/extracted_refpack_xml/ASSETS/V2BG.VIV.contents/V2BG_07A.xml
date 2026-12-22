@@ -1,0 +1,198 @@
+<? V2BG_07A INFERNO WAREHOUSE ?>
+
+<stageenvironment>
+	<?	07A_1//	柱破壊アタック３	左手前
+	<environmentattack>
+		<name>07A_1A</name>
+		<geometry>-1,V2BG_07A_D, break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_1B</name>
+		<geometry>-1,V2BG_07A_D, break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_1C</name>
+		<geometry>-1,V2BG_07A_D, break3</geometry>
+		<particle>-1,fx_pillerl,-34,15,39.75,0,0,50</particle>
+		<particle>-1,fx_pillers,-34,15,39.75,0,0,50</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_1D</name>
+		<geometry>-1,V2BG_07A_D, break4</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_1E</name>
+		<geometry>-1,V2BG_07A_D, break5</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_1F</name>
+		<geometry>-1,V2BG_07A_D, break6</geometry>
+		<particle>-1,fx_pillerl,-34,15,39.75,0,0,50</particle>
+		<particle>-1,fx_pillers,-34,15,39.75,0,0,50</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	07A_2//	柱破壊アタック	左奥
+	<environmentattack>
+		<name>07A_2A</name>
+		<geometry>-1,V2BG_07A_A,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_2B</name>
+		<geometry>-1,V2BG_07A_A,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_2C</name>
+		<geometry>-1,V2BG_07A_A,break3</geometry>
+		<particle>-1,fx_pillerl,-34,15,-39.75,0,0,50</particle>
+		<particle>-1,fx_pillers,-34,15,-39.75,0,0,50</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_2D</name>
+		<geometry>-1,V2BG_07A_A,break4</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_2E</name>
+		<geometry>-1,V2BG_07A_A,break5</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_2F</name>
+		<geometry>-1,V2BG_07A_A,break6</geometry>
+		<particle>-1,fx_pillerl,-34,15,-39.75,0,0,50</particle>
+		<particle>-1,fx_pillers,-34,15,-39.75,0,0,50</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	07A_3//	柱破壊アタック	右奥
+	<environmentattack>
+		<name>07A_3A</name>
+		<geometry>-1,V2BG_07A_B,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_3B</name>
+		<geometry>-1,V2BG_07A_B,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_3C</name>
+		<geometry>-1,V2BG_07A_B,break3</geometry>
+		<particle>-1,fx_pillerl,34,15,-39.75,-180,0,130</particle>
+		<particle>-1,fx_pillers,34,15,-39.75,-180,0,130</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_3D</name>
+		<geometry>-1,V2BG_07A_B,break4</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_3E</name>
+		<geometry>-1,V2BG_07A_B,break5</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_3F</name>
+		<geometry>-1,V2BG_07A_B,break6</geometry>
+		<particle>-1,fx_pillerl,34,15,-39.75,-180,0,130</particle>
+		<particle>-1,fx_pillers,34,15,-39.75,-180,0,130</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	07A_4//	柱破壊アタック	右手前
+	<environmentattack>
+		<name>07A_4A</name>
+		<geometry>-1,V2BG_07A_C,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_4B</name>
+		<geometry>-1,V2BG_07A_C,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_4C</name>
+		<geometry>-1,V2BG_07A_C,break3</geometry>
+		<particle>-1,fx_pillerl,34,15,39.75,-180,0,130</particle>
+		<particle>-1,fx_pillers,34,15,39.75,-180,0,130</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_4D</name>
+		<geometry>-1,V2BG_07A_C,break4</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_4E</name>
+		<geometry>-1,V2BG_07A_C,break5</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>07A_4F</name>
+		<geometry>-1,V2BG_07A_C,break6</geometry>
+		<particle>-1,fx_pillerl,34,15,39.75,-180,0,130</particle>
+		<particle>-1,fx_pillers,34,15,39.75,-180,0,130</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+</stageenvironment>
+
+
+<stageweapon>
+	<drop>11D</drop>
+	<drop>11B</drop>
+	<drop>40A</drop>
+	<drop>13A</drop>
+</stageweapon>
+
+
+<camera>
+	<lowfov>	28	</lowfov>
+	<lowangle>	8	</lowangle>
+	<lowoffset>	-15	</lowoffset>
+	<highfov>	28	</highfov>
+	<highangle>	8	</highangle>
+	<highoffset>	-15	</highoffset>
+	<changepos>	15	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>
+
+<defaultlighting>
+<?	<morph> 20, 64 </morph>
+	<morph> 15, 50 </morph>
+</defaultlighting>

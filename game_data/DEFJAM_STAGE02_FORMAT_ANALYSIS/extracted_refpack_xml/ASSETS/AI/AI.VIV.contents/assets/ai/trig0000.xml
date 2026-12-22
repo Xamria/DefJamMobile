@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<comment>VER. 1.1 by SUGIURA</comment>
+<trigger_list>
+	<trigger>
+		<test>OPPHEALTH_LESS</test>
+		<param>15</param>
+		<test2>BLAZIN</test2>
+		<param2>0</param2>
+		<variety>5</variety>
+		<behavior>Blazin Attack</behavior>
+		<tendency>1</tendency>
+		<Attribute>2</Attribute>
+	</trigger>
+	<trigger>
+		<test>BLAZIN</test>
+		<param>0</param>
+		<variety>5</variety>
+		<behavior>Aggressive Attack</behavior>
+		<tendency>1</tendency>
+		<Attribute>2</Attribute>
+	</trigger>
+	<trigger>
+		<test>MOMENTUM_GREATER</test>
+		<param>99</param>
+		<variety>5</variety>
+		<behavior>Appeal to Blazin</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>OPPBLAZIN</test>
+		<param>0</param>
+		<variety>5</variety>
+		<behavior>Counter Attack</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>OPPBLAZIN</test>
+		<param>0</param>
+		<test2>HEALTH_LESS</test2>
+		<param2>30</param2>
+		<variety>5</variety>
+		<behavior>Defend</behavior>
+		<tendency>1</tendency>
+		<Attribute>2</Attribute>
+	</trigger>
+	<trigger>
+		<test>OPPWEAPON_USE</test>
+		<param>0</param>
+		<variety>5</variety>
+		<behavior>Counter Attack</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>OPPHEALTH_LESS</test>
+		<param>40</param>
+		<variety>5</variety>
+		<behavior>Setup Sticky Grapple</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>OPPHEALTH_LESS</test>
+		<param>60</param>
+		<variety>5</variety>
+		<behavior>Aggressive Attack</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>TIME_GREATER</test>
+		<param>300</param>
+		<variety>5</variety>
+		<behavior>Special Conditions</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>ALWAYS</test>
+		<param>0</param>
+		<variety>5</variety>
+		<behavior>Normal</behavior>
+		<tendency>0</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+</trigger_list>

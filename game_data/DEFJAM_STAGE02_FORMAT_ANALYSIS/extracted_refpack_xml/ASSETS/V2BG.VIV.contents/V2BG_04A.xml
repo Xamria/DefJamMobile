@@ -1,0 +1,205 @@
+<? V2BG_04A SUBWAY ?>
+
+<stageenvironment>
+	<?	04A_1//	ƒSƒ~” 	y‚R’iŠKz?>
+	<environmentattack>
+		<name>04A_1A</name>
+		<geometry>-1,V2BG_04A_A,break1</geometry>
+		<particle>-1,fx_dust,-70.8,13.9,-9.25,0,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>04A_1B</name>
+		<geometry>-1,V2BG_04A_A,break2</geometry>
+		<particle>-1,fx_dust,-70.8,13.9,-9.25,0,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>04A_1C</name>
+		<geometry>-1,V2BG_04A_A,break3</geometry>
+		<particle>-1,fx_dust,-70.8,13.9,-9.25,0,0,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	04A_2	’Œ”j‰óƒAƒ^ƒbƒN1iãj
+	<environmentattack>
+		<name>04A_2</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	04A_3	ü˜H
+	<environmentattack>
+		<name>04A_3</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	04A_4//	V•·”Ì”„‹@	ƒrƒ“‚ ‚èy‚R’iŠKz?>
+	<environmentattack>
+		<name>04A_4A</name>
+		<geometry>-1,V2BG_04A_B,break1</geometry>
+		<particle>-1,fx_newss,-30.04,10.95,-31.01,25,0,0</particle>
+		<particle>-1,fx_newsl,-30.04,10.95,-31.01,25,0,0</particle>
+		<venueweapon> -1,05_029A,delete,V2WA_029_11_02A</venueweapon>
+		<sound>-1,hit	</sound>
+		<weaponsound>155,05_029A,break</weaponsound>
+		<particle> 155, fx_bottles,-37,0,-32,0,0,0</particle>
+		<particle> 155, fx_bottlel,-37,0,-32,0,0,0</particle>
+	</environmentattack>
+
+
+
+	<?	04A_4//	V•·”Ì”„‹@	ƒrƒ“‚È‚µy‚R’iŠKz?>
+	<environmentattack>
+		<name>04A_4B</name>
+		<geometry>-1,V2BG_04A_B,break1</geometry>
+		<particle>-1,fx_newss,-30.04,10.95,-31.01,25,0,0</particle>
+		<particle>-1,fx_newsl,-30.04,10.95,-31.01,25,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>04A_4C</name>
+		<geometry>-1,V2BG_04A_B,break2</geometry>
+		<particle>-1,fx_newss,-30.04,10.95,-31.01,25,0,0</particle>
+		<particle>-1,fx_newsl,-30.04,10.95,-31.01,25,0,0</particle>	
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>04A_4D</name>
+		<geometry>-1,V2BG_04A_B,break3</geometry>
+		<particle>-1,fx_newss,-30.04,10.95,-31.01,25,0,0</particle>
+		<particle>-1,fx_newsl,-30.04,10.95,-31.01,25,0,0</particle>	
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	04A_5//	ƒ{ƒgƒ‹ƒXƒ}ƒbƒVƒ…?>
+	<environmentattack>
+		<name>04A_5</name>
+		<venueweapon> -1,05_029A,delete</venueweapon>
+<?		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	<?	04A_6//	”z“d”ÕƒXƒ}ƒbƒVƒ…	y‚R’iŠKz?>
+	<?	<environmentattack>
+	<?		<name>04A_6A</name>
+	<?		<geometry>-1,V2BG_04A_D,break1</geometry>
+	<?		<animation>-1,V2BG_04A_D_A1</animation>
+	<?	</environmentattack>
+
+
+
+	<?	04A_7//	ƒWƒ…[ƒX”Ì”„‹@y‚R’iŠKz?>
+	<environmentattack>
+		<name>04A_7A</name>
+		<geometry>-1,V2BG_04A_E,break1</geometry>
+		<particle>-1,fx_can1,59,15,0,-90,90,0</particle>
+		<particle>-1,fx_can2,59,15,0,-90,90,0</particle>
+		<venueweapon> -1,7A_007A,call,V2WA_07A_21_04A</venueweapon>
+		<sound>-1,hit	</sound>
+		<weaponsound>24,7A_007A,hit</weaponsound>
+
+	</environmentattack>
+
+	<environmentattack>
+		<name>04A_7B</name>
+		<geometry>-1,V2BG_04A_E,break2</geometry>
+		<particle>-1,fx_can1,59,15,0,-90,90,0</particle>
+		<particle>-1,fx_can2,59,15,0,-90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>04A_7C</name>
+		<geometry>-1,V2BG_04A_E,break3</geometry>
+		<particle>-1,fx_can1,59,15,0,-90,90,0</particle>
+		<particle>-1,fx_can2,59,15,0,-90,90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	04A_8//	LŠÅ”Â	‰E‘¤?>
+	<environmentattack>
+		<name>04A_8</name>
+		<geometry>-1,V2BG_04A_G,break1</geometry>
+		<particle>-1,fx_signR1,67,16,22,-90,90,0</particle>
+		<particle>-1,fx_signR2,67,16,22,-90,90,0</particle>
+		<light>-1,	1,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	04A_9	”z“dƒpƒCƒv‚ð”‚¬Žæ‚Á‚Ä‰£‚é
+	<environmentattack>
+		<name>04A_9</name>
+		<venueweapon> 29,09_014C,delete</venueweapon>
+	</environmentattack>
+
+
+
+	<?	04A_10	’Œ‚ðŽg—p‚µ‚½UŒ‚i‰º‰Ej
+	<environmentattack>
+		<name>04A_10</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	04A_11	’Œ‚ðŽg—p‚µ‚½UŒ‚i‰º¶j
+	<environmentattack>
+		<name>04A_11</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	04A_12//	LŠÅ”Â	¶‘¤?>
+	<environmentattack>
+		<name>04A_12</name>
+		<geometry>-1,V2BG_04A_F,break1</geometry>
+		<particle>-1,fx_signL1,-74,16,47,-90,-90,0</particle>
+		<particle>-1,fx_signL2,-74,16,47,-90,-90,0</particle>
+		<light>-1,	0,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>07A</drop>
+	<drop>14C</drop>
+	<drop>29A</drop>
+	<drop>13A</drop>
+</stageweapon>
+
+
+
+<camera>	
+	<lowfov>	31	</lowfov>
+	<lowangle>	30	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	33	</highfov>
+	<highangle>	8	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	-43	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+

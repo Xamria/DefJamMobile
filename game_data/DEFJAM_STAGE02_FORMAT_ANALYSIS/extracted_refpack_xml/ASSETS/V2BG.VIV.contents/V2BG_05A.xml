@@ -1,0 +1,590 @@
+<? V2BG_05A DRAGON HOUSE REMIX ?>
+
+
+<stageenvironment>
+	<?	05A_1A	–Ø»ƒtƒFƒ“ƒX‚Pi¶‘¤‚S’i–Újy‚R’iŠKz
+	<environmentattack>
+		<name>05A_1A</name>
+		<geometry>-1,V2BG_05A_B,break1</geometry>
+		<particle>-1,fx_rwoodl,-43,18,32,90,-90,0</particle>
+		<particle>-1,fx_rwoods,-43,18,32,90,-90,0</particle>
+		<particle>-1,fx_woodl,-43,24,32,90,-90,0</particle>
+		<particle>-1,fx_woods,-43,24,32,90,-90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_1B</name>
+		<geometry>-1,V2BG_05A_B,break2</geometry>
+		<particle>-1,fx_rwoodl,-43,18,32,90,-90,0</particle>
+		<particle>-1,fx_rwoods,-43,18,32,90,-90,0</particle>
+		<particle>-1,fx_woodl,-43,24,32,90,-90,0</particle>
+		<particle>-1,fx_woods,-43,24,32,90,-90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_1C</name>
+		<geometry>-1,V2BG_05A_B,break3</geometry>
+		<particle>-1,fx_rwoodl1,-43,24,32,90,-90,0</particle>
+		<particle>-1,fx_rwoods1,-43,24,32,90,-90,0</particle>
+		<particle>-1,fx_woodl1,-43,24,32,90,-90,0</particle>
+		<particle>-1,fx_woods1,-43,24,32,90,-90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_2A	–Ø»ƒtƒFƒ“ƒX‚Qi¶‘¤‚R’i–Új	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_2A</name>
+		<geometry>-1,V2BG_05A_C,break1</geometry>
+		<particle>-1,fx_rwoodl,-43,18,11,90,-90,0</particle>
+		<particle>-1,fx_rwoods,-43,18,11,90,-90,0</particle>
+		<particle>-1,fx_woodl,-43,24,11,90,-90,0</particle>
+		<particle>-1,fx_woods,-43,24,11,90,-90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_2B</name>
+		<geometry>-1,V2BG_05A_C,break2</geometry>
+		<particle>-1,fx_rwoodl,-43,18,11,90,-90,0</particle>
+		<particle>-1,fx_rwoods,-43,18,11,90,-90,0</particle>
+		<particle>-1,fx_woodl,-43,24,11,90,-90,0</particle>
+		<particle>-1,fx_woods,-43,24,11,90,-90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_2C</name>
+		<geometry>-1,V2BG_05A_C,break3</geometry>
+		<particle>-1,fx_rwoodl1,-43,18,11,90,-90,0</particle>
+		<particle>-1,fx_rwoods1,-43,18,11,90,-90,0</particle>
+		<particle>-1,fx_woodl1,-43,24,11,90,-90,0</particle>
+		<particle>-1,fx_woods1,-43,24,11,90,-90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_3A	–Ø»ƒtƒFƒ“ƒX‚Ri¶‘¤‚Q’i–Új	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_3A</name>
+		<geometry>-1,V2BG_05A_D,break1</geometry>
+		<particle>-1,fx_rwoodl,-43,18,-11,90,-90,0</particle>
+		<particle>-1,fx_rwoods,-43,18,-11,90,-90,0</particle>
+		<particle>-1,fx_woodl,-43,24,-11,90,-90,0</particle>
+		<particle>-1,fx_woods,-43,24,-11,90,-90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_3B</name>
+		<geometry>-1,V2BG_05A_D,break2</geometry>
+		<particle>-1,fx_rwoodl,-43,18,-11,90,-90,0</particle>
+		<particle>-1,fx_rwoods,-43,18,-11,90,-90,0</particle>
+		<particle>-1,fx_woodl,-43,24,-11,90,-90,0</particle>
+		<particle>-1,fx_woods,-43,24,-11,90,-90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_3C</name>
+		<geometry>-1,V2BG_05A_D,break3</geometry>
+		<particle>-1,fx_rwoodl1,-43,18,-11,90,-90,0</particle>
+		<particle>-1,fx_rwoods1,-43,18,-11,90,-90,0</particle>
+		<particle>-1,fx_woodl1,-43,24,-11,90,-90,0</particle>
+		<particle>-1,fx_woods1,-43,24,-11,90,-90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_4A	–Ø»ƒtƒFƒ“ƒX‚Si¶‘¤‚P’i–Új	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_4A</name>
+		<geometry>-1,V2BG_05A_E,break1</geometry>
+		<particle>-1,fx_rwoodl,-43,18,-32,90,-90,0</particle>
+		<particle>-1,fx_rwoods,-43,18,-32,90,-90,0</particle>
+		<particle>-1,fx_woodl,-43,24,-32,90,-90,0</particle>
+		<particle>-1,fx_woods,-43,24,-32,90,-90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_4B</name>
+		<geometry>-1,V2BG_05A_E,break2</geometry>
+		<particle>-1,fx_rwoodl,-43,18,-32,90,-90,0</particle>
+		<particle>-1,fx_rwoods,-43,18,-32,90,-90,0</particle>
+		<particle>-1,fx_woodl,-43,24,-32,90,-90,0</particle>
+		<particle>-1,fx_woods,-43,24,-32,90,-90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_4C</name>
+		<geometry>-1,V2BG_05A_E,break3</geometry>
+		<particle>-1,fx_rwoodl1,-43,18,-32,90,-90,0</particle>
+		<particle>-1,fx_rwoods1,-43,18,-32,90,-90,0</particle>
+		<particle>-1,fx_woodl1,-43,24,-32,90,-90,0</particle>
+		<particle>-1,fx_woods1,-43,24,-32,90,-90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_5A	–Ø»ƒtƒFƒ“ƒX‚Tiã‘¤¶’[j	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_5A</name>
+		<geometry>-1,V2BG_05A_F,break1</geometry>
+		<particle>-1,fx_rwoodl,-32,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods,-32,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl,-32,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods,-32,24,-43,90,180,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_5B</name>
+		<geometry>-1,V2BG_05A_F,break2</geometry>
+		<particle>-1,fx_rwoodl,-32,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods,-32,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl,-32,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods,-32,24,-43,90,180,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_5C</name>
+		<geometry>-1,V2BG_05A_F,break3</geometry>
+		<particle>-1,fx_rwoodl1,-32,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods1,-32,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl1,-32,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods1,-32,24,-43,90,180,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_6A	–Ø»ƒtƒFƒ“ƒX‚Uiã‘¤¶’†j	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_6A</name>
+		<geometry>-1,V2BG_05A_G,break1</geometry>
+		<particle>-1,fx_rwoodl,-11,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods,-11,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl,-11,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods,-11,24,-43,90,180,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_6B</name>
+		<geometry>-1,V2BG_05A_G,break2</geometry>
+		<particle>-1,fx_rwoodl,-11,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods,-11,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl,-11,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods,-11,24,-43,90,180,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_6C</name>
+		<geometry>-1,V2BG_05A_G,break3</geometry>
+		<particle>-1,fx_rwoodl1,-11,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods1,-11,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl1,-11,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods1,-11,24,-43,90,180,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_7A	–Ø»ƒtƒFƒ“ƒX‚Viã‘¤‰E’†j	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_7A</name>
+		<geometry>-1,V2BG_05A_H,break1</geometry>
+		<particle>-1,fx_rwoodl,11,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods,11,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl,11,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods,11,24,-43,90,180,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_7B</name>
+		<geometry>-1,V2BG_05A_H,break2</geometry>
+		<particle>-1,fx_rwoodl,11,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods,11,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl,11,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods,11,24,-43,90,180,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_7C</name>
+		<geometry>-1,V2BG_05A_H,break3</geometry>
+-		<particle>-1,fx_rwoodl1,11,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods1,11,18,-43,90,180,0</particle>
+-		<particle>-1,fx_woodl1,11,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods1,11,24,-43,90,180,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+
+	<?05A_8A	–Ø»ƒtƒFƒ“ƒX‚Wiã‘¤‰E’[j	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_8A</name>
+		<geometry>-1,V2BG_05A_I,break1</geometry>
+		<particle>-1,fx_rwoodl,32,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods,32,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl,32,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods,32,24,-43,90,180,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_8B</name>
+		<geometry>-1,V2BG_05A_I,break2</geometry>
+		<particle>-1,fx_rwoodl,32,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods,32,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl,32,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods,32,24,-43,90,180,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_8C</name>
+		<geometry>-1,V2BG_05A_I,break3</geometry>
+		<particle>-1,fx_rwoodl1,32,18,-43,90,180,0</particle>
+		<particle>-1,fx_rwoods1,32,18,-43,90,180,0</particle>
+		<particle>-1,fx_woodl1,32,24,-43,90,180,0</particle>
+		<particle>-1,fx_woods1,32,24,-43,90,180,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_9A	–Ø»ƒtƒFƒ“ƒX‚Xi‰E‘¤‚P’i–Új	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_9A</name>
+		<geometry>-1,V2BG_05A_J,break1</geometry>
+		<particle>-1,fx_rwoodl,43,18,-32,90,90,0</particle>
+		<particle>-1,fx_rwoods,43,18,-32,90,90,0</particle>
+		<particle>-1,fx_woodl,43,24,-32,90,90,0</particle>
+		<particle>-1,fx_woods,43,24,-32,90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_9B</name>
+		<geometry>-1,V2BG_05A_J,break2</geometry>
+		<particle>-1,fx_rwoodl,43,18,-32,90,90,0</particle>
+		<particle>-1,fx_rwoods,43,18,-32,90,90,0</particle>
+		<particle>-1,fx_woodl,43,24,-32,90,90,0</particle>
+		<particle>-1,fx_woods,43,24,-32,90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_9C</name>
+		<geometry>-1,V2BG_05A_J,break3</geometry>
+		<particle>-1,fx_rwoodl1,43,18,-32,90,90,0</particle>
+		<particle>-1,fx_rwoods1,43,18,-32,90,90,0</particle>
+		<particle>-1,fx_woodl1,43,24,-32,90,90,0</particle>
+		<particle>-1,fx_woods1,43,24,-32,90,90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_10A	–Ø»ƒtƒFƒ“ƒX‚P‚Oi‰E‘¤‚Q’i–Új	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_10A</name>
+		<geometry>-1,V2BG_05A_K,break1</geometry>
+		<particle>-1,fx_rwoodl,43,18,-11,90,90,0</particle>
+		<particle>-1,fx_rwoods,43,18,-11,90,90,0</particle>
+		<particle>-1,fx_woodl,43,24,-11,90,90,0</particle>
+		<particle>-1,fx_woods,43,24,-11,90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_10B</name>
+		<geometry>-1,V2BG_05A_K,break2</geometry>
+		<particle>-1,fx_rwoodl,43,18,-11,90,90,0</particle>
+		<particle>-1,fx_rwoods,43,18,-11,90,90,0</particle>
+		<particle>-1,fx_woodl,43,24,-11,90,90,0</particle>
+		<particle>-1,fx_woods,43,24,-11,90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_10C</name>
+		<geometry>-1,V2BG_05A_K,break3</geometry>
+		<particle>-1,fx_rwoodl1,43,18,-11,90,90,0</particle>
+		<particle>-1,fx_rwoods1,43,18,-11,90,90,0</particle>
+		<particle>-1,fx_woodl1,43,24,-11,90,90,0</particle>
+		<particle>-1,fx_woods1,43,24,-11,90,90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_11A	–Ø»ƒtƒFƒ“ƒX‚P‚Pi‰E‘¤‚R’i–Új	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_11A</name>
+		<geometry>-1,V2BG_05A_L,break1</geometry>
+		<particle>-1,fx_rwoodl,43,18,11,90,90,0</particle>
+		<particle>-1,fx_rwoods,43,18,11,90,90,0</particle>
+		<particle>-1,fx_woodl,43,24,11,90,90,0</particle>
+		<particle>-1,fx_woods,43,24,11,90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_11B</name>
+		<geometry>-1,V2BG_05A_L,break2</geometry>
+		<particle>-1,fx_rwoodl,43,18,11,90,90,0</particle>
+		<particle>-1,fx_rwoods,43,18,11,90,90,0</particle>
+		<particle>-1,fx_woodl,43,24,11,90,90,0</particle>
+		<particle>-1,fx_woods,43,24,11,90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_11C</name>
+		<geometry>-1,V2BG_05A_L,break3</geometry>
+		<particle>-1,fx_rwoodl1,43,18,11,90,90,0</particle>
+		<particle>-1,fx_rwoods1,43,18,11,90,90,0</particle>
+		<particle>-1,fx_woodl1,43,24,11,90,90,0</particle>
+		<particle>-1,fx_woods1,43,24,11,90,90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_12A	–Ø»ƒtƒFƒ“ƒX‚P‚Qi‰E‘¤‚S’i–Új	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_12A</name>
+		<geometry>-1,V2BG_05A_M,break1</geometry>
+		<particle>-1,fx_rwoodl,43,18,32,90,90,0</particle>
+		<particle>-1,fx_rwoods,43,18,32,90,90,0</particle>
+		<particle>-1,fx_woodl,43,24,32,90,90,0</particle>
+		<particle>-1,fx_woods,43,24,32,90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_12B</name>
+		<geometry>-1,V2BG_05A_M,break2</geometry>
+		<particle>-1,fx_rwoodl,43,18,32,90,90,0</particle>
+		<particle>-1,fx_rwoods,43,18,32,90,90,0</particle>
+		<particle>-1,fx_woodl,43,24,32,90,90,0</particle>
+		<particle>-1,fx_woods,43,24,32,90,90,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_12C</name>
+		<geometry>-1,V2BG_05A_M,break3</geometry>
+		<particle>-1,fx_rwoodl1,43,18,32,90,90,0</particle>
+		<particle>-1,fx_rwoods1,43,18,32,90,90,0</particle>
+		<particle>-1,fx_woodl1,43,24,32,90,90,0</particle>
+		<particle>-1,fx_woods1,43,24,32,90,90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_13A	–Ø»ƒtƒFƒ“ƒX‚P‚Ri‰º‘¤‰E’[j	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_13A</name>
+		<geometry>-1,V2BG_05A_N,break1</geometry>
+		<particle>-1,fx_rwoodl,32,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods,32,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl,32,24,43,90,0,0</particle>
+		<particle>-1,fx_woods,32,24,43,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_13B</name>
+		<geometry>-1,V2BG_05A_N,break2</geometry>
+		<particle>-1,fx_rwoodl,32,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods,32,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl,32,24,43,90,0,0</particle>
+		<particle>-1,fx_woods,32,24,43,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_13C</name>
+		<geometry>-1,V2BG_05A_N,break3</geometry>
+		<particle>-1,fx_rwoodl1,32,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods1,32,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl1,32,24,43,90,0,0</particle>
+		<particle>-1,fx_woods1,32,24,43,90,0,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_14A	–Ø»ƒtƒFƒ“ƒX‚P‚Si‰º‘¤‰E’†j	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_14A</name>
+		<geometry>-1,V2BG_05A_O,break1</geometry>
+		<particle>-1,fx_rwoodl,11,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods,11,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl,11,24,43,90,0,0</particle>
+		<particle>-1,fx_woods,11,24,43,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_14B</name>
+		<geometry>-1,V2BG_05A_O,break2</geometry>
+		<particle>-1,fx_rwoodl,11,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods,11,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl,11,24,43,90,0,0</particle>
+		<particle>-1,fx_woods,11,24,43,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_14C</name>
+		<geometry>-1,V2BG_05A_O,break3</geometry>
+		<particle>-1,fx_rwoodl1,11,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods1,11,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl1,11,24,43,90,0,0</particle>
+		<particle>-1,fx_woods1,11,24,43,90,0,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+
+	<?05A_15A	–Ø»ƒtƒFƒ“ƒX‚P‚Ti‰º‘¤¶’†j	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_15A</name>
+		<geometry>-1,V2BG_05A_P,break1</geometry>
+		<particle>-1,fx_rwoodl,-11,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods,-11,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl,-11,24,43,90,0,0</particle>
+		<particle>-1,fx_woods,-11,24,43,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_15B</name>
+		<geometry>-1,V2BG_05A_P,break2</geometry>
+		<particle>-1,fx_rwoodl,-11,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods,-11,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl,-11,24,43,90,0,0</particle>
+		<particle>-1,fx_woods,-11,24,43,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_15C</name>
+		<geometry>-1,V2BG_05A_P,break3</geometry>
+		<particle>-1,fx_rwoodl1,-11,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods1,-11,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl1,-11,24,43,90,0,0</particle>
+		<particle>-1,fx_woods1,-11,24,43,90,0,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?05A_16A	–Ø»ƒtƒFƒ“ƒX‚P‚Ui‰º‘¤¶’[j	y‚R’iŠKz
+	<environmentattack>
+		<name>05A_16A</name>
+		<geometry>-1,V2BG_05A_Q,break1</geometry>
+		<particle>-1,fx_rwoodl,-32,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods,-32,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl,-32,24,43,90,0,0</particle>
+		<particle>-1,fx_woods,-32,24,43,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_16B</name>
+		<geometry>-1,V2BG_05A_Q,break2</geometry>
+		<particle>-1,fx_rwoodl,-32,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods,-32,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl,-32,24,43,90,0,0</particle>
+		<particle>-1,fx_woods,-32,24,43,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>05A_16C</name>
+		<geometry>-1,V2BG_05A_Q,break3</geometry>
+		<particle>-1,fx_rwoodl1,-32,18,43,90,0,0</particle>
+		<particle>-1,fx_rwoods1,-32,18,43,90,0,0</particle>
+		<particle>-1,fx_woodl1,-32,24,43,90,0,0</particle>
+		<particle>-1,fx_woods1,-32,24,43,90,0,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>13A</drop>
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>3</crowdgroupnormalnum>
+	<crowdgroupreducednum>3</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>90,10</sex>
+	<class>20,80</class>
+	<seasonal>20,80</seasonal>
+	<racial>40,60</racial>
+	<brightness>20,80,0</brightness>
+	<temperature>80,20</temperature>
+	<vividness>0,100</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+<camera>	
+	<lowfov>	38	</lowfov>
+	<lowangle>	8	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	40	</highfov>
+	<highangle>	12	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	-20	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+
+<?<defaultlighting>
+<?	<morph> 36, 72 </morph>
+<?</defaultlighting>
+
+

@@ -1,0 +1,134 @@
+<? V2BG_01B JUNKYARD AFTERHOURS ?>
+
+<stageenvironment>
+	<?	01B_1A	レッカー車のドア	【３段階＋１】
+	<environmentattack>
+		<name>01B_1A</name>
+		<geometry>-1,V2BG_01B_A,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>01B_1B</name>
+		<geometry>-1,V2BG_01B_A,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>01B_1C</name>
+		<geometry>-1,V2BG_01B_A,break3</geometry>
+		<particle>-1,fx_window1,-66,16,2,-95,100,-180</particle>
+		<particle>-1,fx_window2,-66,16,2,-95,100,-180</particle>
+		<venueweapon> -1,02_015C,call,V2WA_26A_21_01B</venueweapon>
+		<weaponsound>-1,02_015C,hit</weaponsound>
+		<sound>-1,break	</sound>
+<?		<weapon>-1,15B,-60,5,0</weapon>
+	</environmentattack>
+
+	<environmentattack>
+		<name>01B_1D</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_01B_A_A1</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	<?	01B_2	ブルドーザーのシャベル
+	<?	<environmentattack>
+	<?		<name>01B_2</name>
+	<?	</environmentattack>
+
+
+
+	<?	<?	01B_3A	クレーン車のフック
+	<?	<environmentattack>
+	<?		<name>01B_3A</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	01B_4	ゴミ集積箱
+	<?		<environmentattack>
+	<?			<name>01B_4</name>
+	<?		</environmentattack>
+
+
+
+	<?	<?	01B_5	金網フェンス
+	<?	<environmentattack>
+	<?		<name>01B_5</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	01B_6	鉄くずコンテナー・改
+	<environmentattack>
+		<name>01B_6</name>
+		<venueweapon> -1,1C_008B,call,V2WA_08A_21_01B</venueweapon>
+		<sound>-1,hit	</sound>
+		<weaponsound>19,1C_008B,hit</weaponsound>
+	</environmentattack>
+
+
+
+	<?	<?	01B_7	ステーションワゴンのドア
+	<?	<environmentattack>
+	<?		<name>01B_7</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	<?	01B_8A	ジープのフロントグリル
+	<?	<environmentattack>
+	<?		<name>01B_8A</name>
+	<?	</environmentattack>
+
+
+
+	<?	01B_9	積まれたドラム缶
+	<environmentattack>
+		<name>01B_9</name>
+		<geometry>-1,V2BG_01B_E,null</geometry>
+		<animation>-1,V2BG_01B_E_A1</animation>
+		<weapon>-1,06A,-10,5,50</weapon>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	<?	01B_10	ピックアップトラックのボンネット
+	<?	<environmentattack>
+	<?		<name>01B_10</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>05A</drop>
+	<drop>06A</drop>
+	<drop>20B</drop>
+	<drop>13A</drop>
+</stageweapon>
+
+
+
+<camera>	
+	<lowfov>	31	</lowfov>
+	<lowangle>	12	</lowangle>
+	<lowoffset>	-28	</lowoffset>
+	<highfov>	33	</highfov>
+	<highangle>	28	</highangle>
+	<highoffset>	-34	</highoffset>
+	<changepos>	8	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+

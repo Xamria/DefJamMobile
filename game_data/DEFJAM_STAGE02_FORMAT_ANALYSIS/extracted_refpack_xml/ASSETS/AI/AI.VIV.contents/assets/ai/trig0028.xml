@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<trigger_list>
+<trigger>
+<tendency>3</tendency>
+</trigger>
+<trigger>
+<tendency>3</tendency>
+</trigger>
+<trigger>
+<tendency>3</tendency>
+</trigger>
+<trigger>
+<test>ALWAYS</test>
+<param>0</param>
+<variety>1</variety>
+<behavior>Normal</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+</trigger_list>

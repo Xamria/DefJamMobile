@@ -1,0 +1,151 @@
+<? V2BG_15A CROW'S OFFICE ?>
+
+<stageenvironment>
+	<?	15A_1A	WINDOWi¶j	y‚R’iŠKz
+	<environmentattack>
+		<name>15A_1A</name>
+		<geometry>-1,V2BG_15A_E,break1</geometry>
+		<particle>-1,fx_windowL1,-26,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>15A_1B</name>
+		<geometry>-1,V2BG_15A_E,break2</geometry>
+		<particle>-1,fx_windowL1,-26,15,-49,90,0,0</particle>
+		<particle>-1,fx_windowL2,-26,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>15A_1C</name>
+		<geometry>-1,V2BG_15A_E,break3</geometry>
+		<particle>-1,fx_windowL1,-26,15,-49,90,0,0</particle>
+		<particle>-1,fx_windowL2,-26,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	15A_2A	WINDOWi’†j	y‚R’iŠKz
+	<environmentattack>
+		<name>15A_2A</name>
+		<geometry>-1,V2BG_15A_F,break1</geometry>
+		<particle>-1,fx_windowM1,0,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>15A_2B</name>
+		<geometry>-1,V2BG_15A_F,break2</geometry>
+		<particle>-1,fx_windowM1,0,15,-49,90,0,0</particle>
+		<particle>-1,fx_windowM2,0,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>15A_2C</name>
+		<geometry>-1,V2BG_15A_F,break3</geometry>
+		<particle>-1,fx_windowM1,0,15,-49,90,0,0</particle>
+		<particle>-1,fx_windowM2,0,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	15A_3A	WINDOWi‰Ej	y‚R’iŠKz
+	<environmentattack>
+		<name>15A_3A</name>
+		<geometry>-1,V2BG_15A_G,break1</geometry>
+		<particle>-1,fx_windowR1,27,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>15A_3B</name>
+		<geometry>-1,V2BG_15A_G,break2</geometry>
+		<particle>-1,fx_windowR1,27,15,-49,90,0,0</particle>
+		<particle>-1,fx_windowR2,27,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>15A_3C</name>
+		<geometry>-1,V2BG_15A_G,break3</geometry>
+		<particle>-1,fx_windowR1,27,15,-49,90,0,0</particle>
+		<particle>-1,fx_windowR2,27,15,-49,90,0,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	15A_6	Crow‚ÌÑ‘œ‰æ
+	<environmentattack>
+		<name>15A_6</name>
+		<geometry>-1,V2BG_15A_B,break1</geometry>
+		<particle>-1,fx_pictureR1,43,23,23,0,-90,90</particle>
+		<particle>-1,fx_pictureR2,43,23,23,0,-90,90</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	15A_8	–{’I‚ÌƒKƒ‰ƒX”à
+	<environmentattack>
+		<name>15A_8</name>
+		<geometry>-1,V2BG_15A_A,break1</geometry>
+		<particle>-1,fx_bookshelfR1,37,14,69,0,-90,90</particle>
+		<particle>-1,fx_bookshelfR2,37,14,69,0,-90,90</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	15A_10	ƒ{ƒgƒ‹ƒVƒbƒvi‘å—Î‚Ì‘äj
+	<environmentattack>
+		<name>15A_10</name>
+		<geometry>-1,V2BG_15A_D,break1</geometry>
+		<particle>-1,fx_bottlewood,0,0,0,0,0,0</particle>
+		<particle>-1,fx_bottlelarge,0,4,0,0,0,0</particle>
+		<particle>-1,fx_bottlesmall,0,0,0,0,0,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	15A_12	‘D‚ÌŠG‰æ
+	<environmentattack>
+		<name>15A_12</name>
+		<geometry>-1,V2BG_15A_C,break1</geometry>
+		<particle>-1,fx_pictureL1,-42,22,-26,-90,-90,0</particle>
+		<particle>-1,fx_pictureL2,-42,22,-26,-90,-90,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>13A</drop>
+</stageweapon>
+
+
+
+<camera>	
+	<lowfov>	25	</lowfov>
+	<lowangle>	9	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	25	</highfov>
+	<highangle>	12	</highangle>
+	<highoffset>	-50	</highoffset>
+	<changepos>	66	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+<defaultlighting>
+	<morph> 36, 72 </morph>
+<?	<flicker> 1, 4, 6, 2, 4, 2, 3, 120, 270</flicker>
+</defaultlighting>
+

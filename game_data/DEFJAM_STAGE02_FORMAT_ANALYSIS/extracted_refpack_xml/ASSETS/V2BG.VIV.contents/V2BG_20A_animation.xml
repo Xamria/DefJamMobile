@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<list>
+	<name>V2BG_20A</name>
+	<count>2</count>
+	<animation>
+		<count>1</count>
+		<name>V2BG_20A_B_A1</name>
+	</animation>
+	<animation>
+		<count>1</count>
+		<name>V2BG_20A_C_A1</name>
+	</animation>
+</list>

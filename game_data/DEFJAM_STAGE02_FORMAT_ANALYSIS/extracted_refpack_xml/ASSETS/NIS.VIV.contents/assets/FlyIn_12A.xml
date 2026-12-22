@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<fly_in>
+	<venue>V2BG_12A</venue>
+	<count>3</count>
+
+	<animation>
+		<shot>
+			<name>VI_12A11</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A16</name>
+      <fadeout>30</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A12</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A13</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A17</name>
+      <fadeout>15</fadeout>
+		</shot>
+	</animation>
+
+	<animation>
+		<shot>
+			<name>VI_12A15</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A16</name>
+      <fadeout>30</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A14</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A12</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A17</name>
+      <fadeout>15</fadeout>
+		</shot>
+	</animation>
+
+	<animation>
+		<shot>
+			<name>VI_12A15</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A16</name>
+      <fadeout>30</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A13</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A12</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_12A17</name>
+      <fadeout>15</fadeout>
+		</shot>
+	</animation>
+
+</fly_in>

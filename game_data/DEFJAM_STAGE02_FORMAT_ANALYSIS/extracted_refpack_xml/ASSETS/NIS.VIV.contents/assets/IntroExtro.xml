@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<tauntslist>
+
+	<taunt>
+		<name>default</name>
+		<intro>CI_123A</intro>
+		<extro>CE_123A</extro>
+	</taunt>
+
+	<taunt>
+		<name>HERO</name>
+		<intro>
+			<count>6</count>
+			<name>CI_H01A1</name>
+			<name>CI_H01A2</name>
+			<name>CI_H01A3</name>
+			<name>CI_H01A4</name>
+			<name>CI_H01A5</name>
+			<name>CI_H01A6</name>
+		</intro>
+		<extro>
+			<count>6</count>
+			<name>CE_H01A1</name>
+			<name>CE_H01A2</name>
+			<name>CE_H01A3</name>
+			<name>CE_H01A4</name>
+			<name>CE_H01A5</name>
+			<name>CE_H01A6</name>
+		</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_001A</name>
+		<intro>CI_001A</intro>
+		<extro>CE_001A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_002A</name>
+		<intro>CI_002A</intro>
+		<extro>CE_002A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_003A</name>
+		<intro>CI_003A</intro>
+		<extro>CE_003A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_004A</name>
+		<intro>CI_004A</intro>
+		<extro>CE_004A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_005A</name>
+		<intro>CI_005A</intro>
+		<extro>CE_005A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_006A</name>
+		<intro>CI_006A</intro>
+		<extro>CE_006A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_007A</name>
+		<intro>CI_007A</intro>
+		<extro>CE_007A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_008A</name>
+		<intro>CI_008A</intro>
+		<extro>CE_008A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_009A</name>
+		<intro>CI_009A</intro>
+		<extro>CE_009A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_010A</name>
+		<intro>CI_010A</intro>
+		<extro>CE_010A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_011A</name>
+		<intro>CI_011A</intro>
+		<extro>CE_011A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_012A</name>
+		<intro>CI_012A</intro>
+		<extro>CE_012A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_013A</name>
+		<intro>CI_013A</intro>
+		<extro>CE_013A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_014A</name>
+		<name>V2IP_014B</name>
+		<name>V2IP_014C</name>
+		<intro>CI_014A</intro>
+		<extro>CE_014A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_015A</name>
+		<intro>CI_015A</intro>
+		<extro>CE_015A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_016A</name>
+		<intro>CI_016A</intro>
+		<extro>CE_016A</extro>
+	</taunt>
+
+ 	<taunt>
+		<name>V2IP_018A</name>
+		<intro>CI_018A</intro>
+		<extro>CE_018A</extro>
+	</taunt>
+
+
+  <taunt>
+		<name>V2IP_101A</name>
+		<intro>CI_101A</intro>
+		<extro>CE_101A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_102A</name>
+		<intro>CI_102A</intro>
+		<extro>CE_102A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_103A</name>
+		<intro>CI_103A</intro>
+		<extro>CE_103A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_104A</name>
+		<intro>CI_104A</intro>
+		<extro>CE_104A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_105A</name>
+		<intro>CI_105A</intro>
+		<extro>CE_105A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_106A</name>
+		<intro>CI_106A</intro>
+		<extro>CE_106A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_107A</name>
+		<intro>CI_107A</intro>
+		<extro>CE_107A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_108A</name>
+		<intro>CI_108A</intro>
+		<extro>CE_108A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_109A</name>
+		<intro>CI_109A</intro>
+		<extro>CE_109A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_110A</name>
+		<intro>CI_110A</intro>
+		<extro>CE_110A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_111A</name>
+		<intro>CI_111A</intro>
+		<extro>CE_111A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_112A</name>
+		<intro>CI_112A</intro>
+		<extro>CE_112A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_113A</name>
+		<name>V2IP_113B</name>
+		<name>V2IP_113C</name>
+		<intro>CI_113A</intro>
+		<extro>CE_113A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_114A</name>
+		<name>V2IP_114B</name>
+		<intro>CI_114A</intro>
+		<extro>CE_114A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_115A</name>
+		<intro>CI_115A</intro>
+		<extro>CE_115A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_116A</name>
+		<intro>CI_116A</intro>
+		<extro>CE_116A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_117A</name>
+		<intro>CI_117A</intro>
+		<extro>CE_117A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_118A</name>
+		<intro>CI_118A</intro>
+		<extro>CE_118A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_119A</name>
+		<intro>CI_119A</intro>
+		<extro>CE_119A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_120A</name>
+		<intro>CI_120A</intro>
+		<extro>CE_120A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_121A</name>
+		<intro>CI_121A</intro>
+		<extro>CE_121A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_122A</name>
+		<intro>CI_122A</intro>
+		<extro>CE_122A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_123A</name>
+		<intro>CI_123A</intro>
+		<extro>CE_123A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_124A</name>
+		<intro>CI_124A</intro>
+		<extro>CE_124A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_125A</name>
+		<intro>CI_125A</intro>
+		<extro>CE_125A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_126A</name>
+		<name>V2IP_126B</name>
+		<intro>CI_126A</intro>
+		<extro>CE_126A</extro>
+	</taunt>
+
+  <taunt>
+		<name>V2IP_127A</name>
+		<intro>CI_127A</intro>
+		<extro>CE_127A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_128A</name>
+		<intro>CI_128A</intro>
+		<extro>CE_128A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_129A</name>
+		<intro>CI_129A</intro>
+		<extro>CE_129A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_130A</name>
+		<intro>CI_130A</intro>
+		<extro>CE_130A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_131A</name>
+		<intro>CI_131A</intro>
+		<extro>CE_131A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_132A</name>
+		<intro>CI_132A</intro>
+		<extro>CE_132A</extro>
+	</taunt>
+
+
+	<taunt>
+		<name>V2IP_201A</name>
+		<intro>CI_201A</intro>
+		<extro>CE_201A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_202A</name>
+		<intro>CI_202A</intro>
+		<extro>CE_202A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_203A</name>
+		<intro>CI_203A</intro>
+		<extro>CE_203A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_204A</name>
+		<intro>CI_204A</intro>
+		<extro>CE_204A</extro>
+	</taunt>
+
+
+	<taunt>
+		<name>V2IP_301A</name>
+		<intro>CI_301A</intro>
+		<extro>CE_301A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_302A</name>
+		<intro>CI_302A</intro>
+		<extro>CE_302A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_303A</name>
+		<intro>CI_303A</intro>
+		<extro>CE_303A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_304A</name>
+		<intro>CI_304A</intro>
+		<extro>CE_304A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_305A</name>
+		<intro>CI_305A</intro>
+		<extro>CE_305A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_306A</name>
+		<intro>CI_306A</intro>
+		<extro>CE_306A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_307A</name>
+		<intro>CI_307A</intro>
+		<extro>CE_307A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_308A</name>
+		<intro>CI_308A</intro>
+		<extro>CE_308A</extro>
+	</taunt>
+
+
+	<taunt>
+		<name>V2IP_401A</name>
+		<intro>CI_401A</intro>
+		<extro>CE_401A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_402A</name>
+		<intro>CI_402A</intro>
+		<extro>CE_402A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_403A</name>
+		<intro>CI_403A</intro>
+		<extro>CE_403A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_404A</name>
+		<intro>CI_404A</intro>
+		<extro>CE_404A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_405A</name>
+		<intro>CI_405A</intro>
+		<extro>CE_405A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_406A</name>
+		<intro>CI_406A</intro>
+		<extro>CE_406A</extro>
+	</taunt>
+
+	<taunt>
+		<name>V2IP_407A</name>
+		<intro>CI_407A</intro>
+		<extro>CE_407A</extro>
+	</taunt>
+
+
+	<taunt>
+		<name>V2IP_501A</name>
+		<intro>CI_501A</intro>
+		<extro>CE_501A</extro>
+	</taunt>
+
+</tauntslist>
+

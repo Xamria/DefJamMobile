@@ -1,0 +1,141 @@
+<? V2BG_01A JUNKYARD REGULAR ?>
+
+<stageenvironment>
+	<?	01A_1A	レッカー車のドア	（３段階）
+	<environmentattack>
+		<name>01A_1A</name>
+		<geometry>-1,V2BG_01A_A,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>01A_1B</name>
+		<geometry>-1,V2BG_01A_A,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>01A_1C</name>
+		<geometry>-1,V2BG_01A_A,break3</geometry>
+		<particle>-1,fx_window1,-66,16,2,-95,100,-180</particle>
+		<particle>-1,fx_window2,-66,16,2,-95,100,-180</particle>
+		<venueweapon> -1,02_015C,call,V2WA_26A_21_01A</venueweapon>
+		<weaponsound>-1, 02_015C, hit </weaponsound>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>01A_1D</name>
+		<animation>0,V2BG_01A_A_A1</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	<?	01A_2	ブルドーザーのシャベル
+	<?	<environmentattack>
+	<?		<name>01A_2</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	<?	01A_3A	クレーン車のフック
+	<?	<environmentattack>
+	<?		<name>01A_3A</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	01A_4	鉄くずコンテナー
+	<environmentattack>
+		<name>01A_4</name>
+		<venueweapon>-1,1C_008B,call,V2WA_08A_21_01A</venueweapon>
+		<sound>-1,hit	</sound>
+		<weaponsound>19,1C_008B,hit</weaponsound>
+	</environmentattack>
+
+
+	<?	01A_5A	ジープのフロントグリル
+	<?	<environmentattack>
+	<?		<name>01A_5A</name>
+	<?	</environmentattack>
+
+
+
+</stageenvironment>
+
+
+<stageweapon>
+	<drop>04B</drop>
+	<drop>06B</drop>
+	<drop>08B</drop>
+	<drop>15C</drop>
+	<drop>26A</drop>
+	<drop>13A</drop>
+
+	<weakcatch>29A</weakcatch>
+	<strongcatch>05B</strongcatch>
+
+	<life>75</life>
+	<life>50</life>
+	<life>25</life>
+
+	<time>2,5</time>
+
+	<pass>05A,20</pass>
+	<pass>06B,30</pass>
+	<pass>08A,20</pass>
+	<pass>12A,10</pass>
+	<pass>20B,20</pass>
+
+	<limit>3</limit>
+
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>6</crowdgroupnormalnum>
+	<crowdgroupreducednum>6</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>90,10</sex>
+	<class>0,100</class>
+	<seasonal>80,20</seasonal>
+	<racial>80,20</racial>
+	<brightness>30,50,20</brightness>
+	<temperature>30,70</temperature>
+	<vividness>40,60</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+<camera>	
+	<lowfov>	28	</lowfov>
+	<lowangle>	12	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	30	</highfov>
+	<highangle>	28	</highangle>
+	<highoffset>	-40	</highoffset>
+	<changepos>	8	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+
+
+

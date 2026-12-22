@@ -1,0 +1,65 @@
+<? V2BG_09A D-MOB CLUB ?>
+
+<stageweapon>
+	<drop>01A</drop>
+	<drop>29A</drop>
+	<drop>30A</drop>
+	<drop>13A</drop>
+
+	<life>75</life>
+	<life>50</life>
+	<life>25</life>
+
+	<time>2,20</time>
+
+	<pass>07A,10</pass>
+	<pass>29A,40</pass>
+	<pass>30A,50</pass>
+
+	<limit>1</limit>
+
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>4</crowdgroupnormalnum>
+	<crowdgroupreducednum>4</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>70,30</sex>
+	<class>40,60</class>
+	<seasonal>90,10</seasonal>
+	<racial>80,20</racial>
+	<brightness>20,70,10</brightness>
+	<temperature>20,80</temperature>
+	<vividness>0,100</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	28	</lowfov>
+	<lowangle>	8	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	29	</highfov>
+	<highangle>	10	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	-8	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+

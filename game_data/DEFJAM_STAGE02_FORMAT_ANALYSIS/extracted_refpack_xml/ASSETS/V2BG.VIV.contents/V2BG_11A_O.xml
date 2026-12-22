@@ -1,0 +1,134 @@
+<? "c:/DJV2/assets/StageDatas/export/V2BG_11A_objects.xml" ?>
+<stageobjects>
+	<object>
+		<name>V2BG_11A</name>
+	</object>
+	<object>
+		<name>V2BG_11A_A</name>
+		<animation>2.0</animation>
+	</object>
+</stageobjects>
+
+<sandbagcontroll>
+	<sandbagmodel>V2BG_11A_A</sandbagmodel>
+	<sandbagcrowd>crowd_gym1_Inst1</sandbagcrowd>
+</sandbagcontroll>
+
+<venueanimation>V2BG_11A</venueanimation>
+
+
+<? "c:/DJV2/assets/objects/export/V2BG_11A.ea3" ?>
+<crowdposition>
+	<counts>6</counts>
+	<crowd>
+		<name>crowd_gym1_Inst1</name>
+		<translate>48.96,0.00,-77.49</translate>
+		<rotate>0.00,218.25,0.00</rotate>
+	</crowd>
+	<crowd>
+		<name>crowd_sit1_Inst1</name>
+		<translate>20.27,-2.84,-66.79</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</crowd>
+	<crowd>
+		<name>crowd_stand1_Inst1</name>
+		<translate>-4.90,0.00,-107.27</translate>
+		<rotate>0.00,20.65,0.00</rotate>
+	</crowd>
+	<crowd>
+		<name>crowd_stand4_Inst1</name>
+		<translate>-26.02,0.00,-103.63</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</crowd>
+	<crowd>
+		<name>crowd_stand1_Inst2</name>
+		<translate>-67.34,0.00,-48.40</translate>
+		<rotate>0.00,44.69,0.00</rotate>
+	</crowd>
+	<crowd>
+		<name>crowd_stand1_Inst3</name>
+		<translate>-69.63,0.00,-38.26</translate>
+		<rotate>0.00,69.99,0.00</rotate>
+	</crowd>
+</crowdposition>
+<guestposition>
+	<counts>3</counts>
+	<guest>
+		<name>guest_V2IP_113A</name>
+		<translate>17.62,-0.00,66.20</translate>
+		<rotate>0.00,190.00,0.00</rotate>
+	</guest>
+	<guest>
+		<name>guest_V2IP_014A</name>
+		<translate>-7.79,-0.00,77.97</translate>
+		<rotate>0.00,180.00,0.00</rotate>
+	</guest>
+	<guest>
+		<name>guest_V2IP_114A</name>
+		<translate>-20.30,-0.00,81.74</translate>
+		<rotate>0.00,165.00,0.00</rotate>
+	</guest>
+</guestposition>
+<ropeposition>
+	<counts>12</counts>
+	<rope>
+		<name>rope_01</name>
+		<translate>0.00,24.10,35.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_02</name>
+		<translate>0.00,19.30,35.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_03</name>
+		<translate>0.00,14.50,35.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_04</name>
+		<translate>35.00,24.10,0.00</translate>
+		<rotate>0.00,90.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_05</name>
+		<translate>35.00,19.30,0.00</translate>
+		<rotate>0.00,90.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_06</name>
+		<translate>35.00,14.50,0.00</translate>
+		<rotate>0.00,90.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_07</name>
+		<translate>0.00,24.10,-35.00</translate>
+		<rotate>0.00,180.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_08</name>
+		<translate>0.00,19.30,-35.00</translate>
+		<rotate>0.00,180.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_09</name>
+		<translate>0.00,14.50,-35.00</translate>
+		<rotate>0.00,180.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_10</name>
+		<translate>-35.00,24.10,0.00</translate>
+		<rotate>0.00,-90.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_11</name>
+		<translate>-35.00,19.30,0.00</translate>
+		<rotate>0.00,-90.00,0.00</rotate>
+	</rope>
+	<rope>
+		<name>rope_12</name>
+		<translate>-35.00,14.50,0.00</translate>
+		<rotate>0.00,-90.00,0.00</rotate>
+	</rope>
+</ropeposition>

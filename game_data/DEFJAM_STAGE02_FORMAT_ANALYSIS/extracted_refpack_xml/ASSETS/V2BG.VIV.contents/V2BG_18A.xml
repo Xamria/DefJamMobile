@@ -1,0 +1,41 @@
+<? V2BG_18A 50/50 WAREHOUSE ?>
+
+<stageweapon>
+	<drop>10A</drop>
+	<drop>13A</drop>
+</stageweapon>
+
+
+
+<crowdsmodelratio>
+	<sex>100,0</sex>
+	<class>80,20</class>
+	<seasonal>80,20</seasonal>
+	<racial>80,20</racial>
+	<brightness>0,100,0</brightness>
+	<temperature>20,80</temperature>
+	<vividness>20,80</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+<camera>	
+	<fov>45.0</fov>
+	<lowangle>-25.0</lowangle>
+	<highangle>-35.0</highangle>
+	<changepos>15.0</changepos>
+</camera>	
+
+

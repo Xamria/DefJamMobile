@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<blazin_ko>
+
+	<shot>
+		<venue>V2BG_07A</venue>
+		<count>9</count>
+		<animation>
+			<camera>BK_07A01</camera>
+			<count>3</count>
+			<name>BK_07A011</name>
+			<name>BK_07A012</name>
+			<name>BK_07A013</name>
+		</animation>
+		<animation>
+			<camera>BK_07A02</camera>
+			<count>3</count>
+			<name>BK_07A021</name>
+			<name>BK_07A022</name>
+			<name>BK_07A023</name>
+		</animation>
+		<animation>
+			<camera>BK_07A03</camera>
+			<count>3</count>
+			<name>BK_07A031</name>
+			<name>BK_07A032</name>
+			<name>BK_07A033</name>
+		</animation>
+		<animation>
+			<camera>BK_07A04</camera>
+			<count>3</count>
+			<name>BK_07A041</name>
+			<name>BK_07A042</name>
+			<name>BK_07A043</name>
+		</animation>
+		<animation>
+			<camera>BK_07A05</camera>
+			<count>3</count>
+			<name>BK_07A051</name>
+			<name>BK_07A052</name>
+			<name>BK_07A053</name>
+		</animation>
+		<animation>
+			<camera>BK_07A06</camera>
+			<count>3</count>
+			<name>BK_07A061</name>
+			<name>BK_07A062</name>
+			<name>BK_07A063</name>
+		</animation>
+		<animation>
+			<camera>BK_07A07</camera>
+			<count>3</count>
+			<name>BK_07A071</name>
+			<name>BK_07A072</name>
+			<name>BK_07A073</name>
+		</animation>
+		<animation>
+			<camera>BK_07A08</camera>
+			<count>3</count>
+			<name>BK_07A081</name>
+			<name>BK_07A082</name>
+			<name>BK_07A083</name>
+		</animation>
+		<animation>
+			<camera>BK_07A09</camera>
+			<count>1</count>
+			<name>BK_07A091</name>
+		</animation>
+	</shot>
+
+</blazin_ko>
+

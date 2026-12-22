@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<list>
+	<name>V2BG_17A</name>
+	<count>3</count>
+	<animation>
+		<count>11</count>
+		<name>V2BG_17A_A_A1</name>
+		<name>V2BG_17A_A_A2</name>
+		<name>V2BG_17A_A_A3</name>
+		<name>V2BG_17A_A_A5</name>
+		<name>V2BG_17A_A_A6</name>
+		<name>V2BG_17A_A_AA</name>
+		<name>V2BG_17A_A_AB</name>
+		<name>V2BG_17A_A_AC</name>
+		<name>V2BG_17A_A_AD</name>
+		<name>V2BG_17A_A_AE</name>
+		<name>V2BG_17A_A_AF</name>
+	</animation>
+
+	<animation>
+		<count>11</count>
+		<name>V2BG_17A_B_A1</name>
+		<name>V2BG_17A_B_A2</name>
+		<name>V2BG_17A_B_A4</name>
+		<name>V2BG_17A_B_A5</name>
+		<name>V2BG_17A_B_A6</name>
+		<name>V2BG_17A_B_AA</name>
+		<name>V2BG_17A_B_AB</name>
+		<name>V2BG_17A_B_AC</name>
+		<name>V2BG_17A_B_AD</name>
+		<name>V2BG_17A_B_AE</name>
+		<name>V2BG_17A_B_AF</name>
+	</animation>
+
+	<animation>
+		<count>1</count>
+		<name>V2BG_17A_C_A1</name>
+	</animation>
+</list>

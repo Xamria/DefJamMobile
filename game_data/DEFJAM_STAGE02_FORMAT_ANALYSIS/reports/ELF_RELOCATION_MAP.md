@@ -1,0 +1,168 @@
+# ELF relocation map
+- Objects parsed: 82
+- Relocations: 7808
+- Relocation types: {2: 7808}
+- Invalid symbol indices: 0
+- Relocations outside .data: 0
+
+## Most referenced symbols
+- ``: 7096
+- `__COORD4:::ColourScaleFactor`: 77
+- `__const MATRIX4:::EAGL::ViewPort::gpModelViewProjectionMatrix`: 77
+- `ClipTextureDim0__EAGLMicroCode`: 39
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1204;SHAPENAME=0011,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 7
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1612;SHAPENAME=0018,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 7
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 6
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 6
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0003,1;`: 6
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=378;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 6
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 5
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1805;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 5
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 5
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2928;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 5
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1201;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 5
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0013,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1194;SHAPENAME=0022,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1857;SHAPENAME=0023,1;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=325;SHAPENAME=0005,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2471;SHAPENAME=0032,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1553;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2827;SHAPENAME=0010,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2164;SHAPENAME=0017,1;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=280;SHAPENAME=0013,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1299;SHAPENAME=0009,1;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1299;SHAPENAME=0003,1;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=228;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=3036;SHAPENAME=0016,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2373;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1658;SHAPENAME=0014,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1658;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1201;SHAPENAME=0012,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=841;SHAPENAME=0024,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=639;SHAPENAME=0006,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=437;SHAPENAME=0002,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=3242;SHAPENAME=0009,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=3242;SHAPENAME=0008,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2324;SHAPENAME=0004,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1916;SHAPENAME=0010,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=182;SHAPENAME=0033,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=3144;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=3042;SHAPENAME=0003,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2481;SHAPENAME=0021,1;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2481;SHAPENAME=0020,1;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=949;SHAPENAME=0037,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 4
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0040,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0039,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1139;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1139;SetShading=EAGL::S_SPECULAR;SetDepthTestMethod=EAGL::DTM_GEQUAL;SetAlphaCompareValue=0;SetTransparencyMethod=EAGL::TM_ALPHA;SetAlphaBlendMode=EAGL::ABM_BLEND;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0041,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=120;SHAPENAME=0027,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=120;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0003,1;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0001,1;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2569;SHAPENAME=0000,1;`: 3
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=2569;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0026,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0025,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0028,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0003,1;`: 3
+- `__EAGL::GeoPrimState:::RUNTIME_ALLOC::UID=1194;SetShading=EAGL::S_SPECULAR;;SetTextureEnable=true;SetPrimitiveType=EAGL::PT_TRIANGLESTRIP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0030,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=2928;SHAPENAME=0029,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=1805;SHAPENAME=0031,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0019,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+- `__EAGL::TAR:::RUNTIME_ALLOC::UID=378;SHAPENAME=0001,1;PS2EXTOBJ_SetClampH=EAGL::PS2CM_CLAMP;PS2EXTOBJ_SetClampV=EAGL::PS2CM_CLAMP;`: 3
+
+## Object summaries
+- `ASSETS/FEPOSES.VIV.contents/fepose01.o`: data=3616, symbols=4, relocations=13
+- `ASSETS/FEPOSES.VIV.contents/fepose01_f.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/fepose01_h.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/fepose02.o`: data=2320, symbols=4, relocations=13
+- `ASSETS/FEPOSES.VIV.contents/fepose02_f.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/fepose02_h.o`: data=48, symbols=4, relocations=3
+- `ASSETS/FEPOSES.VIV.contents/fepose03.o`: data=2320, symbols=4, relocations=13
+- `ASSETS/FEPOSES.VIV.contents/fepose03_f.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/fepose03_h.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/fepose04.o`: data=2320, symbols=4, relocations=13
+- `ASSETS/FEPOSES.VIV.contents/fepose04_f.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/fepose04_h.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/fepose05.o`: data=2320, symbols=4, relocations=13
+- `ASSETS/FEPOSES.VIV.contents/fepose05_f.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/fepose05_h.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/sketch_cp.o`: data=2320, symbols=4, relocations=13
+- `ASSETS/FEPOSES.VIV.contents/sketch_cp_f.o`: data=208, symbols=4, relocations=12
+- `ASSETS/FEPOSES.VIV.contents/sketch_cp_h.o`: data=208, symbols=4, relocations=12
+- `ASSETS/TROPHIES.VIV.contents/t01.o`: data=3024, symbols=14, relocations=38
+- `ASSETS/TROPHIES.VIV.contents/t02.o`: data=5936, symbols=14, relocations=40
+- `ASSETS/TROPHIES.VIV.contents/t03.o`: data=88672, symbols=14, relocations=42
+- `ASSETS/TROPHIES.VIV.contents/t04.o`: data=3152, symbols=14, relocations=38
+- `ASSETS/TROPHIES.VIV.contents/t05.o`: data=2720, symbols=14, relocations=38
+- `ASSETS/TROPHIES.VIV.contents/t06.o`: data=8512, symbols=11, relocations=27
+- `ASSETS/TROPHIES.VIV.contents/t07.o`: data=3296, symbols=14, relocations=38
+- `ASSETS/TROPHIES.VIV.contents/t08.o`: data=5872, symbols=14, relocations=40
+- `ASSETS/TROPHIES.VIV.contents/t09.o`: data=12080, symbols=14, relocations=42
+- `ASSETS/TROPHIES.VIV.contents/t10.o`: data=13408, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t11.o`: data=7552, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t12.o`: data=4864, symbols=13, relocations=35
+- `ASSETS/TROPHIES.VIV.contents/t13.o`: data=15984, symbols=14, relocations=42
+- `ASSETS/TROPHIES.VIV.contents/t14.o`: data=15008, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t15.o`: data=5184, symbols=11, relocations=27
+- `ASSETS/TROPHIES.VIV.contents/t16.o`: data=11664, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t17.o`: data=50256, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t18.o`: data=28608, symbols=14, relocations=43
+- `ASSETS/TROPHIES.VIV.contents/t19.o`: data=9296, symbols=15, relocations=47
+- `ASSETS/TROPHIES.VIV.contents/t20.o`: data=14208, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t21.o`: data=15616, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t22.o`: data=15840, symbols=13, relocations=39
+- `ASSETS/TROPHIES.VIV.contents/t23.o`: data=7584, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t24.o`: data=3216, symbols=11, relocations=22
+- `ASSETS/TROPHIES.VIV.contents/t25.o`: data=10832, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t26.o`: data=8128, symbols=11, relocations=27
+- `ASSETS/TROPHIES.VIV.contents/t27.o`: data=5888, symbols=11, relocations=27
+- `ASSETS/TROPHIES.VIV.contents/t28.o`: data=17728, symbols=14, relocations=44
+- `ASSETS/TROPHIES.VIV.contents/t29.o`: data=19216, symbols=13, relocations=37
+- `ASSETS/TROPHIES.VIV.contents/t30.o`: data=4112, symbols=12, relocations=32
+- `ASSETS/TROPHIES.VIV.contents/t31.o`: data=26432, symbols=13, relocations=42
+- `ASSETS/TROPHIES.VIV.contents/t32.o`: data=13264, symbols=13, relocations=35
+- `ASSETS/TROPHIES.VIV.contents/t33.o`: data=3456, symbols=13, relocations=32
+- `ASSETS/TROPHIES.VIV.contents/t34.o`: data=6144, symbols=14, relocations=40
+- `ASSETS/TROPHIES.VIV.contents/t35.o`: data=6144, symbols=14, relocations=40
+- `ASSETS/TROPHIES.VIV.contents/t36.o`: data=14016, symbols=15, relocations=48
+- `ASSETS/TROPHIES.VIV.contents/t37.o`: data=18656, symbols=14, relocations=46
+- `ASSETS/TROPHIES.VIV.contents/t38.o`: data=10048, symbols=13, relocations=35
+- `ASSETS/TROPHIES.VIV.contents/t39.o`: data=2656, symbols=14, relocations=38
+- `ASSETS/CINEMA/GF1A.VIV.contents/crowdanim.o`: data=42160, symbols=4, relocations=206
+- `ASSETS/CINEMA/GF1B1.VIV.contents/crowdanim.o`: data=32336, symbols=4, relocations=148
+- `ASSETS/CINEMA/GF1B2.VIV.contents/crowdanim.o`: data=30304, symbols=4, relocations=133
+- `ASSETS/CINEMA/GF1B3.VIV.contents/crowdanim.o`: data=22480, symbols=4, relocations=106
+- `ASSETS/CINEMA/GF1B4.VIV.contents/crowdanim.o`: data=29152, symbols=4, relocations=123
+- `ASSETS/CINEMA/GF1C.VIV.contents/crowdanim.o`: data=37872, symbols=4, relocations=194
+- `ASSETS/CINEMA/GF1D.VIV.contents/crowdanim.o`: data=18608, symbols=4, relocations=106
+- `ASSETS/CINEMA/GF2A.VIV.contents/crowdanim.o`: data=22544, symbols=4, relocations=93
+- `ASSETS/CINEMA/GF2B.VIV.contents/crowdanim.o`: data=14704, symbols=4, relocations=63
+- `ASSETS/CINEMA/GF2C.VIV.contents/crowdanim.o`: data=22080, symbols=4, relocations=93
+- `ASSETS/CINEMA/GF2D.VIV.contents/crowdanim.o`: data=17120, symbols=4, relocations=63
+- `ASSETS/CINEMA/GF2E.VIV.contents/crowdanim.o`: data=20384, symbols=4, relocations=78
+- `ASSETS/CINEMA/GF3A.VIV.contents/crowdanim.o`: data=14832, symbols=4, relocations=74
+- `ASSETS/CINEMA/SC00.VIV.contents/crowdanim.o`: data=86352, symbols=4, relocations=418
+- `ASSETS/CINEMA/SC03.VIV.contents/crowdanim.o`: data=82304, symbols=4, relocations=427
+- `ASSETS/CINEMA/SC05.VIV.contents/crowdanim.o`: data=106768, symbols=4, relocations=534
+- `ASSETS/CINEMA/SC06.VIV.contents/crowdanim.o`: data=87872, symbols=4, relocations=487
+- `ASSETS/CINEMA/SC07A.VIV.contents/crowdanim.o`: data=125584, symbols=4, relocations=737
+- `ASSETS/CINEMA/SC09.VIV.contents/crowdanim.o`: data=69264, symbols=4, relocations=345
+- `ASSETS/CINEMA/SC10.VIV.contents/crowdanim.o`: data=55952, symbols=4, relocations=282
+- `ASSETS/CINEMA/SC11.VIV.contents/crowdanim.o`: data=32512, symbols=4, relocations=164
+- `ASSETS/CINEMA/SC13.VIV.contents/crowdanim.o`: data=58752, symbols=4, relocations=305
+- `ASSETS/CINEMA/SC15.VIV.contents/crowdanim.o`: data=35568, symbols=4, relocations=152
+- `ASSETS/CINEMA/SC16.VIV.contents/crowdanim.o`: data=79008, symbols=4, relocations=401
+- `ASSETS/CINEMA/SC17.VIV.contents/crowdanim.o`: data=79392, symbols=4, relocations=409
+
+## ORD prefixes
+[('10fb0224c0e17f45', 10), ('10fb0a0280e17f45', 3), ('10fb0ba9c0e17f45', 3), ('10fb002dc0e17f45', 2), ('10fb0027f0e17f45', 2), ('10fb001f20e17f45', 2), ('10fb003f00e17f45', 2), ('10fb003220e17f45', 2), ('10fb002b50e17f45', 2), ('10fb0c8b90e17f45', 2), ('10fb064840e17f45', 2), ('10fb05a550e17f45', 2), ('10fb055540e17f45', 2), ('7f454c4601010100', 1), ('10fb002920e17f45', 1), ('10fb002bf0e17f45', 1), ('10fb0062e0e17f45', 1), ('10fb0064f0e17f45', 1), ('10fb001d90e17f45', 1), ('10fb0020d0e17f45', 1), ('10fb001ff0e17f45', 1), ('10fb0023d0e17f45', 1), ('10fb003ed0e17f45', 1), ('10fb0091c0e17f45', 1), ('10fb006af0e17f45', 1), ('10fb003d10e17f45', 1), ('10fb002e70e17f45', 1), ('10fb002d00e17f45', 1), ('10fb0016b0e17f45', 1), ('10fb006020e17f45', 1)]
+
+## ORL prefixes
+[('10fb000300e3002e', 104), ('10fb0002f0e3002e', 60), ('10fb002600e3002e', 10), ('10fb008fc0e3002e', 3), ('10fb007d70e3002e', 3), ('10fb00bba0e3002e', 3), ('10fb00ba00e3002e', 2), ('10fb007fe0e3002e', 2), ('10fb009210e3002e', 2), ('10fb007890e3002e', 2), ('10fb0074c0e3002e', 2), ('10fb007b20e3002e', 2), ('10fb007280e3002e', 2), ('10fb0074a0e3002e', 2), ('10fb009c20e3002e', 2), ('10fb007880e3002e', 2), ('002e64617461002e', 1), ('10fb00a0d0e3002e', 1), ('10fb009240e3002e', 1), ('10fb00d2c0e3002e', 1), ('10fb007c10e3002e', 1), ('10fb00af70e3002e', 1), ('10fb00d9b0e3002e', 1), ('10fb00bca0e3002e', 1), ('10fb0090b0e3002e', 1), ('10fb008990e3002e', 1), ('10fb008030e3002e', 1), ('10fb0082c0e3002e', 1), ('10fb009380e3002e', 1), ('10fb008e80e3002e', 1)]

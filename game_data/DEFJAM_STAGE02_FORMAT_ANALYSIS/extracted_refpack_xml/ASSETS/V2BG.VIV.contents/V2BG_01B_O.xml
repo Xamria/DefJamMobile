@@ -1,0 +1,73 @@
+<? "c:/DJV2/assets/StageDatas/export/V2BG_01B_objects.xml" ?>
+<stageobjects>
+	<object>
+		<name>V2BG_01B</name>
+	</object>
+	<object>
+		<name>V2BG_01B_A</name>
+		<animation>0</animation>
+		<geometry>base</geometry>
+		<geometry>break1</geometry>
+		<geometry>break2</geometry>
+		<geometry>break3</geometry>
+	</object>
+	<object>
+		<name>V2BG_01B_D</name>
+	</object>
+	<object>
+		<name>V2BG_01B_E</name>
+		<animation>0</animation>
+	</object>
+	<object>
+		<name>V2BG_01B_I</name>
+	</object>
+	<object>
+		<name>V2BG_01B_J</name>
+	</object>
+	<object>
+		<name>V2BG_01B_K</name>
+	</object>
+	<object>
+		<name>V2BG_01B_L</name>
+	</object>
+</stageobjects>
+
+<venueanimation>V2BG_01B</venueanimation>
+
+<? "c:/DJV2/assets/objects/export/V2BG_01B.ea3" ?>
+<alphaposition>
+	<counts>4</counts>
+	<alpha>
+		<name>alpha_01B_I</name>
+		<translate>0.00,0.00,-3000.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_01B_K</name>
+		<translate>-2500.00,0.00,-470.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_01B_J</name>
+		<translate>0.00,0.00,2000.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_01B_L</name>
+		<translate>2500.00,0.00,-470.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+</alphaposition>
+<weaponposition>
+	<counts>2</counts>
+	<weapon>
+		<name>weapon_02_015C</name>
+		<translate>-67.10,4.61,-26.20</translate>
+		<rotate>179.00,-6.75,0.00</rotate>
+	</weapon>
+	<weapon>
+		<name>weapon_1C_008B</name>
+		<translate>61.50,20.25,0.00</translate>
+		<rotate>-6.00,-10.50,1.00</rotate>
+	</weapon>
+</weaponposition>

@@ -1,0 +1,174 @@
+<? "c:/DJV2/assets/StageDatas/export/V2BG_04A_objects.xml" ?>
+<stageobjects>
+	<object>
+		<name>V2BG_04A</name>
+		<morph>V2BG_04A1</morph>
+		<morph>V2BG_04A2</morph>
+	</object>
+	<object>
+		<name>V2BG_04A_A</name>
+		<morph>V2BG_04A_A1</morph>
+		<morph>V2BG_04A_A2</morph>
+		<geometry>base</geometry>
+		<geometry>break1</geometry>
+		<geometry>break2</geometry>
+		<geometry>break3</geometry>
+	</object>
+	<object>
+		<name>V2BG_04A_B</name>
+		<morph>V2BG_04A_B1</morph>
+		<morph>V2BG_04A_B2</morph>
+		<geometry>base</geometry>
+		<geometry>break1</geometry>
+		<geometry>break2</geometry>
+		<geometry>break3</geometry>
+	</object>
+	<object>
+		<name>V2BG_04A_E</name>
+		<morph>V2BG_04A_E1</morph>
+		<morph>V2BG_04A_E2</morph>
+		<geometry>base</geometry>
+		<geometry>break1</geometry>
+		<geometry>break2</geometry>
+		<geometry>break3</geometry>
+	</object>
+	<object>
+		<name>V2BG_04A_F</name>
+		<morph>V2BG_04A_F1</morph>
+		<morph>V2BG_04A_F2</morph>
+		<geometry>base</geometry>
+		<geometry>break1</geometry>
+	</object>
+	<object>
+		<name>V2BG_04A_G</name>
+		<morph>V2BG_04A_G1</morph>
+		<morph>V2BG_04A_G2</morph>
+		<geometry>base</geometry>
+		<geometry>break1</geometry>
+	</object>
+	<object>
+		<name>V2BG_04A_H</name>
+		<animation>-1</animation>
+	</object>
+	<object>
+		<name>V2BG_04A_I</name>
+	</object>
+	<object>
+		<name>V2BG_04A_J</name>
+	</object>
+	<object>
+		<name>V2BG_04A_K</name>
+	</object>
+	<object>
+		<name>V2BG_04A_L</name>
+	</object>
+
+	<object>
+		<name>V2BG_04A_M</name>
+		<alpha>on</alpha>
+		<morph>V2BG_04A_M1</morph>
+		<morph>V2BG_04A_M2</morph>
+	</object>
+	<object>
+		<name>V2BG_04A_N</name>
+		<alpha>on</alpha>
+		<morph>V2BG_04A_N1</morph>
+		<morph>V2BG_04A_N2</morph>
+	</object>
+	<object>
+		<name>V2BG_04A_O</name>
+		<alpha>on</alpha>
+		<morph>V2BG_04A_O1</morph>
+		<morph>V2BG_04A_O2</morph>
+	</object>
+	<object>
+		<name>V2BG_04A_P</name>
+		<alpha>on</alpha>
+		<morph>V2BG_04A_P1</morph>
+		<morph>V2BG_04A_P2</morph>
+	</object>
+	<object>
+		<name>V2BG_04A_T</name>
+		<alpha>on</alpha>
+		<morph>V2BG_04A_T1</morph>
+		<morph>V2BG_04A_T2</morph>
+	</object>
+
+</stageobjects>
+
+<subwaymatch>
+	<object>V2BG_04A_H</object>
+	<object>V2BG_04A_I</object>
+	<object>V2BG_04A_J</object>
+	<object>V2BG_04A_K</object>
+	<object>V2BG_04A_L</object>
+	<width>180</width>
+	<length>10</length>
+
+	<trainlight>fx_trainF1,88.7,4.08,-72.2,0,0,-90</trainlight>
+	<trainlight>fx_trainF2,88.7,4.08,-54.8,0,0,-90</trainlight>
+	<trainlight>fx_trainR1,-88.94,9.2,-71.24,0,0,0</trainlight>
+	<trainlight>fx_trainR2,-88.94,9.2,-55.56,0,0,0</trainlight>
+</subwaymatch>
+
+<defaultparticles>
+	<off>fx_trainF1</off>
+	<off>fx_trainF2</off>
+	<off>fx_trainR1</off>
+	<off>fx_trainR2</off>
+</defaultparticles>
+
+<venueanimation>V2BG_04A</venueanimation>
+
+<? "c:/DJV2/assets/objects/export/V2BG_04A.ea3" ?>
+<alphaposition>
+	<counts>6</counts>
+	<alpha>
+		<name>alpha_04A_M</name>
+		<translate>-30.00,0.00,-40.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_04A_N</name>
+		<translate>34.00,0.00,-40.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_04A_O</name>
+		<translate>-30.00,0.00,58.50</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_04A_P</name>
+		<translate>34.00,0.00,58.50</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_04A_E</name>
+		<translate>62.00,11.00,1.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+	<alpha>
+		<name>alpha_04A_T</name>
+		<translate>0.00,48.00,-26.00</translate>
+		<rotate>0.00,0.00,0.00</rotate>
+	</alpha>
+</alphaposition>
+<weaponposition>
+	<counts>3</counts>
+	<weapon>
+		<name>weapon_7A_007A</name>
+		<translate>59.62,23.19,0.93</translate>
+		<rotate>0.00,30.00,0.00</rotate>
+	</weapon>
+	<weapon>
+		<name>weapon_09_014C</name>
+		<translate>65.69,15.04,39.20</translate>
+		<rotate>-0.00,86.00,-90.00</rotate>
+	</weapon>
+	<weapon>
+		<name>weapon_05_029A</name>
+		<translate>-30.05,17.57,-32.55</translate>
+		<rotate>90.00,0.00,0.00</rotate>
+	</weapon>
+</weaponposition>

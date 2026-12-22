@@ -1,0 +1,97 @@
+<? V2BG_23A CROW'S CLUB ?>
+
+
+
+	<?	<?	23A_1A	ポスト飛び技
+	<?	<environmentattack>
+	<?		<name>23A_1A</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	<?	23A_1B	コーナー組み技
+	<?	<environmentattack>
+	<?		<name>23A_1B</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	<?	23A_2A	ロープバウンド技
+	<?	<environmentattack>
+	<?		<name>23A_2A</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	<?	23A_2B	ロープ際組み技
+	<?	<environmentattack>
+	<?		<name>23A_2B</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+<stageweapon>
+	<drop>13A</drop>
+
+	<life>75</life>
+	<life>50</life>
+	<life>25</life>
+
+	<time>2,20</time>
+
+	<pass>03A,5</pass>
+	<pass>22A,5</pass>
+	<pass>29A,40</pass>
+	<pass>30A,50</pass>
+
+	<limit>1</limit>
+
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>10</crowdgroupnormalnum>
+	<crowdgroupreducednum>10</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>70,30</sex>
+	<class>40,60</class>
+	<seasonal>80,20</seasonal>
+	<racial>70,30</racial>
+	<brightness>40,50,10</brightness>
+	<temperature>90,10</temperature>
+	<vividness>20,80</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	28	</lowfov>
+	<lowangle>	8	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	29	</highfov>
+	<highangle>	10	</highangle>
+	<highoffset>-35	</highoffset>
+	<changepos>	-8	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+

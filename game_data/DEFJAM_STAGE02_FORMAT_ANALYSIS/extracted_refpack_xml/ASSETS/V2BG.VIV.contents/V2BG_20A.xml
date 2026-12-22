@@ -1,0 +1,172 @@
+<? V2BG_20A THE LIMIT CLUB ?>
+
+<stageenvironment>
+	<?	20A_1A	ジュークボックス【３段階】
+	<environmentattack>
+		<name>20A_1A</name>
+		<geometry>-1,V2BG_20A_A,break1</geometry>
+		<particle>-1,fx_Jukes,-65.37,14.4,5.7,0,0,-65</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>20A_1B</name>
+		<geometry>-1,V2BG_20A_A,break2</geometry>
+		<particle>-1,fx_Jukes,-65.37,14.4,5.7,0,0,-65</particle>
+		<particle>-1,fx_Jukered,-65.37,14.4,5.7,0,0,-65</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>20A_1C</name>
+		<geometry>-1,V2BG_20A_A,break3</geometry>
+		<particle>-1,fx_Jukes,-65.37,14.4,5.7,0,0,-65</particle>
+		<particle>-1,fx_Jukel,-65.37,14.4,5.7,0,0,-65</particle>
+		<particle>-1,fx_Juket1,-65.37,14.4,5.7,0,0,-65</particle>
+		<particle>-1,fx_Jukered,-65.37,14.4,5.7,0,0,-65</particle>
+		<particle>-1,fx_Jukeflare2,-65.37,14.4,5.7,0,0,-65</particle>
+		<particle>-1,fx_Juke_smoke1,-65.37,14.4,5.7,0,0,-65</particle>
+		<particle>-1,fx_Juke_smoke2,-65.37,14.4,5.7,0,0,-65</particle>
+		<delparticle>-1,fx_light14</delparticle>
+		<light>-1,	1,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0		0,0</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	20A_3	ネオンサインに激突
+	<environmentattack>
+		<name>20A_3</name>
+		<geometry>-1,V2BG_20A_D,break1</geometry>
+		<particle>-1,fx_neonl,-42,21,-26,50,0,0</particle>
+		<particle>-1,fx_neont,-42,21,-26,50,0,0</particle>
+		<delparticle>-1,fx_light13</delparticle>
+<?		<light> -1, 0, 	6, 8, 	1, 3, 	5, 7, 	1, 3, 	1, 3, 	2, 4, 60, 200</light>
+		<light> -1,	0,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0		0,0</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	20A_5A	キューを剥ぎ取って殴る（１本目）
+	<environmentattack>
+		<name>20A_5A</name>
+		<venueweapon> 29,5A_001B,delete</venueweapon>
+		<geometry>29,V2BG_20A_O,null</geometry>
+	</environmentattack>
+
+
+
+	<?	20A_5B	キューを剥ぎ取って殴る（２本目）
+	<environmentattack>
+		<name>20A_5B</name>
+		<venueweapon> 29,5B_001B,delete</venueweapon>
+		<geometry>29,V2BG_20A_P,null</geometry>
+	</environmentattack>
+
+
+
+<?	<?	20A_5C	キューを剥ぎ取って殴る（３本目）
+<?	<environmentattack>
+<?		<name>20A_5C</name>
+<?		<geometry>29,V2BG_20A_G,null</geometry>
+<?	</environmentattack>
+
+
+
+<?	<?	20A_5D	キューを剥ぎ取って殴る（４本目）
+<?	<environmentattack>
+<?		<name>20A_5D</name>
+<?		<geometry>29,V2BG_20A_H,null</geometry>
+<?	</environmentattack>
+
+
+
+	<?	20A_6	ビリヤード台
+	<environmentattack>
+		<name>20A_6</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>01A</drop>
+	<drop>13A</drop>
+
+	<weakcatch>30A</weakcatch>
+	<strongcatch>22A</strongcatch>
+
+	<life>75</life>
+	<life>50</life>
+	<life>25</life>
+
+	<time>2,20</time>
+
+	<pass>01A,30</pass>
+	<pass>01B,30</pass>
+	<pass>29A,30</pass>
+	<pass>30A,10</pass>
+
+	<limit>3</limit>
+
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>4</crowdgroupnormalnum>
+	<crowdgroupreducednum>4</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>80,20</sex>
+	<class>10,90</class>
+	<seasonal>50,50</seasonal>
+	<racial>50,50</racial>
+	<brightness>10,60,30</brightness>
+	<temperature>70,30</temperature>
+	<vividness>20,80</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	36	</lowfov>
+	<lowangle>	18	</lowangle>
+	<lowoffset>	-30	</lowoffset>
+	<highfov>	37	</highfov>
+	<highangle>	30	</highangle>
+	<highoffset>	-30	</highoffset>
+	<changepos>	16	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+
+
+<?<defaultparticles>
+<?	<light> 0,fx_light13,56.08,3.97,-20.66</light>
+<?</defaultparticles>
+
+
+
+
+
+
+

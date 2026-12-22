@@ -1,0 +1,16 @@
+<? "c:/DJV2/assets/StageDatas/export/V2BG_16A_objects.xml" ?>
+<stageobjects>
+	<object>
+		<name>V2BG_16A</name>
+	</object>
+	<object>
+		<name>V2BG_16A_A</name>
+	</object>
+	<object>
+		<name>V2BG_16A_B</name>
+	</object>
+</stageobjects>
+
+
+
+<? "c:/DJV2/assets/objects/export/V2BG_16A.ea3" ?>

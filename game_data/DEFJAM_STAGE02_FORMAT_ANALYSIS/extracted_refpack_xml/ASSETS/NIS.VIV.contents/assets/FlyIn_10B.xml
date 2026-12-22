@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<fly_in>
+	<venue>V2BG_10B</venue>
+	<count>1</count>
+	<animation>
+		<shot>
+      <fadein>20</fadein>
+			<name>VI_10A11</name>
+      <fadeout>30</fadeout>
+		</shot>
+		<shot>
+			<name>VI_10A12</name>
+      <fadeout>30</fadeout>
+		</shot>
+		<shot>
+			<name>VI_10A13</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_10A14</name>
+      <fadeout>15</fadeout>
+		</shot>
+	</animation>
+</fly_in>

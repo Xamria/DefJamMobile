@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<fly_in>
+	<venue>V2BG_02A</venue>
+	<count>3</count>
+
+	<animation>
+		<shot>
+			<name>VI_02A31</name>
+      <fadeout>29</fadeout>
+		</shot>
+	  <shot>
+			<name>VI_02A33</name>
+      <fadeout>15</fadeout>
+		</shot>
+		<shot>
+			<name>VI_02A35</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_02A36</name>
+      <fadeout>15</fadeout>
+		</shot>
+		</animation>
+
+	<animation>
+		<shot>
+			<name>VI_02A34</name>
+      <fadeout>29</fadeout>
+		</shot>
+	  <shot>
+			<name>VI_02A36</name>
+      <fadeout>15</fadeout>
+		</shot>
+		<shot>
+			<name>VI_02A35</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_02A33</name>
+      <fadeout>15</fadeout>
+		</shot>
+		</animation>
+
+	<animation>
+		<shot>
+			<name>VI_02A32</name>
+      <fadeout>29</fadeout>
+		</shot>
+	  <shot>
+			<name>VI_02A33</name>
+      <fadeout>15</fadeout>
+		</shot>
+		<shot>
+			<name>VI_02A34</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_02A36</name>
+      <fadeout>15</fadeout>
+		</shot>
+		</animation>
+
+</fly_in>
+

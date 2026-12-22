@@ -1,0 +1,163 @@
+<? V2BG_22B CLUB DTP INTENCE?>
+
+<stageenvironment>
+
+	<?	22B_1	壁面利用攻撃
+	<environmentattack>
+		<name>22B_1</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	22B_2	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_2</name>
+		<venueweapon>-1,02_029A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_D,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_3	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_3</name>
+		<venueweapon>-1,03_030A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_E,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_4	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_4</name>
+		<venueweapon>-1,04_030A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_F,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_5	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_5</name>
+		<venueweapon>-1,05_030A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_G,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_6	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_6</name>
+		<venueweapon>-1,06_029A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_H,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_7	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_7</name>
+		<venueweapon>-1,07_030A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_I,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_8	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_8</name>
+		<venueweapon>-1,08_029A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_J,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_9	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_9</name>
+		<venueweapon>-1,09_030A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_K,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_10	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_10</name>
+		<venueweapon>-1,10_029A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_L,null</geometry>
+	</environmentattack>
+
+
+
+	<?	22B_11	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_11</name>
+		<venueweapon>-1,11_030A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_M,null</geometry>
+	</environmentattack>
+
+
+	<?	22B_12	ボトルスマッシュ
+	<environmentattack>
+		<name>22B_12</name>
+		<venueweapon>-1,12_029A,delete</venueweapon>
+<?		<geometry>29,V2BG_22B_N,null</geometry>
+	</environmentattack>
+
+
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>29A</drop>
+	<drop>30A</drop>
+	<drop>13A</drop>
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>8</crowdgroupnormalnum>
+	<crowdgroupreducednum>8</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>90,10</sex>
+	<class>20,80</class>
+	<seasonal>20,80</seasonal>
+	<racial>40,60</racial>
+	<brightness>20,80,0</brightness>
+	<temperature>80,20</temperature>
+	<vividness>0,100</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+<camera>	
+	<lowfov>	28	</lowfov>
+	<lowangle>	11	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	30	</highfov>
+	<highangle>	20	</highangle>
+	<highoffset>	-40	</highoffset>
+	<changepos>	34	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+

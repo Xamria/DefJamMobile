@@ -1,0 +1,599 @@
+# ELF и SHPS: проверка структуры и связей
+
+Ошибок: 0
+Совпадающих наборов .o/.ord/.orl: 306
+
+## Статистика ELF
+### .o
+- elf_found: 3623
+- offset_0: 82
+- machine_8: 82
+- type_1: 82
+- program_tables_in_bounds: 83
+- section_tables_in_bounds: 111
+- offset_6: 3541
+- machine_7100: 2
+- type_57600: 124
+- program_tables_out_of_bounds: 3540
+- machine_61444: 193
+- type_512: 3020
+- section_tables_out_of_bounds: 3512
+- machine_45060: 174
+- machine_12292: 278
+- machine_16388: 173
+- type_1536: 161
+- machine_8196: 156
+- machine_40964: 227
+- machine_36868: 247
+- machine_32772: 196
+- machine_11616: 1
+- machine_8384: 1
+- machine_4100: 242
+- machine_28676: 157
+- type_768: 12
+- machine_53252: 223
+- machine_24580: 198
+- machine_57376: 1
+- machine_769: 190
+- type_0: 213
+- machine_50448: 1
+- machine_41008: 1
+- machine_51920: 1
+- machine_50832: 1
+- machine_57348: 196
+- machine_55504: 1
+- machine_49156: 158
+- machine_37856: 1
+- machine_6528: 1
+- machine_4109: 14
+- machine_3329: 12
+- machine_61453: 16
+- machine_28685: 16
+- machine_34848: 1
+- machine_16397: 20
+- machine_45069: 17
+- machine_53261: 14
+- machine_57357: 15
+- machine_8205: 8
+- machine_24589: 11
+- machine_24992: 1
+- machine_20484: 175
+- machine_6752: 1
+- machine_34080: 2
+- machine_36320: 1
+- machine_16928: 1
+- machine_19552: 1
+- machine_32928: 1
+- machine_12301: 11
+- machine_22928: 1
+- machine_52928: 1
+- machine_62480: 1
+- machine_35728: 1
+- machine_3920: 2
+- machine_49121: 1
+- machine_51808: 1
+- machine_4800: 2
+- machine_40176: 1
+- machine_32656: 1
+- machine_44960: 1
+- machine_8800: 1
+- machine_58912: 1
+- machine_8896: 1
+- machine_2544: 1
+- machine_12432: 1
+- machine_17184: 1
+- machine_42432: 1
+- machine_33376: 1
+- machine_29104: 1
+- machine_63840: 1
+- machine_32781: 13
+- machine_33328: 1
+- machine_12416: 1
+- machine_32795: 1
+- type_1280: 11
+- machine_1712: 1
+- machine_20493: 14
+- machine_8784: 1
+- machine_50800: 1
+- machine_46784: 1
+- machine_53520: 1
+- machine_5280: 1
+- machine_45008: 1
+- machine_1984: 1
+- machine_18352: 2
+- machine_12704: 1
+- machine_36877: 10
+- machine_53260: 4
+- machine_37089: 1
+- machine_46256: 1
+- machine_36876: 3
+- machine_15584: 1
+- machine_53120: 1
+- machine_4833: 1
+- machine_21680: 1
+- machine_2784: 1
+- machine_40973: 6
+- machine_49165: 16
+- machine_4123: 1
+- machine_8576: 1
+- machine_52848: 1
+- machine_1520: 1
+- machine_12752: 1
+- machine_5728: 1
+- machine_47585: 1
+- machine_12992: 1
+- machine_39456: 1
+- machine_37328: 1
+- machine_38816: 1
+- machine_27232: 1
+- machine_65472: 1
+- machine_25264: 1
+- machine_44272: 1
+- machine_35856: 1
+- machine_16320: 1
+- machine_17744: 1
+- machine_30032: 1
+- machine_1505: 1
+- machine_26849: 1
+- machine_12144: 1
+- machine_18544: 1
+- machine_28385: 1
+- machine_36048: 1
+- machine_25520: 1
+- machine_32225: 1
+- machine_36384: 1
+- machine_39008: 1
+- machine_30336: 1
+- machine_21792: 2
+- machine_38736: 1
+- machine_29312: 1
+- machine_24544: 1
+- machine_33360: 1
+- machine_25744: 1
+- machine_28304: 1
+- machine_36944: 1
+- machine_28560: 1
+- machine_26336: 1
+- machine_15568: 1
+- machine_32336: 1
+- machine_12688: 1
+- machine_44160: 1
+- machine_59232: 1
+- machine_35824: 1
+- machine_40272: 1
+- machine_22224: 1
+- machine_27056: 1
+- machine_4065: 1
+- machine_7984: 1
+- machine_52416: 1
+- machine_58800: 1
+- machine_4592: 1
+- machine_23936: 1
+- machine_27488: 1
+- machine_18112: 1
+- machine_42592: 1
+- machine_37216: 1
+- machine_45328: 1
+- machine_42160: 1
+- machine_47792: 1
+- machine_34352: 1
+- machine_48353: 1
+- machine_36528: 1
+- machine_60064: 1
+- machine_48097: 1
+- machine_51552: 1
+- machine_65136: 1
+- machine_62368: 1
+- machine_24592: 1
+- machine_20492: 1
+### .ord
+- elf_found: 306
+- offset_0: 1
+- machine_8: 1
+- type_1: 1
+- program_tables_in_bounds: 1
+- section_tables_out_of_bounds: 306
+- offset_6: 305
+- machine_12292: 9
+- type_512: 145
+- program_tables_out_of_bounds: 305
+- machine_769: 11
+- type_0: 24
+- machine_61444: 13
+- machine_40964: 7
+- machine_57348: 8
+- machine_53252: 10
+- machine_49156: 9
+- machine_4100: 13
+- machine_32772: 6
+- machine_8196: 12
+- machine_45060: 11
+- machine_24580: 18
+- machine_36868: 16
+- machine_20484: 6
+- machine_16388: 10
+- type_1536: 8
+- machine_28676: 7
+- machine_17568: 2
+- type_57600: 126
+- machine_18896: 10
+- machine_48368: 1
+- machine_37200: 3
+- machine_50992: 2
+- machine_20928: 1
+- machine_1216: 1
+- machine_37104: 1
+- machine_3184: 1
+- machine_54944: 1
+- machine_25488: 1
+- machine_1968: 1
+- machine_41824: 1
+- machine_58593: 1
+- machine_39393: 1
+- machine_51936: 1
+- machine_33760: 1
+- machine_49968: 1
+- machine_26752: 1
+- machine_50256: 1
+- machine_62240: 1
+- machine_13025: 1
+- machine_29568: 1
+- machine_1104: 1
+- machine_50464: 1
+- machine_59361: 1
+- machine_224: 1
+- machine_30896: 1
+- machine_40976: 1
+- machine_20096: 1
+- machine_45216: 1
+- machine_53232: 1
+- machine_40992: 1
+- machine_65168: 1
+- machine_36080: 1
+- machine_27264: 1
+- machine_21472: 1
+- machine_53744: 1
+- machine_39600: 1
+- machine_62000: 1
+- machine_11952: 1
+- machine_47232: 1
+- machine_48224: 1
+- machine_50224: 1
+- machine_56688: 1
+- machine_6432: 2
+- machine_25712: 3
+- machine_56992: 1
+- machine_35968: 1
+- machine_47920: 1
+- machine_39712: 1
+- machine_50145: 1
+- machine_22768: 1
+- machine_41952: 1
+- machine_49120: 1
+- machine_52176: 1
+- machine_4816: 1
+- machine_37776: 1
+- machine_53424: 1
+- machine_30304: 1
+- machine_5248: 1
+- machine_19136: 1
+- machine_48048: 1
+- machine_40272: 1
+- type_768: 2
+- machine_35504: 1
+- machine_64128: 1
+- machine_43792: 1
+- machine_56960: 1
+- machine_5344: 1
+- machine_57968: 1
+- machine_52193: 1
+- machine_5552: 1
+- machine_33184: 1
+- machine_2832: 1
+- machine_41120: 1
+- machine_40576: 1
+- machine_65360: 1
+- machine_62640: 1
+- machine_48272: 1
+- machine_23120: 1
+- machine_60192: 1
+- machine_6176: 1
+- machine_8064: 1
+- machine_31024: 1
+- machine_19952: 1
+- machine_10080: 1
+- machine_36432: 1
+- machine_11408: 1
+- machine_2128: 1
+- machine_61600: 1
+- machine_65056: 1
+- machine_24560: 1
+- machine_60544: 1
+- machine_23521: 1
+- machine_61824: 1
+- machine_22368: 1
+- machine_48097: 1
+- machine_30448: 1
+- machine_52656: 1
+- machine_4321: 1
+- machine_21536: 1
+- machine_12848: 1
+- machine_15648: 1
+- machine_4384: 1
+- machine_56864: 1
+- machine_31088: 1
+- machine_11344: 1
+- machine_16560: 1
+- machine_23184: 1
+- machine_19681: 1
+- machine_36192: 1
+- machine_47888: 1
+- machine_46240: 1
+- machine_9664: 1
+- machine_14032: 1
+- machine_53985: 1
+- machine_62864: 1
+- machine_26336: 1
+- machine_29072: 1
+- machine_39649: 1
+- machine_40673: 1
+- machine_46672: 1
+- machine_57168: 1
+
+## Примеры ELF .o
+- `ASSETS/CINEMA/GF1A.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF1B1.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF1B2.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF1B3.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF1B4.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF1C.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF1D.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF2A.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF2B.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+- `ASSETS/CINEMA/GF2C.VIV.contents/crowdanim.o`: offset=0, machine=8, type=1, sections=6, section_table_valid=True
+
+## Примеры ELF .ord
+- `MOTION/BASE00.VIV.contents/base00.ord`: offset=0, machine=8, type=1, sections=6, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N0607_A.ord`: offset=6, machine=12292, type=512, sections=2329, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N0607_B.ord`: offset=6, machine=769, type=0, sections=6495, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N0683_A.ord`: offset=6, machine=61444, type=512, sections=2329, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N0683_B.ord`: offset=6, machine=769, type=0, sections=6495, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N06E4_A.ord`: offset=6, machine=40964, type=512, sections=2329, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N06E4_B.ord`: offset=6, machine=57348, type=512, sections=2329, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N06E9_A.ord`: offset=6, machine=769, type=0, sections=6495, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N06E9_B.ord`: offset=6, machine=57348, type=512, sections=2329, section_table_valid=False
+- `MOTION/BLAZIN.VIV.contents/N06F1_A.ord`: offset=6, machine=53252, type=512, sections=2329, section_table_valid=False
+
+## Совпадающие объектные ресурсы
+- `MOTION/BASE00.VIV.contents/base00`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N0607_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N0607_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N0683_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N0683_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06E4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06E4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06E9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06E9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06F1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06F1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06F4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06F4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06G1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06G1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06G3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06G3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06G4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06G4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06H2_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06H2_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06H3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06H3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06H5_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06H5_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06I4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06I4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06I6_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06I6_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06I9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06I9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06J0_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06J0_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06J1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06J1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06J3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06J3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06J8_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06J8_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K2_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K2_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K5_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K5_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K8_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K8_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06K9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L2_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L2_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L5_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L5_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L6_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L6_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06L9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M2_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M2_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M5_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M5_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M6_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M6_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06M9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N5_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N5_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06N9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O2_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O2_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O8_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O8_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06O9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06P1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06P1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06P2_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06P2_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06P3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06P3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06i0_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N06i0_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07E2_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07E2_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07G1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07G1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07G3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07G3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07G6_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07G6_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07G9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07G9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H0_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H0_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H5_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H5_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07H9_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I0_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I0_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I4_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I4_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I5_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I5_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I8_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07I8_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07J1_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07J1_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07J3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07J3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07J5_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07J5_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07J7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07J7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K3_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K3_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K6_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K6_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K7_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K7_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K8_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K8_B`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K9_A`: .ord, .orl
+- `MOTION/BLAZIN.VIV.contents/N07K9_B`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres001`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres002`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres003`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres004`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres005`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres006`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres007`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres008`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres009`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres010`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres011`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres012`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres013`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres014`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres015`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres016`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres017`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres018`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres019`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres020`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres021`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres022`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres023`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres024`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres025`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres026`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres027`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres028`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres029`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres030`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres031`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres032`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres033`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres034`: .ord, .orl
+- `MOTION/WRES_ALL.VIV.contents/wres035`: .ord, .orl
+
+## Примеры SHPS
+- `ASSETS/BLINGFX.VIV.contents/assets/blingtex.ssh` (19744 байт), SHPS offset=0: `53 48 50 53 20 4d 00 00 04 00 00 00 47 33 35 39 62 6c 67 31 70 00 00 00 62 6c 67 32 70 12 00 00 62 6c 67 33 f0 24 00 00 62 6c 67 34 f0 37 00 00 42 75 79 20 45 52 54 53 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00`
+- `ASSETS/EHOPS.VIV.contents/loader.ssh` (17840 байт), SHPS offset=0: `53 48 50 53 b0 45 00 00 01 00 00 00 47 33 35 39 6c 6f 61 64 70 00 00 00 42 75 79 20 45 52 54 53 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00`
+- `ASSETS/EISC.VIV.contents/C_ENV00A.ssh` (4369 байт), SHPS offset=6: `53 48 50 53 20 32 00 00 04 00 00 00 47 33 35 39 65 63 31 20 01 0b 70 e0 65 63 32 20 06 07 f0 09 e0 33 20 70 13 04 07 e2 34 20 f0 28 00 00 42 75 79 20 45 52 02 22 54 53 b1 00 00 e0 02 10 04 00 01 01 20 14 00 c1 00 00 9a ff 97 40 00 fe 8f 00`
+- `ASSETS/EISC.VIV.contents/hud.ssh` (146135 байт), SHPS offset=6: `53 48 50 53 70 37 07 00 80 00 00 00 47 33 35 39 74 65 78 74 70 04 00 00 08 07 11 07 0b 11 07 12 11 07 19 11 07 20 11 07 27 11 07 2e 11 07 35 11 07 3c 11 07 43 11 07 4a 11 07 51 11 07 58 11 07 5f 0d 07 66 12 07 f0 6c 11 07 73 11 07 7a 11 07`
+- `ASSETS/EISC.VIV.contents/hudF.ssh` (149162 байт), SHPS offset=6: `53 48 50 53 30 37 07 00 80 00 00 00 47 33 35 39 74 65 78 74 70 04 00 00 08 07 11 07 0b 11 07 12 11 07 19 11 07 20 11 07 27 11 07 2e 11 07 35 11 07 3c 11 07 43 11 07 4a 11 07 51 11 07 58 11 07 5f 0d 07 66 12 07 f0 6c 11 07 73 11 07 7a 11 07`
+- `ASSETS/EISC.VIV.contents/hudTutor.ssh` (5521 байт), SHPS offset=6: `53 48 50 53 30 6f 00 00 0a 00 00 00 47 33 35 39 44 61 73 68 01 0b 70 e6 48 61 72 64 f0 09 00 00 42 6c 6f 63 70 13 00 00 4b 69 63 6b f0 1c 00 00 50 75 6e 63 02 2b 70 26 e2 72 61 70 f0 2f 00 00 4c 53 74 69 70 0d 07 39 e0 f0 46 00 00 05 0f 52`
+- `ASSETS/EISC.VIV.contents/hudTutrF.ssh` (5489 байт), SHPS offset=6: `53 48 50 53 30 6f 00 00 0a 00 00 00 47 33 35 39 44 61 73 68 01 0b 70 e6 48 61 72 64 f0 09 00 00 42 6c 6f 63 70 13 00 00 4b 69 63 6b f0 1c 00 00 50 75 6e 63 02 2b 70 26 e2 72 61 70 f0 2f 00 00 4c 53 74 69 70 0d 07 39 e0 f0 46 00 00 05 0f 52`
+- `ASSETS/EISC.VIV.contents/nis_logo.ssh` (28738 байт), SHPS offset=6: `53 48 50 53 40 05 01 00 01 00 00 00 47 33 35 37 66 66 6e 79 01 0b 70 e1 42 75 79 20 45 52 54 53 00 0a c0 00 00 48 02 6a 02 10 0e 0c 02 80 e0 20 00 00 a2 cc 00 00 ff cc 00 00 ff cc 00 00 ff cc 00 00 ff cc 00 00 ff cc 00 00 ff cc 00 00 ff cc`
+- `ASSETS/EISC.VIV.contents/pause.ssh` (42092 байт), SHPS offset=6: `53 48 50 53 20 d7 02 00 13 00 00 00 47 33 35 39 61 72 72 6f 01 0b f0 04 07 0e 07 70 08 e1 f0 0f 00 00 62 61 72 73 0a 07 70 17 03 07 75 f0 2c e0 6f 78 73 70 0d 07 42 0a 07 f0 4f 0f 07 75 70 5d e1 f0 6a 00 00 71 75 69 74 0e 07 70 78 e0 f0 81`
+- `ASSETS/EISC.VIV.contents/popups.ssh` (47230 байт), SHPS offset=6: `53 48 50 53 a0 cd 01 00 09 00 00 00 47 33 35 39 74 65 78 50 01 0b 70 00 07 e0 54 f0 05 01 04 07 0b 07 4e 70 2b e1 46 f0 70 01 00 70 73 32 0b 07 73 70 96 0b 07 74 f0 9f 0b 07 78 70 a9 e4 63 f0 b2 01 00 72 73 74 6b 70 bc 01 00 42 75 79 20 45`
+- `ASSETS/EISC.VIV.contents/popupsF.ssh` (47235 байт), SHPS offset=6: `53 48 50 53 90 cd 01 00 09 00 00 00 47 33 35 39 74 65 78 50 01 0b 70 00 07 e0 54 f0 05 01 04 07 0b 07 4e 70 2b e1 46 f0 70 01 00 70 73 32 0b 07 73 70 96 0b 07 74 f0 9f 0b 07 78 70 a9 e4 63 f0 b2 01 00 72 73 74 6b 70 bc 01 00 42 75 79 20 45`
+- `ASSETS/ICROWD.VIV.contents/icrowd01.ssh` (42688 байт), SHPS offset=6: `53 48 50 53 b0 05 01 00 01 00 00 00 47 33 35 39 4c 6f 77 5f 01 0b 70 e1 42 75 79 20 45 52 54 53 00 0a c0 00 00 48 02 6a 02 10 0c 6e 08 00 e2 08 25 25 25 2f 18 08 2b 2b 4b 2d 2b 0c 00 e0 2d 2b 2f 2f 00 14 0e 00 25 18 e0 2f 18 18 08 06 1d 08`
+- `ASSETS/MISC.VIV.contents/C_ENV00A.ssh` (4369 байт), SHPS offset=6: `53 48 50 53 20 32 00 00 04 00 00 00 47 33 35 39 65 63 31 20 01 0b 70 e0 65 63 32 20 06 07 f0 09 e0 33 20 70 13 04 07 e2 34 20 f0 28 00 00 42 75 79 20 45 52 02 22 54 53 b1 00 00 e0 02 10 04 00 01 01 20 14 00 c1 00 00 9a ff 97 40 00 fe 8f 00`
+- `ASSETS/MISC.VIV.contents/hud.ssh` (472944 байт), SHPS offset=0: `53 48 50 53 70 37 07 00 80 00 00 00 47 33 35 39 74 65 78 74 70 04 00 00 74 65 78 74 70 0b 00 00 74 65 78 74 70 12 00 00 74 65 78 74 70 19 00 00 74 65 78 74 70 20 00 00 74 65 78 74 70 27 00 00 74 65 78 74 70 2e 00 00 74 65 78 74 70 35 00 00`
+- `ASSETS/MISC.VIV.contents/hudF.ssh` (149162 байт), SHPS offset=6: `53 48 50 53 30 37 07 00 80 00 00 00 47 33 35 39 74 65 78 74 70 04 00 00 08 07 11 07 0b 11 07 12 11 07 19 11 07 20 11 07 27 11 07 2e 11 07 35 11 07 3c 11 07 43 11 07 4a 11 07 51 11 07 58 11 07 5f 0d 07 66 12 07 f0 6c 11 07 73 11 07 7a 11 07`
+- `ASSETS/MISC.VIV.contents/hudTutor.ssh` (5521 байт), SHPS offset=6: `53 48 50 53 30 6f 00 00 0a 00 00 00 47 33 35 39 44 61 73 68 01 0b 70 e6 48 61 72 64 f0 09 00 00 42 6c 6f 63 70 13 00 00 4b 69 63 6b f0 1c 00 00 50 75 6e 63 02 2b 70 26 e2 72 61 70 f0 2f 00 00 4c 53 74 69 70 0d 07 39 e0 f0 46 00 00 05 0f 52`
+- `ASSETS/MISC.VIV.contents/hudTutrF.ssh` (5489 байт), SHPS offset=6: `53 48 50 53 30 6f 00 00 0a 00 00 00 47 33 35 39 44 61 73 68 01 0b 70 e6 48 61 72 64 f0 09 00 00 42 6c 6f 63 70 13 00 00 4b 69 63 6b f0 1c 00 00 50 75 6e 63 02 2b 70 26 e2 72 61 70 f0 2f 00 00 4c 53 74 69 70 0d 07 39 e0 f0 46 00 00 05 0f 52`
+- `ASSETS/MISC.VIV.contents/nis_logo.ssh` (28738 байт), SHPS offset=6: `53 48 50 53 40 05 01 00 01 00 00 00 47 33 35 37 66 66 6e 79 01 0b 70 e1 42 75 79 20 45 52 54 53 00 0a c0 00 00 48 02 6a 02 10 0e 0c 02 80 e0 20 00 00 a2 cc 00 00 ff cc 00 00 ff cc 00 00 ff cc 00 00 ff cc 00 00 ff cc 00 00 ff cc 00 00 ff cc`
+- `ASSETS/MISC.VIV.contents/pause.ssh` (42092 байт), SHPS offset=6: `53 48 50 53 20 d7 02 00 13 00 00 00 47 33 35 39 61 72 72 6f 01 0b f0 04 07 0e 07 70 08 e1 f0 0f 00 00 62 61 72 73 0a 07 70 17 03 07 75 f0 2c e0 6f 78 73 70 0d 07 42 0a 07 f0 4f 0f 07 75 70 5d e1 f0 6a 00 00 71 75 69 74 0e 07 70 78 e0 f0 81`
+- `ASSETS/MISC.VIV.contents/popups.ssh` (47230 байт), SHPS offset=6: `53 48 50 53 a0 cd 01 00 09 00 00 00 47 33 35 39 74 65 78 50 01 0b 70 00 07 e0 54 f0 05 01 04 07 0b 07 4e 70 2b e1 46 f0 70 01 00 70 73 32 0b 07 73 70 96 0b 07 74 f0 9f 0b 07 78 70 a9 e4 63 f0 b2 01 00 72 73 74 6b 70 bc 01 00 42 75 79 20 45`
+- `ASSETS/MISC.VIV.contents/popupsF.ssh` (47235 байт), SHPS offset=6: `53 48 50 53 90 cd 01 00 09 00 00 00 47 33 35 39 74 65 78 50 01 0b 70 00 07 e0 54 f0 05 01 04 07 0b 07 4e 70 2b e1 46 f0 70 01 00 70 73 32 0b 07 73 70 96 0b 07 74 f0 9f 0b 07 78 70 a9 e4 63 f0 b2 01 00 72 73 74 6b 70 bc 01 00 42 75 79 20 45`
+- `ASSETS/SHOPS.VIV.contents/loader.ssh` (17840 байт), SHPS offset=0: `53 48 50 53 b0 45 00 00 01 00 00 00 47 33 35 39 6c 6f 61 64 70 00 00 00 42 75 79 20 45 52 54 53 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00`
+- `ASSETS/TROPHIES.VIV.contents/black.ssh` (26784 байт), SHPS offset=0: `53 48 50 53 a0 68 00 00 0b 00 00 00 47 33 35 39 30 30 30 30 70 00 00 00 30 30 30 31 f0 09 00 00 30 30 30 32 70 13 00 00 30 30 30 33 f0 1c 00 00 30 30 30 34 70 26 00 00 30 30 30 35 f0 2f 00 00 30 30 30 36 70 39 00 00 30 30 30 37 f0 42 00 00`
+- `ASSETS/TROPHIES.VIV.contents/trophies.ssh` (188288 байт), SHPS offset=0: `53 48 50 53 80 df 02 00 2a 00 00 00 47 33 35 39 30 30 30 30 70 01 00 00 30 30 30 31 70 0c 00 00 30 30 30 32 70 12 00 00 30 30 30 33 70 28 00 00 30 30 30 34 70 6b 00 00 30 30 30 35 f0 80 00 00 30 30 30 36 70 8e 00 00 30 30 30 37 f0 a3 00 00`
+- `ASSETS/V2BG.VIV.contents/V2BG_00A.ssh` (134906 байт), SHPS offset=6: `53 48 50 53 e0 01 03 00 01 00 00 00 47 33 35 39 01 00 30 01 0b 70 e1 42 75 79 20 45 52 54 53 00 0a c0 00 00 48 07 6c 04 10 00 04 6e 08 00 f8 6f 6f 6f 6e 6d 6d 99 99 99 95 95 94 80 81 80 83 83 83 82 82 82 78 79 78 87 87 86 56 56 56 6b 6b 6b`
+- `ASSETS/V2BG.VIV.contents/V2BG_01A.ssh` (668239 байт), SHPS offset=6: `53 48 50 53 30 31 0c 00 2e 00 00 00 47 33 35 39 01 00 30 e0 f0 01 00 00 00 06 0b 07 31 70 04 0b 07 32 f0 49 e0 33 70 4f 02 04 07 0b 07 34 70 59 0b 07 35 70 5f 0b 07 36 f0 a4 0b 07 37 f0 a8 0b 07 38 f0 b2 07 07 39 70 d8 e0 31 30 70 de 08 07`
+- `ASSETS/V2BG.VIV.contents/V2BG_01B.ssh` (778418 байт), SHPS offset=6: `53 48 50 53 70 b9 0d 00 2a 00 00 00 47 33 35 39 01 00 30 e0 70 01 00 00 00 06 0b 07 31 70 83 e0 32 f0 88 01 04 07 e0 33 70 8e 03 04 07 0b 07 34 70 98 0b 07 35 70 9c e0 36 f0 a1 04 04 07 0b 07 37 70 e7 e0 38 f0 ec 05 04 07 e0 39 f0 0e 06 00`
+- `ASSETS/V2BG.VIV.contents/V2BG_02A.ssh` (652631 байт), SHPS offset=6: `53 48 50 53 70 6b 0b 00 1c 00 00 00 47 33 35 39 01 00 30 01 0b f0 00 06 e0 31 70 06 01 04 07 0b 07 32 f0 8b 0b 07 33 f0 cd 0b 07 34 f0 ef 0b 07 35 70 fd e0 36 70 07 02 04 07 0b 07 37 f0 1c 0b 07 38 70 42 07 07 39 f0 67 e0 31 30 70 6d 05 07`
+- `ASSETS/V2BG.VIV.contents/V2BG_03A.ssh` (693683 байт), SHPS offset=6: `53 48 50 53 70 a1 0c 00 1f 00 00 00 47 33 35 39 01 00 30 e0 70 01 00 00 00 06 0b 07 31 70 23 0b 07 32 70 29 0b 07 33 70 4b 0b 07 34 70 5d 0b 07 35 70 6f 0b 07 36 70 75 0b 07 37 70 78 0b 07 38 70 9a 07 07 39 70 9d e0 31 30 70 a7 08 07 0b 07`
+- `ASSETS/V2BG.VIV.contents/V2BG_04A.ssh` (720188 байт), SHPS offset=6: `53 48 50 53 30 30 0f 00 48 00 00 00 47 33 35 39 01 00 30 e0 70 02 00 00 00 06 0b 07 31 70 06 0b 07 32 70 18 0b 07 33 70 3a 0b 07 34 70 bc 0b 07 35 70 de e0 36 70 00 01 04 07 0b 07 37 70 82 0b 07 38 70 c4 07 07 39 70 d6 e0 31 30 70 18 05 07`

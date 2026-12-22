@@ -1,0 +1,282 @@
+DEF JAM — STAGE 2: DEEP FORMAT SUMMARY
+=======================================================
+Всего файлов: 168
+
+1. ГРУППЫ ПО ПЕРВЫМ 4 БАЙТАМ
+42494746: 85 файлов
+  ASSETS/AI/AI.VIV (749311 байт)
+  ASSETS/BLINGFX.VIV (19980 байт)
+  ASSETS/CINCROWD.VIV (2662800 байт)
+  ASSETS/CINEMA/GF1A.VIV (1182304 байт)
+  ASSETS/CINEMA/GF1B1.VIV (2718512 байт)
+52455345: 21 файлов
+  IOP/IOPRP280.IMG (269889 байт)
+  SCEE_DD/IOPRP15.IMG (82741 байт)
+  SCEE_DD/IOPRP151.IMG (82917 байт)
+  SCEE_DD/IOPRP153.IMG (82949 байт)
+  SCEE_DD/IOPRP16.IMG (91909 байт)
+7f454c46: 15 файлов
+  IOP/LIBSD.IRX (28605 байт)
+  IOP/MCMAN.IRX (95909 байт)
+  IOP/MCSERV.IRX (7417 байт)
+  IOP/MTAPMAN.IRX (11013 байт)
+  IOP/PADMAN.IRX (43813 байт)
+6e737069: 8 файлов
+  ASSETS/SPYCAM/BARBER.SPY (320 байт)
+  ASSETS/SPYCAM/CLOTH.SPY (494 байт)
+  ASSETS/SPYCAM/CRIB.SPY (2370 байт)
+  ASSETS/SPYCAM/CRPLAYER.SPY (1265 байт)
+  ASSETS/SPYCAM/DEFAULT.SPY (1268 байт)
+3c3f786d: 7 файлов
+  ASSETS/AKI_CFG.XML (388 байт)
+  ASSETS/COMBS.XML (31712 байт)
+  ASSETS/ENTITY.XML (91612 байт)
+  ASSETS/GAMECORE.XML (19632 байт)
+  ASSETS/TAUNT.XML (20257 байт)
+4d504368: 6 файлов
+  MOVIES/ATTRACT.MPC (24149632 байт)
+  MOVIES/EAGAMES.MPC (1860816 байт)
+  MOVIES/EXTRA.MPC (2108960 байт)
+  MOVIES/INTRO.MPC (48302956 байт)
+  MOVIES/SOULTRAI.MPC (2108960 байт)
+42494734: 4 файлов
+  ASSETS/EISC.VIV (1061835 байт)
+  ASSETS/MISC.VIV (1703168 байт)
+  SCREENS/ECREENS.VIV (108201858 байт)
+  SCREENS/SCREENS.VIV (127032960 байт)
+534f4442: 2 файлов
+  ASSETS/DJV2.SOD (259398 байт)
+  ASSETS/EJV2.SOD (259398 байт)
+4c4f4348: 2 файлов
+  ASSETS/EETEXT.LOC (7152 байт)
+  ASSETS/FETEXT.LOC (7152 байт)
+53485053: 2 файлов
+  ASSETS/TINT.SSH (34720 байт)
+  MOVIES/LOAD0.SSH (20080 байт)
+3c3f0d0a: 2 файлов
+  CHARS.XML (7807 байт)
+  GAMEDATA.XML (9715 байт)
+56414770: 2 файлов
+  SCEE_DD/MUSIC.VAG (2047168 байт)
+  SCEE_DD/TESTMONO.VAG (1946288 байт)
+54414753: 1 файлов
+  AUDIO/ANIMTAGS.DAT (474898 байт)
+3b205365: 1 файлов
+  AUDIO/TV.TXT (2690 байт)
+3c67636f: 1 файлов
+  GCONFIG.XML (3190 байт)
+0d0a3c73: 1 файлов
+  MOTION/CAMERA.XML (143489 байт)
+57415a41: 1 файлов
+  MOTION/MAIN_ALL.DAT (282904 байт)
+6417680a: 1 файлов
+  SCEE_DD/CONFIG.DD2 (2629 байт)
+4d656e75: 1 файлов
+  SCEE_DD/CREDITS.TXT (890 байт)
+6970756d: 1 файлов
+  SCEE_DD/FRAMES.IPU (12210495 байт)
+31303000: 1 файлов
+  SCEE_DD/GRAPHICS.DDP (1451008 байт)
+41726368: 1 файлов
+  SCEE_DD/MAIN.MAP (148175 байт)
+3c666566: 1 файлов
+  SCREENS/FEFLOW.XML (26988 байт)
+424f4f54: 1 файлов
+  SYSTEM.CNF (56 байт)
+
+2. MPC
+MOVIES/ATTRACT.MPC | 24149632 bytes | 4d50436888370000000001b32801c014
+MOVIES/EAGAMES.MPC | 1860816 bytes | 4d504368204c0000000001b32801c014
+MOVIES/EXTRA.MPC | 2108960 bytes | 4d504368e8580000000001b32801c015
+MOVIES/INTRO.MPC | 48302956 bytes | 4d50436824180000000001b32801c014
+MOVIES/SOULTRAI.MPC | 2108960 bytes | 4d504368e8580000000001b32801c015
+MOVIES/THX.MPC | 1366668 bytes | 4d50436824180000000001b32801c014
+
+2. SSH
+ASSETS/TINT.SSH | 34720 bytes | 53485053a08700000200000047333539
+MOVIES/LOAD0.SSH | 20080 bytes | 53485053704e00000400000047333537
+
+2. IOPRP IMG
+SCEE_DD/IOPRP15.IMG | 82741 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP151.IMG | 82917 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP153.IMG | 82949 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP16.IMG | 91909 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP165.IMG | 98901 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP20.IMG | 109809 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP202.IMG | 110993 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP205.IMG | 119797 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP21.IMG | 126857 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP211.IMG | 129577 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP213.IMG | 129577 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP214.IMG | 140945 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP22.IMG | 199257 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP221.IMG | 196937 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP222.IMG | 198233 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP224.IMG | 201065 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP23.IMG | 230329 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP230.IMG | 230329 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP234.IMG | 247641 bytes | 52455345540000000000080000000000
+SCEE_DD/IOPRP24.IMG | 251065 bytes | 52455345540000000000080000000000
+
+2. ELF
+IOP/LIBSD.IRX | 28605 bytes | 7f454c46010101000000000000000000
+IOP/MCMAN.IRX | 95909 bytes | 7f454c46010101000000000000000000
+IOP/MCSERV.IRX | 7417 bytes | 7f454c46010101000000000000000000
+IOP/MTAPMAN.IRX | 11013 bytes | 7f454c46010101000000000000000000
+IOP/PADMAN.IRX | 43813 bytes | 7f454c46010101000000000000000000
+IOP/SIO2MAN.IRX | 6641 bytes | 7f454c46010101000000000000000000
+IOP/SNDDRV.IRX | 83408 bytes | 7f454c46010101000000000000000000
+NORG_000.00 | 2076871 bytes | 7f454c46010101000000000000000000
+NORG_ENG.00 | 3139200 bytes | 7f454c46010101000000000000000000
+NORG_RUS.00 | 3139200 bytes | 7f454c46010101000000000000000000
+SCEE_DD/LIBSD.IRX | 24677 bytes | 7f454c46010101000000000000000000
+SCEE_DD/PADMAN.IRX | 43861 bytes | 7f454c46010101000000000000000000
+SCEE_DD/SCEE_DD.ELF | 2076871 bytes | 7f454c46010101000000000000000000
+SCEE_DD/SDRDRV.IRX | 6977 bytes | 7f454c46010101000000000000000000
+SCEE_DD/SIO2MAN.IRX | 6553 bytes | 7f454c46010101000000000000000000
+
+3. BIGF/BIG4 ЗАГОЛОВКИ
+ASSETS/AI/AI.VIV | {'declared_size': 4285401856, 'entry_count': 779, 'actual_size': 749311, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/BLINGFX.VIV | {'declared_size': 206438400, 'entry_count': 2, 'actual_size': 19980, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINCROWD.VIV | {'declared_size': 2426480640, 'entry_count': 3, 'actual_size': 2662800, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF1A.VIV | {'declared_size': 1611272704, 'entry_count': 10, 'actual_size': 1182304, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF1B1.VIV | {'declared_size': 813377792, 'entry_count': 13, 'actual_size': 2718512, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF1B2.VIV | {'declared_size': 3226937600, 'entry_count': 13, 'actual_size': 2709440, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF1B3.VIV | {'declared_size': 3765184768, 'entry_count': 13, 'actual_size': 2714848, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF1B4.VIV | {'declared_size': 3763218688, 'entry_count': 13, 'actual_size': 2707168, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF1C.VIV | {'declared_size': 1346851840, 'entry_count': 13, 'actual_size': 5523280, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF1D.VIV | {'declared_size': 3769244160, 'entry_count': 11, 'actual_size': 1747680, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF2A.VIV | {'declared_size': 2697626880, 'entry_count': 14, 'actual_size': 8768160, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF2B.VIV | {'declared_size': 12935680, 'entry_count': 19, 'actual_size': 6472960, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF2C.VIV | {'declared_size': 1077363200, 'entry_count': 13, 'actual_size': 4339520, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF2D.VIV | {'declared_size': 1880110080, 'entry_count': 10, 'actual_size': 3412080, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF2E.VIV | {'declared_size': 3765309952, 'entry_count': 6, 'actual_size': 1208032, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF3A.VIV | {'declared_size': 820119808, 'entry_count': 7, 'actual_size': 647728, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF3B.VIV | {'declared_size': 3762621440, 'entry_count': 4, 'actual_size': 804320, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/GF3C.VIV | {'declared_size': 1615209728, 'entry_count': 10, 'actual_size': 2442848, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC00.VIV | {'declared_size': 1886426880, 'entry_count': 31, 'actual_size': 9924720, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC01.VIV | {'declared_size': 1354119937, 'entry_count': 30, 'actual_size': 20690512, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC02.VIV | {'declared_size': 1613863168, 'entry_count': 17, 'actual_size': 10039648, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC03.VIV | {'declared_size': 1886478336, 'entry_count': 22, 'actual_size': 6320496, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC04.VIV | {'declared_size': 2954196480, 'entry_count': 20, 'actual_size': 7738800, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC05.VIV | {'declared_size': 285084162, 'entry_count': 28, 'actual_size': 34274832, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC06.VIV | {'declared_size': 3232319744, 'entry_count': 11, 'actual_size': 4827584, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC07A.VIV | {'declared_size': 3759401216, 'entry_count': 22, 'actual_size': 15274976, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC07B.VIV | {'declared_size': 12845315, 'entry_count': 47, 'actual_size': 50447360, 'header_size_valid': True, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC08.VIV | {'declared_size': 1342442241, 'entry_count': 26, 'actual_size': 17499216, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC09.VIV | {'declared_size': 2700014336, 'entry_count': 23, 'actual_size': 15986336, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC10.VIV | {'declared_size': 2965542400, 'entry_count': 19, 'actual_size': 9880240, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC11.VIV | {'declared_size': 6151936, 'entry_count': 21, 'actual_size': 14638336, 'header_size_valid': True, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC12.VIV | {'declared_size': 1089668864, 'entry_count': 4, 'actual_size': 521024, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC13.VIV | {'declared_size': 1882071297, 'entry_count': 23, 'actual_size': 18951792, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC14.VIV | {'declared_size': 2430862337, 'entry_count': 26, 'actual_size': 17097872, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC15.VIV | {'declared_size': 2150504960, 'entry_count': 7, 'actual_size': 1715840, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC16.VIV | {'declared_size': 3762955520, 'entry_count': 9, 'actual_size': 2444000, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC17.VIV | {'declared_size': 2699226113, 'entry_count': 33, 'actual_size': 32301728, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC18.VIV | {'declared_size': 2685688321, 'entry_count': 31, 'actual_size': 22680736, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC19.VIV | {'declared_size': 2152660737, 'entry_count': 35, 'actual_size': 33508992, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC20.VIV | {'declared_size': 545089793, 'entry_count': 35, 'actual_size': 23690528, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/CINEMA/SC21.VIV | {'declared_size': 1075823104, 'entry_count': 16, 'actual_size': 12721984, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/DECALFX.VIV | {'declared_size': 1346895872, 'entry_count': 1, 'actual_size': 18512, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/EHOPS.VIV | {'declared_size': 544115713, 'entry_count': 52, 'actual_size': 25980448, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/EISC.VIV | {'declared_size': 3409121280, 'entry_count': 28, 'actual_size': 1061835, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/FEPOSES.VIV | {'declared_size': 3765370880, 'entry_count': 18, 'actual_size': 28640, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/ICROWD.VIV | {'declared_size': 2464809984, 'entry_count': 14, 'actual_size': 322194, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/IRRAD/IRRAD.VIV | {'declared_size': 551624192, 'entry_count': 463, 'actual_size': 2023712, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/MISC.VIV | {'declared_size': 16587008, 'entry_count': 28, 'actual_size': 1703168, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/NIS.VIV | {'declared_size': 1696792576, 'entry_count': 32, 'actual_size': 9061, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/PROPS.VIV | {'declared_size': 2429663488, 'entry_count': 41, 'actual_size': 12177808, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/SHOPS.VIV | {'declared_size': 2155514881, 'entry_count': 52, 'actual_size': 25983616, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/SUBTITLE.VIV | {'declared_size': 3709534208, 'entry_count': 40, 'actual_size': 7133, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/TEXANIM.VIV | {'declared_size': 3890873344, 'entry_count': 2, 'actual_size': 322279, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/TROPHIES.VIV | {'declared_size': 3761114112, 'entry_count': 41, 'actual_size': 798432, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2BG.VIV | {'declared_size': 3444638723, 'entry_count': 858, 'actual_size': 50614733, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2BG_CIN.VIV | {'declared_size': 2955961347, 'entry_count': 27, 'actual_size': 56897712, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2CM.VIV | {'declared_size': 33299712, 'entry_count': 128, 'actual_size': 1965057, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2CP_0.VIV | {'declared_size': 1587776768, 'entry_count': 491, 'actual_size': 9282398, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2CP_1.VIV | {'declared_size': 4177332742, 'entry_count': 2201, 'actual_size': 101383672, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2CP_2.VIV | {'declared_size': 711056132, 'entry_count': 2426, 'actual_size': 81486122, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2CP_3.VIV | {'declared_size': 338793729, 'entry_count': 2842, 'actual_size': 26554644, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2GA.VIV | {'declared_size': 3905617920, 'entry_count': 21, 'actual_size': 52200, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2IP.VIV | {'declared_size': 226013185, 'entry_count': 234, 'actual_size': 28342285, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2IP_CIN.VIV | {'declared_size': 12582401, 'entry_count': 56, 'actual_size': 33472256, 'header_size_valid': True, 'entry_count_plausible': True}
+ASSETS/V2TA.VIV | {'declared_size': 3940429056, 'entry_count': 313, 'actual_size': 3006186, 'header_size_valid': False, 'entry_count_plausible': True}
+ASSETS/V2WP.VIV | {'declared_size': 2694255872, 'entry_count': 212, 'actual_size': 1415072, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/MUSIC0.VIV | {'declared_size': 3897560072, 'entry_count': 28, 'actual_size': 135024872, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/MUSIC1.VIV | {'declared_size': 2218848010, 'entry_count': 28, 'actual_size': 183451780, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/MUSIC2.VIV | {'declared_size': 3638042634, 'entry_count': 28, 'actual_size': 169924824, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/MUSIC3.VIV | {'declared_size': 1687352583, 'entry_count': 28, 'actual_size': 133534308, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/MUSIC4.VIV | {'declared_size': 3358154758, 'entry_count': 22, 'actual_size': 106965448, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/SFX0.VIV | {'declared_size': 1889897987, 'entry_count': 72, 'actual_size': 59680112, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/SFX1.VIV | {'declared_size': 882808332, 'entry_count': 22, 'actual_size': 211197492, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/SFX2.VIV | {'declared_size': 2350897932, 'entry_count': 22, 'actual_size': 215687052, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/SFX3.VIV | {'declared_size': 3906641411, 'entry_count': 4, 'actual_size': 60742376, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/SPEECH1.VIV | {'declared_size': 3761505547, 'entry_count': 444, 'actual_size': 184890592, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/SPEECH2.VIV | {'declared_size': 1892336904, 'entry_count': 684, 'actual_size': 147180144, 'header_size_valid': False, 'entry_count_plausible': True}
+AUDIO/SPEECH3.VIV | {'declared_size': 2499455234, 'entry_count': 309, 'actual_size': 44694164, 'header_size_valid': False, 'entry_count_plausible': True}
+FONTS/BEFONTS.VIV | {'declared_size': 12714240, 'entry_count': 14, 'actual_size': 115200, 'header_size_valid': False, 'entry_count_plausible': True}
+FONTS/EEFONTS.VIV | {'declared_size': 884998400, 'entry_count': 14, 'actual_size': 114740, 'header_size_valid': False, 'entry_count_plausible': True}
+FONTS/EONTS.VIV | {'declared_size': 1157104896, 'entry_count': 10, 'actual_size': 391236, 'header_size_valid': False, 'entry_count_plausible': True}
+FONTS/FONTS.VIV | {'declared_size': 2150828800, 'entry_count': 10, 'actual_size': 734080, 'header_size_valid': False, 'entry_count_plausible': True}
+IOP/BOOT.VIV | {'declared_size': 3771072768, 'entry_count': 7, 'actual_size': 116448, 'header_size_valid': False, 'entry_count_plausible': True}
+MOTION/BASE00.VIV | {'declared_size': 553001984, 'entry_count': 3, 'actual_size': 2422304, 'header_size_valid': False, 'entry_count_plausible': True}
+MOTION/BLAZIN.VIV | {'declared_size': 2481924864, 'entry_count': 329, 'actual_size': 2879379, 'header_size_valid': False, 'entry_count_plausible': True}
+MOTION/WRES_ALL.VIV | {'declared_size': 2753155843, 'entry_count': 423, 'actual_size': 64166308, 'header_size_valid': False, 'entry_count_plausible': True}
+MOVIES/MOVIES.VIV | {'declared_size': 1147545347, 'entry_count': 87, 'actual_size': 52913732, 'header_size_valid': False, 'entry_count_plausible': True}
+SCREENS/ECREENS.VIV | {'declared_size': 2181526278, 'entry_count': 8798, 'actual_size': 108201858, 'header_size_valid': False, 'entry_count_plausible': True}
+SCREENS/SCREENS.VIV | {'declared_size': 2153681415, 'entry_count': 8798, 'actual_size': 127032960, 'header_size_valid': False, 'entry_count_plausible': True}
+
+4. НЕИЗВЕСТНЫЕ БИНАРНЫЕ ФАЙЛЫ ПО СИГНАТУРАМ
+
+5245534554000000 — 21 файлов
+  IOP/IOPRP280.IMG (269889 bytes)
+  SCEE_DD/IOPRP15.IMG (82741 bytes)
+  SCEE_DD/IOPRP151.IMG (82917 bytes)
+  SCEE_DD/IOPRP153.IMG (82949 bytes)
+  SCEE_DD/IOPRP16.IMG (91909 bytes)
+  SCEE_DD/IOPRP165.IMG (98901 bytes)
+  SCEE_DD/IOPRP20.IMG (109809 bytes)
+  SCEE_DD/IOPRP202.IMG (110993 bytes)
+
+534f444202000000 — 2 файлов
+  ASSETS/DJV2.SOD (259398 bytes)
+  ASSETS/EJV2.SOD (259398 bytes)
+
+4c4f434820000000 — 2 файлов
+  ASSETS/EETEXT.LOC (7152 bytes)
+  ASSETS/FETEXT.LOC (7152 bytes)
+
+4d504368e8580000 — 2 файлов
+  MOVIES/EXTRA.MPC (2108960 bytes)
+  MOVIES/SOULTRAI.MPC (2108960 bytes)
+
+4d50436824180000 — 2 файлов
+  MOVIES/INTRO.MPC (48302956 bytes)
+  MOVIES/THX.MPC (1366668 bytes)
+
+53485053a0870000 — 1 файлов
+  ASSETS/TINT.SSH (34720 bytes)
+
+544147536d0a0000 — 1 файлов
+  AUDIO/ANIMTAGS.DAT (474898 bytes)
+
+57415a4110680000 — 1 файлов
+  MOTION/MAIN_ALL.DAT (282904 bytes)
+
+4d50436888370000 — 1 файлов
+  MOVIES/ATTRACT.MPC (24149632 bytes)
+
+4d504368204c0000 — 1 файлов
+  MOVIES/EAGAMES.MPC (1860816 bytes)
+
+53485053704e0000 — 1 файлов
+  MOVIES/LOAD0.SSH (20080 bytes)
+
+6417680a1a0a3a59 — 1 файлов
+  SCEE_DD/CONFIG.DD2 (2629 bytes)
+
+6970756d3751ba00 — 1 файлов
+  SCEE_DD/FRAMES.IPU (12210495 bytes)
+
+313030003233006c — 1 файлов
+  SCEE_DD/GRAPHICS.DDP (1451008 bytes)

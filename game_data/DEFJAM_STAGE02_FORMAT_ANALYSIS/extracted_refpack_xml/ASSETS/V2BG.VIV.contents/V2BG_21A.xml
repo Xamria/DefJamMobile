@@ -1,0 +1,292 @@
+<? V2BG_21A CARIBBEAN CLUB ?>
+
+<stageenvironment>
+	<?	21A_1A	配電盤スマッシュ（１回目）
+	<environmentattack>
+		<name>21A_1A</name>
+		<animation>-1,V2BG_21A_K_A1</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<?	21A_1B	配電盤スマッシュ（２回目）
+	<environmentattack>
+		<name>21A_1B</name>
+		<particle>-1,fx_expl_smoke1,-59.65,15,-3.64,0,0,-60</particle>
+		<particle>-1,fx_expl_smoke2,-59.65,15,-3.64,0,0,-60</particle>
+		<particle>-1,fx_flare1,-59.65,15,-3.64,0,0,-60</particle>
+		<particle>-1,fx_flare2,-59.65,15,-3.64,0,0,-60</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	21A_2	蛍光灯を剥ぎ取って殴る（左・下面）
+	<environmentattack>
+		<name>21A_2</name>
+		<geometry>27,V2BG_21A_C,break2</geometry>
+		<delparticle>27,fx_pilllight3</delparticle>
+		<light>-1,	0,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+	</environmentattack>
+
+
+
+	<?	21A_3	蛍光灯への激突（左・下面）
+	<environmentattack>
+		<name>21A_3</name>
+		<geometry>-1,V2BG_21A_C,break1</geometry>
+		<particle>-1,fx_flu_hahen1,0,42,0,60,0,0</particle>
+		<particle>-1,fx_flu_smoke1,0,42,0,60,0,0</particle>
+		<delparticle>-1,fx_pilllight3</delparticle>
+		<light>-1,	0,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	21A_4	蛍光灯を剥ぎ取って殴る（左・右面）
+	<environmentattack>
+		<name>21A_4</name>
+		<geometry>27,V2BG_21A_D,break2</geometry>
+		<delparticle>27,fx_pilllight4</delparticle>
+		<light>-1,	0,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+	</environmentattack>
+
+
+
+	<?	21A_5	蛍光灯への激突（左・右面）
+	<environmentattack>
+		<name>21A_5</name>
+		<geometry>-1,V2BG_21A_D,break1</geometry>
+		<particle>-1,fx_flu_hahen3,-75,35,-10,60,90,0</particle>
+		<particle>-1,fx_flu_smoke3,-75,35,-10,60,90,0</particle>
+		<delparticle>-1,fx_pilllight4</delparticle>
+		<light>-1,	0,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+<?	<?	21A_6A	柱破壊１（左・下面）
+<?	<environmentattack>
+<?		<name>21A_6A</name>
+<?	</environmentattack>
+
+
+
+<?	<?	21A_6B	柱破壊１（左・右面）
+<?	<environmentattack>
+<?		<name>21A_6B</name>
+<?	</environmentattack>
+
+
+
+	<?	21A_7	蛍光灯を剥ぎ取って殴る（右・左面）
+	<environmentattack>
+		<name>21A_7</name>
+		<geometry>27,V2BG_21A_E,break2</geometry>
+		<delparticle>27,fx_pilllight2</delparticle>
+		<light>-1,	1,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+	</environmentattack>
+
+
+
+	<?	21A_8	蛍光灯への激突（右・左面）
+	<environmentattack>
+		<name>21A_8</name>
+		<geometry>-1,V2BG_21A_E,break1</geometry>
+		<particle>-1,fx_flu_hahen2,75,35,0,60,-90,0</particle>
+		<particle>-1,fx_flu_smoke2,75,35,0,60,-90,0</particle>
+		<delparticle>-1,fx_pilllight2</delparticle>
+		<light>-1,	1,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	21A_9	蛍光灯を剥ぎ取って殴る（右・下面）
+	<environmentattack>
+		<name>21A_9</name>
+		<geometry>27,V2BG_21A_F,break2</geometry>
+		<delparticle>27,fx_pilllight1</delparticle>
+		<light>-1,	1,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+	</environmentattack>
+
+
+
+	<?	21A_10	蛍光灯への激突（右・下面）
+	<environmentattack>
+		<name>21A_10</name>
+		<geometry>-1,V2BG_21A_F,break1</geometry>
+		<particle>-1,fx_flu_hahen,0,42,0,60,0,0</particle>
+		<particle>-1,fx_flu_smoke,0,42,0,60,0,0</particle>
+		<delparticle>-1,fx_pilllight1</delparticle>
+		<light>-1,	1,	0,0,	0,0,	0,0,	0,0,	0,0,	0,0</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+<?	<?	21A_11A	柱破壊２（右・左面）
+<?	<environmentattack>
+<?		<name>21A_11A</name>
+<?	</environmentattack>
+
+
+
+<?	<?	21A_11B	柱破壊２（右・下面）
+<?	<environmentattack>
+<?		<name>21A_11B</name>
+<?	</environmentattack>
+
+
+
+<?	<?	21A_12	壁面利用攻撃
+<?	<environmentattack>
+<?		<name>21A_12</name>
+<?	</environmentattack>
+
+
+
+	<?	21A_13	ボトルスマッシュ１（右）
+	<environmentattack>
+		<name>21A_13</name>
+		<venueweapon> -1,13_029A,delete</venueweapon>
+<?		<geometry>29,V2BG_21A_J,null</geometry>
+	</environmentattack>
+
+
+
+	<?	21A_14A	スピーカー１（右・ビン付き）
+	<environmentattack>
+		<name>21A_14A</name>
+		<geometry>-1,V2BG_21A_H,break1</geometry>
+		<particle>-1,fx_speakers,36.5,7.7,20,60,-157.5,0</particle>
+		<particle>-1,fx_speakerl,36.5,7.7,20,60,-157.5,0</particle>
+		<venueweapon> -1,13_029A,break,V2WA_029_11_02A</venueweapon>
+		<sound>-1,break	</sound>
+		<weaponsound>155,13_029A,break</weaponsound>
+<?		<animation>-1,V2BG_21A_K_A1</animation>
+<?		<geometry>-27,V2BG_21A_J,break1</geometry>
+<?		<particle>50,fx_wpbottlel,0,0,0,0,0,0</particle>
+<?		<particle>50,fx_wpbottles,0,0,0,0,0,0</particle>
+
+	</environmentattack>
+
+
+	<?	21A_14B	スピーカー１（右・ビン無し）
+	<environmentattack>
+		<name>21A_14B</name>
+		<geometry>-1,V2BG_21A_H,break1</geometry>
+		<particle>-1,fx_speakers,36.5,7.7,20,60,-157.5,0</particle>
+		<particle>-1,fx_speakerl,36.5,7.7,20,60,-157.5,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+	<?	21A_15A	スピーカー2（左・ビン付き）
+	<environmentattack>
+		<name>21A_15A</name>
+		<geometry>-1,V2BG_21A_G,break1</geometry>
+		<particle>-1,fx_speakers1,-35.5,7.7,19,60,-202.5,0</particle>
+		<particle>-1,fx_speakerl1,-35.5,7.7,19,60,-202.5,0</particle>
+		<venueweapon> -1,16_029A,break,V2WA_029_11_02A</venueweapon>
+		<sound>-1,break	</sound>
+		<weaponsound>155,16_029A,break</weaponsound>
+<?		<animation>-1,V2BG_21A_L_A1</animation>
+<?		<geometry>-27,V2BG_21A_I,break1</geometry>
+<?		<particle>50,fx_wbottlel,0,0,0,0,0,0</particle>
+<?		<particle>50,fx_wbottles,0,0,0,0,0,0</particle>
+
+	</environmentattack>
+
+
+	<?	21A_15B	スピーカー2（左・ビン無し）
+	<environmentattack>
+		<name>21A_15B</name>
+		<geometry>-1,V2BG_21A_G,break1</geometry>
+		<particle>-1,fx_speakers1,-35.5,7.7,19,60,-202.5,0</particle>
+		<particle>-1,fx_speakerl1,-35.5,7.7,19,60,-202.5,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+	<?	21A_16	ボトルスマッシュ２（左）
+	<environmentattack>
+		<name>21A_16</name>
+		<venueweapon> -1,16_029A,delete</venueweapon>
+<?		<geometry>29,V2BG_21A_I,null</geometry>
+	</environmentattack>
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>18A</drop>
+	<drop>29A</drop>
+	<drop>13A</drop>
+
+	<weakcatch>29A</weakcatch>
+	<strongcatch>03A</strongcatch>
+
+	<life>75</life>
+	<life>50</life>
+	<life>25</life>
+
+	<time>2,20</time>
+
+	<pass>01A,20</pass>
+	<pass>01B,30</pass>
+	<pass>22A,10</pass>
+	<pass>29A,30</pass>
+	<pass>30A,10</pass>
+
+	<limit>3</limit>
+
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>5</crowdgroupnormalnum>
+	<crowdgroupreducednum>5</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>60,40</sex>
+	<class>10,90</class>
+	<seasonal>10,90</seasonal>
+	<racial>60,40</racial>
+	<brightness>40,30,30</brightness>
+	<temperature>50,50</temperature>
+	<vividness>60,40</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	27	</lowfov>
+	<lowangle>	16	</lowangle>
+	<lowoffset>	-40	</lowoffset>
+	<highfov>	25	</highfov>
+	<highangle>	27	</highangle>
+	<highoffset>	-36	</highoffset>
+	<changepos>	0	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+
+

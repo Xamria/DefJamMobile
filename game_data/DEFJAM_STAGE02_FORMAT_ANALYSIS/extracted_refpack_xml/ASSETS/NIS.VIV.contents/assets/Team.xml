@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<team_introlist>
+    <count>5</count>
+    <shot>
+    	<name>TI_01</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TI_011</name>
+    		<name>TI_012</name>
+    	</animation>
+    </shot>
+    <shot>
+    	<name>TI_02</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TI_021</name>
+    		<name>TI_022</name>
+    	</animation>
+    </shot>
+    <shot>
+    	<name>TI_03</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TI_031</name>
+    		<name>TI_032</name>
+    	</animation>
+    </shot>
+    <shot>
+    	<name>TI_04</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TI_041</name>
+    		<name>TI_042</name>
+    	</animation>
+    </shot>
+    <shot>
+    	<name>TI_05</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TI_051</name>
+    		<name>TI_052</name>
+    	</animation>
+    </shot>
+</team_introlist>
+
+
+<team_extrolist>
+    <count>5</count>
+    <shot>
+    	<name>TE_01</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TE_011</name>
+    		<name>TE_012</name>
+    	</animation>
+    </shot>
+    <shot>
+    	<name>TE_02</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TE_021</name>
+    		<name>TE_022</name>
+    	</animation>
+    </shot>
+    <shot>
+    	<name>TE_03</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TE_031</name>
+    		<name>TE_032</name>
+    	</animation>
+    </shot>
+    <shot>
+    	<name>TE_04</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TE_041</name>
+    		<name>TE_042</name>
+    	</animation>
+    </shot>
+    <shot>
+    	<name>TE_05</name>
+    	<animation>
+    		<count>2</count>
+    		<name>TE_051</name>
+    		<name>TE_052</name>
+    	</animation>
+    </shot>
+</team_extrolist>
+

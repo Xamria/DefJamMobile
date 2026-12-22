@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tendencies>
+<Preferred_Fighting_Distance>5</Preferred_Fighting_Distance>
+<Attack_versus_Defend>4</Attack_versus_Defend>
+<Strike_versus_Grapple>2</Strike_versus_Grapple>
+<Punch_versus_Kick>5</Punch_versus_Kick>
+<Strong_Punch_versus_Normal_Punch>4</Strong_Punch_versus_Normal_Punch>
+<Strong_Kick_versus_Normal_Kick>4</Strong_Kick_versus_Normal_Kick>
+<Strong_Grapple_versus_Normal_Grapple>3</Strong_Grapple_versus_Normal_Grapple>
+<Shove_versus_Grapple_Move>2</Shove_versus_Grapple_Move>
+<Counter_Attempt_versus_Block>4</Counter_Attempt_versus_Block>
+<Sticky_Grapple_versus_Strike>4</Sticky_Grapple_versus_Strike>
+<Env_Grapple_versus_Grapple_Move>2</Env_Grapple_versus_Grapple_Move>
+<Env_Attack_Frequency>3</Env_Attack_Frequency>
+<Weapon_Frequency>4</Weapon_Frequency>
+<Climb_Object_Frequency>4</Climb_Object_Frequency>
+<Running_Attack_Frequency>2</Running_Attack_Frequency>
+<Combo_Attack_Frequency>1</Combo_Attack_Frequency>
+<Grapple_Defense_Proficiency>5</Grapple_Defense_Proficiency>
+<Strike_Defense_Proficiency>5</Strike_Defense_Proficiency>
+<Distance_Use_Proficiency>3</Distance_Use_Proficiency>
+<Appeal_Frequency>3</Appeal_Frequency>
+<Blazin_Frequency>4</Blazin_Frequency>
+<Submit_use_Proficiency>2</Submit_use_Proficiency>
+<Specification_environment>2</Specification_environment>
+<Counter_Use_Frequency>3</Counter_Use_Frequency>
+</tendencies>

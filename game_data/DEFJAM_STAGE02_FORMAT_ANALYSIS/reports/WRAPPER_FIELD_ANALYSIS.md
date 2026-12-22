@@ -1,0 +1,268 @@
+# Анализ полей обёрток
+
+Ошибок чтения: 0
+
+## .abk
+- Файлов: 88
+- Размер min/median/max: 2004 / 85120 / 1306484
+- Внутренние сигнатуры: {}
+- Частые префиксы:
+  - `41424b43010100000200010000000000`: 42
+  - `41424b43010100000200020000000000`: 16
+  - `41424b43010100000200180000000000`: 3
+  - `41424b43010100000200110000000000`: 3
+  - `41424b43010100000200060000000000`: 3
+  - `41424b43010100000200130000000000`: 2
+- LE_u32_at_2: [{'value': '16859979', 'count': 88}]
+- BE_u32_at_2: [{'value': '1262682369', 'count': 88}]
+- LE_u32_at_4: [{'value': '257', 'count': 88}]
+- BE_u32_at_4: [{'value': '16842752', 'count': 88}]
+- LE_u32_at_6: [{'value': '131072', 'count': 88}]
+- BE_u32_at_6: [{'value': '512', 'count': 88}]
+- LE_u32_at_8: [{'value': '65538', 'count': 42}, {'value': '131074', 'count': 16}, {'value': '1572866', 'count': 3}, {'value': '1114114', 'count': 3}, {'value': '393218', 'count': 3}, {'value': '1245186', 'count': 2}]
+- BE_u32_at_8: [{'value': '33554688', 'count': 42}, {'value': '33554944', 'count': 16}, {'value': '33560576', 'count': 3}, {'value': '33558784', 'count': 3}, {'value': '33555968', 'count': 3}, {'value': '33559296', 'count': 2}]
+- LE_u32_at_10: [{'value': '1', 'count': 42}, {'value': '2', 'count': 16}, {'value': '24', 'count': 3}, {'value': '17', 'count': 3}, {'value': '6', 'count': 3}, {'value': '19', 'count': 2}]
+- BE_u32_at_10: [{'value': '16777216', 'count': 42}, {'value': '33554432', 'count': 16}, {'value': '402653184', 'count': 3}, {'value': '285212672', 'count': 3}, {'value': '100663296', 'count': 3}, {'value': '318767104', 'count': 2}]
+- LE_u32_at_12: [{'value': '0', 'count': 88}]
+- BE_u32_at_12: [{'value': '0', 'count': 88}]
+- LE_u32_at_16: [{'value': '936390', 'count': 3}, {'value': '1072670', 'count': 2}, {'value': '1046874', 'count': 1}, {'value': '1081000', 'count': 1}, {'value': '868497', 'count': 1}, {'value': '1154461', 'count': 1}]
+- BE_u32_at_16: [{'value': '3326676480', 'count': 3}, {'value': '509480960', 'count': 2}, {'value': '1526271744', 'count': 1}, {'value': '2826833920', 'count': 1}, {'value': '2436893952', 'count': 1}, {'value': '2644316416', 'count': 1}]
+- LE_u32_at_20: [{'value': '3312', 'count': 11}, {'value': '3440', 'count': 4}, {'value': '3184', 'count': 2}, {'value': '394592', 'count': 1}, {'value': '339472', 'count': 1}, {'value': '7848', 'count': 1}]
+- BE_u32_at_20: [{'value': '4027318272', 'count': 11}, {'value': '1879900160', 'count': 4}, {'value': '1879834624', 'count': 2}, {'value': '1610941952', 'count': 1}, {'value': '271451392', 'count': 1}, {'value': '2820538368', 'count': 1}]
+- Образцы:
+  - `AUDIO/SFX0.VIV.contents/sfx/BsmntSFX.abk` (394592 байт), inner=None@None
+  - `AUDIO/SFX0.VIV.contents/sfx/CaribSFX.abk` (339472 байт), inner=None@None
+  - `AUDIO/SFX0.VIV.contents/sfx/Chops.abk` (7848 байт), inner=None@None
+  - `AUDIO/SFX0.VIV.contents/sfx/ChpShpFX.abk` (280028 байт), inner=None@None
+  - `AUDIO/SFX0.VIV.contents/sfx/CnstrSFX.abk` (426204 байт), inner=None@None
+
+## .asf
+- Файлов: 561
+- Размер min/median/max: 32016 / 131356 / 7425524
+- Внутренние сигнатуры: {'SCHl@0': 561}
+- Частые префиксы:
+  - `5343486c2400000050540500060165fd`: 340
+  - `5343486c2800000050540500060165fd`: 208
+  - `5343486c2c000000505405000601650b`: 13
+- LE_u32_at_2: [{'value': '2387016', 'count': 340}, {'value': '2649160', 'count': 208}, {'value': '2911304', 'count': 13}]
+- BE_u32_at_2: [{'value': '1215046656', 'count': 340}, {'value': '1215047680', 'count': 208}, {'value': '1215048704', 'count': 13}]
+- LE_u32_at_4: [{'value': '36', 'count': 340}, {'value': '40', 'count': 208}, {'value': '44', 'count': 13}]
+- BE_u32_at_4: [{'value': '603979776', 'count': 340}, {'value': '671088640', 'count': 208}, {'value': '738197504', 'count': 13}]
+- LE_u32_at_6: [{'value': '1414529024', 'count': 561}]
+- BE_u32_at_6: [{'value': '20564', 'count': 561}]
+- LE_u32_at_8: [{'value': '349264', 'count': 561}]
+- BE_u32_at_8: [{'value': '1347683584', 'count': 561}]
+- LE_u32_at_10: [{'value': '17170437', 'count': 561}]
+- BE_u32_at_10: [{'value': '83887617', 'count': 561}]
+- LE_u32_at_12: [{'value': '4251255046', 'count': 548}, {'value': '191168774', 'count': 13}]
+- BE_u32_at_12: [{'value': '100754941', 'count': 548}, {'value': '100754699', 'count': 13}]
+- LE_u32_at_16: [{'value': '2231566720', 'count': 548}, {'value': '2164064769', 'count': 13}]
+- BE_u32_at_16: [{'value': '2147550085', 'count': 548}, {'value': '16973184', 'count': 13}]
+- LE_u32_at_20: [{'value': '1851851779', 'count': 28}, {'value': '59048705', 'count': 13}, {'value': '3761376003', 'count': 12}, {'value': '3146581251', 'count': 11}, {'value': '3358460163', 'count': 7}, {'value': '1255604739', 'count': 7}]
+- BE_u32_at_20: [{'value': '50618734', 'count': 28}, {'value': '17007875', 'count': 13}, {'value': '51065568', 'count': 12}, {'value': '50695611', 'count': 11}, {'value': '50933448', 'count': 7}, {'value': '50517834', 'count': 7}]
+- Образцы:
+  - `ASSETS/CINEMA/GF1A.VIV.contents/bg.asf` (976744 байт), inner=SCHl@0
+  - `ASSETS/CINEMA/GF1B1.VIV.contents/bg.asf` (619532 байт), inner=SCHl@0
+  - `ASSETS/CINEMA/GF1B1.VIV.contents/hero_1.asf` (310516 байт), inner=SCHl@0
+  - `ASSETS/CINEMA/GF1B1.VIV.contents/hero_2.asf` (310516 байт), inner=SCHl@0
+  - `ASSETS/CINEMA/GF1B1.VIV.contents/hero_3.asf` (310516 байт), inner=SCHl@0
+
+## .dat
+- Файлов: 535
+- Размер min/median/max: 47104 / 478976 / 4567296
+- Внутренние сигнатуры: {'SCHl@0': 535}
+- Частые префиксы:
+  - `5343486c2400000050540500060165fd`: 523
+  - `5343486c2000000050540500060165fd`: 12
+- LE_u32_at_2: [{'value': '2387016', 'count': 523}, {'value': '2124872', 'count': 12}]
+- BE_u32_at_2: [{'value': '1215046656', 'count': 523}, {'value': '1215045632', 'count': 12}]
+- LE_u32_at_4: [{'value': '36', 'count': 523}, {'value': '32', 'count': 12}]
+- BE_u32_at_4: [{'value': '603979776', 'count': 523}, {'value': '536870912', 'count': 12}]
+- LE_u32_at_6: [{'value': '1414529024', 'count': 535}]
+- BE_u32_at_6: [{'value': '20564', 'count': 535}]
+- LE_u32_at_8: [{'value': '349264', 'count': 535}]
+- BE_u32_at_8: [{'value': '1347683584', 'count': 535}]
+- LE_u32_at_10: [{'value': '17170437', 'count': 535}]
+- BE_u32_at_10: [{'value': '83887617', 'count': 535}]
+- LE_u32_at_12: [{'value': '4251255046', 'count': 535}]
+- BE_u32_at_12: [{'value': '100754941', 'count': 535}]
+- LE_u32_at_16: [{'value': '2231566720', 'count': 535}]
+- BE_u32_at_16: [{'value': '2147550085', 'count': 535}]
+- LE_u32_at_20: [{'value': '1564344835', 'count': 24}, {'value': '1405091843', 'count': 6}, {'value': '1711997187', 'count': 6}, {'value': '604307715', 'count': 5}, {'value': '2717384707', 'count': 5}, {'value': '416481283', 'count': 4}]
+- BE_u32_at_20: [{'value': '50478685', 'count': 24}, {'value': '50380883', 'count': 6}, {'value': '50400102', 'count': 6}, {'value': '50398500', 'count': 5}, {'value': '50395297', 'count': 5}, {'value': '50385688', 'count': 4}]
+- Образцы:
+  - `AUDIO/SPEECH1.VIV.contents/speech/Announcer/ANN_Climb_Object_E1.dat` (603392 байт), inner=SCHl@0
+  - `AUDIO/SPEECH1.VIV.contents/speech/Announcer/ANN_Climb_Object_E2.dat` (603392 байт), inner=SCHl@0
+  - `AUDIO/SPEECH1.VIV.contents/speech/Announcer/ANN_Climb_Object_F1.dat` (631296 байт), inner=SCHl@0
+  - `AUDIO/SPEECH1.VIV.contents/speech/Announcer/ANN_Climb_Object_F2.dat` (631296 байт), inner=SCHl@0
+  - `AUDIO/SPEECH1.VIV.contents/speech/Announcer/ANN_Climb_Object_J.dat` (540416 байт), inner=SCHl@0
+
+## .mus
+- Файлов: 99
+- Размер min/median/max: 135808 / 427824 / 31780224
+- Внутренние сигнатуры: {'BNKl@0': 66, 'SCHl@0': 33}
+- Частые префиксы:
+  - `5343486c380000005054050006016513`: 33
+  - `424e4b6c050008008006080000000000`: 2
+  - `424e4b6c05000b002091030000000000`: 2
+  - `424e4b6c0500090080f9020000000000`: 2
+  - `424e4b6c050009004023030000000000`: 1
+  - `424e4b6c050008008001040000000000`: 1
+- LE_u32_at_2: [{'value': '355403', 'count': 66}, {'value': '3697736', 'count': 33}]
+- BE_u32_at_2: [{'value': '1265370368', 'count': 66}, {'value': '1215051776', 'count': 33}]
+- LE_u32_at_4: [{'value': '56', 'count': 33}, {'value': '589829', 'count': 27}, {'value': '524293', 'count': 15}, {'value': '196613', 'count': 7}, {'value': '393221', 'count': 6}, {'value': '262149', 'count': 4}]
+- BE_u32_at_4: [{'value': '939524096', 'count': 33}, {'value': '83888384', 'count': 27}, {'value': '83888128', 'count': 15}, {'value': '83886848', 'count': 7}, {'value': '83887616', 'count': 6}, {'value': '83887104', 'count': 4}]
+- LE_u32_at_6: [{'value': '1414529024', 'count': 33}, {'value': '109051912', 'count': 2}, {'value': '2434793483', 'count': 2}, {'value': '4185915401', 'count': 2}, {'value': '591396873', 'count': 1}, {'value': '25165832', 'count': 1}]
+- BE_u32_at_6: [{'value': '20564', 'count': 33}, {'value': '134250502', 'count': 2}, {'value': '184557713', 'count': 2}, {'value': '151027961', 'count': 2}, {'value': '151011363', 'count': 1}, {'value': '134250497', 'count': 1}]
+- LE_u32_at_8: [{'value': '349264', 'count': 33}, {'value': '525952', 'count': 2}, {'value': '233760', 'count': 2}, {'value': '194944', 'count': 2}, {'value': '205632', 'count': 1}, {'value': '262528', 'count': 1}]
+- BE_u32_at_8: [{'value': '1347683584', 'count': 33}, {'value': '2147878912', 'count': 2}, {'value': '546374400', 'count': 2}, {'value': '2163802624', 'count': 2}, {'value': '1076036352', 'count': 1}, {'value': '2147550208', 'count': 1}]
+- LE_u32_at_10: [{'value': '17170437', 'count': 33}, {'value': '3', 'count': 22}, {'value': '2', 'count': 11}, {'value': '5', 'count': 9}, {'value': '8', 'count': 7}, {'value': '6', 'count': 7}]
+- BE_u32_at_10: [{'value': '83887617', 'count': 33}, {'value': '50331648', 'count': 22}, {'value': '33554432', 'count': 11}, {'value': '83886080', 'count': 9}, {'value': '134217728', 'count': 7}, {'value': '100663296', 'count': 7}]
+- LE_u32_at_12: [{'value': '0', 'count': 66}, {'value': '325386502', 'count': 33}]
+- BE_u32_at_12: [{'value': '0', 'count': 66}, {'value': '100754707', 'count': 33}]
+- LE_u32_at_16: [{'value': '0', 'count': 66}, {'value': '17530625', 'count': 33}]
+- BE_u32_at_16: [{'value': '0', 'count': 66}, {'value': '25103105', 'count': 33}]
+- LE_u32_at_20: [{'value': '25230594', 'count': 33}, {'value': '36', 'count': 27}, {'value': '32', 'count': 15}, {'value': '12', 'count': 7}, {'value': '24', 'count': 6}, {'value': '16', 'count': 4}]
+- BE_u32_at_20: [{'value': '50167809', 'count': 33}, {'value': '603979776', 'count': 27}, {'value': '536870912', 'count': 15}, {'value': '201326592', 'count': 7}, {'value': '402653184', 'count': 6}, {'value': '268435456', 'count': 4}]
+- Образцы:
+  - `AUDIO/MUSIC0.VIV.contents/music/amermostwant/loading0.mus` (525952 байт), inner=BNKl@0
+  - `AUDIO/MUSIC0.VIV.contents/music/amermostwant/main.mus` (18535040 байт), inner=SCHl@0
+  - `AUDIO/MUSIC0.VIV.contents/music/amermostwant/overlay0.mus` (205632 байт), inner=BNKl@0
+  - `AUDIO/MUSIC0.VIV.contents/music/anythinggoes/loading0.mus` (262528 байт), inner=BNKl@0
+  - `AUDIO/MUSIC0.VIV.contents/music/anythinggoes/main.mus` (20476416 байт), inner=SCHl@0
+
+## .o
+- Файлов: 3623
+- Размер min/median/max: 253 / 12906 / 490183
+- Внутренние сигнатуры: {'\x7fELF@0': 82, '\x7fELF@6': 3541}
+- Частые префиксы:
+  - `10fb000a90e17f454c46010101001400`: 85
+  - `7f454c46010101000000000000000000`: 82
+  - `10fb004700e17f454c46010101001400`: 55
+  - `10fb005720e17f454c46010101001400`: 32
+  - `10fb0003c0e17f454c46010101001400`: 30
+  - `10fb005680e17f454c46010101001400`: 26
+- LE_u32_at_2: [{'value': '3784313344', 'count': 85}, {'value': '16860748', 'count': 82}, {'value': '3774891776', 'count': 55}, {'value': '3776993024', 'count': 32}, {'value': '3787457280', 'count': 30}, {'value': '3783284224', 'count': 26}]
+- BE_u32_at_2: [{'value': '692449', 'count': 85}, {'value': '1279656193', 'count': 82}, {'value': '4653281', 'count': 55}, {'value': '5710049', 'count': 32}, {'value': '245985', 'count': 30}, {'value': '5669089', 'count': 26}]
+- LE_u32_at_4: [{'value': '1166008608', 'count': 293}, {'value': '1166008704', 'count': 269}, {'value': '1166008576', 'count': 263}, {'value': '1166008768', 'count': 249}, {'value': '1166008720', 'count': 241}, {'value': '1166008656', 'count': 224}]
+- BE_u32_at_4: [{'value': '551649093', 'count': 293}, {'value': '2162261829', 'count': 269}, {'value': '14778181', 'count': 263}, {'value': '3236003653', 'count': 249}, {'value': '2430697285', 'count': 241}, {'value': '1356955461', 'count': 224}]
+- LE_u32_at_6: [{'value': '1179403647', 'count': 3541}, {'value': '1', 'count': 82}]
+- BE_u32_at_6: [{'value': '2135247942', 'count': 3541}, {'value': '16777216', 'count': 82}]
+- LE_u32_at_8: [{'value': '16860748', 'count': 3541}, {'value': '0', 'count': 82}]
+- BE_u32_at_8: [{'value': '1279656193', 'count': 3541}, {'value': '0', 'count': 82}]
+- LE_u32_at_10: [{'value': '65793', 'count': 3541}, {'value': '0', 'count': 82}]
+- BE_u32_at_10: [{'value': '16843008', 'count': 3541}, {'value': '0', 'count': 82}]
+- LE_u32_at_12: [{'value': '1310721', 'count': 3541}, {'value': '0', 'count': 82}]
+- BE_u32_at_12: [{'value': '16782336', 'count': 3541}, {'value': '0', 'count': 82}]
+- LE_u32_at_16: [{'value': '66307', 'count': 3541}, {'value': '524289', 'count': 82}]
+- BE_u32_at_16: [{'value': '50528512', 'count': 3541}, {'value': '16779264', 'count': 82}]
+- LE_u32_at_20: [{'value': '33561608', 'count': 3020}, {'value': '34568', 'count': 213}, {'value': '100670472', 'count': 161}, {'value': '3774880776', 'count': 124}, {'value': '1', 'count': 82}, {'value': '50338824', 'count': 12}]
+- BE_u32_at_20: [{'value': '136052738', 'count': 3020}, {'value': '143065088', 'count': 213}, {'value': '136052742', 'count': 161}, {'value': '136052961', 'count': 124}, {'value': '16777216', 'count': 82}, {'value': '136052739', 'count': 12}]
+- Образцы:
+  - `ASSETS/CINEMA/GF1A.VIV.contents/crowdanim.o` (44304 байт), inner=ELF@0
+  - `ASSETS/CINEMA/GF1B1.VIV.contents/crowdanim.o` (34016 байт), inner=ELF@0
+  - `ASSETS/CINEMA/GF1B2.VIV.contents/crowdanim.o` (31872 байт), inner=ELF@0
+  - `ASSETS/CINEMA/GF1B3.VIV.contents/crowdanim.o` (23824 байт), inner=ELF@0
+  - `ASSETS/CINEMA/GF1B4.VIV.contents/crowdanim.o` (30640 байт), inner=ELF@0
+
+## .ord
+- Файлов: 306
+- Размер min/median/max: 4948 / 33493 / 2197856
+- Внутренние сигнатуры: {'\x7fELF@0': 1, '\x7fELF@6': 305}
+- Частые префиксы:
+  - `10fb0224c0e17f454c46010101001400`: 10
+  - `10fb0a0280e17f454c46010101001400`: 3
+  - `10fb0ba9c0e17f454c46010101001400`: 3
+  - `10fb002dc0e17f454c46010101001400`: 2
+  - `10fb0027f0e17f454c46010101001400`: 2
+  - `10fb001f20e17f454c46010101001400`: 2
+- LE_u32_at_2: [{'value': '3787465730', 'count': 10}, {'value': '3783262730', 'count': 3}, {'value': '3787499787', 'count': 3}, {'value': '3787468032', 'count': 2}, {'value': '3790612224', 'count': 2}, {'value': '3776978688', 'count': 2}]
+- BE_u32_at_2: [{'value': '35963105', 'count': 10}, {'value': '167936225', 'count': 3}, {'value': '195674337', 'count': 3}, {'value': '2998497', 'count': 2}, {'value': '2617569', 'count': 2}, {'value': '2040033', 'count': 2}]
+- LE_u32_at_4: [{'value': '1166008768', 'count': 31}, {'value': '1166008816', 'count': 25}, {'value': '1166008800', 'count': 23}, {'value': '1166008608', 'count': 21}, {'value': '1166008720', 'count': 21}, {'value': '1166008656', 'count': 21}]
+- BE_u32_at_4: [{'value': '3236003653', 'count': 31}, {'value': '4041310021', 'count': 25}, {'value': '3772874565', 'count': 23}, {'value': '551649093', 'count': 21}, {'value': '2430697285', 'count': 21}, {'value': '1356955461', 'count': 21}]
+- LE_u32_at_6: [{'value': '1179403647', 'count': 305}, {'value': '1', 'count': 1}]
+- BE_u32_at_6: [{'value': '2135247942', 'count': 305}, {'value': '16777216', 'count': 1}]
+- LE_u32_at_8: [{'value': '16860748', 'count': 305}, {'value': '0', 'count': 1}]
+- BE_u32_at_8: [{'value': '1279656193', 'count': 305}, {'value': '0', 'count': 1}]
+- LE_u32_at_10: [{'value': '65793', 'count': 305}, {'value': '0', 'count': 1}]
+- BE_u32_at_10: [{'value': '16843008', 'count': 305}, {'value': '0', 'count': 1}]
+- LE_u32_at_12: [{'value': '1310721', 'count': 305}, {'value': '0', 'count': 1}]
+- BE_u32_at_12: [{'value': '16782336', 'count': 305}, {'value': '0', 'count': 1}]
+- LE_u32_at_16: [{'value': '66307', 'count': 305}, {'value': '524289', 'count': 1}]
+- BE_u32_at_16: [{'value': '50528512', 'count': 305}, {'value': '16779264', 'count': 1}]
+- LE_u32_at_20: [{'value': '33561608', 'count': 145}, {'value': '3774880776', 'count': 126}, {'value': '34568', 'count': 24}, {'value': '100670472', 'count': 8}, {'value': '50338824', 'count': 2}, {'value': '1', 'count': 1}]
+- BE_u32_at_20: [{'value': '136052738', 'count': 145}, {'value': '136052961', 'count': 126}, {'value': '143065088', 'count': 24}, {'value': '136052742', 'count': 8}, {'value': '136052739', 'count': 2}, {'value': '16777216', 'count': 1}]
+- Образцы:
+  - `MOTION/BASE00.VIV.contents/base00.ord` (2197856 байт), inner=ELF@0
+  - `MOTION/BLAZIN.VIV.contents/N0607_A.ord` (9722 байт), inner=ELF@6
+  - `MOTION/BLAZIN.VIV.contents/N0607_B.ord` (10458 байт), inner=ELF@6
+  - `MOTION/BLAZIN.VIV.contents/N0683_A.ord` (22867 байт), inner=ELF@6
+  - `MOTION/BLAZIN.VIV.contents/N0683_B.ord` (23258 байт), inner=ELF@6
+
+## .orl
+- Файлов: 306
+- Размер min/median/max: 326 / 346 / 220656
+- Внутренние сигнатуры: {}
+- Частые префиксы:
+  - `10fb000300e3002e64617461002e7368`: 104
+  - `10fb0002f0e3002e64617461002e7368`: 60
+  - `10fb002600e3002e64617461002e7368`: 10
+  - `10fb008fc0e3002e64617461002e7368`: 3
+  - `10fb007d70e3002e64617461002e7368`: 3
+  - `10fb00bba0e3002e64617461002e7368`: 3
+- LE_u32_at_2: [{'value': '3808428800', 'count': 104}, {'value': '3824157184', 'count': 60}, {'value': '3808437760', 'count': 10}, {'value': '3821047552', 'count': 3}, {'value': '3815800064', 'count': 3}, {'value': '3818961664', 'count': 3}]
+- BE_u32_at_2: [{'value': '196835', 'count': 104}, {'value': '192739', 'count': 60}, {'value': '2490595', 'count': 10}, {'value': '9421027', 'count': 3}, {'value': '8220899', 'count': 3}, {'value': '12296419', 'count': 3}]
+- LE_u32_at_4: [{'value': '771810048', 'count': 121}, {'value': '771810288', 'count': 68}, {'value': '771810176', 'count': 14}, {'value': '771810128', 'count': 12}, {'value': '771810064', 'count': 11}, {'value': '771810160', 'count': 10}]
+- BE_u32_at_4: [{'value': '14876718', 'count': 121}, {'value': '4041408558', 'count': 68}, {'value': '2162360366', 'count': 14}, {'value': '1357053998', 'count': 12}, {'value': '283312174', 'count': 11}, {'value': '1893924910', 'count': 10}]
+- LE_u32_at_6: [{'value': '1633955328', 'count': 305}, {'value': '1752378880', 'count': 1}]
+- BE_u32_at_6: [{'value': '3040353', 'count': 305}, {'value': '3044200', 'count': 1}]
+- LE_u32_at_8: [{'value': '1635017060', 'count': 305}, {'value': '1953720435', 'count': 1}]
+- BE_u32_at_8: [{'value': '1684108385', 'count': 305}, {'value': '1936225140', 'count': 1}]
+- LE_u32_at_10: [{'value': '771776884', 'count': 305}, {'value': '1953657971', 'count': 1}]
+- BE_u32_at_10: [{'value': '1952514094', 'count': 305}, {'value': '1937011316', 'count': 1}]
+- LE_u32_at_12: [{'value': '1752378880', 'count': 305}, {'value': '1650553970', 'count': 1}]
+- BE_u32_at_12: [{'value': '3044200', 'count': 305}, {'value': '1920229730', 'count': 1}]
+- LE_u32_at_16: [{'value': '1953657971', 'count': 305}, {'value': '1953705472', 'count': 1}]
+- BE_u32_at_16: [{'value': '1937011316', 'count': 305}, {'value': '3044212', 'count': 1}]
+- LE_u32_at_20: [{'value': '151020129', 'count': 305}, {'value': '1650553970', 'count': 1}]
+- BE_u32_at_20: [{'value': '1633812489', 'count': 305}, {'value': '1920229730', 'count': 1}]
+- Образцы:
+  - `MOTION/BASE00.VIV.contents/base00.orl` (220656 байт), inner=None@None
+  - `MOTION/BLAZIN.VIV.contents/N0607_A.orl` (347 байт), inner=None@None
+  - `MOTION/BLAZIN.VIV.contents/N0607_B.orl` (345 байт), inner=None@None
+  - `MOTION/BLAZIN.VIV.contents/N0683_A.orl` (340 байт), inner=None@None
+  - `MOTION/BLAZIN.VIV.contents/N0683_B.orl` (343 байт), inner=None@None
+
+## .ssh
+- Файлов: 5617
+- Размер min/median/max: 266 / 38279 / 1657052
+- Внутренние сигнатуры: {'SHPS@0': 8, 'SHPS@6': 5609}
+- Частые префиксы:
+  - `10fb00c5d0e353485053d0c500000100`: 1892
+  - `10fb0105d0e353485053d00501000100`: 1472
+  - `10fb0041d0e353485053d04100000100`: 529
+  - `10fb0025d0e353485053d02500000100`: 198
+  - `10fb001dd0e353485053d01d00000100`: 160
+  - `10fb0017d0e353485053d01700000100`: 109
+- LE_u32_at_2: [{'value': '3822109952', 'count': 1892}, {'value': '3822060801', 'count': 1472}, {'value': '3822076160', 'count': 529}, {'value': '3822068992', 'count': 198}, {'value': '3822066944', 'count': 160}, {'value': '3822065408', 'count': 109}]
+- BE_u32_at_2: [{'value': '12964067', 'count': 1892}, {'value': '17158371', 'count': 1472}, {'value': '4313315', 'count': 529}, {'value': '2478307', 'count': 198}, {'value': '1954019', 'count': 160}, {'value': '1560803', 'count': 109}]
+- LE_u32_at_4: [{'value': '1213457360', 'count': 4641}, {'value': '1213457200', 'count': 114}, {'value': '1213457168', 'count': 111}, {'value': '1213457296', 'count': 99}, {'value': '1213457232', 'count': 95}, {'value': '1213457312', 'count': 87}]
+- BE_u32_at_4: [{'value': '3504558920', 'count': 4641}, {'value': '820204360', 'count': 114}, {'value': '283333448', 'count': 111}, {'value': '2430817096', 'count': 99}, {'value': '1357075272', 'count': 95}, {'value': '2699252552', 'count': 87}]
+- LE_u32_at_6: [{'value': '1397770323', 'count': 5609}, {'value': '65536', 'count': 3}, {'value': '262144', 'count': 1}, {'value': '8388615', 'count': 1}, {'value': '720896', 'count': 1}, {'value': '2752514', 'count': 1}]
+- BE_u32_at_6: [{'value': '1397248083', 'count': 5609}, {'value': '256', 'count': 3}, {'value': '1024', 'count': 1}, {'value': '117473280', 'count': 1}, {'value': '2816', 'count': 1}, {'value': '33565184', 'count': 1}]
+- LE_u32_at_8: [{'value': '3318764368', 'count': 1892}, {'value': '97538896', 'count': 1494}, {'value': '1104171856', 'count': 529}, {'value': '634409808', 'count': 198}, {'value': '500192080', 'count': 160}, {'value': '399528784', 'count': 109}]
+- BE_u32_at_8: [{'value': '1347670213', 'count': 1892}, {'value': '1347670021', 'count': 1494}, {'value': '1347670081', 'count': 529}, {'value': '1347670053', 'count': 198}, {'value': '1347670045', 'count': 160}, {'value': '1347670039', 'count': 109}]
+- LE_u32_at_10: [{'value': '50640', 'count': 1892}, {'value': '67024', 'count': 1484}, {'value': '16848', 'count': 529}, {'value': '9680', 'count': 198}, {'value': '7632', 'count': 160}, {'value': '6096', 'count': 109}]
+- BE_u32_at_10: [{'value': '3502571520', 'count': 1892}, {'value': '3489988864', 'count': 1484}, {'value': '3493920768', 'count': 529}, {'value': '3492085760', 'count': 198}, {'value': '3491561472', 'count': 160}, {'value': '3491168256', 'count': 109}]
+- LE_u32_at_12: [{'value': '65536', 'count': 3552}, {'value': '65537', 'count': 1491}, {'value': '131073', 'count': 169}, {'value': '196614', 'count': 67}, {'value': '131072', 'count': 55}, {'value': '2424833', 'count': 43}]
+- BE_u32_at_12: [{'value': '256', 'count': 3552}, {'value': '16777472', 'count': 1491}, {'value': '16777728', 'count': 169}, {'value': '100664064', 'count': 67}, {'value': '512', 'count': 55}, {'value': '16786688', 'count': 43}]
+- LE_u32_at_16: [{'value': '860291072', 'count': 5609}, {'value': '1684107116', 'count': 2}, {'value': '808464432', 'count': 2}, {'value': '828861538', 'count': 1}, {'value': '1954047348', 'count': 1}, {'value': '540112485', 'count': 1}]
+- BE_u32_at_16: [{'value': '18227', 'count': 5609}, {'value': '1819238756', 'count': 2}, {'value': '808464432', 'count': 2}, {'value': '1651271473', 'count': 1}, {'value': '1952807028', 'count': 1}, {'value': '1702244640', 'count': 1}]
+- LE_u32_at_20: [{'value': '80181', 'count': 5385}, {'value': '1886861621', 'count': 55}, {'value': '826358069', 'count': 32}, {'value': '1986345269', 'count': 29}, {'value': '1885550901', 'count': 24}, {'value': '809580853', 'count': 17}]
+- BE_u32_at_20: [{'value': '892928256', 'count': 5385}, {'value': '892958576', 'count': 55}, {'value': '892944689', 'count': 32}, {'value': '892953974', 'count': 29}, {'value': '892953456', 'count': 24}, {'value': '892944688', 'count': 17}]
+- Образцы:
+  - `ASSETS/BLINGFX.VIV.contents/assets/blingtex.ssh` (19744 байт), inner=SHPS@0
+  - `ASSETS/EHOPS.VIV.contents/loader.ssh` (17840 байт), inner=SHPS@0
+  - `ASSETS/EISC.VIV.contents/C_ENV00A.ssh` (4369 байт), inner=SHPS@6
+  - `ASSETS/EISC.VIV.contents/hud.ssh` (146135 байт), inner=SHPS@6
+  - `ASSETS/EISC.VIV.contents/hudF.ssh` (149162 байт), inner=SHPS@6

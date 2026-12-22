@@ -1,0 +1,68 @@
+<? V2BG_10B GAUNTLET D-MOB ?>
+
+
+<stageenvironment>
+	<?	10B_1	‹à–ÔƒtƒFƒ“ƒX‚P
+	<environmentattack>
+		<name>10B_1</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	10B_2	‹à–Ô‚Ì”à
+	<environmentattack>
+		<name>10B_2</name>
+		<animation>0,V2BG_10B_A_A1</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+</stageenvironment>
+
+
+<stageweapon>
+	<drop>13A</drop>
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>8</crowdgroupnormalnum>
+	<crowdgroupreducednum>8</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>80,20</sex>
+	<class>40,60</class>
+	<seasonal>60,40</seasonal>
+	<racial>70,30</racial>
+	<brightness>10,50,40</brightness>
+	<temperature>30,70</temperature>
+	<vividness>30,70</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	28	</lowfov>
+	<lowangle>	10	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	29	</highfov>
+	<highangle>	14	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	15	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+

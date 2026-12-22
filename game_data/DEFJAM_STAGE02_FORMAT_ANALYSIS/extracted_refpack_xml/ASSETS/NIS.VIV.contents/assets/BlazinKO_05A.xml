@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<blazin_ko>
+
+	<shot>
+		<venue>V2BG_05A</venue>
+		<count>1</count>
+		<animation>
+			<camera>RO_05A01</camera>
+			<count>1</count>
+			<name>RO_05A011</name>
+		</animation>
+	</shot>
+
+</blazin_ko>
+

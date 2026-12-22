@@ -1,0 +1,59 @@
+<? V2BG_14A CROW'S CAGE ?>
+
+
+
+	<?	14A_1	‹à–ÔƒtƒFƒ“ƒX
+	<environmentattack>
+		<name>14A_1</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+<stageweapon>
+	<drop>13A</drop>
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>8</crowdgroupnormalnum>
+	<crowdgroupreducednum>8</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>60,40</sex>
+	<class>40,60</class>
+	<seasonal>70,30</seasonal>
+	<racial>60,40</racial>
+	<brightness>60,20,20</brightness>
+	<temperature>70,30</temperature>
+	<vividness>40,60</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	38	</lowfov>
+	<lowangle>	6	</lowangle>
+	<lowoffset>	-30	</lowoffset>
+	<highfov>	40	</highfov>
+	<highangle>	12	</highangle>
+	<highoffset>-30	</highoffset>
+	<changepos>	-5	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+

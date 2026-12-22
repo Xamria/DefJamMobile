@@ -1,0 +1,102 @@
+<? V2BG_11A BLAZE'S GYM ?>
+
+
+
+	<?	<?	11A_1A	ポスト飛び技
+	<?	<environmentattack>
+	<?		<name>11A_1A</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	<?	11A_1B	コーナー組み技
+	<?	<environmentattack>
+	<?		<name>11A_1B</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	<?	11A_2A	ロープバウンド技
+	<?	<environmentattack>
+	<?		<name>11A_2A</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+	<?	<?	11A_2B	ロープ際組み技
+	<?	<environmentattack>
+	<?		<name>11A_2B</name>
+	<?		<cameraoff>0</cameraoff>
+	<?	</environmentattack>
+
+
+
+<stageweapon>
+	<drop>13A</drop>
+</stageweapon>
+
+<stageobjects>
+	<object>
+		<name>V2BG_11A</name>
+	</object>
+</stageobjects>
+
+
+
+<camera>	
+	<lowfov>	29	</lowfov>
+	<lowangle>	8	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	30	</highfov>
+	<highangle>	10	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	-8	</changepos>
+	<upcam>	4.0	</upcam>
+</camera>	
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>6</crowdgroupnormalnum>
+	<crowdgroupreducednum>6</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>100,0</sex>
+	<class>0,100</class>
+	<seasonal>100,0</seasonal>
+	<racial>70,30</racial>
+	<brightness>20,40,40</brightness>
+	<temperature>20,80</temperature>
+	<vividness>20,80</vividness>
+</crowdsmodelratio>
+
+
+<camera>	
+	<lowfov>	28	</lowfov>
+	<lowangle>	8	</lowangle>
+	<lowoffset>	-35	</lowoffset>
+	<highfov>	30	</highfov>
+	<highangle>	10	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	-8	</changepos>
+	<upcam>	4.0	</upcam>
+</camera>	
+
+
+<tutorialcamera>
+	<lowfov>	25	</lowfov>
+	<lowangle>	1	</lowangle>
+	<lowoffset>	15	</lowoffset>
+	<highfov>	25	</highfov>
+	<highangle>	1	</highangle>
+	<highoffset>	15	</highoffset>
+	<changepos>	40	</changepos>
+	<upcamera>	4.0	</upcamera>
+</tutorialcamera>
+
+
+

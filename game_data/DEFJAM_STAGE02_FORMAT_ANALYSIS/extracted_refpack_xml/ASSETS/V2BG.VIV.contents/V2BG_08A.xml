@@ -1,0 +1,10 @@
+<? V2BG_08A D-MOB ALLEY(kill) ?>
+
+		
+<camera>	
+	<fov>45.0</fov>
+	<lowangle>-25.0</lowangle>
+	<highangle>-35.0</highangle>
+	<changepos>15.0</changepos>
+</camera>	
+

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<comment>VER. 1.1 by SUGIURA</comment>
+<trigger_list>
+	<trigger>
+		<test>TUTORIAL_HOUSE_B</test>
+		<param>0</param>
+		<variety>1</variety>
+		<behavior>Tutorial Move E</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>TUTORIAL_HOUSE_A</test>
+		<param>0</param>
+		<variety>1</variety>
+		<behavior>Tutorial Move D</behavior>
+		<tendency>1</tendency>
+		<Attribute>1</Attribute>
+	</trigger>
+	<trigger>
+		<test>ALWAYS</test>
+		<param>0</param>
+		<variety>1</variety>
+		<behavior>Normal</behavior>
+		<tendency>0</tendency>
+		<Attribute>0</Attribute>
+	</trigger>
+</trigger_list>

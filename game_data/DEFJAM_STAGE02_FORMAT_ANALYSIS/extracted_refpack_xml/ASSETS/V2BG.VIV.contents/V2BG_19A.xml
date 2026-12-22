@@ -1,0 +1,80 @@
+<? V2BG_19A OLD SCHOOL CLUB ?>
+
+
+
+	<?	19A_1	ƒRƒ“ƒNƒŠ[ƒg‚Ì•Ç
+	<environmentattack>
+		<name>19A_1</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	19A_2A	“S’Œ
+	<environmentattack>
+		<name>19A_2A</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	19A_2B	“S’Œ
+	<environmentattack>
+		<name>19A_2B</name>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+<stageweapon>
+	<drop>13A</drop>
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>5</crowdgroupnormalnum>
+	<crowdgroupreducednum>5</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>100,0</sex>
+	<class>0,100</class>
+	<seasonal>20,80</seasonal>
+	<racial>60,40</racial>
+	<brightness>0,30,70</brightness>
+	<temperature>100,0</temperature>
+	<vividness>0,100</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	40	</lowfov>
+	<lowangle>	18	</lowangle>
+	<lowoffset>	-28	</lowoffset>
+	<highfov>	40	</highfov>
+	<highangle>	30	</highangle>
+	<highoffset>	-35	</highoffset>
+	<changepos>	40	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+
+
+<defaultlighting>
+	<morph> 36, 72 </morph>
+</defaultlighting>

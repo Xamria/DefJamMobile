@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<fly_in>
+	<venue>V2BG_14A</venue>
+	<count>1</count>
+	<animation>
+		<shot>
+			<name>VI_14A11</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_14A12</name>
+      <fadeout>49</fadeout>
+		</shot>
+		<shot>
+			<name>VI_14A13</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_14A14</name>
+      <fadeout>29</fadeout>
+		</shot>
+		<shot>
+			<name>VI_14A15</name>
+      <fadeout>39</fadeout>
+		</shot>
+		<shot>
+			<name>VI_14A17</name>
+      <fadeout>15</fadeout>
+		</shot>
+	</animation>
+</fly_in>

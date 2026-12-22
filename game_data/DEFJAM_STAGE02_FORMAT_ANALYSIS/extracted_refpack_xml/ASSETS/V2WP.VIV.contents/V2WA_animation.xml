@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<list>
+	<name>V2WA</name>
+	<count>1</count>
+	<animation>
+		<count>45</count>
+		<name>V2WA_001_02</name>
+		<name>V2WA_001_01</name>
+		<name>V2WA_002_01</name>
+		<name>V2WA_003_01</name>
+		<name>V2WA_004_01</name>
+		<name>V2WA_005_01</name>
+		<name>V2WA_006_01</name>
+		<name>V2WA_007_01</name>
+		<name>V2WA_008_01</name>
+		<name>V2WA_009_01</name>
+		<name>V2WA_010_01</name>
+		<name>V2WA_011_01</name>
+		<name>V2WA_012_01</name>
+		<name>V2WA_013_01</name>
+		<name>V2WA_014_01</name>
+		<name>V2WA_015_01</name>
+		<name>V2WA_016_01</name>
+		<name>V2WA_017_01</name>
+		<name>V2WA_018_01</name>
+		<name>V2WA_019_01</name>
+		<name>V2WA_020_01</name>
+		<name>V2WA_021_01</name>
+		<name>V2WA_022_01</name>
+		<name>V2WA_023_01</name>
+		<name>V2WA_024_01</name>
+		<name>V2WA_025_01</name>
+		<name>V2WA_026_01</name>
+		<name>V2WA_027_01</name>
+		<name>V2WA_028_01</name>
+		<name>V2WA_029_01</name>
+		<name>V2WA_030_01</name>
+		<name>V2WA_INIT</name>
+		<name>V2WA_029_11_02A</name>
+		<name>V2WA_029_12_02A</name>
+		<name>V2WA_26A_21_01A</name>
+		<name>V2WA_08A_21_01A</name>
+		<name>V2WA_26A_21_01B</name>
+		<name>V2WA_08A_21_01B</name>
+		<name>V2WA_07A_21_04A</name>
+		<name>V2WA_26A_21_17A</name>
+		<name>V2WA_15A_21_17A</name>
+		<name>V2WA_15B_21_17A</name>
+		<name>V2WA_26A_22_17A</name>
+		<name>V2WA_15A_22_17A</name>
+		<name>V2WA_15B_22_17A</name>
+	</animation>
+</list>
+
+

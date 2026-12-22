@@ -1,0 +1,1080 @@
+<? V2BG_17A PARKADE ?>
+
+<stageenvironment>
+	<?	17A_1A	¶ŽÔFƒŠƒAEƒNƒI[ƒ^Eƒpƒlƒ‹	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_1A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_J,break1</geometry>
+		<geometry>-1,V2BG_17A_B_U,break1</geometry>
+		<geometry>-1,V2BG_17A_B_V,break1</geometry>
+		<geometry>-1,V2BG_17A_B_W,break1</geometry>
+		<sound>-1,hit	</sound>
+<?		<animation>-1,V2BG_17A_B_AD</animation>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_1B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_J,break2</geometry>
+		<geometry>-1,V2BG_17A_B_U,break2</geometry>
+		<geometry>-1,V2BG_17A_B_V,break2</geometry>
+		<geometry>-1,V2BG_17A_B_W,break2</geometry>
+		<sound>-1,hit	</sound>
+<?		<animation>-1,V2BG_17A_B_AD</animation>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_1C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_J,break3</geometry>
+		<geometry>-1,V2BG_17A_B_U,break3</geometry>
+		<geometry>-1,V2BG_17A_B_V,break3</geometry>
+		<geometry>-1,V2BG_17A_B_W,break3</geometry>
+		<sound>-1,break	</sound>
+<?		<animation>-1,V2BG_17A_B_AD</animation>
+	</environmentattack>
+
+
+
+	<?	17A_2A	¶ŽÔFƒŠƒAEƒ^ƒCƒ„EƒŠƒ€	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_2A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_J,break1</geometry>
+		<geometry>-1,V2BG_17A_B_U,break1</geometry>
+		<geometry>-1,V2BG_17A_B_V,break1</geometry>
+		<geometry>-1,V2BG_17A_B_W,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_2B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_J,break2</geometry>
+		<geometry>-1,V2BG_17A_B_U,break2</geometry>
+		<geometry>-1,V2BG_17A_B_V,break2</geometry>
+		<geometry>-1,V2BG_17A_B_W,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_2C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_J,break3</geometry>
+		<geometry>-1,V2BG_17A_B_U,break3</geometry>
+		<geometry>-1,V2BG_17A_B_V,break3</geometry>
+		<geometry>-1,V2BG_17A_B_W,break3</geometry>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_3A	¶ŽÔFƒŠƒAEƒEƒBƒ“ƒhƒE	y‚S’iŠKz
+	<environmentattack>
+		<name>17A_3A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A2</animation>
+		<geometry>-1,V2BG_17A_B_P,break1</geometry>
+		<geometry>-1,V2BG_17A_B_I,break1</geometry>
+		<particle>-1,fx_B2sideglass1,-54,18,-34,70,-30,0</particle>
+		<particle>-1,fx_B2sideglass2,-54,18,-34,70,-30,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_3B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A2</animation>
+		<geometry>-1,V2BG_17A_B_I,break2</geometry>
+		<geometry>-1,V2BG_17A_B_P,break2</geometry>
+		<particle>-1,fx_B2sideglass1,-54,18,-34,70,-30,0</particle>
+		<particle>-1,fx_B2sideglass2,-54,18,-34,70,-30,0</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_3C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A2</animation>
+		<geometry>-1,V2BG_17A_B_P,break3</geometry>
+		<geometry>-1,V2BG_17A_B_I,break3</geometry>
+		<particle>-1,fx_B2sideglass1,-54,18,-34,70,-30,0</particle>
+		<particle>-1,fx_B2sideglass2,-54,18,-34,70,-30,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+	<?	<environmentattack>
+	<?		<name>17A_3D</name>
+	<?		<animation>-1,V2BG_17A_B_A4</animation>
+	<?		<cameraoff>0</cameraoff>
+	<?		<geometry>-1,V2BG_17A_B_P,break4</geometry>
+	<?		<particle>-1,fx_B2sideglass1,-54,18,-34,70,-30,0</particle>
+	<?		<particle>-1,fx_B2sideglass2,-54,18,-34,70,-30,0</particle>
+	<?	</environmentattack>
+
+
+
+	<?	17A_4A	¶ŽÔFƒŠƒAEƒhƒAiƒpƒlƒ‹j	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_4A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_P,break1</geometry>
+		<geometry>-1,V2BG_17A_B_I,break1</geometry>
+		<particle>-1,fx_B2sideglass1,-54,18,-34,70,-30,0</particle>
+		<particle>-1,fx_B2sideglass2,-54,18,-34,70,-30,0</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_4B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_I,break2</geometry>
+		<geometry>-1,V2BG_17A_B_P,break2</geometry>
+		<particle>-1,fx_B2sideglass1,-54,18,-34,70,-30,0</particle>
+		<particle>-1,fx_B2sideglass2,-54,18,-34,70,-30,0</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_4C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_P,break3</geometry>
+		<geometry>-1,V2BG_17A_B_I,break3</geometry>
+		<particle>-1,fx_B2sideglass1,-54,18,-34,70,-30,0</particle>
+		<particle>-1,fx_B2sideglass2,-54,18,-34,70,-30,0</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_5A	¶ŽÔFƒtƒƒ“ƒgEƒEƒBƒ“ƒhƒE	y‚S’iŠKz
+	<environmentattack>
+		<name>17A_5A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A2</animation>
+		<geometry>-1,V2BG_17A_B_O,break1</geometry>
+		<geometry>-1,V2BG_17A_B_M,break1</geometry>
+		<geometry>-1,V2BG_17A_B_H,break1</geometry>
+		<particle>-1,fx_B1sideglass1,-45,18,-29,-110,210,-180</particle>
+		<particle>-1,fx_B1sideglass2,-45,18,-29,-110,210,-180</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_5B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A2</animation>
+		<geometry>-1,V2BG_17A_B_O,break2</geometry>
+		<geometry>-1,V2BG_17A_B_M,break2</geometry>
+		<geometry>-1,V2BG_17A_B_H,break2</geometry>
+		<particle>-1,fx_B1sideglass1,-45,18,-29,-110,210,-180</particle>
+		<particle>-1,fx_B1sideglass2,-45,18,-29,-110,210,-180</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_5C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A2</animation>
+		<geometry>-1,V2BG_17A_B_O,break3</geometry>
+		<particle>-1,fx_B1sideglass1,-45,18,-29,-110,210,-180</particle>
+		<particle>-1,fx_B1sideglass2,-45,18,-29,-110,210,-180</particle>
+		<venueweapon> -1,5C_015A,call,V2WA_15A_21_17A</venueweapon>
+		<weaponsound>-1,5C_015A,hit</weaponsound>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_5D</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>1,V2BG_17A_B_A4</animation>
+		<geometry>-1,V2BG_17A_B_O,break4</geometry>
+		<geometry>-1,V2BG_17A_B_M,break3</geometry>
+		<geometry>-1,V2BG_17A_B_H,break3</geometry>
+		<particle>-1,fx_B1sideglass1,-45,18,-29,-110,210,-180</particle>
+		<particle>-1,fx_B1sideglass2,-45,18,-29,-110,210,-180</particle>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_6A	¶ŽÔFƒtƒƒ“ƒgEƒhƒAiƒpƒlƒ‹j	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_6A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_O,break1</geometry>
+		<geometry>-1,V2BG_17A_B_M,break1</geometry>
+		<geometry>-1,V2BG_17A_B_H,break1</geometry>
+		<particle>-1,fx_B1sideglass1,-45,18,-29,-110,210,-180</particle>
+		<particle>-1,fx_B1sideglass2,-45,18,-29,-110,210,-180</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_6B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_O,break2</geometry>
+		<geometry>-1,V2BG_17A_B_M,break2</geometry>
+		<geometry>-1,V2BG_17A_B_H,break2</geometry>
+		<particle>-1,fx_B1sideglass1,-45,18,-29,-110,210,-180</particle>
+		<particle>-1,fx_B1sideglass2,-45,18,-29,-110,210,-180</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_6C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_O,break4</geometry>
+		<geometry>-1,V2BG_17A_B_M,break3</geometry>
+		<geometry>-1,V2BG_17A_B_H,break3</geometry>
+		<particle>-1,fx_B1sideglass1,-45,18,-29,-110,210,-180</particle>
+		<particle>-1,fx_B1sideglass2,-45,18,-29,-110,210,-180</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<venueweapon> -1,5C_015A,call,V2WA_15A_21_17A</venueweapon>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_7A	¶ŽÔFƒEƒBƒ“ƒhEƒV[ƒ‹ƒh	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_7A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A6</animation>
+		<geometry>-1,V2BG_17A_B_N,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_7B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A6</animation>
+		<geometry>-1,V2BG_17A_B_N,break2</geometry>
+		<venueweapon> -1,7B_026A,call,V2WA_26A_21_17A</venueweapon>
+		<weaponsound>19,7B_026A,hit</weaponsound>
+		<geometry>-1,V2BG_17A_B_X,null</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_7C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A6</animation>
+		<geometry>-1,V2BG_17A_B_N,break3</geometry>
+		<particle>-1,fx_Bfrontglass1,-33,18,-34,235,-240,180</particle>
+		<particle>-1,fx_Bfrontglass2,-33,18,-34,235,-240,180</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_8A	¶ŽÔFƒtƒƒ“ƒgEƒNƒI[ƒ^Eƒpƒlƒ‹	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_8A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_G,break1</geometry>
+		<geometry>-1,V2BG_17A_B_R,break1</geometry>
+		<geometry>-1,V2BG_17A_B_S,break1</geometry>
+		<geometry>-1,V2BG_17A_B_T,break1</geometry>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_8B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_G,break2</geometry>
+		<geometry>-1,V2BG_17A_B_R,break2</geometry>
+		<geometry>-1,V2BG_17A_B_S,break2</geometry>
+		<geometry>-1,V2BG_17A_B_T,break2</geometry>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_8C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_G,break3</geometry>
+		<geometry>-1,V2BG_17A_B_R,break3</geometry>
+		<geometry>-1,V2BG_17A_B_S,break3</geometry>
+		<geometry>-1,V2BG_17A_B_T,break3</geometry>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_9A	¶ŽÔFƒtƒƒ“ƒgEƒ^ƒCƒ„EƒŠƒ€	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_9A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_G,break1</geometry>
+		<geometry>-1,V2BG_17A_B_R,break1</geometry>
+		<geometry>-1,V2BG_17A_B_S,break1</geometry>
+		<geometry>-1,V2BG_17A_B_T,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_9B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_G,break2</geometry>
+		<geometry>-1,V2BG_17A_B_R,break2</geometry>
+		<geometry>-1,V2BG_17A_B_S,break2</geometry>
+		<geometry>-1,V2BG_17A_B_T,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_9C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A5</animation>
+		<geometry>-1,V2BG_17A_B_G,break3</geometry>
+		<geometry>-1,V2BG_17A_B_R,break3</geometry>
+		<geometry>-1,V2BG_17A_B_S,break3</geometry>
+		<geometry>-1,V2BG_17A_B_T,break3</geometry>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_10A	¶ŽÔFƒ{ƒ“ƒlƒbƒg	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_10A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A1</animation>
+		<geometry>-1,V2BG_17A_B_A,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_10B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A1</animation>
+		<geometry>-1,V2BG_17A_B_A,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_10C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_B_A1</animation>
+		<geometry>-1,V2BG_17A_B_A,break3</geometry>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_11A	¶ŽÔFƒwƒbƒhƒ‰ƒCƒgi¶j	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_11A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_L,break1</geometry>
+		<particle>-1,fx_BLlightl1,-22,11,-17,70,35,0</particle>
+		<particle>-1,fx_BLlightl2,-22,11,-17,70,35,0</particle>
+		<particle>-1,fx_BLlightl3,-22,11,-17,70,35,0</particle>
+		<animation>-1,V2BG_17A_B_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_11B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_L,break2</geometry>
+		<particle>-1,fx_BLlightl1,-22,11,-17,70,35,0</particle>
+		<particle>-1,fx_BLlightl2,-22,11,-17,70,35,0</particle>
+		<particle>-1,fx_BLlightl3,-22,11,-17,70,35,0</particle>
+		<animation>-1,V2BG_17A_B_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_11C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_L,break3</geometry>
+		<particle>-1,fx_BLlightl1,-22,11,-17,70,35,0</particle>
+		<particle>-1,fx_BLlightl2,-22,11,-17,70,35,0</particle>
+		<particle>-1,fx_BLlightl3,-22,11,-17,70,35,0</particle>
+		<delparticle>-1,fx_BLheadlight1</delparticle>
+		<delparticle>-1,fx_BLheadlight2</delparticle>
+		<animation>-1,V2BG_17A_B_AB</animation>
+<?		<light> -1, 0, 6, 8, 1, 3, 5, 7, 1, 3, 1, 3, 2, 4, 60, 200</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_12A	¶ŽÔFƒwƒbƒhƒ‰ƒCƒgi‰Ej	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_12A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_K,break1</geometry>
+		<particle>-1,fx_BRlightl1,-13,11,-33,70,65,0</particle>
+		<particle>-1,fx_BRlightl2,-13,11,-33,70,65,0</particle>
+		<particle>-1,fx_BRlightl3,-13,11,-33,70,65,0</particle>
+		<animation>-1,V2BG_17A_B_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_12B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_K,break2</geometry>
+		<particle>-1,fx_BRlightl1,-13,11,-33,70,65,0</particle>
+		<particle>-1,fx_BRlightl2,-13,11,-33,70,65,0</particle>
+		<particle>-1,fx_BRlightl3,-13,11,-33,70,65,0</particle>
+		<animation>-1,V2BG_17A_B_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_12C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_K,break3</geometry>
+		<particle>-1,fx_BRlightl1,-13,11,-33,70,65,0</particle>
+		<particle>-1,fx_BRlightl2,-13,11,-33,70,65,0</particle>
+		<particle>-1,fx_BRlightl3,-13,11,-33,70,65,0</particle>
+		<delparticle>-1,fx_BRheadlight1</delparticle>
+		<delparticle>-1,fx_BRheadlight2</delparticle>
+		<animation>-1,V2BG_17A_B_AB</animation>
+<?		<light> -1, 0, 6, 8, 1, 3, 5, 7, 1, 3, 1, 3, 2, 4, 60, 200</light>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_13A	¶ŽÔFƒOƒŠƒ‹	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_13A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_B,break1</geometry>
+		<geometry>-1,V2BG_17A_B_C,break1</geometry>
+		<geometry>-1,V2BG_17A_B_D,break1</geometry>
+		<geometry>-1,V2BG_17A_B_E,break1</geometry>
+		<geometry>-1,V2BG_17A_B_F,break1</geometry>
+		<animation>-1,V2BG_17A_B_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_13B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_B,break2</geometry>
+		<geometry>-1,V2BG_17A_B_C,break2</geometry>
+		<geometry>-1,V2BG_17A_B_D,break2</geometry>
+		<geometry>-1,V2BG_17A_B_E,break2</geometry>
+		<geometry>-1,V2BG_17A_B_F,break2</geometry>
+		<animation>-1,V2BG_17A_B_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_13C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_B,break3</geometry>
+		<geometry>-1,V2BG_17A_B_C,break3</geometry>
+		<geometry>-1,V2BG_17A_B_D,break3</geometry>
+		<geometry>-1,V2BG_17A_B_E,break3</geometry>
+		<geometry>-1,V2BG_17A_B_F,break3</geometry>
+		<animation>-1,V2BG_17A_B_AB</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_14A	‰EŽÔFƒOƒŠƒ‹	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_14A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_C,break1</geometry>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_14B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_C,break2</geometry>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_14C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_C,break3</geometry>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_15A	‰EŽÔFƒwƒbƒhƒ‰ƒCƒgi¶j	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_15A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_D,break1</geometry>
+		<delparticle>-1,fx_ARheadlight</delparticle>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_15B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_D,break2</geometry>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_15C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_D,break3</geometry>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_16A	‰EŽÔFƒwƒbƒhƒ‰ƒCƒgi‰Ej	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_16A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_B,break1</geometry>
+		<delparticle>-1,fx_ALheadlight</delparticle>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_16B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_B,break2</geometry>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_16C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_B,break3</geometry>
+		<animation>-1,V2BG_17A_A_AB</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_17A	‰EŽÔFƒ{ƒ“ƒlƒbƒg	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_17A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A1</animation>
+		<geometry>-1,V2BG_17A_A_A,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_17B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A1</animation>
+		<geometry>-1,V2BG_17A_A_A,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_17C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A1</animation>
+		<geometry>-1,V2BG_17A_A_A,break3</geometry>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_18A	‰EŽÔFƒEƒBƒ“ƒhƒV[ƒ‹ƒh	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_18A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A6</animation>
+		<geometry>-1,V2BG_17A_A_L,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_18B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A6</animation>
+		<geometry>-1,V2BG_17A_A_L,break2</geometry>
+		<venueweapon> -1,18B_026A,call,V2WA_26A_22_17A</venueweapon>
+		<weaponsound>20,18B_026A,hit</weaponsound>
+		<geometry>-1,V2BG_17A_A_V,null</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_18C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A6</animation>
+		<geometry>-1,V2BG_17A_A_L,break3</geometry>
+		<particle>-1,fx_Afrontglass1,32,20,-35,65,300,0</particle>
+		<particle>-1,fx_Afrontglass2,32,20,-35,65,300,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_19A	‰EŽÔFƒtƒƒ“ƒgEƒNƒI[ƒ^Eƒpƒlƒ‹	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_19A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_E,break1</geometry>
+		<geometry>-1,V2BG_17A_A_I,break1</geometry>
+		<geometry>-1,V2BG_17A_A_P,break1</geometry>
+		<geometry>-1,V2BG_17A_A_Q,break1</geometry>
+		<geometry>-1,V2BG_17A_A_R,break1</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_19B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_E,break2</geometry>
+		<geometry>-1,V2BG_17A_A_I,break2</geometry>
+		<geometry>-1,V2BG_17A_A_P,break2</geometry>
+		<geometry>-1,V2BG_17A_A_Q,break2</geometry>
+		<geometry>-1,V2BG_17A_A_R,break2</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_19C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_E,break3</geometry>
+		<geometry>-1,V2BG_17A_A_I,break3</geometry>
+		<geometry>-1,V2BG_17A_A_P,break3</geometry>
+		<geometry>-1,V2BG_17A_A_Q,break3</geometry>
+		<geometry>-1,V2BG_17A_A_R,break3</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_20A	‰EŽÔFƒtƒƒ“ƒgEƒ^ƒCƒ„EƒŠƒ€	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_20A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A5</animation>
+		<geometry>-1,V2BG_17A_A_E,break1</geometry>
+		<geometry>-1,V2BG_17A_A_I,break1</geometry>
+		<geometry>-1,V2BG_17A_A_P,break1</geometry>
+		<geometry>-1,V2BG_17A_A_Q,break1</geometry>
+		<geometry>-1,V2BG_17A_A_R,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_20B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A5</animation>
+		<geometry>-1,V2BG_17A_A_E,break2</geometry>
+		<geometry>-1,V2BG_17A_A_I,break2</geometry>
+		<geometry>-1,V2BG_17A_A_P,break2</geometry>
+		<geometry>-1,V2BG_17A_A_Q,break2</geometry>
+		<geometry>-1,V2BG_17A_A_R,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_20C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A5</animation>
+		<geometry>-1,V2BG_17A_A_E,break3</geometry>
+		<geometry>-1,V2BG_17A_A_I,break3</geometry>
+		<geometry>-1,V2BG_17A_A_P,break3</geometry>
+		<geometry>-1,V2BG_17A_A_Q,break3</geometry>
+		<geometry>-1,V2BG_17A_A_R,break3</geometry>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_21A	‰EŽÔFƒtƒƒ“ƒgEƒEƒBƒ“ƒhƒEy‚S’iŠKz
+	<environmentattack>
+		<name>17A_21A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A2</animation>
+		<geometry>-1,V2BG_17A_A_K,break1</geometry>
+		<geometry>-1,V2BG_17A_A_F,break1</geometry>
+		<geometry>-1,V2BG_17A_A_M,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_21B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A2</animation>
+		<geometry>-1,V2BG_17A_A_M,break2</geometry>
+		<geometry>-1,V2BG_17A_A_K,break2</geometry>
+		<geometry>-1,V2BG_17A_A_F,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_21C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A2</animation>
+		<geometry>-1,V2BG_17A_A_M,break3</geometry>
+		<geometry>-1,V2BG_17A_A_K,break3</geometry>
+		<geometry>-1,V2BG_17A_A_F,break3</geometry>
+		<particle>-1,fx_A1sideglass1,45,20,-28,90,30,0</particle>
+		<particle>-1,fx_A1sideglass2,45,20,-28,90,30,0</particle>
+		<venueweapon> -1,23C_015A,call,V2WA_15B_22_17A</venueweapon>
+		<weaponsound>-1,23C_015A,hit</weaponsound>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_21D</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A3</animation>
+		<geometry>-1,V2BG_17A_A_M,break4</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_22A	‰EŽÔFƒtƒƒ“ƒgEƒhƒAiƒpƒlƒ‹jy‚R’iŠKz
+	<environmentattack>
+		<name>17A_22A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_K,break1</geometry>
+		<geometry>-1,V2BG_17A_A_F,break1</geometry>
+		<geometry>-1,V2BG_17A_A_M,break1</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_22B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_M,break2</geometry>
+		<geometry>-1,V2BG_17A_A_K,break2</geometry>
+		<geometry>-1,V2BG_17A_A_F,break2</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_22C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_M,break3</geometry>
+		<geometry>-1,V2BG_17A_A_K,break3</geometry>
+		<geometry>-1,V2BG_17A_A_F,break3</geometry>
+		<particle>-1,fx_A1sideglass1,45,20,-28,90,30,0</particle>
+		<particle>-1,fx_A1sideglass2,45,20,-28,90,30,0</particle>
+		<venueweapon> -1,23C_015A,call,V2WA_15B_22_17A</venueweapon>
+		<weaponsound>-1,23C_015A,hit</weaponsound>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_23A	‰EŽÔFƒŠƒAEƒEƒBƒ“ƒhƒE	y‚S’iŠKz
+	<environmentattack>
+		<name>17A_23A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A2</animation>
+		<geometry>-1,V2BG_17A_A_N,break1</geometry>
+		<geometry>-1,V2BG_17A_A_G,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_23B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A2</animation>
+		<geometry>-1,V2BG_17A_A_N,break2</geometry>
+		<geometry>-1,V2BG_17A_A_G,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_23C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A2</animation>
+		<geometry>-1,V2BG_17A_A_N,break3</geometry>
+		<geometry>-1,V2BG_17A_A_G,break3</geometry>
+		<particle>-1,fx_A2sideglass1,55,20,-34,90,30,0</particle>
+		<particle>-1,fx_A2sideglass2,55,20,-34,90,30,0</particle>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_24A	‰EŽÔFƒŠƒAEƒhƒAiƒpƒlƒ‹jy‚R’iŠKz
+	<environmentattack>
+		<name>17A_24A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_N,break1</geometry>
+		<geometry>-1,V2BG_17A_A_G,break1</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_24B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_N,break2</geometry>
+		<geometry>-1,V2BG_17A_A_G,break2</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_24C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_N,break3</geometry>
+		<geometry>-1,V2BG_17A_A_G,break3</geometry>
+		<particle>-1,fx_A2sideglass1,55,20,-34,90,30,0</particle>
+		<particle>-1,fx_A2sideglass2,55,20,-34,90,30,0</particle>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_25A	‰EŽÔFƒŠƒAEƒNƒI[ƒ^[Eƒpƒlƒ‹y‚R’iŠKz
+	<environmentattack>
+		<name>17A_25A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_H,break1</geometry>
+		<geometry>-1,V2BG_17A_A_J,break1</geometry>
+		<geometry>-1,V2BG_17A_A_S,break1</geometry>
+		<geometry>-1,V2BG_17A_A_T,break1</geometry>
+		<geometry>-1,V2BG_17A_A_U,break1</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_25B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_H,break2</geometry>
+		<geometry>-1,V2BG_17A_A_J,break2</geometry>
+		<geometry>-1,V2BG_17A_A_S,break2</geometry>
+		<geometry>-1,V2BG_17A_A_T,break2</geometry>
+		<geometry>-1,V2BG_17A_A_U,break2</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_25C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_H,break3</geometry>
+		<geometry>-1,V2BG_17A_A_J,break3</geometry>
+		<geometry>-1,V2BG_17A_A_S,break3</geometry>
+		<geometry>-1,V2BG_17A_A_T,break3</geometry>
+		<geometry>-1,V2BG_17A_A_U,break3</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_26A	‰EŽÔFƒŠƒAEƒ^ƒCƒ„EƒŠƒ€	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_26A</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A5</animation>
+		<geometry>-1,V2BG_17A_A_H,break1</geometry>
+		<geometry>-1,V2BG_17A_A_J,break1</geometry>
+		<geometry>-1,V2BG_17A_A_S,break1</geometry>
+		<geometry>-1,V2BG_17A_A_T,break1</geometry>
+		<geometry>-1,V2BG_17A_A_U,break1</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_26B</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A5</animation>
+		<geometry>-1,V2BG_17A_A_H,break2</geometry>
+		<geometry>-1,V2BG_17A_A_J,break2</geometry>
+		<geometry>-1,V2BG_17A_A_S,break2</geometry>
+		<geometry>-1,V2BG_17A_A_T,break2</geometry>
+		<geometry>-1,V2BG_17A_A_U,break2</geometry>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_26C</name>
+<?		<cameraoff>0</cameraoff>
+		<animation>0,V2BG_17A_A_A5</animation>
+		<geometry>-1,V2BG_17A_A_H,break3</geometry>
+		<geometry>-1,V2BG_17A_A_J,break3</geometry>
+		<geometry>-1,V2BG_17A_A_S,break3</geometry>
+		<geometry>-1,V2BG_17A_A_T,break3</geometry>
+		<geometry>-1,V2BG_17A_A_U,break3</geometry>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_27A	¶ŽÔFŒã—Öã‚ÌƒTƒCƒhƒKƒ‰ƒX	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_27A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_Q,break1</geometry>
+		<particle>-1,fx_B3sideglass1,-66,18,-41,70,-30,0</particle>
+		<particle>-1,fx_B3sideglass2,-66,18,-41,70,-30,0</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_27B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_Q,break2</geometry>
+		<particle>-1,fx_B3sideglass1,-66,18,-41,70,-30,0</particle>
+		<particle>-1,fx_B3sideglass2,-66,18,-41,70,-30,0</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_27C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_B_Q,break3</geometry>
+		<particle>-1,fx_B3sideglass1,-66,18,-41,70,-30,0</particle>
+		<particle>-1,fx_B3sideglass2,-66,18,-41,70,-30,0</particle>
+		<animation>-1,V2BG_17A_B_AD</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+
+	<?	17A_28A	‰EŽÔFŒã—Öã‚ÌƒTƒCƒhƒKƒ‰ƒX	y‚R’iŠKz
+	<environmentattack>
+		<name>17A_28A</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_O,break1</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_28B</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_O,break2</geometry>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,hit	</sound>
+	</environmentattack>
+
+	<environmentattack>
+		<name>17A_28C</name>
+<?		<cameraoff>0</cameraoff>
+		<geometry>-1,V2BG_17A_A_O,break3</geometry>
+		<particle>-1,fx_A3sideglass1,66,20,-40,90,30,0</particle>
+		<particle>-1,fx_A3sideglass2,66,20,-40,90,30,0</particle>
+		<animation>-1,V2BG_17A_A_AD</animation>
+		<sound>-1,break	</sound>
+	</environmentattack>
+
+
+</stageenvironment>
+
+
+
+<stageweapon>
+	<drop>15A</drop>
+	<drop>26B</drop>
+	<drop>26A</drop>
+	<drop>15B</drop>
+	<drop>13A</drop>
+
+	<weakcatch>29A</weakcatch>
+	<strongcatch>08A</strongcatch>
+
+	<life>75</life>
+	<life>50</life>
+	<life>25</life>
+
+	<time>2,20</time>
+
+	<pass>04A,50</pass>
+	<pass>06A,40</pass>
+	<pass>06B,10</pass>
+
+	<limit>3</limit>
+
+</stageweapon>
+
+
+<crowdgroup>
+	<crowdgroupnormalnum>10</crowdgroupnormalnum>
+	<crowdgroupreducednum>10</crowdgroupreducednum>
+</crowdgroup>
+
+
+<crowdsmodelratio>
+	<sex>80,20</sex>
+	<class>10,90</class>
+	<seasonal>90,10</seasonal>
+	<racial>90,10</racial>
+	<brightness>0,50,50</brightness>
+	<temperature>50,50</temperature>
+	<vividness>20,80</vividness>
+</crowdsmodelratio>
+
+
+<crowdvoltage>
+	<default>75</default>
+	<negative>50</negative>
+	<decrease>-0.03</decrease>
+	<strike>3</strike>
+	<throw>3</throw>
+
+	<encourage>0,50</encourage>
+	<cheer>50,100</cheer>
+	<catchweapon>20</catchweapon>
+</crowdvoltage>
+
+
+
+<camera>	
+	<lowfov>	45	</lowfov>
+	<lowangle>	18	</lowangle>
+	<lowoffset>	-32	</lowoffset>
+	<highfov>	46	</highfov>
+	<highangle>	36	</highangle>
+	<highoffset>	-30	</highoffset>
+	<changepos>	6	</changepos>
+	<upcamera>	4.0	</upcamera>
+</camera>	
+
+
+
+<?<defaultlighting>
+<?	<flicker> 0, 3, 5, 5, 10, 10, 15, 60, 120</flicker>
+<?</defaultlighting>
+

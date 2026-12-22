@@ -1,0 +1,30 @@
+<? V2BG_00B ?>
+
+
+<stageenvironment>
+	<?	
+	<environmentattack>
+		<name>	</name>
+		<geometry>-1,	</geometry>
+		<particle>-1,	</particle>
+		<particle>-1,	</particle>
+	</environmentattack>
+
+
+
+
+
+
+</stageenvironment>
+
+
+
+<crowdsmodelratio>
+	<sex>90,10</sex>
+	<class>20,80</class>
+	<seasonal>20,80</seasonal>
+	<racial>40,60</racial>
+	<brightness>20,80,0</brightness>
+	<temperature>80,20</temperature>
+	<vividness>0,100</vividness>
+</crowdsmodelratio>

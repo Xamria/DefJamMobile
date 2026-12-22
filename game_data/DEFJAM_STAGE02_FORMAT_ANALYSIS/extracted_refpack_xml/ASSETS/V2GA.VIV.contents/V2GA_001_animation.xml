@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<list>
+	<name>V2GA_001</name>
+	<count>1</count>
+	<animation>
+		<type>chain</type>
+		<count>1</count>
+		<name>V2GA_001</name>
+	</animation>
+</list>

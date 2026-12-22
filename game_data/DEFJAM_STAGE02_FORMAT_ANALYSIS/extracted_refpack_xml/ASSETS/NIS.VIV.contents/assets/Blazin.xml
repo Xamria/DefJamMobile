@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<blazin>
+	<count>4</count>
+	<shot1>
+		<name>BT1_01</name>
+	</shot1>
+	<shot2>
+		<name>BT2_01</name>
+		<name>BT2_02</name>
+		<name>BT2_03</name>
+		<name>BT2_04</name>
+	</shot2>
+	<shot3>
+		<name>BT3_01</name>
+		<name>BT3_02</name>
+		<name>BT3_03</name>
+		<name>BT3_04</name>
+	</shot3>
+	<shot4>
+		<name>BT4C01</name>
+	</shot4>
+</blazin>

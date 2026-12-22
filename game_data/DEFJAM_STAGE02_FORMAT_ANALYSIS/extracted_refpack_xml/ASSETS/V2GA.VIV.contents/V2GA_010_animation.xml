@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<list>
+	<name>V2GA_010</name>
+	<count>3</count>
+	<animation>
+		<type>chain</type>
+		<count>5</count>
+		<name>V2GA_011</name>
+		<name>V2GA_012</name>
+		<name>V2GA_013</name>
+		<name>V2GA_014</name>
+		<name>V2GA_015</name>
+	</animation>
+	<animation>
+		<type>chain</type>
+		<count>4</count>
+		<name>V2GA_011</name>
+		<name>V2GA_013</name>
+		<name>V2GA_014</name>
+		<name>V2GA_015</name>
+	</animation>
+	<animation>
+		<type>chain</type>
+		<count>4</count>
+		<name>V2GA_011</name>
+		<name>V2GA_013</name>
+		<name>V2GA_014</name>
+		<name>V2GA_015</name>
+	</animation>
+</list>

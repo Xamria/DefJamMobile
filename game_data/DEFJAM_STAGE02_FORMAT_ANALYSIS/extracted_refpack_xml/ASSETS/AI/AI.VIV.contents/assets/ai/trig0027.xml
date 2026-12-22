@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<trigger_list>
+<trigger>
+<test>BLAZIN</test>
+<param>0</param>
+<test2>TIME_GREATER</test2>
+<param2>150</param2>
+<test3>OPPHEALTH_LESS</test3>
+<param3>20</param3>
+<variety>4</variety>
+<behavior>Blazin Attack</behavior>
+<tendency>3</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>MOMENTUM_GREATER</test>
+<param>99</param>
+<test2>TIME_GREATER</test2>
+<param2>150</param2>
+<test3>OPPHEALTH_LESS</test3>
+<param3>20</param3>
+<variety>1</variety>
+<behavior>Appeal to Blazin</behavior>
+<tendency>3</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>TIME_GREATER</test>
+<param>150</param>
+<test2>OPPHEALTH_LESS</test2>
+<param2>20</param2>
+<variety>4</variety>
+<behavior>Aggressive Attack</behavior>
+<tendency>3</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>BLAZIN</test>
+<param>0</param>
+<variety>4</variety>
+<behavior>Blazin Attack</behavior>
+<tendency>3</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>MOMENTUM_GREATER</test>
+<param>99</param>
+<variety>1</variety>
+<behavior>Appeal to Blazin</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>OPPBLAZIN</test>
+<param>0</param>
+<variety>5</variety>
+<behavior>Avoid</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>OPPSUBIMMINENT</test>
+<param>0</param>
+<variety>2</variety>
+<behavior>Aggressive Attack</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>SUBIMMINENT</test>
+<param>0</param>
+<variety>3</variety>
+<behavior>Cautious Attack</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>TARGET_CHANGE</test>
+<param>0</param>
+<variety>1</variety>
+<behavior>Target Change Normal</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>OPPHEALTH_LESS</test>
+<param>20</param>
+<variety>1</variety>
+<behavior>Aggressive Attack</behavior>
+<tendency>2</tendency>
+<Attribute>2</Attribute>
+</trigger>
+<trigger>
+<test>ALLHEALTH_LESS</test>
+<param>20</param>
+<variety>1</variety>
+<behavior>Rescue Ally</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>OPPWEAPON_USE</test>
+<param>0</param>
+<variety>1</variety>
+<behavior>Counter Attack</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>OPPHEALTH_LESS</test>
+<param>20</param>
+<variety>1</variety>
+<behavior>Seek Weapon</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>HEALTH_LESS</test>
+<param>20</param>
+<variety>3</variety>
+<behavior>Cautious Attack</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>TIME_LESS</test>
+<param>30</param>
+<variety>1</variety>
+<behavior>Aggressive Attack</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+<test>OPPHEALTH_LESS</test>
+<param>10</param>
+<variety>1</variety>
+<behavior>Normal</behavior>
+<tendency>3</tendency>
+<Attribute>0</Attribute>
+</trigger>
+<trigger>
+<test>ALWAYS</test>
+<param>0</param>
+<variety>1</variety>
+<behavior>Normal</behavior>
+<tendency>0</tendency>
+<Attribute>0</Attribute>
+</trigger>
+</trigger_list>
