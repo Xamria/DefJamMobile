@@ -140,9 +140,9 @@ func _make_fighter(label: String, color: Color, pos: Vector3) -> Dictionary:
     name_tag.font_size = 30
     name_tag.modulate = Color.WHITE
     root.add_child(name_tag)
-    return {"root": root, "base": color, "body": root.get_child(0), "tag": name_tag, "stun": 0.0}
+    return {"root": root, "base": color, "body": root.get_child(0), "left_arm": left_arm, "right_arm": right_arm, "tag": name_tag, "stun": 0.0}
 
-func _add_capsule(parent: Node3D, pos: Vector3, radius: float, height: float, mat: Material, rot := Vector3.ZERO) -> void:
+func _add_capsule(parent: Node3D, pos: Vector3, radius: float, height: float, mat: Material, rot := Vector3.ZERO) -> MeshInstance3D:
     var mesh := MeshInstance3D.new()
     var shape := CapsuleMesh.new()
     shape.radius = radius
@@ -232,7 +232,7 @@ func _attack(attacker: Dictionary, defender: Dictionary, heavy: bool) -> void:
     else:
         status_label.text = "HIT" if dist <= ATTACK_RANGE else "MISS"
 
-func _update_fighter_visual(fighter: Dictionary, flash: float) -> void:
+func _animate_attack(fighter: Dictionary, heavy: bool) -> void:\n    var arm: Node3D = fighter.right_arm\n    var start := arm.rotation\n    var swing := Vector3(-1.0 if heavy else -0.72, 0.0, 0.0)\n    var tween := create_tween()\n    tween.tween_property(arm, "rotation", start + swing, 0.09)\n    tween.tween_property(arm, "rotation", start, 0.18)\n\nfunc _update_fighter_visual(fighter: Dictionary, flash: float) -> void:
     var mat: StandardMaterial3D = fighter.body.material_override
     mat.albedo_color = Color.WHITE if flash > 0.0 else fighter.base
 
