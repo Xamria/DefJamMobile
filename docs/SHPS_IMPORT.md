@@ -32,7 +32,9 @@ Use a fresh output directory for each source file.
 - Directory starts at \`0x18\`; each entry is an 8-byte record containing a
   four-byte ASCII name and a little-endian 32-bit offset.
 - \`plNN\` records are sorted by offset. A block ends at the next PL offset,
-  or at the end of the decoded container for the final block.
+  or at the end of the decoded container for the final block. The EAGL attachment begins at `0x420` inside the PL block; the audited
+block variants produce 352-byte trailers for 1408-byte blocks and 256-byte
+trailers for 1312-byte blocks.
 
 These rules are grounded in the completed Stage 02 PASS73/74/76 reports. The
 full audit decoded 5,609 SHPS files successfully and recorded 3,386 PL entries.
