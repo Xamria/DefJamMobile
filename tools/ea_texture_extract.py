@@ -168,8 +168,10 @@ def extract_type2_textures(input_path: Path, output_dir: Path) -> dict[str, Any]
 
         width, height = header["width"], header["height"]
         image_data = block[16:header["declared_block_size"]]
-        expected_size = width * height
-        if len(image_data) != expected_size:
+        row_stride = (width + 3) & ~3
+        pixel_storage_size = row_stride * height
+        expected_stored_size = (pixel_storage_size + 15) & ~15
+        if len(image_data) != expected_stored_size:
             continue
 
         palette, palette_info = _read_attached_rgba_palette(
@@ -183,10 +185,21 @@ def extract_type2_textures(input_path: Path, output_dir: Path) -> dict[str, Any]
         image_flags = int.from_bytes(block[12:14], "little")
         image_swizzled = bool(image_flags & 0x2000)
         if image_swizzled:
-            image_data = unswizzle_ps2_8bpp(image_data, width, height)
+            if row_stride != width:
+                raise ShpsFormatError(
+                    "Swizzled type-2 images with padded row stride are not yet supported"
+                )
+            image_pixels = unswizzle_ps2_8bpp(
+                image_data[:pixel_storage_size], width, height
+            )
+        else:
+            image_pixels = b"".join(
+                image_data[y * row_stride:y * row_stride + width]
+                for y in range(height)
+            )
 
         rgba = bytearray(width * height * 4)
-        for index, palette_index in enumerate(image_data):
+        for index, palette_index in enumerate(image_pixels):
             src = palette_index * 4
             rgba[index * 4:index * 4 + 4] = palette[src:src + 4]
 
@@ -203,6 +216,9 @@ def extract_type2_textures(input_path: Path, output_dir: Path) -> dict[str, Any]
             "width": width,
             "height": height,
             "image_data_size": len(image_data),
+            "row_stride": row_stride,
+            "pixel_storage_size": pixel_storage_size,
+            "trailing_alignment_size": len(image_data) - pixel_storage_size,
             "image_swizzled": image_swizzled,
             "palette": palette_info,
             "png": name,
