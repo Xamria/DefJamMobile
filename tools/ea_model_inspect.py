@@ -187,7 +187,7 @@ def inspect_model(input_path: Path, output_dir: Path) -> dict[str, Any]:
         "data_section_file": data_path.name,
     }
     (output_dir / "ea_model_manifest.json").write_text(
-        json.dumps(manifest, indent=2, ensure_ascii=False) + "\\n",
+        json.dumps(manifest, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
     (output_dir / "model.elf").write_bytes(decoded)
