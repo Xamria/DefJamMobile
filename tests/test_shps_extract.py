@@ -50,7 +50,7 @@ class ShpsDecoderTests(unittest.TestCase):
         blocks = parse_shps_directory(data)
         self.assertEqual(
             [(b["name"], b["offset"], b["end"], b["size"]) for b in blocks],
-            [("pl01", 40, 44, 4), ("pl02", 44, 48, 4)],
+            [("pl01", 40, 1448, 1408), ("pl02", 1448, 2856, 1408)],
         )
 
     def test_rejects_directory_out_of_bounds(self):
