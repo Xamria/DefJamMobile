@@ -14,7 +14,8 @@ from tools.shps_extract import (
 def make_shps() -> bytes:
     # Two PL records; the first models the validated EAGL trailer at +0x420.
     data = bytearray(40 + 1408 + 1408)
-    data[:4] = b"G359"
+    data[:4] = b"SHPS"
+    data[12:16] = b"G359"
     struct.pack_into("<II", data, 4, len(data), 2)
     data[24:28] = b"pl01"
     struct.pack_into("<I", data, 28, 40)
@@ -39,9 +40,9 @@ def literal_refpack(data: bytes) -> bytes:
 
 class ShpsDecoderTests(unittest.TestCase):
     def test_decodes_literal_refpack(self):
-        raw = literal_refpack(b"G359")
+        raw = literal_refpack(b"SHPS")
         decoded, consumed, trailing = decode_refpack(raw)
-        self.assertEqual(decoded, b"G359")
+        self.assertEqual(decoded, b"SHPS")
         self.assertEqual(consumed, len(raw))
         self.assertEqual(trailing, 0)
 
@@ -56,6 +57,12 @@ class ShpsDecoderTests(unittest.TestCase):
     def test_rejects_directory_out_of_bounds(self):
         data = bytearray(make_shps())
         struct.pack_into("<I", data, 8, 100)
+        with self.assertRaises(ShpsFormatError):
+            parse_shps_directory(bytes(data))
+
+    def test_rejects_wrong_g359_directory_id(self):
+        data = bytearray(make_shps())
+        data[12:16] = b"NOPE"
         with self.assertRaises(ShpsFormatError):
             parse_shps_directory(bytes(data))
 
@@ -91,7 +98,8 @@ class ShpsDecoderTests(unittest.TestCase):
     def test_extracts_short_1312_byte_pl_trailer(self):
         # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
         data = bytearray(24 + 8 + 1312)
-        data[:4] = b"G359"
+        data[:4] = b"SHPS"
+        data[12:16] = b"G359"
         struct.pack_into("<II", data, 4, len(data), 1)
         data[24:28] = b"pl01"
         struct.pack_into("<I", data, 28, 32)
