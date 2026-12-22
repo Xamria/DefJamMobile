@@ -73,15 +73,19 @@ python tools/ea_texture_extract.py path/to/sample.shps build/textures/sample
 It parses the full SHPS directory (including non-PL entries), locates EA type-2
 8bpp image records, reads their attached type-33/type-59 RGBA8888 palettes,
 applies the PS2 256-color palette ordering when the palette swizzle flag is set,
-converts GS alpha values (0..128, where 128 is opaque) to PNG alpha (0..255),
-and writes RGBA PNG files plus `ea_texture_manifest.json`. Unsupported image
+handles 4-byte row alignment and 16-byte image-block alignment, converts GS
+alpha values (0..128, where 128 is opaque) to PNG alpha (0..255), and writes
+RGBA PNG files plus `ea_texture_manifest.json`. Unsupported image
 types are skipped rather than guessed.
 
 A real repository sample has a `0000` image entry with type `0x02`, dimensions
 108 × 28, 3024 indexed bytes, and an attached 1024-byte type-`0x21` RGBA8888
 palette. Its palette swizzle flag is set; the image entry's swizzle flag is not. PS2
 palette alpha is scaled from the GS 0..128 range before PNG export.
-The real-sample regression test exercises this complete extraction path.
+The real-sample regression test exercises this complete extraction path across
+all 23 audited SHPS samples. In particular, the 52 × 22 and 35 × 58 samples
+confirm row stride `align4(width)` and stored image size `align16(row_stride × height)`;
+trailing alignment bytes are not treated as pixels.
 
 ## Scope boundary
 
