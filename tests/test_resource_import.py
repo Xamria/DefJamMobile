@@ -9,12 +9,6 @@ from tools.resource_import import ArchiveFormatError, read_archive_index, _safe_
 def make_bigf(path: Path, entries: list[tuple[str, bytes]]) -> None:
     # The documented Def Jam BIGF layout has a 24-byte header. The first
     # entry's offset/size live at 0x10/0x14; later pairs precede each name.
-    directory = bytearray(24)
-    directory[0:4] = b"BIGF"
-    struct.pack_into("<I", directory, 4, 0)
-    struct.pack_into(">I", directory, 8, len(entries))
-    struct.pack_into(">I", directory, 12, 24)
-
     name_records = []
     cursor = 24
     for index, (name, payload) in enumerate(entries):
@@ -24,10 +18,15 @@ def make_bigf(path: Path, entries: list[tuple[str, bytes]]) -> None:
         name_records.append((cursor, encoded, payload))
         cursor += len(encoded)
 
-    payload_offset = cursor
+    directory = bytearray(cursor)
+    directory[0:4] = b"BIGF"
+    struct.pack_into("<I", directory, 4, 0)
+    struct.pack_into(">I", directory, 8, len(entries))
+    struct.pack_into(">I", directory, 12, 24)
+
     payloads = bytearray()
     for index, (name_offset, encoded, payload) in enumerate(name_records):
-        offset = payload_offset + len(payloads)
+        offset = cursor + len(payloads)
         if index == 0:
             struct.pack_into(">I", directory, 16, offset)
             struct.pack_into(">I", directory, 20, len(payload))
@@ -35,13 +34,8 @@ def make_bigf(path: Path, entries: list[tuple[str, bytes]]) -> None:
             previous_end = name_records[index - 1][0] + len(name_records[index - 1][1])
             struct.pack_into(">I", directory, previous_end, offset)
             struct.pack_into(">I", directory, previous_end + 4, len(payload))
+        directory[name_offset:name_offset + len(encoded)] = encoded
         payloads.extend(payload)
-
-    for name_offset, encoded, _payload in name_records:
-        end = name_offset + len(encoded)
-        if len(directory) < end:
-            directory.extend(b"\0" * (end - len(directory)))
-        directory[name_offset:end] = encoded
 
     total_size = len(directory) + len(payloads)
     struct.pack_into("<I", directory, 4, total_size)
