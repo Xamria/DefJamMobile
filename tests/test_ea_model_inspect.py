@@ -11,7 +11,7 @@ def _literal_refpack(data: bytes) -> bytes:
     output = bytearray(b"\x10\xfb" + len(data).to_bytes(3, "big"))
     position = 0
     while len(data) - position >= 4:
-        count = min(128, ((len(data) - position) // 4) * 4)
+        count = min(112, ((len(data) - position) // 4) * 4)
         output.append(0xE0 + (count - 4) // 4)
         output.extend(data[position:position + count])
         position += count
