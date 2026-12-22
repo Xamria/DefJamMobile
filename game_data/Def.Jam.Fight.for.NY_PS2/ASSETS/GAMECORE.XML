@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<gamecore parameter>
+
+	<momentum penalty per landed blazin move>
+		<single match>		100.0,	70.0,	60.0,	50.0,	50.0	</single match>
+		<2vs2 team>		100.0,	75.0,	65.0,	55.0,	50.0	</2vs2 team>
+		<free for all>		100.0,	80.0,	70.0,	60.0,	50.0	</free for all>
+		<team survival> 	100.0,	70.0,	60.0,	30.0,	20.0	</team survival>
+		<subway>		100.0,	75.0,	65.0,	55.0,	50.0	</subway>
+		<inferno>		100.0,	70.0,	60.0,	50.0,	50.0	</inferno>
+		<demolition>		100.0,	65.0,	55.0,	50.0,	50.0	</demolition>
+		<window>		100.0,	75.0,	65.0,	55.0,	50.0	</window>
+	</momentum penalty per landed blazin move>
+
+	<momentum scale per difficulty level>
+		<player>	1.45,	1.35,	1.25		</player>	<? easy, normal, hard ?>
+		<AI>		1.00,	1.20,	1.25		</AI>		<? easy, normal, hard ?>
+	</momentum scale per difficulty level>
+
+	<stun recovery rate>				1.35		</stun recovery rate>
+	<health recovery rate>				1.35		</health recovery rate>
+	<momentum health recovery effect>	1.0		</momentum health recovery effect>
+
+	<ground stun duration>			0.75,	2.0,	5.0	</ground stun duration>			<? min, max(sec) valid-stun(%) ?>
+	<standing stun duration>		0.5,	1.2,	30.0	</standing stun duration>		<? min, max(sec) valid-stun(%) ?>
+	<sticky point stun duration>	0.6,	2.0,	0.0	</sticky point stun duration>	<? min, max(sec) valid-stun(%) ?>
+
+	<health tank minimum level>		5.0			</health tank minimum level>	<? % of max ?>
+	<momentum expiry rate>			0.9			</momentum expiry rate>			<? % of max (1 sec) ?>
+
+	<move repetition penalty>	30.0,	60.0,	85.0,	90.0,	95.0	</move repetition penalty>		<? % penalty ?>
+
+	<stamina spend rate>		2.25		</stamina spend rate>
+	<stamina replenishment rate>	1.25		</stamina replenishment rate>
+
+	<submission duration>		7.0	</submission duration>			<? sec ?>
+	<grapple strike duration>	2.5		</grapple strike duration>		<? sec ?>
+
+	<button escape>		1.5		</button escape>
+	<button escape rate>	1.15,	1.12,	1.20,	1.10,	1.15		</button escape rate>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+
+	<normal grapple catch frame>	13.0,	13.0,	13.0,	13.0,	13.0		</normal grapple catch frame>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+	<strong grapple catch frame>	13.0,	13.0,	13.0,	15.0,	13.0		</strong grapple catch frame>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+
+	<animatioin speed tuning>
+		<normal running speed>	1.0		</normal running speed>
+		<slow running speed>	1.0		</slow running speed>
+		<strike to contact speed>		1.0,	1.0,	1.0,	1.0,	1.0		</strike to contact speed>			<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+		<strike retraction speed>		1.0,	1.0,	1.0,	1.0,	1.0		</strike retraction speed>			<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+		<strike guard after speed>		1.0,	1.0,	1.0,	1.0,	1.0		</strike guard after speed>			<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+		<strike punch speed>			0.9,	1.0,	0.95,	0.95,	1.05		</strike punch speed>				<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+		<strike kick speed>			1.0,	0.9,	0.95,	0.95,	1.05		</strike kick speed>				<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+		<normal grapple move speed>		1.1,	1.1,	1.0,	1.0,	1.1		</normal grapple move speed>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+		<strong grapple move speed>		1.1,	1.1,	1.0,	1.0,	1.1		</strong grapple move speed>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+		<diving attack speed>			1.0,	1.0,	1.0,	1.0,	1.0		</diving attack speed>				<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+	</animatioin speed tuning>
+
+	<skill effects>
+		<upper power>				0.95		</upper power>
+		<lower power>				0.95		</lower power>
+		<speed strike>				0.01		</speed strike>
+		<speed block>				0.0		</speed block>
+		<speed dash>				1.00		</speed dash>
+		<toughness damage decrease>		0.80		</toughness damage decrease>
+		<toughness health recovery>		0.5		</toughness health recovery>
+		<health base amount>			0.80		</health base amount>
+		<health recovery rate>			0.5		</health recovery rate>
+		<health stamina recovery rate>		0.5		</health stamina recovery rate>
+		<charisma>				0.3		</charisma>
+	</skill effects>
+
+	<block start frame>		10.0,	10.0,	10.0,	10.0,	5.0	</block start frame>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+	<block end frame>		3.0,	2.0,	3.0,	3.0,	2.0		</block end frame>			<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+	<block counter frame>	 11.0,	12.0,	 11.0,	 11.0,	 13.0	</block counter frame>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+	<block invalid frame>	 2.0,	1.0,	 2.0,	 2.0,	 1.0	</block invalid frame>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+
+	<style damage rate strike punch>	1.2,	0.9,	1.0,	1.1,	1.0		</style damage rate strike punch>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+	<style damage rate strike kickh>	0.9,	1.2,	1.0,	1.0,	1.0		</style damage rate strike kickh>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+	<style damage rate grapple move>	1.0,	1.0,	1.1,	1.3,	1.0		</style damage rate grapple move>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+	<style damage rate diving attack>	1.0,	1.0,	1.0,	1.3,	1.1		</style damage rate diving attack>		<? streetfighter, kickboxing, submission, wrestling, martialarts ?>
+
+	<KO slow-motion>
+		<min speed>		0.10	</min speed>
+		<max speed>		0.50	</max speed>
+		<time>			3.00	</time>			<?	sec	?>
+	</KO slow-motion>
+
+	<L stick recognized value walk>		0.4		</L stick recognized value walk>	<?	0.0 - 1.0	?>
+	<L stick recognized value shove>	0.3		</L stick recognized value shove>	<?	0.0 - 1.0	?>
+
+	<SUBWAY Train come in time>		30,		60,		5,		40	</SUBWAY Train come in time>	<?	min, max, pass dec time, max-min(sec)	?>
+
+	<fighting combo link time>		1.0		</fighting combo link time>	<?	sec	?>
+	<scorring combo link time>		6.0		</scorring combo link time>	<?	sec	?>
+
+	<catch random rate>		20.0		</catch random rate>	<?	%	?>
+
+	<pressure k1 rate>		0.25		</pressure k1 rate>
+	<pressure parameter>	1.0,	0.0,	0.2,	3.8,	0.4,	0.25		</pressure parameter>		<?	start-, end+, press-rate, radius, atk-rate, min-press-rate	?>
+
+	<start position>
+		<01A JUNKYARD - REGULAR>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-30,	-6		</1P>
+				<2P>	-20,	 6		</2P>
+				<3P>	 20,	-6		</3P>
+				<4P>	 30,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</01A JUNKYARD - REGULAR>
+
+		<01B JUNKYARD - AFTERHOURS>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-30,	-6		</1P>
+				<2P>	-20,	 6		</2P>
+				<3P>	 20,	-6		</3P>
+				<4P>	 30,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</01B JUNKYARD - AFTERHOURS>
+
+		<02A FIGHT CLUB>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</02A FIGHT CLUB>
+
+		<03A POWERPLANT>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</03A POWERPLANT>
+
+		<04A SUBWAY>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</04A SUBWAY>
+
+		<05A DRAGON HOUSE REMIX>
+			<SINGLE>
+				<1P>	-25,	 25		</1P>
+				<2P>	 25,	-25		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-22,	 12		</1P>
+				<2P>	-27,	 27		</2P>
+				<3P>	 27,	-27		</3P>
+				<4P>	 22,	-12		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-23,	-23		</1P>
+				<2P>	 23,	-23		</2P>
+				<3P>	-23,	 23		</3P>
+				<4P>	 23,	 23		</4P>
+			</FREE FOR ALL 4>
+		</05A DRAGON HOUSE REMIX>
+
+		<06A LEFRAK REMIX>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-31,	-6		</1P>
+				<2P>	-21,	 6		</2P>
+				<3P>	 13,	-6		</3P>
+				<4P>	 23,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-25,	-15		</1P>
+				<2P>	 15,	-15		</2P>
+				<3P>	 -5,	 15		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-25,	-20		</1P>
+				<2P>	 15,	-20		</2P>
+				<3P>	-25,	 20		</3P>
+				<4P>	 15,	 20		</4P>
+			</FREE FOR ALL 4>
+		</06A LEFRAK REMIX>
+
+		<07A INFERNO WAREHOUSE>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+		</07A INFERNO WAREHOUSE>
+
+		<09A D-MOB CLUB>
+			<SINGLE>
+				<1P>	-25,	 25		</1P>
+				<2P>	 25,	-25		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-20,	 10		</1P>
+				<2P>	-25,	 25		</2P>
+				<3P>	 25,	-25		</3P>
+				<4P>	 20,	-10 	</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-23,	-23		</1P>
+				<2P>	 23,	-23		</2P>
+				<3P>	-23,	 23		</3P>
+				<4P>	 23,	 23		</4P>
+			</FREE FOR ALL 4>
+		</09A D-MOB CLUB>
+
+		<09B D-MOB CLUB INTENCE>
+			<SINGLE>
+				<1P>	-25,	 25		</1P>
+				<2P>	 25,	-25		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-20,	 10		</1P>
+				<2P>	-25,	 25		</2P>
+				<3P>	 25,	-25		</3P>
+				<4P>	 20,    -10  	</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-23,	-23		</1P>
+				<2P>	 23,	-23		</2P>
+				<3P>	-23,	 23		</3P>
+				<4P>	 23,	 23		</4P>
+			</FREE FOR ALL 4>
+		</09B D-MOB CLUB INTENCE>
+
+		<10A GAUNTLET>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-25,	-10		</1P>
+				<2P>	 25,	-10		</2P>
+				<3P>	  0,	 25		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</10A GAUNTLET>
+
+		<10B GAUNTLET ANOTHER LIGHTING>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-25,	-10		</1P>
+				<2P>	 25,	-10		</2P>
+				<3P>	  0,	 25		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</10B GAUNTLET ANOTHER LIGHTING>
+
+		<11A BLAZE'S GYM>
+			<SINGLE>
+				<1P>	-25,	 25		</1P>
+				<2P>	 25,	-25		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-20,	 10		</1P>
+				<2P>	-25,	 25		</2P>
+				<3P>	 25,	-25		</3P>
+				<4P>	 20,	-10 	</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-23,	-23		</1P>
+				<2P>	 23,	-23		</2P>
+				<3P>	-23,	 23		</3P>
+				<4P>	 23,	 23		</4P>
+			</FREE FOR ALL 4>
+		</11A BLAZE'S GYM>
+
+		<12A CHOPSHOP>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-30,	-6		</1P>
+				<2P>	-20,	 6		</2P>
+				<3P>	 20,	-6		</3P>
+				<4P>	 30,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-25,	-20		</1P>
+				<2P>	 25,	-20		</2P>
+				<3P>	  0,	 25		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-30,	-30		</1P>
+				<2P>	 30,	-30		</2P>
+				<3P>	-30,	 30		</3P>
+				<4P>	 30,	 30		</4P>
+			</FREE FOR ALL 4>
+		</12A CHOPSHOP>
+
+		<13A CONSTRUCTION SITE>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</13A CONSTRUCTION SITE>
+
+		<14A CROW'S CAGE>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-23,	-23		</1P>
+				<2P>	 23,	-23		</2P>
+				<3P>	-23,	 23		</3P>
+				<4P>	 23,	 23		</4P>
+			</FREE FOR ALL 4>
+		</14A CROW'S CAGE>
+
+		<15A CROW'S OFFICE>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+		</15A CROW'S OFFICE>
+
+		<16A CROW'S ALLEY>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</16A CROW'S ALLEY>
+
+		<17A PARKADE>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+		</17A PARKADE>
+
+		<18A 50/50 WAREHOUSE>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</18A 50/50 WAREHOUSE>
+
+		<19A OLD SCHOOL CLUB>
+			<SINGLE>
+				<1P>	-18,	 8		</1P>
+				<2P>	 18,	-16		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-30,	 0		</1P>
+				<2P>	-40,	 10		</2P>
+				<3P>	 30,	 10		</3P>
+				<4P>	 40,	 20		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-40,	-35		</1P>
+				<2P>	 40,	-35		</2P>
+				<3P>	  0,	 40		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-40,	-35		</1P>
+				<2P>	 40,	-35		</2P>
+				<3P>	-35,	 40		</3P>
+				<4P>	 35,	 40		</4P>
+			</FREE FOR ALL 4>
+		</19A OLD SCHOOL CLUB>
+
+		<20A THE LIMIT CLUB>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-10		</1P>
+				<2P>	 20,	-10		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-15		</1P>
+				<2P>	 20,	-15		</2P>
+				<3P>	-20,	 25 	</3P>
+				<4P>	 20,	 25		</4P>
+			</FREE FOR ALL 4>
+		</20A THE LIMIT CLUB>
+
+		<20B THE LIMIT CLUB INTENCE>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-6		</1P>
+				<2P>	-17,	 6		</2P>
+				<3P>	 17,	-6		</3P>
+				<4P>	 27,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-10		</1P>
+				<2P>	 20,	-10		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-15		</1P>
+				<2P>	 20,	-15		</2P>
+				<3P>	-20,	 25		</3P>
+				<4P>	 20,	 25		</4P>
+			</FREE FOR ALL 4>
+		</20B THE LIMIT CLUB INTENCE>
+
+		<21A CARIBBEAN CLUB>
+			<SINGLE>
+				<1P>	-25,	-12		</1P>
+				<2P>	 25,	-12		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-27,	-12		</1P>
+				<2P>	-17,	 0		</2P>
+				<3P>	 17,	-12		</3P>
+				<4P>	 27,	 0		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-25		</1P>
+				<2P>	 20,	-25		</2P>
+				<3P>	  0,	 15		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-30		</1P>
+				<2P>	 20,	-30		</2P>
+				<3P>	-20,	 10		</3P>
+				<4P>	 20,	 10		</4P>
+			</FREE FOR ALL 4>
+		</21A CARIBBEAN CLUB>
+
+		<22A CLUB DTP>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-30,	-6		</1P>
+				<2P>	-20,	 6		</2P>
+				<3P>	 20,	-6		</3P>
+				<4P>	 30,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</22A CLUB DTP>
+
+		<22B CLUB DTP REMIX>
+			<SINGLE>
+				<1P>	-25,	 0		</1P>
+				<2P>	 25,	 0		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-30,	-6		</1P>
+				<2P>	-20,	 6		</2P>
+				<3P>	 20,	-6		</3P>
+				<4P>	 30,	 6		</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	-20,	 20		</3P>
+				<4P>	 20,	 20		</4P>
+			</FREE FOR ALL 4>
+		</22B CLUB DTP REMIX>
+
+		<23A CROW'S CLUB>
+			<SINGLE>
+				<1P>	-25,	 25		</1P>
+				<2P>	 25,	-25		</2P>
+			</SINGLE>
+			<2 vs 2 TAG>
+				<1P>	-20,	 10		</1P>
+				<2P>	-25,	 25		</2P>
+				<3P>	 25,	-25		</3P>
+				<4P>	 20,	-10 	</4P>
+			</2 vs 2 TAG>
+			<FREE FOR ALL 3>
+				<1P>	-20,	-20		</1P>
+				<2P>	 20,	-20		</2P>
+				<3P>	  0,	 20		</3P>
+			</FREE FOR ALL 3>
+			<FREE FOR ALL 4>
+				<1P>	-23,	-23		</1P>
+				<2P>	 23,	-23		</2P>
+				<3P>	-23,	 23 	</3P>
+				<4P>	 23,	 23		</4P>
+			</FREE FOR ALL 4>
+		</23A CROW'S CLUB>
+	</start position>
+
+</gamecore parameter>
