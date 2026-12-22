@@ -97,8 +97,9 @@ def decode_refpack(data: bytes, max_output: int = MAX_OUTPUT) -> tuple[bytes, in
     return bytes(out), src, len(data) - src
 
 
-def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
-    if (len(data) < 24 or data[:4] != SHPS_MAGIC
+def parse_shps_entries(data: bytes) -> list[dict[str, Any]]:
+    """Parse every 8-byte SHPS directory record (directory begins at 0x10)."""
+    if (len(data) < 16 or data[:4] != SHPS_MAGIC
             or data[12:16] != SHPS_DIRECTORY_ID):
         raise ShpsFormatError("Decoded data does not have a valid SHPS/G359 header")
 
@@ -124,30 +125,35 @@ def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
         offset = struct.unpack_from("<I", data, pos + 4)[0]
         entries.append({"index": index, "name": name, "offset": offset})
 
-    pl_entries = [
-        item for item in entries
-        if len(item["name"]) == 4
-        and item["name"].startswith("pl")
-        and item["name"][2:].isdigit()
-    ]
-    pl_entries.sort(key=lambda item: item["offset"])
-
-    seen_names: set[str] = set()
+    entries.sort(key=lambda item: item["offset"])
     previous_offset = -1
-    for index, entry in enumerate(pl_entries):
+    for index, entry in enumerate(entries):
         start = entry["offset"]
-        end = pl_entries[index + 1]["offset"] if index + 1 < len(pl_entries) else len(data)
-        if entry["name"] in seen_names:
-            raise ShpsFormatError(f"Duplicate PL directory name: {entry['name']}")
+        end = entries[index + 1]["offset"] if index + 1 < len(entries) else len(data)
         if start < directory_end or start <= previous_offset or start >= end or end > len(data):
             raise ShpsFormatError(
                 f"Invalid {entry['name']} block bounds: {start}..{end}"
             )
         entry["end"] = end
         entry["size"] = end - start
-        seen_names.add(entry["name"])
         previous_offset = start
+    return entries
 
+
+def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
+    """Return PL directory entries while retaining full-directory validation."""
+    entries = parse_shps_entries(data)
+    pl_entries = [
+        item for item in entries
+        if len(item["name"]) == 4
+        and item["name"].startswith("pl")
+        and item["name"][2:].isdigit()
+    ]
+    seen_names: set[str] = set()
+    for entry in pl_entries:
+        if entry["name"] in seen_names:
+            raise ShpsFormatError(f"Duplicate PL directory name: {entry['name']}")
+        seen_names.add(entry["name"])
     return pl_entries
 
 
