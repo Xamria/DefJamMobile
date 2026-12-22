@@ -102,7 +102,7 @@ class ShpsDecoderTests(unittest.TestCase):
         entry[1:4] = (0x410).to_bytes(3, "little")
         struct.pack_into("<HH", entry, 4, 256, 1)
         entry[16:1040] = bytes(range(256)) * 4
-        entry[1040:1056] = b"TRAILING-16-BYTES"
+        entry[1040:1056] = b"TRAILING-16-BYTE"
 
         parsed = parse_ea_old_shape_entry(bytes(entry))
 
