@@ -154,13 +154,16 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
         raise ShpsFormatError("RefPack stream decoded successfully but is not SHPS")
     blocks = parse_shps_directory(decoded)
 
-    output_dir.mkdir(parents=True, exist_ok=True)
     decoded_path = output_dir / (input_path.stem + ".shps")
-    if decoded_path.exists():
-        raise FileExistsError(f"Refusing to overwrite {decoded_path}")
-    decoded_path.write_bytes(decoded)
-
     block_dir = output_dir / (input_path.stem + "_pl")
+    manifest_path = output_dir / "shps_extract_manifest.json"
+    # Preflight every fixed output before writing any data, so a collision
+    # cannot leave a partially-created extraction behind.
+    for target in (decoded_path, block_dir, manifest_path):
+        if target.exists():
+            raise FileExistsError(f"Refusing to overwrite existing output: {target}")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    decoded_path.write_bytes(decoded)
     block_dir.mkdir(exist_ok=False)
     records = []
     for block in blocks:
@@ -194,7 +197,6 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
         "pl_blocks": records,
         "note": "PL blocks are preserved raw; texture pixel decoding is a separate stage.",
     }
-    manifest_path = output_dir / "shps_extract_manifest.json"
     with manifest_path.open("x", encoding="utf-8") as stream:
         json.dump(manifest, stream, indent=2, ensure_ascii=False)
         stream.write("\n")
