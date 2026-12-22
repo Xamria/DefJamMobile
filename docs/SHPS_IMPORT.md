@@ -60,11 +60,32 @@ This does not yet associate the palette with an image entry or decode pixels.
 The other PL variants must be classified from their own headers before
 generalizing this sample's interpretation.
 
+
+## Indexed texture export
+
+The separate texture exporter consumes either a RefPack-wrapped `.ssh` file or
+a decoded `.shps` container:
+
+```sh
+python tools/ea_texture_extract.py path/to/sample.shps build/textures/sample
+```
+
+It parses the full SHPS directory (including non-PL entries), locates EA type-2
+8bpp image records, reads their attached type-33/type-59 RGBA8888 palettes,
+applies the PS2 256-color palette ordering when the palette swizzle flag is set,
+and writes RGBA PNG files plus `ea_texture_manifest.json`. Unsupported image
+types are skipped rather than guessed.
+
+A real repository sample has a `0000` image entry with type `0x02`, dimensions
+108 × 28, 3024 indexed bytes, and an attached 1024-byte type-`0x21` RGBA8888
+palette. Its palette swizzle flag is set; the image entry's swizzle flag is not.
+The real-sample regression test exercises this complete extraction path.
+
 ## Scope boundary
 
 PL blocks and EAGL attachment trailers remain byte-for-byte preserved. The
 `EAGL240` attachment is runtime texture-management data; it is **not** a
-decoded image. EA palette chunks are now identified and split, but no PNG/TGA
-or Godot texture is claimed. The next graphics stage must locate the matching
-image entries, establish their pixel format and swizzle rules, then validate a
-real rendered sample before producing Godot textures.
+decoded image. EA palette chunks and type-2 indexed images are now parsed, and the supported
+8bpp/RGBA8888 path exports PNG. Other EA image types, compressed entries,
+4bpp textures, and any additional swizzle variants remain unsupported until
+they receive their own verified fixtures.
