@@ -27,14 +27,14 @@ class ModelFormatError(ValueError):
 def _cstring(data: bytes, offset: int) -> str:
     if offset < 0 or offset >= len(data):
         raise ModelFormatError(f"String offset out of bounds: {offset}")
-    end = data.find(b"\\0", offset)
+    end = data.find(b"\0", offset)
     if end < 0:
         raise ModelFormatError("Unterminated ELF string")
     return data[offset:end].decode("utf-8", errors="replace")
 
 
 def parse_elf_object(data: bytes) -> dict[str, Any]:
-    if len(data) < 52 or data[:4] != b"\\x7fELF":
+    if len(data) < 52 or data[:4] != b"\x7fELF":
         raise ModelFormatError("Decoded object is not ELF")
     if data[4] != 1 or data[5] != 1 or data[6] != 1:
         raise ModelFormatError("Only ELF32 little-endian version-1 objects are supported")
