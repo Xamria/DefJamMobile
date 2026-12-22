@@ -41,10 +41,30 @@ full audit decoded 5,609 SHPS files successfully and recorded 3,386 PL entries.
 Some SSH files use other wrappers and are intentionally rejected by this
 RefPack-specific tool.
 
+## EA entry parsing (schema 3)
+
+The pre-EAGL region is not automatically treated as pixel data. It is preserved
+as `plNN.pre_eagl.bin` and its first 16 bytes are checked as an EA old-shape
+entry header. For a confirmed sample (`V2CP_210_0002_A01_01`, `pl01`):
+
+- entry type is `0x21` (decimal 33), an EA palette-entry type;
+- declared entry size is `0x410` (1040 bytes), including its 16-byte header;
+- width/height fields are 256 × 1;
+- the entry contains 1024 bytes of palette data;
+- 16 bytes remain between the end of that entry and the audited EAGL boundary
+  at `0x420`.
+
+The extractor only emits `.palette.bin` when the entry type is in the known EA
+palette-type set and the declared entry size is within the pre-EAGL region.
+This does not yet associate the palette with an image entry or decode pixels.
+The other PL variants must be classified from their own headers before
+generalizing this sample's interpretation.
+
 ## Scope boundary
 
-PL data and its EAGL attachment trailer are extracted raw. The `EAGL240`
-attachment identifies itself as runtime texture-management data; it is **not**
-a decoded image and is not labelled PNG/TGA. The next graphics stage must
-identify the PS2 texture payload, pixel format, dimensions, palette/swizzle
-rules and validate a real rendered sample before producing Godot textures.
+PL blocks and EAGL attachment trailers remain byte-for-byte preserved. The
+`EAGL240` attachment is runtime texture-management data; it is **not** a
+decoded image. EA palette chunks are now identified and split, but no PNG/TGA
+or Godot texture is claimed. The next graphics stage must locate the matching
+image entries, establish their pixel format and swizzle rules, then validate a
+real rendered sample before producing Godot textures.
