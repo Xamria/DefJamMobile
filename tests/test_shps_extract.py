@@ -1,3 +1,4 @@
+import json
 import struct
 import tempfile
 import zlib
@@ -272,7 +273,11 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(summary["files_with_textures"], 23)
             self.assertEqual(summary["textures_extracted"], 23)
             self.assertEqual(summary["errors"], [])
-            self.assertTrue((output / "ea_texture_batch_manifest.json").is_file())
+            batch_manifest_path = output / "ea_texture_batch_manifest.json"
+            self.assertTrue(batch_manifest_path.is_file())
+            saved_summary = json.loads(batch_manifest_path.read_text(encoding="utf-8"))
+            self.assertEqual(saved_summary["textures_extracted"], 23)
+            self.assertEqual(saved_summary["errors"], [])
             self.assertEqual(
                 len(list(output.rglob("0000_00.png"))),
                 23,
