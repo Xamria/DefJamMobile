@@ -203,11 +203,64 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
     return manifest
 
 
+def extract_tree(input_root: Path, output_root: Path) -> dict[str, Any]:
+    """Batch-extract every SSH file while preserving relative paths."""
+    if not input_root.is_dir():
+        raise NotADirectoryError(input_root)
+    sources = sorted(
+        set(input_root.rglob("*.ssh")) | set(input_root.rglob("*.SSH"))
+    )
+    summary: dict[str, Any] = {
+        "schema": 1,
+        "input_root": str(input_root),
+        "output_root": str(output_root),
+        "files_seen": len(sources),
+        "files_extracted": 0,
+        "errors": [],
+        "results": [],
+    }
+    for source in sources:
+        relative = source.relative_to(input_root)
+        destination = output_root / relative.parent / relative.stem
+        try:
+            result = extract_shps(source, destination)
+            summary["files_extracted"] += 1
+            summary["results"].append({
+                "source": relative.as_posix(),
+                "output": destination.as_posix(),
+                "pl_block_count": result["shps"]["pl_block_count"],
+            })
+        except Exception as exc:
+            summary["errors"].append({
+                "source": relative.as_posix(),
+                "error": str(exc),
+            })
+    output_root.mkdir(parents=True, exist_ok=True)
+    summary_path = output_root / "shps_batch_manifest.json"
+    if summary_path.exists():
+        raise FileExistsError(f"Refusing to overwrite {summary_path}")
+    with summary_path.open("x", encoding="utf-8") as stream:
+        json.dump(summary, stream, indent=2, ensure_ascii=False)
+        stream.write("\n")
+    return summary
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", type=Path, help="RefPack-compressed .ssh file")
-    parser.add_argument("output", type=Path, help="New or existing output directory")
+    parser.add_argument("input", type=Path,
+                        help="RefPack-compressed .ssh file or directory tree")
+    parser.add_argument("output", type=Path,
+                        help="Separate output directory; existing files are not overwritten")
     args = parser.parse_args()
+    if args.input.is_dir():
+        result = extract_tree(args.input, args.output)
+        print(json.dumps({
+            "files_seen": result["files_seen"],
+            "files_extracted": result["files_extracted"],
+            "errors": len(result["errors"]),
+        }, ensure_ascii=False, indent=2))
+        print(f"Batch manifest: {args.output / 'shps_batch_manifest.json'}")
+        return 1 if result["errors"] else 0
     result = extract_shps(args.input, args.output)
     print(json.dumps(result["shps"], ensure_ascii=False, indent=2))
     print(f"Manifest: {args.output / 'shps_extract_manifest.json'}")
