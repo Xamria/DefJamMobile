@@ -184,6 +184,15 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
         # not decoded pixel bytes.
         if (len(payload) >= EAGL_OFFSET_IN_PL + 4
                 and payload[EAGL_OFFSET_IN_PL:EAGL_OFFSET_IN_PL + 4] == b"EAGL"):
+            texture_payload = payload[:EAGL_OFFSET_IN_PL]
+            payload_path = block_dir / f'{block["name"]}.payload.bin'
+            with payload_path.open("xb") as stream:
+                stream.write(texture_payload)
+            record["payload"] = {
+                "size": len(texture_payload),
+                "file": payload_path.relative_to(output_dir).as_posix(),
+                "sha256": hashlib.sha256(texture_payload).hexdigest(),
+            }
             attachment = payload[EAGL_OFFSET_IN_PL:]
             attachment_path = block_dir / f'{block["name"]}.eagl.bin'
             with attachment_path.open("xb") as stream:
@@ -196,6 +205,7 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
                 "sha256": hashlib.sha256(attachment).hexdigest(),
             }
         else:
+            record["payload"] = None
             record["eagl"] = None
         records.append(record)
 
@@ -217,7 +227,7 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
             "decoded_file": decoded_path.name,
         },
         "pl_blocks": records,
-        "note": "PL blocks and EAGL attachment trailers are preserved raw; texture pixel decoding is a separate stage.",
+        "note": "PL blocks, pre-EAGL payloads and EAGL attachment trailers are preserved raw; texture pixel decoding is a separate stage.",
     }
     with manifest_path.open("x", encoding="utf-8") as stream:
         json.dump(manifest, stream, indent=2, ensure_ascii=False)
