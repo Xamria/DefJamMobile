@@ -19,6 +19,8 @@ MAX_DIRECTORY_ENTRIES = 10_000
 SHPS_MAGIC = b"SHPS"
 SHPS_DIRECTORY_ID = b"G359"
 EAGL_OFFSET_IN_PL = 1056
+EA_OLD_SHAPE_HEADER_SIZE = 16
+EA_PALETTE_ENTRY_TYPES = {33, 34, 35, 36, 41, 42, 44, 45, 46, 47, 48, 49, 50, 51, 58, 59}
 
 
 class ShpsFormatError(ValueError):
@@ -149,6 +151,28 @@ def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
     return pl_entries
 
 
+def parse_ea_old_shape_entry(data: bytes) -> dict[str, Any] | None:
+    """Read a bounded 16-byte EA old-shape entry header without decoding pixels."""
+    if len(data) < EA_OLD_SHAPE_HEADER_SIZE:
+        return None
+    entry_type = data[0]
+    declared_size = int.from_bytes(data[1:4], "little")
+    if declared_size < EA_OLD_SHAPE_HEADER_SIZE or declared_size > len(data):
+        return None
+    width, height = struct.unpack_from("<HH", data, 4)
+    return {
+        "entry_type": entry_type,
+        "entry_type_hex": f"0x{entry_type:02X}",
+        "declared_block_size": declared_size,
+        "header_size": EA_OLD_SHAPE_HEADER_SIZE,
+        "width": width,
+        "height": height,
+        "data_size": declared_size - EA_OLD_SHAPE_HEADER_SIZE,
+        "trailing_size": len(data) - declared_size,
+        "is_palette_entry": entry_type in EA_PALETTE_ENTRY_TYPES,
+    }
+
+
 def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
     if not input_path.is_file():
         raise FileNotFoundError(input_path)
@@ -186,15 +210,35 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
         # not decoded pixel bytes.
         if (len(payload) >= EAGL_OFFSET_IN_PL + 4
                 and payload[EAGL_OFFSET_IN_PL:EAGL_OFFSET_IN_PL + 4] == b"EAGL"):
-            texture_payload = payload[:EAGL_OFFSET_IN_PL]
-            payload_path = block_dir / f'{block["name"]}.payload.bin'
-            with payload_path.open("xb") as stream:
-                stream.write(texture_payload)
-            record["payload"] = {
-                "size": len(texture_payload),
-                "file": payload_path.relative_to(output_dir).as_posix(),
-                "sha256": hashlib.sha256(texture_payload).hexdigest(),
+            pre_eagl = payload[:EAGL_OFFSET_IN_PL]
+            pre_eagl_path = block_dir / f'{block["name"]}.pre_eagl.bin'
+            with pre_eagl_path.open("xb") as stream:
+                stream.write(pre_eagl)
+            record["pre_eagl_region"] = {
+                "size": len(pre_eagl),
+                "file": pre_eagl_path.relative_to(output_dir).as_posix(),
+                "sha256": hashlib.sha256(pre_eagl).hexdigest(),
             }
+            ea_entry = parse_ea_old_shape_entry(pre_eagl)
+            if ea_entry is not None:
+                record["ea_entry"] = ea_entry
+                if ea_entry["is_palette_entry"]:
+                    palette_data = pre_eagl[
+                        EA_OLD_SHAPE_HEADER_SIZE:ea_entry["declared_block_size"]
+                    ]
+                    palette_path = block_dir / f'{block["name"]}.palette.bin'
+                    with palette_path.open("xb") as stream:
+                        stream.write(palette_data)
+                    record["palette_data"] = {
+                        "size": len(palette_data),
+                        "file": palette_path.relative_to(output_dir).as_posix(),
+                        "sha256": hashlib.sha256(palette_data).hexdigest(),
+                    }
+                else:
+                    record["palette_data"] = None
+            else:
+                record["ea_entry"] = None
+                record["palette_data"] = None
             attachment = payload[EAGL_OFFSET_IN_PL:]
             attachment_path = block_dir / f'{block["name"]}.eagl.bin'
             with attachment_path.open("xb") as stream:
@@ -207,12 +251,14 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
                 "sha256": hashlib.sha256(attachment).hexdigest(),
             }
         else:
-            record["payload"] = None
+            record["pre_eagl_region"] = None
+            record["ea_entry"] = None
+            record["palette_data"] = None
             record["eagl"] = None
         records.append(record)
 
     manifest = {
-        "schema": 2,
+        "schema": 3,
         "source": str(input_path),
         "source_size": len(raw),
         "source_sha256": hashlib.sha256(raw).hexdigest(),
@@ -229,7 +275,7 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
             "decoded_file": decoded_path.name,
         },
         "pl_blocks": records,
-        "note": "PL blocks, pre-EAGL payloads and EAGL attachment trailers are preserved raw; texture pixel decoding is a separate stage.",
+        "note": "PL blocks and pre-EAGL regions are preserved raw. Recognized EA palette chunks are additionally split from their 16-byte entry headers; no image pixels are decoded by this stage.",
     }
     with manifest_path.open("x", encoding="utf-8") as stream:
         json.dump(manifest, stream, indent=2, ensure_ascii=False)
