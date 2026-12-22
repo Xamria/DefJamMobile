@@ -5,6 +5,7 @@ on:
     paths:
       - "tools/resource_import.py"
       - "tools/shps_extract.py"
+      - "tools/ea_texture_extract.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
   push:
@@ -31,3 +32,13 @@ jobs:
           python-version: "3.12"
       - name: Run importer tests
         run: python -m unittest tests.test_resource_import tests.test_shps_extract -v
+      - name: Export audited Def Jam texture sample
+        run: >-
+          python tools/ea_texture_extract.py
+          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_551_0001_A01_01.SHPS.decoded
+          build/sample-textures
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-sample-textures
+          path: build/sample-textures/
+          if-no-files-found: error
