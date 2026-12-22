@@ -1,0 +1,59 @@
+PASS126 — EQUIVALENCE CLASSES AND TABLE SYMMETRY
+Tables: 36
+Equivalence classes: 31
+Unique exact pairs: 6
+
+EQUIVALENCE CLASSES:
+Class 1: pl01
+Class 2: pl02
+Class 3: pl03
+Class 4: pl04
+Class 5: pl05
+Class 6: pl06
+Class 7: pl07
+Class 8: pl08
+Class 9: pl09
+Class 10: pl10
+Class 11: pl11
+Class 12: pl12
+Class 13: pl13
+Class 14: pl14
+Class 15: pl15
+Class 16: pl16
+Class 17: pl17
+Class 18: pl18
+Class 19: pl19, pl28
+Class 20: pl20, pl29
+Class 21: pl21, pl30, pl36
+Class 22: pl22, pl31
+Class 23: pl23
+Class 24: pl24
+Class 25: pl25
+Class 26: pl26
+Class 27: pl27
+Class 28: pl32
+Class 29: pl33
+Class 30: pl34
+Class 31: pl35
+
+EXACT PAIR TRANSFORMATIONS:
+pl19/pl28: [(2, 0, 1), (2, 1, 0)]
+pl20/pl29: [(2, 0, 1)]
+pl21/pl30: [(2, 0, 1)]
+pl21/pl36: [(1, 2, 0)]
+pl22/pl31: [(2, 0, 1)]
+pl30/pl36: [(2, 0, 1)]
+
+TABLE SELF-SYMMETRIES:
+pl01: [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)]
+pl10: [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)]
+pl11: [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)]
+pl13: [(0, 1, 2), (0, 2, 1)]
+pl14: [(0, 1, 2), (0, 2, 1)]
+pl19: [(0, 1, 2), (1, 0, 2)]
+pl28: [(0, 1, 2), (0, 2, 1)]
+pl34: [(0, 1, 2), (2, 1, 0)]
+
+SUMMARY:
+Tables with non-identity self-symmetry: 8
+Tables with identity-only symmetry: 28

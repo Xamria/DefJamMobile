@@ -1,0 +1,1902 @@
+{
+  "artficial_intelligence": [
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha10063.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha11056.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha12055.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha13074.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha14012.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha15071.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha16055.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha17060.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha18023.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha19015.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha20075.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha21044.xml",
+      "tag": "artficial_intelligence",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "tendency_list": "",
+        "trigger_list": "",
+        "Attribute_list": "",
+        "AI_difficulty": ""
+      }
+    }
+  ],
+  "tendency_list": [
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha10063.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha11056.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha12055.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha13074.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha14012.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha15071.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha16055.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha17060.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha18023.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha19015.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha20075.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha21044.xml",
+      "tag": "tendency_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    }
+  ],
+  "trigger_list": [
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha10063.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig9998",
+        "stage01": "trig9998",
+        "stage02": "trig9998",
+        "stage03": "trig9998",
+        "stage04": "trig9998",
+        "stage05": "trig9998",
+        "stage06": "trig9998",
+        "stage07": "trig9998",
+        "stage08": "trig9998",
+        "stage09": "trig9998",
+        "stage10": "trig9998",
+        "stage11": "trig9998",
+        "stage12": "trig9998",
+        "stage13": "trig9998",
+        "stage14": "trig9998",
+        "stage15": "trig9998",
+        "stage16": "trig9998",
+        "stage17": "trig9998",
+        "stage18": "trig9998",
+        "stage19": "trig9998",
+        "stage20": "trig9998",
+        "stage21": "trig9998",
+        "stage22": "trig9998",
+        "stage23": "trig9998",
+        "stage24": "trig9998",
+        "stage25": "trig9998",
+        "stage26": "trig9998",
+        "stage27": "trig9998"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha11056.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig5000",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig0022",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha12055.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig5001",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig0022",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha13074.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig5002",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig0022",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha14012.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig5003",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig0022",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha15071.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig0003",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig5006",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha16055.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig0003",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig5005",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha17060.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig0003",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig5004",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha18023.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig0003",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig5007",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha19015.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig0003",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig5008",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig0022",
+        "stage22": "trig0023",
+        "stage23": "trig0024",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha20075.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig0003",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig0022",
+        "stage22": "trig0023",
+        "stage23": "trig5015",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha21044.xml",
+      "tag": "trigger_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "stage00": "trig0001",
+        "stage01": "trig0002",
+        "stage02": "trig0003",
+        "stage03": "trig0004",
+        "stage04": "trig0005",
+        "stage05": "trig0006",
+        "stage06": "trig0007",
+        "stage07": "trig0008",
+        "stage08": "trig0009",
+        "stage09": "trig0010",
+        "stage10": "trig0011",
+        "stage11": "trig0012",
+        "stage12": "trig0013",
+        "stage13": "trig0014",
+        "stage14": "trig0015",
+        "stage15": "trig0016",
+        "stage16": "trig0017",
+        "stage17": "trig0018",
+        "stage18": "trig0019",
+        "stage19": "trig0020",
+        "stage20": "trig0021",
+        "stage21": "trig0022",
+        "stage22": "trig0023",
+        "stage23": "trig5011",
+        "stage24": "trig0025",
+        "stage25": "trig0026",
+        "stage26": "trig0027",
+        "stage27": "trig0028"
+      }
+    }
+  ],
+  "Attribute_list": [
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha10063.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha11056.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha12055.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha13074.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha14012.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha15071.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha16055.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha17060.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha18023.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha19015.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha20075.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/cha21044.xml",
+      "tag": "Attribute_list",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "easy": "",
+        "normal": "",
+        "hard": ""
+      }
+    }
+  ],
+  "tendencies": [
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0000.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "4",
+        "Attack_versus_Defend": "2",
+        "Strike_versus_Grapple": "1",
+        "Punch_versus_Kick": "1",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "1",
+        "Shove_versus_Grapple_Move": "1",
+        "Counter_Attempt_versus_Block": "5",
+        "Sticky_Grapple_versus_Strike": "5",
+        "Env_Grapple_versus_Grapple_Move": "1",
+        "Env_Attack_Frequency": "5",
+        "Weapon_Frequency": "1",
+        "Climb_Object_Frequency": "5",
+        "Running_Attack_Frequency": "3",
+        "Combo_Attack_Frequency": "5",
+        "Grapple_Defense_Proficiency": "5",
+        "Strike_Defense_Proficiency": "5",
+        "Distance_Use_Proficiency": "5",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "4",
+        "Submit_use_Proficiency": "5",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0001.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "5",
+        "Attack_versus_Defend": "1",
+        "Strike_versus_Grapple": "1",
+        "Punch_versus_Kick": "1",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "1",
+        "Shove_versus_Grapple_Move": "1",
+        "Counter_Attempt_versus_Block": "4",
+        "Sticky_Grapple_versus_Strike": "5",
+        "Env_Grapple_versus_Grapple_Move": "1",
+        "Env_Attack_Frequency": "5",
+        "Weapon_Frequency": "1",
+        "Climb_Object_Frequency": "5",
+        "Running_Attack_Frequency": "2",
+        "Combo_Attack_Frequency": "5",
+        "Grapple_Defense_Proficiency": "4",
+        "Strike_Defense_Proficiency": "5",
+        "Distance_Use_Proficiency": "5",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "1",
+        "Submit_use_Proficiency": "5",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0002.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "5",
+        "Attack_versus_Defend": "1",
+        "Strike_versus_Grapple": "1",
+        "Punch_versus_Kick": "1",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "1",
+        "Shove_versus_Grapple_Move": "1",
+        "Counter_Attempt_versus_Block": "4",
+        "Sticky_Grapple_versus_Strike": "5",
+        "Env_Grapple_versus_Grapple_Move": "1",
+        "Env_Attack_Frequency": "5",
+        "Weapon_Frequency": "1",
+        "Climb_Object_Frequency": "5",
+        "Running_Attack_Frequency": "1",
+        "Combo_Attack_Frequency": "3",
+        "Grapple_Defense_Proficiency": "3",
+        "Strike_Defense_Proficiency": "4",
+        "Distance_Use_Proficiency": "5",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "1",
+        "Submit_use_Proficiency": "5",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0003.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "4",
+        "Attack_versus_Defend": "2",
+        "Strike_versus_Grapple": "5",
+        "Punch_versus_Kick": "1",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "1",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "5",
+        "Sticky_Grapple_versus_Strike": "1",
+        "Env_Grapple_versus_Grapple_Move": "5",
+        "Env_Attack_Frequency": "1",
+        "Weapon_Frequency": "2",
+        "Climb_Object_Frequency": "5",
+        "Running_Attack_Frequency": "3",
+        "Combo_Attack_Frequency": "5",
+        "Grapple_Defense_Proficiency": "5",
+        "Strike_Defense_Proficiency": "5",
+        "Distance_Use_Proficiency": "5",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "4",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0004.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "5",
+        "Attack_versus_Defend": "1",
+        "Strike_versus_Grapple": "5",
+        "Punch_versus_Kick": "1",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "1",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "4",
+        "Sticky_Grapple_versus_Strike": "1",
+        "Env_Grapple_versus_Grapple_Move": "5",
+        "Env_Attack_Frequency": "1",
+        "Weapon_Frequency": "1",
+        "Climb_Object_Frequency": "5",
+        "Running_Attack_Frequency": "2",
+        "Combo_Attack_Frequency": "5",
+        "Grapple_Defense_Proficiency": "4",
+        "Strike_Defense_Proficiency": "5",
+        "Distance_Use_Proficiency": "5",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "1",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0005.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "5",
+        "Attack_versus_Defend": "1",
+        "Strike_versus_Grapple": "5",
+        "Punch_versus_Kick": "1",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "1",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "4",
+        "Sticky_Grapple_versus_Strike": "1",
+        "Env_Grapple_versus_Grapple_Move": "5",
+        "Env_Attack_Frequency": "1",
+        "Weapon_Frequency": "1",
+        "Climb_Object_Frequency": "5",
+        "Running_Attack_Frequency": "1",
+        "Combo_Attack_Frequency": "5",
+        "Grapple_Defense_Proficiency": "3",
+        "Strike_Defense_Proficiency": "2",
+        "Distance_Use_Proficiency": "5",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "1",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0006.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "4",
+        "Attack_versus_Defend": "2",
+        "Strike_versus_Grapple": "3",
+        "Punch_versus_Kick": "3",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "3",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "4",
+        "Sticky_Grapple_versus_Strike": "3",
+        "Env_Grapple_versus_Grapple_Move": "4",
+        "Env_Attack_Frequency": "1",
+        "Weapon_Frequency": "3",
+        "Climb_Object_Frequency": "3",
+        "Running_Attack_Frequency": "4",
+        "Combo_Attack_Frequency": "1",
+        "Grapple_Defense_Proficiency": "5",
+        "Strike_Defense_Proficiency": "5",
+        "Distance_Use_Proficiency": "3",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "3",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0007.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "5",
+        "Attack_versus_Defend": "1",
+        "Strike_versus_Grapple": "3",
+        "Punch_versus_Kick": "3",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "3",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "2",
+        "Sticky_Grapple_versus_Strike": "3",
+        "Env_Grapple_versus_Grapple_Move": "4",
+        "Env_Attack_Frequency": "1",
+        "Weapon_Frequency": "1",
+        "Climb_Object_Frequency": "3",
+        "Running_Attack_Frequency": "3",
+        "Combo_Attack_Frequency": "1",
+        "Grapple_Defense_Proficiency": "4",
+        "Strike_Defense_Proficiency": "4",
+        "Distance_Use_Proficiency": "3",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "1",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0008.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "5",
+        "Attack_versus_Defend": "1",
+        "Strike_versus_Grapple": "3",
+        "Punch_versus_Kick": "3",
+        "Strong_Punch_versus_Normal_Punch": "1",
+        "Strong_Kick_versus_Normal_Kick": "1",
+        "Strong_Grapple_versus_Normal_Grapple": "3",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "2",
+        "Sticky_Grapple_versus_Strike": "3",
+        "Env_Grapple_versus_Grapple_Move": "4",
+        "Env_Attack_Frequency": "1",
+        "Weapon_Frequency": "1",
+        "Climb_Object_Frequency": "3",
+        "Running_Attack_Frequency": "2",
+        "Combo_Attack_Frequency": "1",
+        "Grapple_Defense_Proficiency": "3",
+        "Strike_Defense_Proficiency": "2",
+        "Distance_Use_Proficiency": "3",
+        "Appeal_Frequency": "5",
+        "Blazin_Frequency": "1",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0009.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "2",
+        "Attack_versus_Defend": "3",
+        "Strike_versus_Grapple": "1",
+        "Punch_versus_Kick": "4",
+        "Strong_Punch_versus_Normal_Punch": "3",
+        "Strong_Kick_versus_Normal_Kick": "3",
+        "Strong_Grapple_versus_Normal_Grapple": "3",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "3",
+        "Sticky_Grapple_versus_Strike": "1",
+        "Env_Grapple_versus_Grapple_Move": "2",
+        "Env_Attack_Frequency": "2",
+        "Weapon_Frequency": "4",
+        "Climb_Object_Frequency": "4",
+        "Running_Attack_Frequency": "5",
+        "Combo_Attack_Frequency": "2",
+        "Grapple_Defense_Proficiency": "4",
+        "Strike_Defense_Proficiency": "3",
+        "Distance_Use_Proficiency": "2",
+        "Appeal_Frequency": "2",
+        "Blazin_Frequency": "4",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0010.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "2",
+        "Attack_versus_Defend": "2",
+        "Strike_versus_Grapple": "1",
+        "Punch_versus_Kick": "4",
+        "Strong_Punch_versus_Normal_Punch": "3",
+        "Strong_Kick_versus_Normal_Kick": "3",
+        "Strong_Grapple_versus_Normal_Grapple": "3",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "1",
+        "Sticky_Grapple_versus_Strike": "1",
+        "Env_Grapple_versus_Grapple_Move": "2",
+        "Env_Attack_Frequency": "2",
+        "Weapon_Frequency": "2",
+        "Climb_Object_Frequency": "4",
+        "Running_Attack_Frequency": "4",
+        "Combo_Attack_Frequency": "1",
+        "Grapple_Defense_Proficiency": "4",
+        "Strike_Defense_Proficiency": "3",
+        "Distance_Use_Proficiency": "2",
+        "Appeal_Frequency": "2",
+        "Blazin_Frequency": "1",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/tend0011.xml",
+      "tag": "tendencies",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "Preferred_Fighting_Distance": "1",
+        "Attack_versus_Defend": "1",
+        "Strike_versus_Grapple": "1",
+        "Punch_versus_Kick": "4",
+        "Strong_Punch_versus_Normal_Punch": "3",
+        "Strong_Kick_versus_Normal_Kick": "3",
+        "Strong_Grapple_versus_Normal_Grapple": "3",
+        "Shove_versus_Grapple_Move": "5",
+        "Counter_Attempt_versus_Block": "1",
+        "Sticky_Grapple_versus_Strike": "1",
+        "Env_Grapple_versus_Grapple_Move": "2",
+        "Env_Attack_Frequency": "2",
+        "Weapon_Frequency": "2",
+        "Climb_Object_Frequency": "4",
+        "Running_Attack_Frequency": "2",
+        "Combo_Attack_Frequency": "1",
+        "Grapple_Defense_Proficiency": "2",
+        "Strike_Defense_Proficiency": "1",
+        "Distance_Use_Proficiency": "2",
+        "Appeal_Frequency": "2",
+        "Blazin_Frequency": "1",
+        "Submit_use_Proficiency": "2",
+        "Specification_environment": "2",
+        "Counter_Use_Frequency": "3"
+      }
+    }
+  ],
+  "behavior": [
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Blazin Attack",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Appeal to Blazin",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Aggressive Attack",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Blazin Attack",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Appeal to Blazin",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Avoid",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Aggressive Attack",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Cautious Attack",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Target Change Normal",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Aggressive Attack",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Rescue Ally",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+      "tag": "behavior",
+      "attributes": {},
+      "text": "Seek Weapon",
+      "children": {}
+    }
+  ],
+  "blazin_ko": [
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "blazin_ko",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "shot": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_05A.xml",
+      "tag": "blazin_ko",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "shot": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_07A.xml",
+      "tag": "blazin_ko",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "shot": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_15A.xml",
+      "tag": "blazin_ko",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "shot": ""
+      }
+    }
+  ],
+  "animation": [
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "HBS1_01",
+        "count": "2",
+        "name": [
+          "HBS1_011",
+          "HBS1_012"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "HBS2_01",
+        "count": "2",
+        "name": [
+          "HBS2_011",
+          "HBS2_012"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "HBS1_02",
+        "count": "2",
+        "name": [
+          "HBS1_021",
+          "HBS1_022"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "HBS2_01",
+        "count": "2",
+        "name": [
+          "HBS2_011",
+          "HBS2_012"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "HBS1_03",
+        "count": "2",
+        "name": [
+          "HBS1_031",
+          "HBS1_032"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "HBS2_01",
+        "count": "2",
+        "name": [
+          "HBS2_011",
+          "HBS2_012"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "BK_04A01",
+        "count": "3",
+        "name": [
+          "BK_04A011",
+          "BK_04A012",
+          "BK_04A013"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "BK_04A02",
+        "count": "3",
+        "name": [
+          "BK_04A021",
+          "BK_04A022",
+          "BK_04A023"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "BK_04A03",
+        "count": "3",
+        "name": [
+          "BK_04A031",
+          "BK_04A032",
+          "BK_04A033"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "BK_04A04",
+        "count": "3",
+        "name": [
+          "BK_04A041",
+          "BK_04A042",
+          "BK_04A043"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "BK_04A05",
+        "count": "3",
+        "name": [
+          "BK_04A051",
+          "BK_04A052",
+          "BK_04A053"
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "animation",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "camera": "BK_04A06",
+        "count": "3",
+        "name": [
+          "BK_04A061",
+          "BK_04A062",
+          "BK_04A063"
+        ]
+      }
+    }
+  ],
+  "camera": [
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "HBS1_01",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "HBS2_01",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "HBS1_02",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "HBS2_01",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "HBS1_03",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "HBS2_01",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "BK_04A01",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "BK_04A02",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "BK_04A03",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "BK_04A04",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "BK_04A05",
+      "children": {}
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml",
+      "tag": "camera",
+      "attributes": {},
+      "text": "BK_04A06",
+      "children": {}
+    }
+  ],
+  "fly_in": [
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_01A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_01A",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_01B.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_01B",
+        "count": "2",
+        "animation": [
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_02A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_02A",
+        "count": "3",
+        "animation": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_03A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_03A",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_04A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_04A",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_05A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_05A",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_06A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_06A",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_07A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_07A",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_09A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_09A",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_09B.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_09B",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_10A.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_10A",
+        "count": "1",
+        "animation": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/FlyIn_10B.xml",
+      "tag": "fly_in",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "venue": "V2BG_10B",
+        "count": "1",
+        "animation": ""
+      }
+    }
+  ],
+  "taunt": [
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "default",
+        "intro": "CI_123A",
+        "extro": "CE_123A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "HERO",
+        "intro": "",
+        "extro": ""
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_001A",
+        "intro": "CI_001A",
+        "extro": "CE_001A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_002A",
+        "intro": "CI_002A",
+        "extro": "CE_002A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_003A",
+        "intro": "CI_003A",
+        "extro": "CE_003A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_004A",
+        "intro": "CI_004A",
+        "extro": "CE_004A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_005A",
+        "intro": "CI_005A",
+        "extro": "CE_005A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_006A",
+        "intro": "CI_006A",
+        "extro": "CE_006A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_007A",
+        "intro": "CI_007A",
+        "extro": "CE_007A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_008A",
+        "intro": "CI_008A",
+        "extro": "CE_008A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_009A",
+        "intro": "CI_009A",
+        "extro": "CE_009A"
+      }
+    },
+    {
+      "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+      "tag": "taunt",
+      "attributes": {},
+      "text": "",
+      "children": {
+        "name": "V2IP_010A",
+        "intro": "CI_010A",
+        "extro": "CE_010A"
+      }
+    }
+  ]
+}

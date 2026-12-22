@@ -1,0 +1,3993 @@
+{
+  ".xml": [
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "206c6d78",
+          "count": 810,
+          "ratio": 0.8757
+        },
+        {
+          "hex": "2020200a",
+          "count": 38,
+          "ratio": 0.0411
+        },
+        {
+          "hex": "42325620",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "3a632220",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "6f697372",
+          "count": 7,
+          "ratio": 0.0076
+        },
+        {
+          "hex": "74636172",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "6f6c6665",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "200a0d3e",
+          "count": 1,
+          "ratio": 0.0011
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "73726576",
+          "count": 810,
+          "ratio": 0.8757
+        },
+        {
+          "hex": "6f703c20",
+          "count": 38,
+          "ratio": 0.0411
+        },
+        {
+          "hex": "564a442f",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "31223d6e",
+          "count": 7,
+          "ratio": 0.0076
+        },
+        {
+          "hex": "6c207265",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "31305f47",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "39305f47",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "30315f47",
+          "count": 2,
+          "ratio": 0.0022
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "3d6e6f69",
+          "count": 810,
+          "ratio": 0.8757
+        },
+        {
+          "hex": "78667473",
+          "count": 38,
+          "ratio": 0.0411
+        },
+        {
+          "hex": "73612f32",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "2022302e",
+          "count": 7,
+          "ratio": 0.0076
+        },
+        {
+          "hex": "52432041",
+          "count": 4,
+          "ratio": 0.0043
+        },
+        {
+          "hex": "0d747369",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "2d442041",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "e1200a0d",
+          "count": 2,
+          "ratio": 0.0022
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "302e3122",
+          "count": 810,
+          "ratio": 0.8757
+        },
+        {
+          "hex": "73746573",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "3063733e",
+          "count": 11,
+          "ratio": 0.0119
+        },
+        {
+          "hex": "3163733e",
+          "count": 10,
+          "ratio": 0.0108
+        },
+        {
+          "hex": "6f636e65",
+          "count": 7,
+          "ratio": 0.0076
+        },
+        {
+          "hex": "3166673e",
+          "count": 7,
+          "ratio": 0.0076
+        },
+        {
+          "hex": "3266673e",
+          "count": 5,
+          "ratio": 0.0054
+        },
+        {
+          "hex": "5327574f",
+          "count": 4,
+          "ratio": 0.0043
+        }
+      ]
+    },
+    {
+      "offset": 24,
+      "dominant_le_values": [
+        {
+          "hex": "6e652022",
+          "count": 810,
+          "ratio": 0.8757
+        },
+        {
+          "hex": "6174532f",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "6f702f3c",
+          "count": 15,
+          "ratio": 0.0162
+        },
+        {
+          "hex": "676e6964",
+          "count": 7,
+          "ratio": 0.0076
+        },
+        {
+          "hex": "702f3c30",
+          "count": 3,
+          "ratio": 0.0032
+        },
+        {
+          "hex": "702f3c31",
+          "count": 3,
+          "ratio": 0.0032
+        },
+        {
+          "hex": "702f3c37",
+          "count": 3,
+          "ratio": 0.0032
+        },
+        {
+          "hex": "42554c43",
+          "count": 3,
+          "ratio": 0.0032
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "dominant_le_values": [
+        {
+          "hex": "69646f63",
+          "count": 810,
+          "ratio": 0.8757
+        },
+        {
+          "hex": "61446567",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "6674736f",
+          "count": 23,
+          "ratio": 0.0249
+        },
+        {
+          "hex": "78667473",
+          "count": 15,
+          "ratio": 0.0162
+        },
+        {
+          "hex": "7475223d",
+          "count": 7,
+          "ratio": 0.0076
+        },
+        {
+          "hex": "42554c43",
+          "count": 3,
+          "ratio": 0.0032
+        },
+        {
+          "hex": "68632073",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "74e20200",
+          "count": 2,
+          "ratio": 0.0022
+        }
+      ]
+    },
+    {
+      "offset": 32,
+      "dominant_le_values": [
+        {
+          "hex": "223d676e",
+          "count": 810,
+          "ratio": 0.8757
+        },
+        {
+          "hex": "2f736174",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "0a0d3e78",
+          "count": 23,
+          "ratio": 0.0249
+        },
+        {
+          "hex": "200a0d3e",
+          "count": 15,
+          "ratio": 0.0162
+        },
+        {
+          "hex": "22382d66",
+          "count": 7,
+          "ratio": 0.0076
+        },
+        {
+          "hex": "010c0a0d",
+          "count": 3,
+          "ratio": 0.0032
+        },
+        {
+          "hex": "63617261",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "0d3e3f20",
+          "count": 2,
+          "ratio": 0.0022
+        }
+      ]
+    },
+    {
+      "offset": 36,
+      "dominant_le_values": [
+        {
+          "hex": "2d667475",
+          "count": 810,
+          "ratio": 0.8757
+        },
+        {
+          "hex": "6f707865",
+          "count": 30,
+          "ratio": 0.0324
+        },
+        {
+          "hex": "20202020",
+          "count": 23,
+          "ratio": 0.0249
+        },
+        {
+          "hex": "3c202020",
+          "count": 15,
+          "ratio": 0.0162
+        },
+        {
+          "hex": "0d3e3f20",
+          "count": 6,
+          "ratio": 0.0065
+        },
+        {
+          "hex": "0a0d3e3f",
+          "count": 3,
+          "ratio": 0.0032
+        },
+        {
+          "hex": "20726574",
+          "count": 2,
+          "ratio": 0.0022
+        },
+        {
+          "hex": "01073f20",
+          "count": 2,
+          "ratio": 0.0022
+        }
+      ]
+    }
+  ],
+  ".sod": [],
+  ".loc": [],
+  ".ssh": [
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "4853e3d0",
+          "count": 4641,
+          "ratio": 0.8259
+        },
+        {
+          "hex": "4853e330",
+          "count": 114,
+          "ratio": 0.0203
+        },
+        {
+          "hex": "4853e310",
+          "count": 111,
+          "ratio": 0.0198
+        },
+        {
+          "hex": "4853e390",
+          "count": 99,
+          "ratio": 0.0176
+        },
+        {
+          "hex": "4853e350",
+          "count": 95,
+          "ratio": 0.0169
+        },
+        {
+          "hex": "4853e3a0",
+          "count": 87,
+          "ratio": 0.0155
+        },
+        {
+          "hex": "4853e4c0",
+          "count": 81,
+          "ratio": 0.0144
+        },
+        {
+          "hex": "4853e340",
+          "count": 63,
+          "ratio": 0.0112
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "33470000",
+          "count": 5609,
+          "ratio": 0.9982
+        },
+        {
+          "hex": "64616f6c",
+          "count": 2,
+          "ratio": 0.0004
+        },
+        {
+          "hex": "30303030",
+          "count": 2,
+          "ratio": 0.0004
+        },
+        {
+          "hex": "20202062",
+          "count": 1,
+          "ratio": 0.0002
+        },
+        {
+          "hex": "6f676f6c",
+          "count": 1,
+          "ratio": 0.0002
+        },
+        {
+          "hex": "31676c62",
+          "count": 1,
+          "ratio": 0.0002
+        },
+        {
+          "hex": "74786574",
+          "count": 1,
+          "ratio": 0.0002
+        },
+        {
+          "hex": "20317665",
+          "count": 1,
+          "ratio": 0.0002
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "00013935",
+          "count": 5385,
+          "ratio": 0.9584
+        },
+        {
+          "hex": "70773935",
+          "count": 55,
+          "ratio": 0.0098
+        },
+        {
+          "hex": "31413935",
+          "count": 32,
+          "ratio": 0.0057
+        },
+        {
+          "hex": "76653935",
+          "count": 29,
+          "ratio": 0.0052
+        },
+        {
+          "hex": "70633935",
+          "count": 24,
+          "ratio": 0.0043
+        },
+        {
+          "hex": "30413935",
+          "count": 17,
+          "ratio": 0.003
+        },
+        {
+          "hex": "6d633935",
+          "count": 13,
+          "ratio": 0.0023
+        },
+        {
+          "hex": "33413935",
+          "count": 8,
+          "ratio": 0.0014
+        }
+      ]
+    },
+    {
+      "offset": 24,
+      "dominant_le_values": [
+        {
+          "hex": "700b0130",
+          "count": 5261,
+          "ratio": 0.9363
+        },
+        {
+          "hex": "0b01615f",
+          "count": 61,
+          "ratio": 0.0109
+        },
+        {
+          "hex": "0170e130",
+          "count": 51,
+          "ratio": 0.0091
+        },
+        {
+          "hex": "0b012031",
+          "count": 31,
+          "ratio": 0.0055
+        },
+        {
+          "hex": "0170e230",
+          "count": 26,
+          "ratio": 0.0046
+        },
+        {
+          "hex": "f00b0130",
+          "count": 16,
+          "ratio": 0.0028
+        },
+        {
+          "hex": "0170e030",
+          "count": 14,
+          "ratio": 0.0025
+        },
+        {
+          "hex": "01f0e030",
+          "count": 11,
+          "ratio": 0.002
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "dominant_le_values": [
+        {
+          "hex": "797542e1",
+          "count": 5025,
+          "ratio": 0.8943
+        },
+        {
+          "hex": "306c61e3",
+          "count": 169,
+          "ratio": 0.0301
+        },
+        {
+          "hex": "7262e070",
+          "count": 68,
+          "ratio": 0.0121
+        },
+        {
+          "hex": "306c70e0",
+          "count": 66,
+          "ratio": 0.0117
+        },
+        {
+          "hex": "e2070070",
+          "count": 55,
+          "ratio": 0.0098
+        },
+        {
+          "hex": "6c700000",
+          "count": 51,
+          "ratio": 0.0091
+        },
+        {
+          "hex": "06000000",
+          "count": 31,
+          "ratio": 0.0055
+        },
+        {
+          "hex": "7542e170",
+          "count": 28,
+          "ratio": 0.005
+        }
+      ]
+    },
+    {
+      "offset": 32,
+      "dominant_le_values": [
+        {
+          "hex": "54524520",
+          "count": 5025,
+          "ratio": 0.8943
+        },
+        {
+          "hex": "0105f031",
+          "count": 169,
+          "ratio": 0.0301
+        },
+        {
+          "hex": "07073130",
+          "count": 92,
+          "ratio": 0.0164
+        },
+        {
+          "hex": "070a3130",
+          "count": 52,
+          "ratio": 0.0093
+        },
+        {
+          "hex": "f0070a31",
+          "count": 41,
+          "ratio": 0.0073
+        },
+        {
+          "hex": "0015f062",
+          "count": 35,
+          "ratio": 0.0062
+        },
+        {
+          "hex": "07062032",
+          "count": 31,
+          "ratio": 0.0055
+        },
+        {
+          "hex": "52452079",
+          "count": 28,
+          "ratio": 0.005
+        }
+      ]
+    },
+    {
+      "offset": 36,
+      "dominant_le_values": [
+        {
+          "hex": "c00a0053",
+          "count": 5025,
+          "ratio": 0.8943
+        },
+        {
+          "hex": "79754200",
+          "count": 224,
+          "ratio": 0.0399
+        },
+        {
+          "hex": "e20405f0",
+          "count": 67,
+          "ratio": 0.0119
+        },
+        {
+          "hex": "0a005354",
+          "count": 28,
+          "ratio": 0.005
+        },
+        {
+          "hex": "33e015f0",
+          "count": 26,
+          "ratio": 0.0046
+        },
+        {
+          "hex": "070b8af0",
+          "count": 24,
+          "ratio": 0.0043
+        },
+        {
+          "hex": "0b0105f0",
+          "count": 24,
+          "ratio": 0.0043
+        },
+        {
+          "hex": "070b8ff0",
+          "count": 19,
+          "ratio": 0.0034
+        }
+      ]
+    }
+  ],
+  ".spy": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "6970736e",
+          "count": 8,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "31207365",
+          "count": 5,
+          "ratio": 0.625
+        },
+        {
+          "hex": "36207365",
+          "count": 2,
+          "ratio": 0.25
+        },
+        {
+          "hex": "34207365",
+          "count": 1,
+          "ratio": 0.125
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "70730a0d",
+          "count": 7,
+          "ratio": 0.875
+        },
+        {
+          "hex": "730a0d30",
+          "count": 1,
+          "ratio": 0.125
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "20646565",
+          "count": 7,
+          "ratio": 0.875
+        },
+        {
+          "hex": "64656570",
+          "count": 1,
+          "ratio": 0.125
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "30303034",
+          "count": 5,
+          "ratio": 0.625
+        },
+        {
+          "hex": "32303030",
+          "count": 1,
+          "ratio": 0.125
+        },
+        {
+          "hex": "30303030",
+          "count": 1,
+          "ratio": 0.125
+        },
+        {
+          "hex": "756e0a0d",
+          "count": 1,
+          "ratio": 0.125
+        }
+      ]
+    },
+    {
+      "offset": 24,
+      "dominant_le_values": [
+        {
+          "hex": "756e0a0d",
+          "count": 6,
+          "ratio": 0.75
+        },
+        {
+          "hex": "6e0a0d30",
+          "count": 1,
+          "ratio": 0.125
+        },
+        {
+          "hex": "0d32206d",
+          "count": 1,
+          "ratio": 0.125
+        }
+      ]
+    },
+    {
+      "offset": 80,
+      "dominant_le_values": [
+        {
+          "hex": "30303030",
+          "count": 7,
+          "ratio": 0.875
+        },
+        {
+          "hex": "6d0a0d30",
+          "count": 1,
+          "ratio": 0.125
+        }
+      ]
+    },
+    {
+      "offset": 116,
+      "dominant_le_values": [
+        {
+          "hex": "30303030",
+          "count": 7,
+          "ratio": 0.875
+        },
+        {
+          "hex": "610a0d30",
+          "count": 1,
+          "ratio": 0.125
+        }
+      ]
+    }
+  ],
+  ".dat": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "6c484353",
+          "count": 535,
+          "ratio": 0.9963
+        },
+        {
+          "hex": "53474154",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "415a4157",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "00000024",
+          "count": 523,
+          "ratio": 0.9739
+        },
+        {
+          "hex": "00000020",
+          "count": 12,
+          "ratio": 0.0223
+        },
+        {
+          "hex": "00000a6d",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00006810",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "00055450",
+          "count": 535,
+          "ratio": 0.9963
+        },
+        {
+          "hex": "000029bc",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000020",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "fd650106",
+          "count": 535,
+          "ratio": 0.9963
+        },
+        {
+          "hex": "00002a08",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "0000033a",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "85030180",
+          "count": 535,
+          "ratio": 0.9963
+        },
+        {
+          "hex": "00002a34",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000031",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 24,
+      "dominant_le_values": [
+        {
+          "hex": "c05d0284",
+          "count": 482,
+          "ratio": 0.8976
+        },
+        {
+          "hex": "a0c05d02",
+          "count": 41,
+          "ratio": 0.0764
+        },
+        {
+          "hex": "8c0401a0",
+          "count": 10,
+          "ratio": 0.0186
+        },
+        {
+          "hex": "018c0401",
+          "count": 2,
+          "ratio": 0.0037
+        },
+        {
+          "hex": "00002a8c",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000001",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "dominant_le_values": [
+        {
+          "hex": "8c0a01a0",
+          "count": 482,
+          "ratio": 0.8976
+        },
+        {
+          "hex": "018c0a01",
+          "count": 41,
+          "ratio": 0.0764
+        },
+        {
+          "hex": "00ff0401",
+          "count": 10,
+          "ratio": 0.0186
+        },
+        {
+          "hex": "0000ff04",
+          "count": 2,
+          "ratio": 0.0037
+        },
+        {
+          "hex": "00002ab8",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "000000ac",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 32,
+      "dominant_le_values": [
+        {
+          "hex": "00ff0401",
+          "count": 482,
+          "ratio": 0.8976
+        },
+        {
+          "hex": "0000ff04",
+          "count": 41,
+          "ratio": 0.0764
+        },
+        {
+          "hex": "6c434353",
+          "count": 12,
+          "ratio": 0.0223
+        },
+        {
+          "hex": "00002ae4",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000001",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 36,
+      "dominant_le_values": [
+        {
+          "hex": "6c434353",
+          "count": 523,
+          "ratio": 0.9739
+        },
+        {
+          "hex": "0000000c",
+          "count": 12,
+          "ratio": 0.0223
+        },
+        {
+          "hex": "00002b10",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000001",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 40,
+      "dominant_le_values": [
+        {
+          "hex": "0000000c",
+          "count": 523,
+          "ratio": 0.9739
+        },
+        {
+          "hex": "00000031",
+          "count": 3,
+          "ratio": 0.0056
+        },
+        {
+          "hex": "00002b3c",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000022",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000017",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000019",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000038",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "0000001f",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "dominant_le_values": [
+        {
+          "hex": "6c444353",
+          "count": 523,
+          "ratio": 0.9739
+        },
+        {
+          "hex": "00000248",
+          "count": 2,
+          "ratio": 0.0037
+        },
+        {
+          "hex": "00002b94",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000001",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "000002d4",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "000002d0",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000250",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "000002b4",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 52,
+      "dominant_le_values": [
+        {
+          "hex": "00000400",
+          "count": 523,
+          "ratio": 0.9739
+        },
+        {
+          "hex": "000006c0",
+          "count": 12,
+          "ratio": 0.0223
+        },
+        {
+          "hex": "00002bc0",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000016",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 56,
+      "dominant_le_values": [
+        {
+          "hex": "00000658",
+          "count": 523,
+          "ratio": 0.9739
+        },
+        {
+          "hex": "00000000",
+          "count": 12,
+          "ratio": 0.0223
+        },
+        {
+          "hex": "00002bec",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "0000000f",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    },
+    {
+      "offset": 60,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 523,
+          "ratio": 0.9739
+        },
+        {
+          "hex": "38f1ee01",
+          "count": 6,
+          "ratio": 0.0112
+        },
+        {
+          "hex": "b8f1ee01",
+          "count": 6,
+          "ratio": 0.0112
+        },
+        {
+          "hex": "00002c18",
+          "count": 1,
+          "ratio": 0.0019
+        },
+        {
+          "hex": "00000001",
+          "count": 1,
+          "ratio": 0.0019
+        }
+      ]
+    }
+  ],
+  ".mpc": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "6843504d",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "b3010000",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "15b0000f",
+          "count": 87,
+          "ratio": 0.9355
+        },
+        {
+          "hex": "14c00128",
+          "count": 4,
+          "ratio": 0.043
+        },
+        {
+          "hex": "15c00128",
+          "count": 2,
+          "ratio": 0.0215
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "8023c300",
+          "count": 87,
+          "ratio": 0.9355
+        },
+        {
+          "hex": "8023c808",
+          "count": 2,
+          "ratio": 0.0215
+        },
+        {
+          "hex": "8063b50b",
+          "count": 2,
+          "ratio": 0.0215
+        },
+        {
+          "hex": "8023a60e",
+          "count": 2,
+          "ratio": 0.0215
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "b5010000",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 24,
+      "dominant_le_values": [
+        {
+          "hex": "01008a14",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "dominant_le_values": [
+        {
+          "hex": "00000100",
+          "count": 87,
+          "ratio": 0.9355
+        },
+        {
+          "hex": "00000000",
+          "count": 6,
+          "ratio": 0.0645
+        }
+      ]
+    },
+    {
+      "offset": 32,
+      "dominant_le_values": [
+        {
+          "hex": "0521b501",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 36,
+      "dominant_le_values": [
+        {
+          "hex": "c2030405",
+          "count": 87,
+          "ratio": 0.9355
+        },
+        {
+          "hex": "020a0405",
+          "count": 6,
+          "ratio": 0.0645
+        }
+      ]
+    },
+    {
+      "offset": 40,
+      "dominant_le_values": [
+        {
+          "hex": "00008005",
+          "count": 87,
+          "ratio": 0.9355
+        },
+        {
+          "hex": "0000000e",
+          "count": 6,
+          "ratio": 0.0645
+        }
+      ]
+    },
+    {
+      "offset": 44,
+      "dominant_le_values": [
+        {
+          "hex": "6e45b201",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "dominant_le_values": [
+        {
+          "hex": "65646f63",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 52,
+      "dominant_le_values": [
+        {
+          "hex": "69772064",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 56,
+      "dominant_le_values": [
+        {
+          "hex": "4d206874",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 60,
+      "dominant_le_values": [
+        {
+          "hex": "20474550",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 64,
+      "dominant_le_values": [
+        {
+          "hex": "656d6947",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 68,
+      "dominant_le_values": [
+        {
+          "hex": "6f6d2078",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 72,
+      "dominant_le_values": [
+        {
+          "hex": "656c7564",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 76,
+      "dominant_le_values": [
+        {
+          "hex": "b8010000",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 80,
+      "dominant_le_values": [
+        {
+          "hex": "40000800",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 84,
+      "dominant_le_values": [
+        {
+          "hex": "00010000",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 88,
+      "dominant_le_values": [
+        {
+          "hex": "f8ff0f00",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 92,
+      "dominant_le_values": [
+        {
+          "hex": "b5010000",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 96,
+      "dominant_le_values": [
+        {
+          "hex": "49f3ff8f",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 100,
+      "dominant_le_values": [
+        {
+          "hex": "01000080",
+          "count": 93,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ],
+  ".ai": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "5501fb10",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "4941e160",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "55582020",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "00030001",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "e0000134",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "00004110",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 24,
+      "dominant_le_values": [
+        {
+          "hex": "3f800802",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "dominant_le_values": [
+        {
+          "hex": "07040300",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 32,
+      "dominant_le_values": [
+        {
+          "hex": "40870308",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 36,
+      "dominant_le_values": [
+        {
+          "hex": "009dbf0b",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 40,
+      "dominant_le_values": [
+        {
+          "hex": "d70ae103",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 44,
+      "dominant_le_values": [
+        {
+          "hex": "cccd3c23",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "dominant_le_values": [
+        {
+          "hex": "00903dcc",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 52,
+      "dominant_le_values": [
+        {
+          "hex": "01000e3b",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 56,
+      "dominant_le_values": [
+        {
+          "hex": "006703ff",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 60,
+      "dominant_le_values": [
+        {
+          "hex": "00987000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 64,
+      "dominant_le_values": [
+        {
+          "hex": "8700ac00",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 68,
+      "dominant_le_values": [
+        {
+          "hex": "0027808c",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 72,
+      "dominant_le_values": [
+        {
+          "hex": "87009840",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 76,
+      "dominant_le_values": [
+        {
+          "hex": "87008610",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 80,
+      "dominant_le_values": [
+        {
+          "hex": "c000009c",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 84,
+      "dominant_le_values": [
+        {
+          "hex": "c14c0f01",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 88,
+      "dominant_le_values": [
+        {
+          "hex": "3e490f01",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 92,
+      "dominant_le_values": [
+        {
+          "hex": "b50f0089",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 96,
+      "dominant_le_values": [
+        {
+          "hex": "01a49701",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 100,
+      "dominant_le_values": [
+        {
+          "hex": "893f000f",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 104,
+      "dominant_le_values": [
+        {
+          "hex": "00abbf00",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 108,
+      "dominant_le_values": [
+        {
+          "hex": "94973803",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 112,
+      "dominant_le_values": [
+        {
+          "hex": "00a42300",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 116,
+      "dominant_le_values": [
+        {
+          "hex": "9af73787",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 120,
+      "dominant_le_values": [
+        {
+          "hex": "02c01999",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 124,
+      "dominant_le_values": [
+        {
+          "hex": "02c050a7",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ],
+  ".asf": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "6c484353",
+          "count": 561,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "00055450",
+          "count": 561,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "fd650106",
+          "count": 548,
+          "ratio": 0.9768
+        },
+        {
+          "hex": "0b650106",
+          "count": 13,
+          "ratio": 0.0232
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "85030180",
+          "count": 548,
+          "ratio": 0.9768
+        },
+        {
+          "hex": "80fd0201",
+          "count": 13,
+          "ratio": 0.0232
+        }
+      ]
+    }
+  ],
+  ".pfx": [],
+  ".irr": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "65746e69",
+          "count": 463,
+          "ratio": 0.808
+        },
+        {
+          "hex": "1500fb10",
+          "count": 31,
+          "ratio": 0.0541
+        },
+        {
+          "hex": "1100fb10",
+          "count": 22,
+          "ratio": 0.0384
+        },
+        {
+          "hex": "1300fb10",
+          "count": 14,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "1600fb10",
+          "count": 12,
+          "ratio": 0.0209
+        },
+        {
+          "hex": "1400fb10",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "1900fb10",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "0d00fb10",
+          "count": 5,
+          "ratio": 0.0087
+        }
+      ]
+    },
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "7469736e",
+          "count": 463,
+          "ratio": 0.808
+        },
+        {
+          "hex": "6e69e537",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "6e69e52c",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "6e69e56f",
+          "count": 5,
+          "ratio": 0.0087
+        },
+        {
+          "hex": "6e69e5fe",
+          "count": 5,
+          "ratio": 0.0087
+        },
+        {
+          "hex": "6e69e54c",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "6e69e50e",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "6e69e572",
+          "count": 3,
+          "ratio": 0.0052
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "6c754d79",
+          "count": 463,
+          "ratio": 0.808
+        },
+        {
+          "hex": "736e6574",
+          "count": 110,
+          "ratio": 0.192
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "6c706974",
+          "count": 463,
+          "ratio": 0.808
+        },
+        {
+          "hex": "4d797469",
+          "count": 110,
+          "ratio": 0.192
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "20726569",
+          "count": 463,
+          "ratio": 0.808
+        },
+        {
+          "hex": "69746c75",
+          "count": 110,
+          "ratio": 0.192
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "dominant_le_values": [
+        {
+          "hex": "69720a0d",
+          "count": 457,
+          "ratio": 0.7976
+        },
+        {
+          "hex": "00003934",
+          "count": 19,
+          "ratio": 0.0332
+        },
+        {
+          "hex": "00043039",
+          "count": 19,
+          "ratio": 0.0332
+        },
+        {
+          "hex": "00043036",
+          "count": 13,
+          "ratio": 0.0227
+        },
+        {
+          "hex": "00003935",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "00003932",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "00043034",
+          "count": 5,
+          "ratio": 0.0087
+        },
+        {
+          "hex": "64616853",
+          "count": 4,
+          "ratio": 0.007
+        }
+      ]
+    },
+    {
+      "offset": 32,
+      "dominant_le_values": [
+        {
+          "hex": "6168536d",
+          "count": 457,
+          "ratio": 0.7976
+        },
+        {
+          "hex": "720a0de2",
+          "count": 53,
+          "ratio": 0.0925
+        },
+        {
+          "hex": "0a0d37e3",
+          "count": 28,
+          "ratio": 0.0489
+        },
+        {
+          "hex": "0a0d37e4",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "6942776f",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "0a0de230",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "68536d69",
+          "count": 3,
+          "ratio": 0.0052
+        },
+        {
+          "hex": "42776f64",
+          "count": 2,
+          "ratio": 0.0035
+        }
+      ]
+    },
+    {
+      "offset": 36,
+      "dominant_le_values": [
+        {
+          "hex": "42776f64",
+          "count": 457,
+          "ratio": 0.7976
+        },
+        {
+          "hex": "68536d69",
+          "count": 56,
+          "ratio": 0.0977
+        },
+        {
+          "hex": "536d6972",
+          "count": 48,
+          "ratio": 0.0838
+        },
+        {
+          "hex": "30207361",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "776f6461",
+          "count": 3,
+          "ratio": 0.0052
+        },
+        {
+          "hex": "20736169",
+          "count": 2,
+          "ratio": 0.0035
+        },
+        {
+          "hex": "6f646168",
+          "count": 2,
+          "ratio": 0.0035
+        },
+        {
+          "hex": "6168536d",
+          "count": 1,
+          "ratio": 0.0017
+        }
+      ]
+    },
+    {
+      "offset": 40,
+      "dominant_le_values": [
+        {
+          "hex": "20736169",
+          "count": 457,
+          "ratio": 0.7976
+        },
+        {
+          "hex": "776f6461",
+          "count": 56,
+          "ratio": 0.0977
+        },
+        {
+          "hex": "6f646168",
+          "count": 48,
+          "ratio": 0.0838
+        },
+        {
+          "hex": "3034392e",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "12026942",
+          "count": 3,
+          "ratio": 0.0052
+        },
+        {
+          "hex": "34392e30",
+          "count": 2,
+          "ratio": 0.0035
+        },
+        {
+          "hex": "13034277",
+          "count": 2,
+          "ratio": 0.0035
+        },
+        {
+          "hex": "42776f64",
+          "count": 1,
+          "ratio": 0.0017
+        }
+      ]
+    },
+    {
+      "offset": 44,
+      "dominant_le_values": [
+        {
+          "hex": "34392e30",
+          "count": 456,
+          "ratio": 0.7958
+        },
+        {
+          "hex": "61694277",
+          "count": 44,
+          "ratio": 0.0768
+        },
+        {
+          "hex": "69170342",
+          "count": 34,
+          "ratio": 0.0593
+        },
+        {
+          "hex": "69170742",
+          "count": 19,
+          "ratio": 0.0332
+        },
+        {
+          "hex": "0d303030",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "17034277",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "73616942",
+          "count": 3,
+          "ratio": 0.0052
+        },
+        {
+          "hex": "00037361",
+          "count": 3,
+          "ratio": 0.0052
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "dominant_le_values": [
+        {
+          "hex": "30303030",
+          "count": 457,
+          "ratio": 0.7976
+        },
+        {
+          "hex": "03170073",
+          "count": 29,
+          "ratio": 0.0506
+        },
+        {
+          "hex": "171a7361",
+          "count": 27,
+          "ratio": 0.0471
+        },
+        {
+          "hex": "17197361",
+          "count": 19,
+          "ratio": 0.0332
+        },
+        {
+          "hex": "2e302073",
+          "count": 13,
+          "ratio": 0.0227
+        },
+        {
+          "hex": "18097361",
+          "count": 5,
+          "ratio": 0.0087
+        },
+        {
+          "hex": "6d69720a",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "1a736169",
+          "count": 4,
+          "ratio": 0.007
+        }
+      ]
+    },
+    {
+      "offset": 52,
+      "dominant_le_values": [
+        {
+          "hex": "69720a0d",
+          "count": 457,
+          "ratio": 0.7976
+        },
+        {
+          "hex": "30343900",
+          "count": 29,
+          "ratio": 0.0506
+        },
+        {
+          "hex": "4ce13439",
+          "count": 27,
+          "ratio": 0.0471
+        },
+        {
+          "hex": "694ce134",
+          "count": 19,
+          "ratio": 0.0332
+        },
+        {
+          "hex": "34000239",
+          "count": 13,
+          "ratio": 0.0227
+        },
+        {
+          "hex": "e1170839",
+          "count": 5,
+          "ratio": 0.0087
+        },
+        {
+          "hex": "6867694c",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "e1343917",
+          "count": 4,
+          "ratio": 0.007
+        }
+      ]
+    },
+    {
+      "offset": 56,
+      "dominant_le_values": [
+        {
+          "hex": "67694c6d",
+          "count": 457,
+          "ratio": 0.7976
+        },
+        {
+          "hex": "4ce11708",
+          "count": 30,
+          "ratio": 0.0524
+        },
+        {
+          "hex": "74686769",
+          "count": 30,
+          "ratio": 0.0524
+        },
+        {
+          "hex": "6e746867",
+          "count": 22,
+          "ratio": 0.0384
+        },
+        {
+          "hex": "e1170830",
+          "count": 13,
+          "ratio": 0.0227
+        },
+        {
+          "hex": "6867694c",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "73656e74",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "694ce117",
+          "count": 4,
+          "ratio": 0.007
+        }
+      ]
+    },
+    {
+      "offset": 60,
+      "dominant_le_values": [
+        {
+          "hex": "656e7468",
+          "count": 458,
+          "ratio": 0.7993
+        },
+        {
+          "hex": "74686769",
+          "count": 30,
+          "ratio": 0.0524
+        },
+        {
+          "hex": "0473656e",
+          "count": 30,
+          "ratio": 0.0524
+        },
+        {
+          "hex": "16047365",
+          "count": 22,
+          "ratio": 0.0384
+        },
+        {
+          "hex": "6867694c",
+          "count": 13,
+          "ratio": 0.0227
+        },
+        {
+          "hex": "73656e74",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "2e302073",
+          "count": 4,
+          "ratio": 0.007
+        },
+        {
+          "hex": "6e746867",
+          "count": 4,
+          "ratio": 0.007
+        }
+      ]
+    },
+    {
+      "offset": 64,
+      "dominant_le_values": [
+        {
+          "hex": "30207373",
+          "count": 456,
+          "ratio": 0.7958
+        },
+        {
+          "hex": "0473656e",
+          "count": 30,
+          "ratio": 0.0524
+        },
+        {
+          "hex": "73656e74",
+          "count": 13,
+          "ratio": 0.0227
+        },
+        {
+          "hex": "161a1604",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "3534161a",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "34161a16",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "35161a16",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "3834161a",
+          "count": 6,
+          "ratio": 0.0105
+        }
+      ]
+    },
+    {
+      "offset": 72,
+      "dominant_le_values": [
+        {
+          "hex": "0d303030",
+          "count": 407,
+          "ratio": 0.7103
+        },
+        {
+          "hex": "0d393939",
+          "count": 29,
+          "ratio": 0.0506
+        },
+        {
+          "hex": "66666f6c",
+          "count": 24,
+          "ratio": 0.0419
+        },
+        {
+          "hex": "666f6c6c",
+          "count": 19,
+          "ratio": 0.0332
+        },
+        {
+          "hex": "6f6c6c61",
+          "count": 14,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "6c6146e1",
+          "count": 12,
+          "ratio": 0.0209
+        },
+        {
+          "hex": "0d313030",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "0a0d3030",
+          "count": 7,
+          "ratio": 0.0122
+        }
+      ]
+    },
+    {
+      "offset": 76,
+      "dominant_le_values": [
+        {
+          "hex": "6d69720a",
+          "count": 449,
+          "ratio": 0.7836
+        },
+        {
+          "hex": "66666f6c",
+          "count": 19,
+          "ratio": 0.0332
+        },
+        {
+          "hex": "666f6c6c",
+          "count": 17,
+          "ratio": 0.0297
+        },
+        {
+          "hex": "6f6c6c61",
+          "count": 16,
+          "ratio": 0.0279
+        },
+        {
+          "hex": "30303620",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "466d6972",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "35312066",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "30343120",
+          "count": 6,
+          "ratio": 0.0105
+        }
+      ]
+    },
+    {
+      "offset": 80,
+      "dominant_le_values": [
+        {
+          "hex": "6c6c6146",
+          "count": 449,
+          "ratio": 0.7836
+        },
+        {
+          "hex": "3939332e",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "6f6c6c61",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "36332066",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "35440220",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "3036382e",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "33206666",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "32206666",
+          "count": 5,
+          "ratio": 0.0087
+        }
+      ]
+    },
+    {
+      "offset": 84,
+      "dominant_le_values": [
+        {
+          "hex": "2066666f",
+          "count": 449,
+          "ratio": 0.7836
+        },
+        {
+          "hex": "36160a39",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "160a3130",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "34362e30",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "35206666",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "3933e036",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "32160a31",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "362e3036",
+          "count": 6,
+          "ratio": 0.0105
+        }
+      ]
+    },
+    {
+      "offset": 100,
+      "dominant_le_values": [
+        {
+          "hex": "666d6972",
+          "count": 438,
+          "ratio": 0.7644
+        },
+        {
+          "hex": "61666d69",
+          "count": 14,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "e2735409",
+          "count": 14,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "43e27354",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "26045700",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "09313e11",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "73540957",
+          "count": 5,
+          "ratio": 0.0087
+        },
+        {
+          "hex": "6d69720a",
+          "count": 4,
+          "ratio": 0.007
+        }
+      ]
+    },
+    {
+      "offset": 104,
+      "dominant_le_values": [
+        {
+          "hex": "20656461",
+          "count": 438,
+          "ratio": 0.7644
+        },
+        {
+          "hex": "6f6c6f43",
+          "count": 17,
+          "ratio": 0.0297
+        },
+        {
+          "hex": "6c6f43e2",
+          "count": 12,
+          "ratio": 0.0209
+        },
+        {
+          "hex": "54092804",
+          "count": 9,
+          "ratio": 0.0157
+        },
+        {
+          "hex": "756f6c6f",
+          "count": 9,
+          "ratio": 0.0157
+        },
+        {
+          "hex": "30206564",
+          "count": 8,
+          "ratio": 0.014
+        },
+        {
+          "hex": "43e27353",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "31206564",
+          "count": 6,
+          "ratio": 0.0105
+        }
+      ]
+    },
+    {
+      "offset": 116,
+      "dominant_le_values": [
+        {
+          "hex": "68730a0d",
+          "count": 437,
+          "ratio": 0.7627
+        },
+        {
+          "hex": "6168730a",
+          "count": 14,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "90527275",
+          "count": 11,
+          "ratio": 0.0192
+        },
+        {
+          "hex": "408a2a00",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "0d342e31",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "393517c0",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "15045272",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "33400132",
+          "count": 5,
+          "ratio": 0.0087
+        }
+      ]
+    },
+    {
+      "offset": 120,
+      "dominant_le_values": [
+        {
+          "hex": "776f6461",
+          "count": 437,
+          "ratio": 0.7627
+        },
+        {
+          "hex": "43776f64",
+          "count": 14,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "47e13917",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "47e11700",
+          "count": 9,
+          "ratio": 0.0157
+        },
+        {
+          "hex": "0088326f",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "40931700",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "472f0131",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "352e3631",
+          "count": 6,
+          "ratio": 0.0105
+        }
+      ]
+    },
+    {
+      "offset": 124,
+      "dominant_le_values": [
+        {
+          "hex": "6f6c6f43",
+          "count": 437,
+          "ratio": 0.7627
+        },
+        {
+          "hex": "756f6c6f",
+          "count": 14,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "2e303120",
+          "count": 10,
+          "ratio": 0.0175
+        },
+        {
+          "hex": "008b8608",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "47300118",
+          "count": 7,
+          "ratio": 0.0122
+        },
+        {
+          "hex": "2e363120",
+          "count": 6,
+          "ratio": 0.0105
+        },
+        {
+          "hex": "40934717",
+          "count": 5,
+          "ratio": 0.0087
+        },
+        {
+          "hex": "93471740",
+          "count": 5,
+          "ratio": 0.0087
+        }
+      ]
+    }
+  ],
+  ".cli": [],
+  ".jdi": [
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "4954e200",
+          "count": 33,
+          "ratio": 0.8049
+        },
+        {
+          "hex": "4954e100",
+          "count": 8,
+          "ratio": 0.1951
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "03010000",
+          "count": 28,
+          "ratio": 0.6829
+        },
+        {
+          "hex": "06000000",
+          "count": 5,
+          "ratio": 0.122
+        },
+        {
+          "hex": "01030107",
+          "count": 3,
+          "ratio": 0.0732
+        },
+        {
+          "hex": "01030106",
+          "count": 2,
+          "ratio": 0.0488
+        },
+        {
+          "hex": "01030104",
+          "count": 1,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "01030102",
+          "count": 1,
+          "ratio": 0.0244
+        },
+        {
+          "hex": "01030108",
+          "count": 1,
+          "ratio": 0.0244
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "5254e001",
+          "count": 28,
+          "ratio": 0.6829
+        },
+        {
+          "hex": "415254e0",
+          "count": 8,
+          "ratio": 0.1951
+        },
+        {
+          "hex": "525400e0",
+          "count": 5,
+          "ratio": 0.122
+        }
+      ]
+    }
+  ],
+  ".mnl": [
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "304ee100",
+          "count": 142,
+          "ratio": 0.9161
+        },
+        {
+          "hex": "3256e100",
+          "count": 11,
+          "ratio": 0.071
+        },
+        {
+          "hex": "41433256",
+          "count": 1,
+          "ratio": 0.0065
+        },
+        {
+          "hex": "31303141",
+          "count": 1,
+          "ratio": 0.0065
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "070c2e41",
+          "count": 120,
+          "ratio": 0.7742
+        },
+        {
+          "hex": "0811415f",
+          "count": 22,
+          "ratio": 0.1419
+        },
+        {
+          "hex": "08113130",
+          "count": 4,
+          "ratio": 0.0258
+        },
+        {
+          "hex": "080d3932",
+          "count": 1,
+          "ratio": 0.0065
+        },
+        {
+          "hex": "08113234",
+          "count": 1,
+          "ratio": 0.0065
+        },
+        {
+          "hex": "08113834",
+          "count": 1,
+          "ratio": 0.0065
+        },
+        {
+          "hex": "08113335",
+          "count": 1,
+          "ratio": 0.0065
+        },
+        {
+          "hex": "08113536",
+          "count": 1,
+          "ratio": 0.0065
+        }
+      ]
+    }
+  ],
+  ".mus": [],
+  ".mpf": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "50464478",
+          "count": 33,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "04b00004",
+          "count": 33,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 33,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "1b050400",
+          "count": 33,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 33,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 24,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 33,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 33,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ],
+  ".abk": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "434b4241",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "00000101",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "dominant_le_values": [
+        {
+          "hex": "0000005c",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 40,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 44,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 60,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 64,
+      "dominant_le_values": [
+        {
+          "hex": "ffffffff",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 68,
+      "dominant_le_values": [
+        {
+          "hex": "ffffffff",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 72,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 76,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 80,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 84,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 88,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 96,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 100,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 104,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 108,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 112,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 116,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 88,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ],
+  ".ast": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "6c484353",
+          "count": 30,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 4,
+      "dominant_le_values": [
+        {
+          "hex": "00000030",
+          "count": 22,
+          "ratio": 0.7333
+        },
+        {
+          "hex": "00000038",
+          "count": 5,
+          "ratio": 0.1667
+        },
+        {
+          "hex": "0000002c",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "00000040",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "00000028",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "dominant_le_values": [
+        {
+          "hex": "00055450",
+          "count": 30,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "dominant_le_values": [
+        {
+          "hex": "13650106",
+          "count": 30,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 16,
+      "dominant_le_values": [
+        {
+          "hex": "010b7f01",
+          "count": 29,
+          "ratio": 0.9667
+        },
+        {
+          "hex": "80fd7f01",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "0180fd04",
+          "count": 21,
+          "ratio": 0.7
+        },
+        {
+          "hex": "0180fd02",
+          "count": 8,
+          "ratio": 0.2667
+        },
+        {
+          "hex": "02850301",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 32,
+      "dominant_le_values": [
+        {
+          "hex": "00038404",
+          "count": 21,
+          "ratio": 0.7
+        },
+        {
+          "hex": "00038402",
+          "count": 6,
+          "ratio": 0.2
+        },
+        {
+          "hex": "5d028402",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "04018c0a",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "7d028402",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 36,
+      "dominant_le_values": [
+        {
+          "hex": "01a0a08c",
+          "count": 27,
+          "ratio": 0.9
+        },
+        {
+          "hex": "0a01a0c0",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "000000ff",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "0a01a000",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 40,
+      "dominant_le_values": [
+        {
+          "hex": "04018c0a",
+          "count": 27,
+          "ratio": 0.9
+        },
+        {
+          "hex": "ff04018c",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "6c434353",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "9c04018c",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 44,
+      "dominant_le_values": [
+        {
+          "hex": "000000ff",
+          "count": 21,
+          "ratio": 0.7
+        },
+        {
+          "hex": "ffdf029c",
+          "count": 2,
+          "ratio": 0.0667
+        },
+        {
+          "hex": "6c434353",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "3ade029c",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "4de2029c",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "43f3029c",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "c1fb029c",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "0000000c",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "dominant_le_values": [
+        {
+          "hex": "6c434353",
+          "count": 22,
+          "ratio": 0.7333
+        },
+        {
+          "hex": "ff1f029d",
+          "count": 3,
+          "ratio": 0.1
+        },
+        {
+          "hex": "0000000c",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "fb1e029d",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "fc0b029d",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "f633029d",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "00000014",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 52,
+      "dominant_le_values": [
+        {
+          "hex": "0000000c",
+          "count": 22,
+          "ratio": 0.7333
+        },
+        {
+          "hex": "000000ff",
+          "count": 5,
+          "ratio": 0.1667
+        },
+        {
+          "hex": "00000034",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "a0fb029e",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "6c444353",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 60,
+      "dominant_le_values": [
+        {
+          "hex": "6c444353",
+          "count": 22,
+          "ratio": 0.7333
+        },
+        {
+          "hex": "0000000c",
+          "count": 5,
+          "ratio": 0.1667
+        },
+        {
+          "hex": "000007f4",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "000000ff",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "00000658",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 68,
+      "dominant_le_values": [
+        {
+          "hex": "00000968",
+          "count": 21,
+          "ratio": 0.7
+        },
+        {
+          "hex": "6c444353",
+          "count": 5,
+          "ratio": 0.1667
+        },
+        {
+          "hex": "00000000",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "0000000c",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "000800ee",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "0000086c",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 72,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 22,
+          "ratio": 0.7333
+        },
+        {
+          "hex": "00000b3c",
+          "count": 5,
+          "ratio": 0.1667
+        },
+        {
+          "hex": "000003f0",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "00000708",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "0003000e",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    },
+    {
+      "offset": 76,
+      "dominant_le_values": [
+        {
+          "hex": "00000594",
+          "count": 21,
+          "ratio": 0.7
+        },
+        {
+          "hex": "00000968",
+          "count": 5,
+          "ratio": 0.1667
+        },
+        {
+          "hex": "02ab00ee",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "6c444353",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "ff010005",
+          "count": 1,
+          "ratio": 0.0333
+        },
+        {
+          "hex": "0000050e",
+          "count": 1,
+          "ratio": 0.0333
+        }
+      ]
+    }
+  ],
+  ".hdr": [],
+  ".evt": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "073c1003",
+          "count": 7,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "01f40064",
+          "count": 7,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ],
+  ".sfn": [
+    {
+      "offset": 0,
+      "dominant_le_values": [
+        {
+          "hex": "53746e46",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "dominant_le_values": [
+        {
+          "hex": "00000080",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 32,
+      "dominant_le_values": [
+        {
+          "hex": "ffffffff",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 40,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 44,
+      "dominant_le_values": [
+        {
+          "hex": "3f800000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 52,
+      "dominant_le_values": [
+        {
+          "hex": "0000007f",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 56,
+      "dominant_le_values": [
+        {
+          "hex": "3f800000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 60,
+      "dominant_le_values": [
+        {
+          "hex": "3f800000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 64,
+      "dominant_le_values": [
+        {
+          "hex": "3c000000",
+          "count": 22,
+          "ratio": 0.7857
+        },
+        {
+          "hex": "3b800000",
+          "count": 4,
+          "ratio": 0.1429
+        },
+        {
+          "hex": "3c800000",
+          "count": 2,
+          "ratio": 0.0714
+        }
+      ]
+    },
+    {
+      "offset": 72,
+      "dominant_le_values": [
+        {
+          "hex": "00000001",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 76,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 80,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 84,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 88,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 92,
+      "dominant_le_values": [
+        {
+          "hex": "00000001",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 96,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 100,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 104,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 108,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 112,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 116,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 120,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "offset": 124,
+      "dominant_le_values": [
+        {
+          "hex": "00000000",
+          "count": 28,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+PASS109 — CROSS TABLE RECORD ANALYSIS
+Tables loaded: 36
+
+=== MOST SHARED 32-BIT RECORDS ===
+00000000: tables=19/36 occurrences=106 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000001: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000002: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000003: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000004: tables=19/36 occurrences=55 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000006: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000007: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000008: tables=19/36 occurrences=36 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000000A: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000000B: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000000C: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000000D: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000010: tables=19/36 occurrences=33 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000011: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000012: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000013: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000016: tables=19/36 occurrences=38 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000018: tables=19/36 occurrences=38 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000001A: tables=19/36 occurrences=38 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000001D: tables=19/36 occurrences=38 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000001F: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000020: tables=19/36 occurrences=40 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000021: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000023: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000024: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000026: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000027: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000029: tables=19/36 occurrences=38 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000002C: tables=19/36 occurrences=55 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000002E: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000002F: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000031: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000032: tables=19/36 occurrences=28 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000035: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000036: tables=19/36 occurrences=36 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000038: tables=19/36 occurrences=28 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000039: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000003A: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000003C: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000003D: tables=19/36 occurrences=23 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000003F: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000041: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000043: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000044: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000046: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+00000047: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000004A: tables=19/36 occurrences=38 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000004D: tables=19/36 occurrences=36 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000004E: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+0000004F: tables=19/36 occurrences=19 names=pl01,pl02,pl03,pl04,pl05,pl07,pl09,pl11,pl12,pl13,pl14,pl16,pl17,pl22,pl25,pl31,pl32,pl34,pl35
+
+=== TABLE PAIR SIMILARITY ===
+pl14-pl17: shared_unique=195, jaccard=0.8442, same_positions=238/256
+pl22-pl25: shared_unique=162, jaccard=0.6750, same_positions=217/256
+pl13-pl16: shared_unique=169, jaccard=0.6576, same_positions=211/256
+pl04-pl07: shared_unique=134, jaccard=0.5403, same_positions=192/256
+pl03-pl07: shared_unique=98, jaccard=0.3513, same_positions=157/256
+pl07-pl09: shared_unique=96, jaccard=0.3368, same_positions=151/256
+pl03-pl09: shared_unique=97, jaccard=0.3356, same_positions=151/256
+pl03-pl04: shared_unique=97, jaccard=0.3345, same_positions=153/256
+pl04-pl09: shared_unique=97, jaccard=0.3299, same_positions=151/256
+pl02-pl04: shared_unique=98, jaccard=0.3267, same_positions=150/256
+pl02-pl07: shared_unique=92, jaccard=0.3108, same_positions=143/256
+pl02-pl03: shared_unique=93, jaccard=0.3100, same_positions=144/256
+pl01-pl11: shared_unique=95, jaccard=0.3094, same_positions=127/256
+pl07-pl13: shared_unique=93, jaccard=0.3039, same_positions=125/256
+pl09-pl13: shared_unique=95, jaccard=0.3035, same_positions=125/256
+pl02-pl09: shared_unique=92, jaccard=0.3016, same_positions=143/256
+pl07-pl14: shared_unique=92, jaccard=0.2997, same_positions=124/256
+pl07-pl31: shared_unique=89, jaccard=0.2987, same_positions=140/256
+pl07-pl25: shared_unique=89, jaccard=0.2987, same_positions=140/256
+pl07-pl22: shared_unique=89, jaccard=0.2987, same_positions=140/256
+pl07-pl11: shared_unique=89, jaccard=0.2987, same_positions=140/256
+pl07-pl17: shared_unique=91, jaccard=0.2955, same_positions=124/256
+pl09-pl14: shared_unique=93, jaccard=0.2952, same_positions=126/256
+pl34-pl35: shared_unique=97, jaccard=0.2948, same_positions=130/256
+pl04-pl16: shared_unique=93, jaccard=0.2943, same_positions=122/256
+pl03-pl31: shared_unique=89, jaccard=0.2937, same_positions=140/256
+pl03-pl25: shared_unique=89, jaccard=0.2937, same_positions=140/256
+pl03-pl22: shared_unique=89, jaccard=0.2937, same_positions=140/256
+pl03-pl11: shared_unique=89, jaccard=0.2937, same_positions=140/256
+pl07-pl16: shared_unique=90, jaccard=0.2913, same_positions=122/256
+pl09-pl17: shared_unique=92, jaccard=0.2911, same_positions=126/256
+pl13-pl14: shared_unique=96, jaccard=0.2909, same_positions=130/256
+pl04-pl13: shared_unique=92, jaccard=0.2902, same_positions=122/256
+pl09-pl31: shared_unique=89, jaccard=0.2899, same_positions=140/256
+pl09-pl25: shared_unique=89, jaccard=0.2899, same_positions=140/256
+pl09-pl22: shared_unique=89, jaccard=0.2899, same_positions=140/256
+pl09-pl11: shared_unique=89, jaccard=0.2899, same_positions=140/256
+pl04-pl31: shared_unique=89, jaccard=0.2890, same_positions=140/256
+pl04-pl25: shared_unique=89, jaccard=0.2890, same_positions=140/256
+pl04-pl22: shared_unique=89, jaccard=0.2890, same_positions=140/256
+pl04-pl11: shared_unique=89, jaccard=0.2890, same_positions=140/256
+pl09-pl16: shared_unique=91, jaccard=0.2871, same_positions=125/256
+pl25-pl31: shared_unique=89, jaccard=0.2843, same_positions=140/256
+pl22-pl31: shared_unique=89, jaccard=0.2843, same_positions=140/256
+pl11-pl31: shared_unique=89, jaccard=0.2843, same_positions=140/256
+pl11-pl25: shared_unique=89, jaccard=0.2843, same_positions=140/256
+pl11-pl22: shared_unique=89, jaccard=0.2843, same_positions=140/256
+pl02-pl31: shared_unique=89, jaccard=0.2834, same_positions=140/256
+pl02-pl25: shared_unique=89, jaccard=0.2834, same_positions=140/256
+pl02-pl22: shared_unique=89, jaccard=0.2834, same_positions=140/256
+
+=== EXACT DUPLICATES ===
+No identical tables
+
+=== SHARED LOW BYTE VALUES ===
+Low-byte values common to ALL tables: 110
+Values: 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 10 11 12 13 15 16 17 18 19 1A 1B 1D 1E 1F 20 21 22 23 24 25 26 27 28 29 2A 2B 2C 2E 2F 31 32 35 36 38 39 3A 3B 3C 3D 3E 3F 40 41 42 43 44 46 47 48 4A 4B 4D 4E 4F 50 51 52 54 55 56 57 58 59 5A 5B 5C 5D 5E 60 61 62 64 65 66 67 68 6A 6B 6D 6E 6F 70 72 73 74 75 76 77 78 79 7A 7B 7C 7D 7E 80
+
+=== COMPARISON 541 VS 551 ===
+pl01: common_unique=0, 541_only=230, 551_only=201, same_positions=0/256
+pl02: common_unique=0, 541_only=221, 551_only=202, same_positions=0/256
+pl03: common_unique=1, 541_only=215, 551_only=190, same_positions=0/256
+pl04: common_unique=0, 541_only=214, 551_only=196, same_positions=0/256
+pl05: common_unique=0, 541_only=196, 551_only=219, same_positions=0/256
+pl06: common_unique=0, 541_only=202, 551_only=256, same_positions=0/256
+pl07: common_unique=0, 541_only=168, 551_only=186, same_positions=0/256
+pl08: common_unique=0, 541_only=119, 551_only=253, same_positions=0/256
+
+=== CROSS-TABLE RECORD FREQUENCY SUMMARY ===
+Records present in >= 2 tables: 505
+Records present in >= 3 tables: 168
+Records present in >= 5 tables: 112
+Records present in >= 10 tables: 83
+Records present in >= 18 tables: 73
+Records present in >= 27 tables: 0
+Records present in >= 36 tables: 0

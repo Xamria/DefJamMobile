@@ -1,0 +1,181 @@
+PASS134 — BYTE-EXACT CROSS-FAMILY COMPARISON
+Families: 541, 551, 561, 571, 581
+
+FAMILY 541: tables=8
+ pl01: full=19bd8ae853900799 RGB=38fc7a03e4492ffa B3=5a5f307aa9ce504d
+ pl02: full=97517e5c8ad008a0 RGB=2e7ee96e67781947 B3=5a5f307aa9ce504d
+ pl03: full=906bb4cfb9f169bd RGB=4e5a5ac8706aa15d B3=5a5f307aa9ce504d
+ pl04: full=3ef0238e76b9ad40 RGB=8254bf4caccfd969 B3=5a5f307aa9ce504d
+ pl05: full=1606b940b3739719 RGB=6abd3f93b2e93623 B3=5a5f307aa9ce504d
+ pl06: full=12f008d92eed70d6 RGB=9bcf61458a7c5911 B3=5a5f307aa9ce504d
+ pl07: full=306672f95d8061fd RGB=5c3ac534f328f002 B3=5a5f307aa9ce504d
+ pl08: full=3a66854a7d3d564d RGB=37d69898d3ffcbc9 B3=5a5f307aa9ce504d
+
+FAMILY 551: tables=36
+ pl01: full=08d2453bb58bb76b RGB=171679a7e3b415dc B3=c2a690c67d6c926c
+ pl02: full=4413752e901cfdc9 RGB=c09b5368589ec3b4 B3=c2a690c67d6c926c
+ pl03: full=1dfdf2245351b3af RGB=64d8c007c0283b73 B3=c2a690c67d6c926c
+ pl04: full=730ef7107ca70886 RGB=53734298e291511a B3=c2a690c67d6c926c
+ pl05: full=034e60c3bf17cceb RGB=14571b54deba0eb0 B3=c2a690c67d6c926c
+ pl06: full=1dd020d5d40ddcb2 RGB=562d3a65e8b49034 B3=c2a690c67d6c926c
+ pl07: full=d873da63786ae72a RGB=e96171d9f033a3db B3=c2a690c67d6c926c
+ pl08: full=d9a5c6566f89b17c RGB=40438ad5121331a2 B3=c2a690c67d6c926c
+ pl09: full=c1d50a866578d237 RGB=0ae20587e10cdd1f B3=c2a690c67d6c926c
+ pl10: full=8b4a20a12e0d7106 RGB=7633837f166c3136 B3=c2a690c67d6c926c
+ pl11: full=1250927c8ed040e3 RGB=e272967887e95637 B3=c2a690c67d6c926c
+ pl12: full=edc72eddcff2f51b RGB=75fd634255eff376 B3=c2a690c67d6c926c
+ pl13: full=de441ee28da462f1 RGB=7e4a4b8dcc8ff520 B3=c2a690c67d6c926c
+ pl14: full=d1e248df726af095 RGB=b23d29392c790ef8 B3=c2a690c67d6c926c
+ pl15: full=06b88f3e1d2f8bc1 RGB=d6f94c8f200cc24f B3=c2a690c67d6c926c
+ pl16: full=b2eefa405236aa96 RGB=c337288437935537 B3=c2a690c67d6c926c
+ pl17: full=98d2f1cc63317bd6 RGB=85744385fda5f694 B3=c2a690c67d6c926c
+ pl18: full=fc74657b326d0d76 RGB=93a6d3619f71c953 B3=c2a690c67d6c926c
+ pl19: full=ef65d558814bb011 RGB=946dc3e47937d66b B3=c2a690c67d6c926c
+ pl20: full=e867b6bf514aeee2 RGB=ff0ac7f461e328f0 B3=c2a690c67d6c926c
+ pl21: full=3e69556a8e16bbd5 RGB=5e44a5035cdefd27 B3=c2a690c67d6c926c
+ pl22: full=67378f1bd130dbcc RGB=b6cf0aefd4ff98e9 B3=c2a690c67d6c926c
+ pl23: full=2baf62ed81a3b0b0 RGB=84a65a7992fc700e B3=c2a690c67d6c926c
+ pl24: full=094366183270cbb4 RGB=2673769c128e6b53 B3=c2a690c67d6c926c
+ pl25: full=6dd8efc8c32b10a4 RGB=eae4a8a4d432400a B3=c2a690c67d6c926c
+ pl26: full=25cbbcb2f8454382 RGB=ac3d88b26b009850 B3=c2a690c67d6c926c
+ pl27: full=775ef85f30d7130e RGB=db78806db828185c B3=c2a690c67d6c926c
+ pl28: full=d55d5e98254b83a3 RGB=7df4a3982ff15e20 B3=c2a690c67d6c926c
+ pl29: full=3886e5b2264a4fac RGB=46ecaa7cf752d0df B3=c2a690c67d6c926c
+ pl30: full=9dc03bb7089e846c RGB=d20dda91793e9a88 B3=c2a690c67d6c926c
+ pl31: full=549638316f5e12b4 RGB=35d4664b8dc462ed B3=c2a690c67d6c926c
+ pl32: full=7d312d0a28fd6245 RGB=b0dc162e6faee1bc B3=c2a690c67d6c926c
+ pl33: full=0d8da36628eccc73 RGB=53aaba41ea6cca57 B3=c2a690c67d6c926c
+ pl34: full=8d00f074981f1e87 RGB=442e2201267c1b57 B3=c2a690c67d6c926c
+ pl35: full=9559d683f0e124e4 RGB=ff98d0a884c586fe B3=c2a690c67d6c926c
+ pl36: full=c65731e79add3122 RGB=fe80f81002d7f970 B3=c2a690c67d6c926c
+
+FAMILY 561: tables=8
+ pl01: full=19bd8ae853900799 RGB=38fc7a03e4492ffa B3=5a5f307aa9ce504d
+ pl02: full=97517e5c8ad008a0 RGB=2e7ee96e67781947 B3=5a5f307aa9ce504d
+ pl03: full=906bb4cfb9f169bd RGB=4e5a5ac8706aa15d B3=5a5f307aa9ce504d
+ pl04: full=3ef0238e76b9ad40 RGB=8254bf4caccfd969 B3=5a5f307aa9ce504d
+ pl05: full=1606b940b3739719 RGB=6abd3f93b2e93623 B3=5a5f307aa9ce504d
+ pl06: full=12f008d92eed70d6 RGB=9bcf61458a7c5911 B3=5a5f307aa9ce504d
+ pl07: full=306672f95d8061fd RGB=5c3ac534f328f002 B3=5a5f307aa9ce504d
+ pl08: full=3a66854a7d3d564d RGB=37d69898d3ffcbc9 B3=5a5f307aa9ce504d
+
+FAMILY 571: tables=8
+ pl01: full=19bd8ae853900799 RGB=38fc7a03e4492ffa B3=5a5f307aa9ce504d
+ pl02: full=97517e5c8ad008a0 RGB=2e7ee96e67781947 B3=5a5f307aa9ce504d
+ pl03: full=906bb4cfb9f169bd RGB=4e5a5ac8706aa15d B3=5a5f307aa9ce504d
+ pl04: full=3ef0238e76b9ad40 RGB=8254bf4caccfd969 B3=5a5f307aa9ce504d
+ pl05: full=1606b940b3739719 RGB=6abd3f93b2e93623 B3=5a5f307aa9ce504d
+ pl06: full=12f008d92eed70d6 RGB=9bcf61458a7c5911 B3=5a5f307aa9ce504d
+ pl07: full=306672f95d8061fd RGB=5c3ac534f328f002 B3=5a5f307aa9ce504d
+ pl08: full=3a66854a7d3d564d RGB=37d69898d3ffcbc9 B3=5a5f307aa9ce504d
+
+FAMILY 581: tables=8
+ pl01: full=19bd8ae853900799 RGB=38fc7a03e4492ffa B3=5a5f307aa9ce504d
+ pl02: full=97517e5c8ad008a0 RGB=2e7ee96e67781947 B3=5a5f307aa9ce504d
+ pl03: full=906bb4cfb9f169bd RGB=4e5a5ac8706aa15d B3=5a5f307aa9ce504d
+ pl04: full=3ef0238e76b9ad40 RGB=8254bf4caccfd969 B3=5a5f307aa9ce504d
+ pl05: full=1606b940b3739719 RGB=6abd3f93b2e93623 B3=5a5f307aa9ce504d
+ pl06: full=12f008d92eed70d6 RGB=9bcf61458a7c5911 B3=5a5f307aa9ce504d
+ pl07: full=306672f95d8061fd RGB=5c3ac534f328f002 B3=5a5f307aa9ce504d
+ pl08: full=3a66854a7d3d564d RGB=37d69898d3ffcbc9 B3=5a5f307aa9ce504d
+
+=== INTRA-FAMILY DUPLICATES ===
+541 FULL: unique=8 duplicate_groups=[]
+541 RGB: unique=8 duplicate_groups=[]
+541 B3: unique=1 duplicate_groups=[['pl01', 'pl02', 'pl03', 'pl04', 'pl05', 'pl06', 'pl07', 'pl08']]
+551 FULL: unique=36 duplicate_groups=[]
+551 RGB: unique=36 duplicate_groups=[]
+551 B3: unique=1 duplicate_groups=[['pl01', 'pl02', 'pl03', 'pl04', 'pl05', 'pl06', 'pl07', 'pl08', 'pl09', 'pl10', 'pl11', 'pl12', 'pl13', 'pl14', 'pl15', 'pl16', 'pl17', 'pl18', 'pl19', 'pl20', 'pl21', 'pl22', 'pl23', 'pl24', 'pl25', 'pl26', 'pl27', 'pl28', 'pl29', 'pl30', 'pl31', 'pl32', 'pl33', 'pl34', 'pl35', 'pl36']]
+561 FULL: unique=8 duplicate_groups=[]
+561 RGB: unique=8 duplicate_groups=[]
+561 B3: unique=1 duplicate_groups=[['pl01', 'pl02', 'pl03', 'pl04', 'pl05', 'pl06', 'pl07', 'pl08']]
+571 FULL: unique=8 duplicate_groups=[]
+571 RGB: unique=8 duplicate_groups=[]
+571 B3: unique=1 duplicate_groups=[['pl01', 'pl02', 'pl03', 'pl04', 'pl05', 'pl06', 'pl07', 'pl08']]
+581 FULL: unique=8 duplicate_groups=[]
+581 RGB: unique=8 duplicate_groups=[]
+581 B3: unique=1 duplicate_groups=[['pl01', 'pl02', 'pl03', 'pl04', 'pl05', 'pl06', 'pl07', 'pl08']]
+
+=== CROSS-FAMILY SAME-PL COMPARISON ===
+
+pl01:
+ 541 vs 551: FULL bytes=44/1024 RGB records=0/256 B3=44/256
+ 541 vs 561: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 571: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 581: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+
+pl02:
+ 541 vs 551: FULL bytes=44/1024 RGB records=0/256 B3=44/256
+ 541 vs 561: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 571: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 581: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+
+pl03:
+ 541 vs 551: FULL bytes=48/1024 RGB records=0/256 B3=44/256
+ 541 vs 561: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 571: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 581: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+
+pl04:
+ 541 vs 551: FULL bytes=44/1024 RGB records=0/256 B3=44/256
+ 541 vs 561: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 571: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 581: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+
+pl05:
+ 541 vs 551: FULL bytes=44/1024 RGB records=0/256 B3=44/256
+ 541 vs 561: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 571: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 581: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+
+pl06:
+ 541 vs 551: FULL bytes=62/1024 RGB records=0/256 B3=44/256
+ 541 vs 561: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 571: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 581: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+
+pl07:
+ 541 vs 551: FULL bytes=45/1024 RGB records=0/256 B3=44/256
+ 541 vs 561: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 571: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 581: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+
+pl08:
+ 541 vs 551: FULL bytes=65/1024 RGB records=0/256 B3=44/256
+ 541 vs 561: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 571: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+ 541 vs 581: FULL bytes=1024/1024 RGB records=256/256 B3=256/256
+
+=== FIRST THREE FAMILIES AGAINST 551 ===
+541/pl01 vs 551/pl01: RGB=0/256 B3=44/256
+541/pl02 vs 551/pl02: RGB=0/256 B3=44/256
+541/pl03 vs 551/pl03: RGB=0/256 B3=44/256
+541/pl04 vs 551/pl04: RGB=0/256 B3=44/256
+541/pl05 vs 551/pl05: RGB=0/256 B3=44/256
+541/pl06 vs 551/pl06: RGB=0/256 B3=44/256
+541/pl07 vs 551/pl07: RGB=0/256 B3=44/256
+541/pl08 vs 551/pl08: RGB=0/256 B3=44/256
+561/pl01 vs 551/pl01: RGB=0/256 B3=44/256
+561/pl02 vs 551/pl02: RGB=0/256 B3=44/256
+561/pl03 vs 551/pl03: RGB=0/256 B3=44/256
+561/pl04 vs 551/pl04: RGB=0/256 B3=44/256
+561/pl05 vs 551/pl05: RGB=0/256 B3=44/256
+561/pl06 vs 551/pl06: RGB=0/256 B3=44/256
+561/pl07 vs 551/pl07: RGB=0/256 B3=44/256
+561/pl08 vs 551/pl08: RGB=0/256 B3=44/256
+571/pl01 vs 551/pl01: RGB=0/256 B3=44/256
+571/pl02 vs 551/pl02: RGB=0/256 B3=44/256
+571/pl03 vs 551/pl03: RGB=0/256 B3=44/256
+571/pl04 vs 551/pl04: RGB=0/256 B3=44/256
+571/pl05 vs 551/pl05: RGB=0/256 B3=44/256
+571/pl06 vs 551/pl06: RGB=0/256 B3=44/256
+571/pl07 vs 551/pl07: RGB=0/256 B3=44/256
+571/pl08 vs 551/pl08: RGB=0/256 B3=44/256
+581/pl01 vs 551/pl01: RGB=0/256 B3=44/256
+581/pl02 vs 551/pl02: RGB=0/256 B3=44/256
+581/pl03 vs 551/pl03: RGB=0/256 B3=44/256
+581/pl04 vs 551/pl04: RGB=0/256 B3=44/256
+581/pl05 vs 551/pl05: RGB=0/256 B3=44/256
+581/pl06 vs 551/pl06: RGB=0/256 B3=44/256
+581/pl07 vs 551/pl07: RGB=0/256 B3=44/256
+581/pl08 vs 551/pl08: RGB=0/256 B3=44/256

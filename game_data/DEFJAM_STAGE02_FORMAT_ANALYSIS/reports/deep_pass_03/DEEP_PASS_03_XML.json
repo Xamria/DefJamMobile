@@ -1,0 +1,1192 @@
+{
+  "root_encoding_counts": {
+    "INVALID": 883,
+    "VALID:gconfig:utf-8-sig": 1,
+    "VALID:venuelist:utf-8-sig": 1,
+    "VALID:configlist:utf-8-sig": 1,
+    "VALID:crowd:utf-8-sig": 1,
+    "VALID:scene:utf-8-sig": 38
+  },
+  "examples": [
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/CHARS.XML",
+      "size": 7807,
+      "header": "3c3f0d0a09436861726163746572206c6973740d0a09446566696e6573206368",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/FIGHTER.XML",
+      "size": 45931,
+      "header": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/GAMEDATA.XML",
+      "size": 9715,
+      "header": "3c3f0d0a09436861726163746572206c6973740d0a09446566696e6573206368",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/GCONFIG.XML",
+      "size": 3190,
+      "header": "3c67636f6e6669673e0d0a202020203c6e6f7465313e54686973206973207468",
+      "result": {
+        "valid": true,
+        "encoding": "utf-8-sig",
+        "root": "gconfig",
+        "elements": 71,
+        "unique_tags": 71,
+        "top_tags": [
+          [
+            "gconfig",
+            1
+          ],
+          [
+            "note1",
+            1
+          ],
+          [
+            "note2",
+            1
+          ],
+          [
+            "buildtype",
+            1
+          ],
+          [
+            "MCAutoload",
+            1
+          ],
+          [
+            "MCAutosave",
+            1
+          ],
+          [
+            "audio",
+            1
+          ],
+          [
+            "Music_Vol",
+            1
+          ],
+          [
+            "Master_Vol",
+            1
+          ],
+          [
+            "FESFX_Vol",
+            1
+          ],
+          [
+            "Ambience_Vol",
+            1
+          ],
+          [
+            "AmbienceRAM_Vol",
+            1
+          ],
+          [
+            "AmbienceRandom_Vol",
+            1
+          ],
+          [
+            "BlazingFreeze_Vol",
+            1
+          ],
+          [
+            "BlazinSFX_Vol",
+            1
+          ],
+          [
+            "BodyAux_Vol",
+            1
+          ],
+          [
+            "BodyCollide_Vol",
+            1
+          ],
+          [
+            "BodyContacts_Vol",
+            1
+          ],
+          [
+            "BoneCrunch_Vol",
+            1
+          ],
+          [
+            "CrowdAngry_Vol",
+            1
+          ],
+          [
+            "CrowdBoo_Vol",
+            1
+          ],
+          [
+            "CrowdCheer_Vol",
+            1
+          ],
+          [
+            "CrowdOoh_Vol",
+            1
+          ],
+          [
+            "CrowdRAM_Vol",
+            1
+          ],
+          [
+            "CrowdRandomReaction_Vol",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/VENUE.XML",
+      "size": 19378,
+      "header": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+      "result": {
+        "valid": true,
+        "encoding": "utf-8-sig",
+        "root": "venuelist",
+        "elements": 721,
+        "unique_tags": 16,
+        "top_tags": [
+          [
+            "venue",
+            48
+          ],
+          [
+            "name",
+            48
+          ],
+          [
+            "filename",
+            48
+          ],
+          [
+            "dispname",
+            48
+          ],
+          [
+            "ID",
+            48
+          ],
+          [
+            "coreID",
+            48
+          ],
+          [
+            "checkID",
+            48
+          ],
+          [
+            "feID",
+            48
+          ],
+          [
+            "speechID",
+            48
+          ],
+          [
+            "speechSuffix",
+            48
+          ],
+          [
+            "sounds",
+            48
+          ],
+          [
+            "crowd",
+            48
+          ],
+          [
+            "crowd2",
+            48
+          ],
+          [
+            "ambient",
+            48
+          ],
+          [
+            "ambient2",
+            48
+          ],
+          [
+            "venuelist",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/ASSETS/AKI_CFG.XML",
+      "size": 388,
+      "header": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+      "result": {
+        "valid": true,
+        "encoding": "utf-8-sig",
+        "root": "configlist",
+        "elements": 9,
+        "unique_tags": 9,
+        "top_tags": [
+          [
+            "configlist",
+            1
+          ],
+          [
+            "faceial_animation",
+            1
+          ],
+          [
+            "hands_animation",
+            1
+          ],
+          [
+            "direction_animation",
+            1
+          ],
+          [
+            "colourreduce32to8",
+            1
+          ],
+          [
+            "saveshapefile",
+            1
+          ],
+          [
+            "test_viewer",
+            1
+          ],
+          [
+            "pause_use_aki",
+            1
+          ],
+          [
+            "cp_save_load_to_pc",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/ASSETS/COMBS.XML",
+      "size": 31712,
+      "header": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/ASSETS/ENTITY.XML",
+      "size": 91612,
+      "header": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/ASSETS/GAMECORE.XML",
+      "size": 19632,
+      "header": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/ASSETS/TAUNT.XML",
+      "size": 20257,
+      "header": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/MOTION/CAMERA.XML",
+      "size": 143489,
+      "header": "0d0a3c7370656369616c63616d6572613e0d0a3c3f81796b69686f6e81468ac2",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/SCREENS/FEFLOW.XML",
+      "size": 26988,
+      "header": "3c6665666c6f773e0d0a202020203c3f20546869732069732074686520736372",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/SCREENS/SCREENS.VIV.contents/screens/feflow.xml",
+      "size": 2222,
+      "header": "10fb00696ce13c6665666c6f773e03000d0a20e13c3f2054686973200002e274",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/SCREENS/ECREENS.VIV.contents/screens/feflow.xml",
+      "size": 2222,
+      "header": "10fb00696ce13c6665666c6f773e03000d0a20e13c3f2054686973200002e274",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/CINCROWD.VIV.contents/cincrowd.xml",
+      "size": 18161,
+      "header": "3c63726f77643e0d0a093c6d656d6265723e0d0a09093c6e616d653e4d30303c",
+      "result": {
+        "valid": true,
+        "encoding": "utf-8-sig",
+        "root": "crowd",
+        "elements": 791,
+        "unique_tags": 15,
+        "top_tags": [
+          [
+            "geom",
+            210
+          ],
+          [
+            "texture",
+            170
+          ],
+          [
+            "colour",
+            90
+          ],
+          [
+            "member",
+            30
+          ],
+          [
+            "name",
+            30
+          ],
+          [
+            "ubody",
+            30
+          ],
+          [
+            "lbody",
+            30
+          ],
+          [
+            "lhand",
+            30
+          ],
+          [
+            "rhand",
+            30
+          ],
+          [
+            "acce",
+            30
+          ],
+          [
+            "glass",
+            30
+          ],
+          [
+            "shoes",
+            30
+          ],
+          [
+            "skin",
+            30
+          ],
+          [
+            "facialhair",
+            20
+          ],
+          [
+            "crowd",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/ICROWD.VIV.contents/icrowd01.xml",
+      "size": 76,
+      "header": "10fb00005be33c6963726f77643e0d0a093c6d6f64650e106c3ee030313c2f0c",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_00A.xml",
+      "size": 278,
+      "header": "10fb0001d9e33c3f20563242475f303042203f3e0d0a0401e33c737461676565",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_00A_O.xml",
+      "size": 91,
+      "header": "10fb000077ee3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_01A.xml",
+      "size": 1154,
+      "header": "10fb000b34ec3c3f20563242475f303141204a554e4b5941524420524547554c",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_01A_animation.xml",
+      "size": 129,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_01A_O.xml",
+      "size": 1153,
+      "header": "10fb00155aef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_01B.xml",
+      "size": 939,
+      "header": "10fb000aeeec3c3f20563242475f303142204a554e4b59415244204146544552",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_01B_animation.xml",
+      "size": 141,
+      "header": "10fb000103ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_01B_O.xml",
+      "size": 481,
+      "header": "10fb00068def3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_02A.xml",
+      "size": 1849,
+      "header": "10fb002185ec3c3f20563242475f30324120464947485420434c554220424153",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_02A_O.xml",
+      "size": 1342,
+      "header": "10fb001ecdef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_03A.xml",
+      "size": 1080,
+      "header": "10fb000c1be53c3f20563242475f30334120504f574552504c414e54203f0f01",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_03A_animation.xml",
+      "size": 129,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_03A_O.xml",
+      "size": 1050,
+      "header": "10fb0015c6ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_04A.xml",
+      "size": 1155,
+      "header": "10fb00140fe93c3f20563242475f30344120535542574159203f3e0d0a0d0a3c",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_04A_animation.xml",
+      "size": 131,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_04A_O.xml",
+      "size": 934,
+      "header": "10fb00104fef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_05A.xml",
+      "size": 2008,
+      "header": "10fb004bb0e73c3f20563242475f30354120445241474f4e20484f5553452052",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_05A_O.xml",
+      "size": 1079,
+      "header": "10fb002193ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_06A.xml",
+      "size": 826,
+      "header": "10fb000753ea3c3f20563242475f303641204c454652414b2052454d49583f3e",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_06A_O.xml",
+      "size": 1099,
+      "header": "10fb001583ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_07A_animation.xml",
+      "size": 131,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_08A.xml",
+      "size": 130,
+      "header": "10fb0000adeb3c3f20563242475f30384120442d4d4f4220414c4c4559286b69",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_08A_O.xml",
+      "size": 91,
+      "header": "10fb000077ee3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_09A.xml",
+      "size": 604,
+      "header": "10fb00049ee93c3f20563242475f30394120442d4d4f4220434c5542203f3e0d",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_10A.xml",
+      "size": 680,
+      "header": "10fb00051fe63c3f20563242475f313041204741554e544c45542043524f5720",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_10A_animation.xml",
+      "size": 129,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_10A_O.xml",
+      "size": 1215,
+      "header": "10fb001835ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_10B.xml",
+      "size": 674,
+      "header": "10fb000508e63c3f20563242475f313042204741554e544c455420442d4d4f42",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_10B_animation.xml",
+      "size": 131,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_10B_O.xml",
+      "size": 1147,
+      "header": "10fb001711ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_12B_O.xml",
+      "size": 945,
+      "header": "10fb001406ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_13A.xml",
+      "size": 2229,
+      "header": "10fb00437ae73c3f20563242475f31334120434f4e535452554354494f4e2053",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_13A_O.xml",
+      "size": 1352,
+      "header": "10fb001edbef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_14A.xml",
+      "size": 610,
+      "header": "10fb00043be63c3f20563242475f3134412043524f5727532043414745203f3e",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_14A_O.xml",
+      "size": 1047,
+      "header": "10fb0015b5ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_15A.xml",
+      "size": 879,
+      "header": "10fb000f71eb3c3f20563242475f3135412043524f572753204f464649434520",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_16A_O.xml",
+      "size": 140,
+      "header": "10fb00012eef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_17A_O.xml",
+      "size": 1876,
+      "header": "10fb004540ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_07A.xml",
+      "size": 789,
+      "header": "10fb0013b9ec3c3f20563242475f30374120494e4645524e4f2057415245484f",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_07A_O.xml",
+      "size": 675,
+      "header": "10fb000907ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_09A_animation.xml",
+      "size": 129,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_09A_O.xml",
+      "size": 1043,
+      "header": "10fb001769ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_09B.xml",
+      "size": 656,
+      "header": "10fb00050ae73c3f20563242475f30394220442d4d4f4220434c554220494e54",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_09B_animation.xml",
+      "size": 131,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_09B_O.xml",
+      "size": 1058,
+      "header": "10fb00177cef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_11A.xml",
+      "size": 641,
+      "header": "10fb000765e63c3f20563242475f31314120424c415a4527532047594d203f3e",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_11A_animation.xml",
+      "size": 129,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_11A_O.xml",
+      "size": 768,
+      "header": "10fb000cf4ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_12A.xml",
+      "size": 778,
+      "header": "10fb000637e33c3f20563242475f3132412043484f50010353e0203f3e0d0d01",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_12A_O.xml",
+      "size": 973,
+      "header": "10fb0014ecef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_12B.xml",
+      "size": 642,
+      "header": "10fb000533e33c3f20563242475f3132422043484f50010353e0203f3e0d8840",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_15A_animation.xml",
+      "size": 131,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_15A_O.xml",
+      "size": 761,
+      "header": "10fb00138cef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_16A.xml",
+      "size": 171,
+      "header": "10fb000113e93c3f20563242475f3136412043524f57275320414c4c4559203f",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_17A.xml",
+      "size": 3239,
+      "header": "10fb00825de93c3f20563242475f313741205041524b414445203f3e0d0a0d0a",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_17A_animation.xml",
+      "size": 245,
+      "header": "10fb0003b0ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_19A.xml",
+      "size": 676,
+      "header": "10fb000573e73c3f20563242475f313941204f4c44205343484f4f4c20434c55",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_19A_O.xml",
+      "size": 1072,
+      "header": "10fb001850ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_18A.xml",
+      "size": 424,
+      "header": "10fb0002daea3c3f20563242475f3138412035302f35302057415245484f5553",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_20A_animation.xml",
+      "size": 141,
+      "header": "10fb000103ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_21A.xml",
+      "size": 1738,
+      "header": "10fb001cfceb3c3f20563242475f3231412043415249424245414e20434c5542",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_23A.xml",
+      "size": 743,
+      "header": "10fb0006bfe63c3f20563242475f3233412043524f57275320434c5542203f3e",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_23A_animation.xml",
+      "size": 141,
+      "header": "10fb000103ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_20A_O.xml",
+      "size": 1802,
+      "header": "10fb0029f8ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_22B.xml",
+      "size": 895,
+      "header": "10fb000cedeb3c3f20563242475f32324220434c55422044545020494e54454e",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_23A_O.xml",
+      "size": 1231,
+      "header": "10fb001cf6ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_18A_O.xml",
+      "size": 91,
+      "header": "10fb000077ee3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_22B_O.xml",
+      "size": 1639,
+      "header": "10fb002188ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_20A.xml",
+      "size": 1301,
+      "header": "10fb000f66eb3c3f20563242475f32304120544845204c494d495420434c5542",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_20B.xml",
+      "size": 507,
+      "header": "10fb0003ade83c3f20563242475f32304220544845204c494d495420434c5542",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_20B_O.xml",
+      "size": 91,
+      "header": "10fb000077ee3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_21A_animation.xml",
+      "size": 131,
+      "header": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_21A_O.xml",
+      "size": 1270,
+      "header": "10fb001940ef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_22A.xml",
+      "size": 887,
+      "header": "10fb000ce3ea3c3f20563242475f32324120434c554220445450203f3e0d0a0d",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2BG.VIV.contents/V2BG_22A_O.xml",
+      "size": 1648,
+      "header": "10fb00218bef3c3f2022633a2f444a56322f6173736574732f53746167654461",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml",
+      "size": 31765,
+      "header": "10fb07e120eb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/cp_def0.xml",
+      "size": 711,
+      "header": "10fb00138beb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/cp_def1.xml",
+      "size": 708,
+      "header": "10fb00138ceb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/cp_def2.xml",
+      "size": 708,
+      "header": "10fb00138ceb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/cp_def3.xml",
+      "size": 708,
+      "header": "10fb00138ceb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_3.VIV.contents/cp_def0.xml",
+      "size": 711,
+      "header": "10fb00138beb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_3.VIV.contents/cp_def1.xml",
+      "size": 708,
+      "header": "10fb00138ceb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_3.VIV.contents/cp_def2.xml",
+      "size": 708,
+      "header": "10fb00138ceb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    },
+    {
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_3.VIV.contents/cp_def3.xml",
+      "size": 708,
+      "header": "10fb00138ceb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469",
+      "result": {
+        "valid": false,
+        "reason": "parse_failed_all_encodings"
+      }
+    }
+  ]
+}

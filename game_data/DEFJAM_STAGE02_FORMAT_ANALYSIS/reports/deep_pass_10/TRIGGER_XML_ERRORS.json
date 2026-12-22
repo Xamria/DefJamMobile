@@ -1,0 +1,50 @@
+[
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0000.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0018.xml",
+    "error": "no element found: line 12, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0020.xml",
+    "error": "no element found: line 12, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0023.xml",
+    "error": "no element found: line 12, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1000.xml",
+    "error": "not well-formed (invalid token): line 53, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1001.xml",
+    "error": "not well-formed (invalid token): line 53, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1002.xml",
+    "error": "not well-formed (invalid token): line 69, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1003.xml",
+    "error": "not well-formed (invalid token): line 53, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1004.xml",
+    "error": "not well-formed (invalid token): line 77, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1005.xml",
+    "error": "not well-formed (invalid token): line 61, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9998.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9999.xml",
+    "error": "junk after document element: line 3, column 0"
+  }
+]

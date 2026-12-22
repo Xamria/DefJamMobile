@@ -1,0 +1,1488 @@
+
+===== setAlpha address=0x001121C4 size=92 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+001121c4 <setAlpha>:
+  1121c4: e0 ff bd 27  	addiu	$sp, $sp, -0x20 <key_value+0xffffffffff605c98>
+  1121c8: 10 00 be ff  	sd	$fp, 0x10($sp)
+  1121cc: 2d f0 a0 03  	move	$fp, $sp
+  1121d0: 00 00 c4 af  	sw	$4, 0x0($fp)
+  1121d4: 2d 10 a0 00  	move	$2, $5
+  1121d8: 04 00 c2 a3  	sb	$2, 0x4($fp)
+  1121dc: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  1121e0: 2d 10 60 00  	move	$2, $3
+  1121e4: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  1121e8: 21 10 43 00  	addu	$2, $2, $3
+  1121ec: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  1121f0: 23 10 43 00  	subu	$2, $2, $3
+  1121f4: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  1121f8: 20 00 43 24  	addiu	$3, $2, 0x20 <o_right+0x8>
+  1121fc: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  112200: 10 e5 42 24  	addiu	$2, $2, -0x1af0 <key_value+0xffffffffff6041c8>
+  112204: 21 18 62 00  	addu	$3, $3, $2
+  112208: 04 00 c2 93  	lbu	$2, 0x4($fp)
+  11220c: 08 00 62 a0  	sb	$2, 0x8($3)
+  112210: 2d e8 c0 03  	move	$sp, $fp
+  112214: 10 00 be df  	ld	$fp, 0x10($sp)
+  112218: 08 00 e0 03  	jr	$ra
+  11221c: 20 00 bd 27  	addiu	$sp, $sp, 0x20 <o_right+0x8>
+
+
+===== setLoadImageTags address=0x0011D53C size=92 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+0011d53c <setLoadImageTags>:
+  11d53c: d0 ff bd 27  	addiu	$sp, $sp, -0x30 <key_value+0xffffffffff605c88>
+  11d540: 20 00 be ff  	sd	$fp, 0x20($sp)
+  11d544: 28 00 bf ff  	sd	$ra, 0x28($sp)
+  11d548: 2d f0 a0 03  	move	$fp, $sp
+  11d54c: 00 00 c4 af  	sw	$4, 0x0($fp)
+  11d550: 04 00 c5 af  	sw	$5, 0x4($fp)
+  11d554: 08 00 c6 af  	sw	$6, 0x8($fp)
+  11d558: 0c 00 c7 af  	sw	$7, 0xc($fp)
+  11d55c: 10 00 c8 af  	sw	$8, 0x10($fp)
+  11d560: 14 00 c9 af  	sw	$9, 0x14($fp)
+  11d564: 00 00 c4 8f  	lw	$4, 0x0($fp)
+  11d568: 04 00 c5 8f  	lw	$5, 0x4($fp)
+  11d56c: 00 04 06 24  	addiu	$6, $zero, 0x400 <o_right+0x3e8>
+  11d570: 08 00 c7 8f  	lw	$7, 0x8($fp)
+  11d574: 0c 00 c8 8f  	lw	$8, 0xc($fp)
+  11d578: 10 00 c9 8f  	lw	$9, 0x10($fp)
+  11d57c: 7d 75 04 0c  	jal	0x11d5f4 <setLoadImageTagsGeneral>
+  11d580: 14 00 ca 8f  	lw	$10, 0x14($fp)
+  11d584: 2d e8 c0 03  	move	$sp, $fp
+  11d588: 20 00 be df  	ld	$fp, 0x20($sp)
+  11d58c: 28 00 bf df  	ld	$ra, 0x28($sp)
+  11d590: 08 00 e0 03  	jr	$ra
+  11d594: 30 00 bd 27  	addiu	$sp, $sp, 0x30 <o_right+0x18>
+
+
+===== setLoadImageTagsTile address=0x0011D598 size=92 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+0011d598 <setLoadImageTagsTile>:
+  11d598: d0 ff bd 27  	addiu	$sp, $sp, -0x30 <key_value+0xffffffffff605c88>
+  11d59c: 20 00 be ff  	sd	$fp, 0x20($sp)
+  11d5a0: 28 00 bf ff  	sd	$ra, 0x28($sp)
+  11d5a4: 2d f0 a0 03  	move	$fp, $sp
+  11d5a8: 00 00 c4 af  	sw	$4, 0x0($fp)
+  11d5ac: 04 00 c5 af  	sw	$5, 0x4($fp)
+  11d5b0: 08 00 c6 af  	sw	$6, 0x8($fp)
+  11d5b4: 0c 00 c7 af  	sw	$7, 0xc($fp)
+  11d5b8: 10 00 c8 af  	sw	$8, 0x10($fp)
+  11d5bc: 14 00 c9 af  	sw	$9, 0x14($fp)
+  11d5c0: 00 00 c4 8f  	lw	$4, 0x0($fp)
+  11d5c4: 04 00 c5 8f  	lw	$5, 0x4($fp)
+  11d5c8: 2d 30 00 00  	move	$6, $zero
+  11d5cc: 08 00 c7 8f  	lw	$7, 0x8($fp)
+  11d5d0: 0c 00 c8 8f  	lw	$8, 0xc($fp)
+  11d5d4: 10 00 c9 8f  	lw	$9, 0x10($fp)
+  11d5d8: 7d 75 04 0c  	jal	0x11d5f4 <setLoadImageTagsGeneral>
+  11d5dc: 14 00 ca 8f  	lw	$10, 0x14($fp)
+  11d5e0: 2d e8 c0 03  	move	$sp, $fp
+  11d5e4: 20 00 be df  	ld	$fp, 0x20($sp)
+  11d5e8: 28 00 bf df  	ld	$ra, 0x28($sp)
+  11d5ec: 08 00 e0 03  	jr	$ra
+  11d5f0: 30 00 bd 27  	addiu	$sp, $sp, 0x30 <o_right+0x18>
+
+
+===== setLoadImageTagsGeneral address=0x0011D5F4 size=816 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+0011d5f4 <setLoadImageTagsGeneral>:
+  11d5f4: 90 ff bd 27  	addiu	$sp, $sp, -0x70 <key_value+0xffffffffff605c48>
+  11d5f8: 60 00 be ff  	sd	$fp, 0x60($sp)
+  11d5fc: 68 00 bf ff  	sd	$ra, 0x68($sp)
+  11d600: 2d f0 a0 03  	move	$fp, $sp
+  11d604: 00 00 c4 af  	sw	$4, 0x0($fp)
+  11d608: 04 00 c5 af  	sw	$5, 0x4($fp)
+  11d60c: 08 00 c6 af  	sw	$6, 0x8($fp)
+  11d610: 0c 00 c7 af  	sw	$7, 0xc($fp)
+  11d614: 10 00 c8 af  	sw	$8, 0x10($fp)
+  11d618: 14 00 c9 af  	sw	$9, 0x14($fp)
+  11d61c: 18 00 ca af  	sw	$10, 0x18($fp)
+  11d620: 14 00 c2 8f  	lw	$2, 0x14($fp)
+  11d624: 03 11 02 00  	sra	$2, $2, 0x4 <o_fx_int>
+  11d628: 44 00 c2 af  	sw	$2, 0x44($fp)
+  11d62c: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  11d630: 03 11 02 00  	sra	$2, $2, 0x4 <o_fx_int>
+  11d634: 48 00 c2 af  	sw	$2, 0x48($fp)
+  11d638: 20 00 c0 af  	sw	$zero, 0x20($fp)
+  11d63c: 0a 00 02 24  	addiu	$2, $zero, 0xa <o_cu+0x2>
+  11d640: 24 00 c2 af  	sw	$2, 0x24($fp)
+  11d644: 28 00 c0 af  	sw	$zero, 0x28($fp)
+  11d648: 2c 00 c0 af  	sw	$zero, 0x2c($fp)
+  11d64c: 0c 00 c2 8f  	lw	$2, 0xc($fp)
+  11d650: 30 00 c2 af  	sw	$2, 0x30($fp)
+  11d654: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  11d658: 34 00 c2 af  	sw	$2, 0x34($fp)
+  11d65c: 10 00 02 24  	addiu	$2, $zero, 0x10 <o_sadd>
+  11d660: 38 00 c2 af  	sw	$2, 0x38($fp)
+  11d664: 10 00 02 24  	addiu	$2, $zero, 0x10 <o_sadd>
+  11d668: 3c 00 c2 af  	sw	$2, 0x3c($fp)
+  11d66c: 40 00 c0 af  	sw	$zero, 0x40($fp)
+  11d670: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  11d674: ff 0f 02 3c  	lui	$2, 0xfff <o_right+0xfe7>
+  11d678: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  11d67c: 24 18 62 00  	and	$3, $3, $2
+  11d680: 00 20 02 3c  	lui	$2, 0x2000 <o_right+0x1fe8>
+  11d684: 25 10 62 00  	or	$2, $3, $2
+  11d688: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d68c: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d690: 2d 28 00 00  	move	$5, $zero
+  11d694: 2d 30 00 00  	move	$6, $zero
+  11d698: 2d 38 00 00  	move	$7, $zero
+  11d69c: 01 00 08 24  	addiu	$8, $zero, 0x1 <o_c+0x1>
+  11d6a0: 2d 48 00 00  	move	$9, $zero
+  11d6a4: 49 76 04 0c  	jal	0x11d924 <setDMAscTag>
+  11d6a8: 03 00 0a 24  	addiu	$10, $zero, 0x3 <o_c+0x3>
+  11d6ac: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d6b0: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d6b4: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d6b8: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d6bc: 0e 00 05 24  	addiu	$5, $zero, 0xe <o_cd+0x2>
+  11d6c0: 01 00 06 24  	addiu	$6, $zero, 0x1 <o_c+0x1>
+  11d6c4: 2d 38 00 00  	move	$7, $zero
+  11d6c8: 2d 40 00 00  	move	$8, $zero
+  11d6cc: 2d 48 00 00  	move	$9, $zero
+  11d6d0: 2d 50 00 00  	move	$10, $zero
+  11d6d4: 6f 76 04 0c  	jal	0x11d9bc <setGIFtag>
+  11d6d8: 02 00 0b 24  	addiu	$11, $zero, 0x2 <o_c+0x2>
+  11d6dc: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d6e0: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d6e4: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d6e8: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d6ec: 20 00 c5 8f  	lw	$5, 0x20($fp)
+  11d6f0: 24 00 c6 8f  	lw	$6, 0x24($fp)
+  11d6f4: c2 76 04 0c  	jal	0x11db08 <setBITBLTBUF>
+  11d6f8: 28 00 c7 8f  	lw	$7, 0x28($fp)
+  11d6fc: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d700: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d704: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d708: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d70c: 38 00 c5 8f  	lw	$5, 0x38($fp)
+  11d710: f6 76 04 0c  	jal	0x11dbd8 <setTRXREG>
+  11d714: 3c 00 c6 8f  	lw	$6, 0x3c($fp)
+  11d718: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d71c: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d720: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d724: 50 00 c0 af  	sw	$zero, 0x50($fp)
+  11d728: 50 00 c2 8f  	lw	$2, 0x50($fp)
+  11d72c: 48 00 c3 8f  	lw	$3, 0x48($fp)
+  11d730: 2a 10 43 00  	slt	$2, $2, $3
+  11d734: 03 00 40 14  	bnez	$2, 0x11d744 <setLoadImageTagsGeneral+0x150>
+  11d738: 00 00 00 00  	nop <o_c>
+  11d73c: 69 00 00 10  	b	0x11d8e4 <setLoadImageTagsGeneral+0x2f0>
+  11d740: 00 00 00 00  	nop <o_c>
+  11d744: 4c 00 c0 af  	sw	$zero, 0x4c($fp)
+  11d748: 4c 00 c2 8f  	lw	$2, 0x4c($fp)
+  11d74c: 44 00 c3 8f  	lw	$3, 0x44($fp)
+  11d750: 2a 10 43 00  	slt	$2, $2, $3
+  11d754: 05 00 40 14  	bnez	$2, 0x11d76c <setLoadImageTagsGeneral+0x178>
+  11d758: 00 00 00 00  	nop <o_c>
+  11d75c: 50 00 c2 8f  	lw	$2, 0x50($fp)
+  11d760: 01 00 42 24  	addiu	$2, $2, 0x1 <o_c+0x1>
+  11d764: f0 ff 00 10  	b	0x11d728 <setLoadImageTagsGeneral+0x134>
+  11d768: 50 00 c2 af  	sw	$2, 0x50($fp)
+  11d76c: 58 00 c0 af  	sw	$zero, 0x58($fp)
+  11d770: 48 00 c2 8f  	lw	$2, 0x48($fp)
+  11d774: ff ff 43 24  	addiu	$3, $2, -0x1 <key_value+0xffffffffff605cb7>
+  11d778: 50 00 c2 8f  	lw	$2, 0x50($fp)
+  11d77c: 08 00 43 14  	bne	$2, $3, 0x11d7a0 <setLoadImageTagsGeneral+0x1ac>
+  11d780: 00 00 00 00  	nop <o_c>
+  11d784: 44 00 c2 8f  	lw	$2, 0x44($fp)
+  11d788: ff ff 43 24  	addiu	$3, $2, -0x1 <key_value+0xffffffffff605cb7>
+  11d78c: 4c 00 c2 8f  	lw	$2, 0x4c($fp)
+  11d790: 03 00 43 14  	bne	$2, $3, 0x11d7a0 <setLoadImageTagsGeneral+0x1ac>
+  11d794: 00 00 00 00  	nop <o_c>
+  11d798: 01 00 02 24  	addiu	$2, $zero, 0x1 <o_c+0x1>
+  11d79c: 58 00 c2 af  	sw	$2, 0x58($fp)
+  11d7a0: 58 00 c2 8f  	lw	$2, 0x58($fp)
+  11d7a4: 54 00 c2 af  	sw	$2, 0x54($fp)
+  11d7a8: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d7ac: 2d 28 00 00  	move	$5, $zero
+  11d7b0: 2d 30 00 00  	move	$6, $zero
+  11d7b4: 2d 38 00 00  	move	$7, $zero
+  11d7b8: 01 00 08 24  	addiu	$8, $zero, 0x1 <o_c+0x1>
+  11d7bc: 2d 48 00 00  	move	$9, $zero
+  11d7c0: 49 76 04 0c  	jal	0x11d924 <setDMAscTag>
+  11d7c4: 04 00 0a 24  	addiu	$10, $zero, 0x4 <o_fx_int>
+  11d7c8: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d7cc: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d7d0: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d7d4: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d7d8: 0e 00 05 24  	addiu	$5, $zero, 0xe <o_cd+0x2>
+  11d7dc: 01 00 06 24  	addiu	$6, $zero, 0x1 <o_c+0x1>
+  11d7e0: 2d 38 00 00  	move	$7, $zero
+  11d7e4: 2d 40 00 00  	move	$8, $zero
+  11d7e8: 2d 48 00 00  	move	$9, $zero
+  11d7ec: 2d 50 00 00  	move	$10, $zero
+  11d7f0: 6f 76 04 0c  	jal	0x11d9bc <setGIFtag>
+  11d7f4: 02 00 0b 24  	addiu	$11, $zero, 0x2 <o_c+0x2>
+  11d7f8: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d7fc: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d800: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d804: 4c 00 c2 8f  	lw	$2, 0x4c($fp)
+  11d808: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  11d80c: 30 00 c2 8f  	lw	$2, 0x30($fp)
+  11d810: 21 30 62 00  	addu	$6, $3, $2
+  11d814: 50 00 c2 8f  	lw	$2, 0x50($fp)
+  11d818: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  11d81c: 34 00 c2 8f  	lw	$2, 0x34($fp)
+  11d820: 21 10 62 00  	addu	$2, $3, $2
+  11d824: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d828: 2c 00 c5 8f  	lw	$5, 0x2c($fp)
+  11d82c: dc 76 04 0c  	jal	0x11db70 <setTRXPOS>
+  11d830: 2d 38 40 00  	move	$7, $2
+  11d834: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d838: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d83c: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d840: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d844: 0b 77 04 0c  	jal	0x11dc2c <setTRXDIR>
+  11d848: 40 00 c5 8f  	lw	$5, 0x40($fp)
+  11d84c: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d850: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d854: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d858: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d85c: 2d 28 00 00  	move	$5, $zero
+  11d860: 2d 30 00 00  	move	$6, $zero
+  11d864: 02 00 07 24  	addiu	$7, $zero, 0x2 <o_c+0x2>
+  11d868: 2d 40 00 00  	move	$8, $zero
+  11d86c: 2d 48 00 00  	move	$9, $zero
+  11d870: 54 00 ca 8f  	lw	$10, 0x54($fp)
+  11d874: 6f 76 04 0c  	jal	0x11d9bc <setGIFtag>
+  11d878: 40 00 0b 24  	addiu	$11, $zero, 0x40 <o_right+0x28>
+  11d87c: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d880: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d884: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d888: 04 00 c3 8f  	lw	$3, 0x4($fp)
+  11d88c: ff 0f 02 3c  	lui	$2, 0xfff <o_right+0xfe7>
+  11d890: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  11d894: 24 10 62 00  	and	$2, $3, $2
+  11d898: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d89c: 2d 28 00 00  	move	$5, $zero
+  11d8a0: 2d 30 40 00  	move	$6, $2
+  11d8a4: 2d 38 00 00  	move	$7, $zero
+  11d8a8: 03 00 08 24  	addiu	$8, $zero, 0x3 <o_c+0x3>
+  11d8ac: 2d 48 00 00  	move	$9, $zero
+  11d8b0: 49 76 04 0c  	jal	0x11d924 <setDMAscTag>
+  11d8b4: 40 00 0a 24  	addiu	$10, $zero, 0x40 <o_right+0x28>
+  11d8b8: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d8bc: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d8c0: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d8c4: 04 00 c3 8f  	lw	$3, 0x4($fp)
+  11d8c8: 08 00 c2 8f  	lw	$2, 0x8($fp)
+  11d8cc: 21 10 62 00  	addu	$2, $3, $2
+  11d8d0: 04 00 c2 af  	sw	$2, 0x4($fp)
+  11d8d4: 4c 00 c2 8f  	lw	$2, 0x4c($fp)
+  11d8d8: 01 00 42 24  	addiu	$2, $2, 0x1 <o_c+0x1>
+  11d8dc: 9a ff 00 10  	b	0x11d748 <setLoadImageTagsGeneral+0x154>
+  11d8e0: 4c 00 c2 af  	sw	$2, 0x4c($fp)
+  11d8e4: 1c 00 c4 8f  	lw	$4, 0x1c($fp)
+  11d8e8: 2d 28 00 00  	move	$5, $zero
+  11d8ec: 2d 30 00 00  	move	$6, $zero
+  11d8f0: 2d 38 00 00  	move	$7, $zero
+  11d8f4: 07 00 08 24  	addiu	$8, $zero, 0x7 <o_fx_int+0x3>
+  11d8f8: 2d 48 00 00  	move	$9, $zero
+  11d8fc: 49 76 04 0c  	jal	0x11d924 <setDMAscTag>
+  11d900: 2d 50 00 00  	move	$10, $zero
+  11d904: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11d908: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  11d90c: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  11d910: 2d e8 c0 03  	move	$sp, $fp
+  11d914: 60 00 be df  	ld	$fp, 0x60($sp)
+  11d918: 68 00 bf df  	ld	$ra, 0x68($sp)
+  11d91c: 08 00 e0 03  	jr	$ra
+  11d920: 70 00 bd 27  	addiu	$sp, $sp, 0x70 <o_right+0x58>
+
+
+===== setImage address=0x00111E90 size=676 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+00111e90 <setImage>:
+  111e90: c0 ff bd 27  	addiu	$sp, $sp, -0x40 <key_value+0xffffffffff605c78>
+  111e94: 30 00 be ff  	sd	$fp, 0x30($sp)
+  111e98: 38 00 bf ff  	sd	$ra, 0x38($sp)
+  111e9c: 2d f0 a0 03  	move	$fp, $sp
+  111ea0: 00 00 c4 af  	sw	$4, 0x0($fp)
+  111ea4: 04 00 c5 af  	sw	$5, 0x4($fp)
+  111ea8: 08 00 c6 af  	sw	$6, 0x8($fp)
+  111eac: 0c 00 c7 af  	sw	$7, 0xc($fp)
+  111eb0: 10 00 c8 af  	sw	$8, 0x10($fp)
+  111eb4: 14 00 c9 af  	sw	$9, 0x14($fp)
+  111eb8: 18 00 ca af  	sw	$10, 0x18($fp)
+  111ebc: 1c 00 cb af  	sw	$11, 0x1c($fp)
+  111ec0: 48 00 c2 8f  	lw	$2, 0x48($fp)
+  111ec4: 20 00 c2 a3  	sb	$2, 0x20($fp)
+  111ec8: 04 00 c2 8f  	lw	$2, 0x4($fp)
+  111ecc: 3f 00 42 30  	andi	$2, $2, 0x3f <o_right+0x27>
+  111ed0: 04 00 40 10  	beqz	$2, 0x111ee4 <setImage+0x54>
+  111ed4: 00 00 00 00  	nop <o_c>
+  111ed8: 2a 00 04 3c  	lui	$4, 0x2a <o_right+0x12>
+  111edc: a9 36 04 0c  	jal	0x10daa4 <gcc2_compiled.>
+  111ee0: 38 13 84 24  	addiu	$4, $4, 0x1338 <o_right+0x1320>
+  111ee4: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  111ee8: 2d 10 60 00  	move	$2, $3
+  111eec: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  111ef0: 21 10 43 00  	addu	$2, $2, $3
+  111ef4: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  111ef8: 23 10 43 00  	subu	$2, $2, $3
+  111efc: 80 18 02 00  	sll	$3, $2, 0x2 <o_c+0x2>
+  111f00: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  111f04: 10 e5 42 24  	addiu	$2, $2, -0x1af0 <key_value+0xffffffffff6041c8>
+  111f08: 21 18 43 00  	addu	$3, $2, $3
+  111f0c: 04 00 c2 8f  	lw	$2, 0x4($fp)
+  111f10: 00 00 62 ac  	sw	$2, 0x0($3)
+  111f14: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  111f18: 2d 10 60 00  	move	$2, $3
+  111f1c: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  111f20: 21 10 43 00  	addu	$2, $2, $3
+  111f24: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  111f28: 23 10 43 00  	subu	$2, $2, $3
+  111f2c: 80 18 02 00  	sll	$3, $2, 0x2 <o_c+0x2>
+  111f30: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  111f34: 14 e5 42 24  	addiu	$2, $2, -0x1aec <key_value+0xffffffffff6041cc>
+  111f38: 21 18 43 00  	addu	$3, $2, $3
+  111f3c: 08 00 c2 8f  	lw	$2, 0x8($fp)
+  111f40: 00 00 62 ac  	sw	$2, 0x0($3)
+  111f44: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  111f48: 2d 10 60 00  	move	$2, $3
+  111f4c: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  111f50: 21 10 43 00  	addu	$2, $2, $3
+  111f54: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  111f58: 23 10 43 00  	subu	$2, $2, $3
+  111f5c: 80 18 02 00  	sll	$3, $2, 0x2 <o_c+0x2>
+  111f60: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  111f64: 18 e5 42 24  	addiu	$2, $2, -0x1ae8 <key_value+0xffffffffff6041d0>
+  111f68: 21 18 43 00  	addu	$3, $2, $3
+  111f6c: 0c 00 c2 8f  	lw	$2, 0xc($fp)
+  111f70: 00 00 62 ac  	sw	$2, 0x0($3)
+  111f74: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  111f78: 2d 10 60 00  	move	$2, $3
+  111f7c: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  111f80: 21 10 43 00  	addu	$2, $2, $3
+  111f84: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  111f88: 23 10 43 00  	subu	$2, $2, $3
+  111f8c: 80 18 02 00  	sll	$3, $2, 0x2 <o_c+0x2>
+  111f90: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  111f94: 1c e5 42 24  	addiu	$2, $2, -0x1ae4 <key_value+0xffffffffff6041d4>
+  111f98: 21 18 43 00  	addu	$3, $2, $3
+  111f9c: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  111fa0: 00 00 62 ac  	sw	$2, 0x0($3)
+  111fa4: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  111fa8: 2d 10 60 00  	move	$2, $3
+  111fac: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  111fb0: 21 10 43 00  	addu	$2, $2, $3
+  111fb4: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  111fb8: 23 10 43 00  	subu	$2, $2, $3
+  111fbc: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  111fc0: 10 00 43 24  	addiu	$3, $2, 0x10 <o_sadd>
+  111fc4: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  111fc8: 10 e5 42 24  	addiu	$2, $2, -0x1af0 <key_value+0xffffffffff6041c8>
+  111fcc: 21 18 43 00  	addu	$3, $2, $3
+  111fd0: 14 00 c2 8f  	lw	$2, 0x14($fp)
+  111fd4: 00 00 62 ac  	sw	$2, 0x0($3)
+  111fd8: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  111fdc: 2d 10 60 00  	move	$2, $3
+  111fe0: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  111fe4: 21 10 43 00  	addu	$2, $2, $3
+  111fe8: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  111fec: 23 10 43 00  	subu	$2, $2, $3
+  111ff0: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  111ff4: 10 00 43 24  	addiu	$3, $2, 0x10 <o_sadd>
+  111ff8: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  111ffc: 14 e5 42 24  	addiu	$2, $2, -0x1aec <key_value+0xffffffffff6041cc>
+  112000: 21 18 43 00  	addu	$3, $2, $3
+  112004: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  112008: 00 00 62 ac  	sw	$2, 0x0($3)
+  11200c: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  112010: 2d 10 60 00  	move	$2, $3
+  112014: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  112018: 21 10 43 00  	addu	$2, $2, $3
+  11201c: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  112020: 23 10 43 00  	subu	$2, $2, $3
+  112024: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  112028: 10 00 43 24  	addiu	$3, $2, 0x10 <o_sadd>
+  11202c: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  112030: 18 e5 42 24  	addiu	$2, $2, -0x1ae8 <key_value+0xffffffffff6041d0>
+  112034: 21 18 43 00  	addu	$3, $2, $3
+  112038: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11203c: 00 00 62 ac  	sw	$2, 0x0($3)
+  112040: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  112044: 2d 10 60 00  	move	$2, $3
+  112048: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  11204c: 21 10 43 00  	addu	$2, $2, $3
+  112050: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  112054: 23 10 43 00  	subu	$2, $2, $3
+  112058: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  11205c: 10 00 43 24  	addiu	$3, $2, 0x10 <o_sadd>
+  112060: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  112064: 1c e5 42 24  	addiu	$2, $2, -0x1ae4 <key_value+0xffffffffff6041d4>
+  112068: 21 18 43 00  	addu	$3, $2, $3
+  11206c: 40 00 c2 8f  	lw	$2, 0x40($fp)
+  112070: 00 00 62 ac  	sw	$2, 0x0($3)
+  112074: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  112078: 2d 10 60 00  	move	$2, $3
+  11207c: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  112080: 21 10 43 00  	addu	$2, $2, $3
+  112084: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  112088: 23 10 43 00  	subu	$2, $2, $3
+  11208c: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  112090: 20 00 43 24  	addiu	$3, $2, 0x20 <o_right+0x8>
+  112094: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  112098: 10 e5 42 24  	addiu	$2, $2, -0x1af0 <key_value+0xffffffffff6041c8>
+  11209c: 21 18 62 00  	addu	$3, $3, $2
+  1120a0: 20 00 c2 93  	lbu	$2, 0x20($fp)
+  1120a4: 08 00 62 a0  	sb	$2, 0x8($3)
+  1120a8: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  1120ac: 2d 10 60 00  	move	$2, $3
+  1120b0: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  1120b4: 21 10 43 00  	addu	$2, $2, $3
+  1120b8: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  1120bc: 23 10 43 00  	subu	$2, $2, $3
+  1120c0: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  1120c4: 20 00 43 24  	addiu	$3, $2, 0x20 <o_right+0x8>
+  1120c8: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  1120cc: 10 e5 42 24  	addiu	$2, $2, -0x1af0 <key_value+0xffffffffff6041c8>
+  1120d0: 21 10 43 00  	addu	$2, $2, $3
+  1120d4: 80 3f 01 3c  	lui	$1, 0x3f80 <o_right+0x3f68>
+  1120d8: 00 00 81 44  	mtc1	$1, $f0
+  1120dc: 00 00 00 00  	nop <o_c>
+  1120e0: 00 00 40 e4  	swc1	$f0, 0x0($2)
+  1120e4: 00 00 c3 8f  	lw	$3, 0x0($fp)
+  1120e8: 2d 10 60 00  	move	$2, $3
+  1120ec: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  1120f0: 21 10 43 00  	addu	$2, $2, $3
+  1120f4: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  1120f8: 23 10 43 00  	subu	$2, $2, $3
+  1120fc: 80 10 02 00  	sll	$2, $2, 0x2 <o_c+0x2>
+  112100: 20 00 43 24  	addiu	$3, $2, 0x20 <o_right+0x8>
+  112104: 16 00 02 3c  	lui	$2, 0x16 <o_left+0x2>
+  112108: 14 e5 42 24  	addiu	$2, $2, -0x1aec <key_value+0xffffffffff6041cc>
+  11210c: 21 10 43 00  	addu	$2, $2, $3
+  112110: 80 3f 01 3c  	lui	$1, 0x3f80 <o_right+0x3f68>
+  112114: 00 00 81 44  	mtc1	$1, $f0
+  112118: 00 00 00 00  	nop <o_c>
+  11211c: 00 00 40 e4  	swc1	$f0, 0x0($2)
+  112120: 2d e8 c0 03  	move	$sp, $fp
+  112124: 30 00 be df  	ld	$fp, 0x30($sp)
+  112128: 38 00 bf df  	ld	$ra, 0x38($sp)
+  11212c: 08 00 e0 03  	jr	$ra
+  112130: 40 00 bd 27  	addiu	$sp, $sp, 0x40 <o_right+0x28>
+
+
+===== setTEX0_1 address=0x00133160 size=160 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+00133160 <setTEX0_1>:
+  133160: f0 ff bd 27  	addiu	$sp, $sp, -0x10 <key_value+0xffffffffff605ca8>
+  133164: 3c 28 05 00  	dsll32	$5, $5, 0x0 <o_c>
+  133168: 10 00 a2 9f  	lwu	$2, 0x10($sp)
+  13316c: 3c 40 08 00  	dsll32	$8, $8, 0x0 <o_c>
+  133170: 3c 30 06 00  	dsll32	$6, $6, 0x0 <o_c>
+  133174: 3c 38 07 00  	dsll32	$7, $7, 0x0 <o_c>
+  133178: 3c 48 09 00  	dsll32	$9, $9, 0x0 <o_c>
+  13317c: 7c 11 02 00  	dsll32	$2, $2, 0x5 <o_fx_int+0x1>
+  133180: 3a 3b 07 00  	dsrl	$7, $7, 0xc <o_cd>
+  133184: 3e 28 05 00  	dsrl32	$5, $5, 0x0 <o_c>
+  133188: ba 41 08 00  	dsrl	$8, $8, 0x6 <o_fx_int+0x2>
+  13318c: bc 50 0a 00  	dsll32	$10, $10, 0x2 <o_c+0x2>
+  133190: ba 34 06 00  	dsrl	$6, $6, 0x12 <o_sadd+0x2>
+  133194: ba 48 09 00  	dsrl	$9, $9, 0x2 <o_c+0x2>
+  133198: fc 58 0b 00  	dsll32	$11, $11, 0x3 <o_c+0x3>
+  13319c: 25 28 a2 00  	or	$5, $5, $2
+  1331a0: 25 30 c7 00  	or	$6, $6, $7
+  1331a4: 25 40 0a 01  	or	$8, $8, $10
+  1331a8: 25 48 2b 01  	or	$9, $9, $11
+  1331ac: 18 00 a3 9f  	lwu	$3, 0x18($sp)
+  1331b0: 25 30 c9 00  	or	$6, $6, $9
+  1331b4: 25 28 a8 00  	or	$5, $5, $8
+  1331b8: 20 00 a7 9f  	lwu	$7, 0x20($sp)
+  1331bc: 25 28 a6 00  	or	$5, $5, $6
+  1331c0: fc 1c 03 00  	dsll32	$3, $3, 0x13 <o_sadd+0x3>
+  1331c4: 28 00 a2 9f  	lwu	$2, 0x28($sp)
+  1331c8: 25 28 a3 00  	or	$5, $5, $3
+  1331cc: fc 3d 07 00  	dsll32	$7, $7, 0x17 <o_left+0x3>
+  1331d0: 30 00 a6 9f  	lwu	$6, 0x30($sp)
+  1331d4: 25 28 a7 00  	or	$5, $5, $7
+  1331d8: 3c 16 02 00  	dsll32	$2, $2, 0x18 <o_right>
+  1331dc: 00 00 bf ff  	sd	$ra, 0x0($sp)
+  1331e0: 25 28 a2 00  	or	$5, $5, $2
+  1331e4: 7c 37 06 00  	dsll32	$6, $6, 0x1d <o_right+0x5>
+  1331e8: 25 30 a6 00  	or	$6, $5, $6
+  1331ec: 2a cc 04 0c  	jal	0x1330a8 <setGIFad>
+  1331f0: 06 00 05 24  	addiu	$5, $zero, 0x6 <o_fx_int+0x2>
+  1331f4: 00 00 bf df  	ld	$ra, 0x0($sp)
+  1331f8: 08 00 e0 03  	jr	$ra
+  1331fc: 10 00 bd 27  	addiu	$sp, $sp, 0x10 <o_sadd>
+
+
+===== setTEX1_1 address=0x001330F8 size=104 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+001330f8 <setTEX1_1>:
+  1330f8: 3c 28 05 00  	dsll32	$5, $5, 0x0 <o_c>
+  1330fc: 3c 30 06 00  	dsll32	$6, $6, 0x0 <o_c>
+  133100: 3c 48 09 00  	dsll32	$9, $9, 0x0 <o_c>
+  133104: 3c 40 08 00  	dsll32	$8, $8, 0x0 <o_c>
+  133108: 3c 38 07 00  	dsll32	$7, $7, 0x0 <o_c>
+  13310c: 3e 28 05 00  	dsrl32	$5, $5, 0x0 <o_c>
+  133110: 3c 58 0b 00  	dsll32	$11, $11, 0x0 <o_c>
+  133114: ba 37 06 00  	dsrl	$6, $6, 0x1e <o_right+0x6>
+  133118: fa 4d 09 00  	dsrl	$9, $9, 0x17 <o_left+0x3>
+  13311c: ba 46 08 00  	dsrl	$8, $8, 0x1a <o_right+0x2>
+  133120: fa 3e 07 00  	dsrl	$7, $7, 0x1b <o_right+0x3>
+  133124: 3c 50 0a 00  	dsll32	$10, $10, 0x0 <o_c>
+  133128: 25 30 c9 00  	or	$6, $6, $9
+  13312c: 25 28 ab 00  	or	$5, $5, $11
+  133130: 25 40 07 01  	or	$8, $8, $7
+  133134: 7a 53 0a 00  	dsrl	$10, $10, 0xd <o_cd+0x1>
+  133138: 25 28 a6 00  	or	$5, $5, $6
+  13313c: 25 40 0a 01  	or	$8, $8, $10
+  133140: f0 ff bd 27  	addiu	$sp, $sp, -0x10 <key_value+0xffffffffff605ca8>
+  133144: 25 30 a8 00  	or	$6, $5, $8
+  133148: 00 00 bf ff  	sd	$ra, 0x0($sp)
+  13314c: 2a cc 04 0c  	jal	0x1330a8 <setGIFad>
+  133150: 14 00 05 24  	addiu	$5, $zero, 0x14 <o_left>
+  133154: 00 00 bf df  	ld	$ra, 0x0($sp)
+  133158: 08 00 e0 03  	jr	$ra
+  13315c: 10 00 bd 27  	addiu	$sp, $sp, 0x10 <o_sadd>
+
+
+===== loadImage address=0x00133628 size=56 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+00133628 <loadImage>:
+  133628: ff 0f 02 3c  	lui	$2, 0xfff <o_right+0xfe7>
+  13362c: 00 10 05 3c  	lui	$5, 0x1000 <o_right+0xfe8>
+  133630: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  133634: 30 a0 a5 34  	ori	$5, $5, 0xa030 <o_right+0xa018>
+  133638: 24 20 82 00  	and	$4, $4, $2
+  13363c: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  133640: 00 00 a4 ac  	sw	$4, 0x0($5)
+  133644: 20 a0 63 34  	ori	$3, $3, 0xa020 <o_right+0xa008>
+  133648: 00 00 60 ac  	sw	$zero, 0x0($3)
+  13364c: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  133650: 00 a0 42 34  	ori	$2, $2, 0xa000 <o_right+0x9fe8>
+  133654: 05 01 03 24  	addiu	$3, $zero, 0x105 <o_right+0xed>
+  133658: 08 00 e0 03  	jr	$ra
+  13365c: 00 00 43 ac  	sw	$3, 0x0($2)
+
+
+===== loadImage32bit address=0x0010F844 size=1268 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+0010f844 <loadImage32bit>:
+  10f844: a0 ff bd 27  	addiu	$sp, $sp, -0x60 <key_value+0xffffffffff605c58>
+  10f848: 50 00 be ff  	sd	$fp, 0x50($sp)
+  10f84c: 58 00 bf ff  	sd	$ra, 0x58($sp)
+  10f850: 2d f0 a0 03  	move	$fp, $sp
+  10f854: 00 00 c4 af  	sw	$4, 0x0($fp)
+  10f858: 04 00 c5 af  	sw	$5, 0x4($fp)
+  10f85c: 08 00 c6 af  	sw	$6, 0x8($fp)
+  10f860: 0c 00 c7 af  	sw	$7, 0xc($fp)
+  10f864: 01 00 02 24  	addiu	$2, $zero, 0x1 <o_c+0x1>
+  10f868: 10 00 c2 af  	sw	$2, 0x10($fp)
+  10f86c: 1c 00 c0 af  	sw	$zero, 0x1c($fp)
+  10f870: 00 00 c2 8f  	lw	$2, 0x0($fp)
+  10f874: 24 00 c2 af  	sw	$2, 0x24($fp)
+  10f878: 08 00 c3 8f  	lw	$3, 0x8($fp)
+  10f87c: 0c 00 c2 8f  	lw	$2, 0xc($fp)
+  10f880: 18 10 62 00  	<unknown>
+  10f884: 14 00 c2 af  	sw	$2, 0x14($fp)
+  10f888: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f88c: a9 1c 00 70  	<unknown>
+  10f890: 00 00 43 7c  	ext	$3, $2, 0x0, 0x1 <o_c+0x1>
+  10f894: 24 88 83 8f  	lw	$3, -0x77dc($gp)
+  10f898: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  10f89c: 00 00 62 ac  	sw	$2, 0x0($3)
+  10f8a0: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10f8a4: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10f8a8: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f8ac: 21 18 62 00  	addu	$3, $3, $2
+  10f8b0: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  10f8b4: 3c 10 02 00  	dsll32	$2, $2, 0x0 <o_c>
+  10f8b8: 05 00 42 34  	ori	$2, $2, 0x5 <o_fx_int+0x1>
+  10f8bc: 00 00 62 fc  	sd	$2, 0x0($3)
+  10f8c0: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10f8c4: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10f8c8: 2d 10 60 00  	move	$2, $3
+  10f8cc: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10f8d0: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f8d4: 21 20 82 00  	addu	$4, $4, $2
+  10f8d8: 0e 00 02 24  	addiu	$2, $zero, 0xe <o_cd+0x2>
+  10f8dc: 08 00 82 fc  	sd	$2, 0x8($4)
+  10f8e0: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10f8e4: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10f8e8: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10f8ec: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10f8f0: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f8f4: 21 10 62 00  	addu	$2, $3, $2
+  10f8f8: 00 00 40 fc  	sd	$zero, 0x0($2)
+  10f8fc: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10f900: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10f904: 2d 10 60 00  	move	$2, $3
+  10f908: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10f90c: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f910: 21 20 82 00  	addu	$4, $4, $2
+  10f914: 3f 00 02 24  	addiu	$2, $zero, 0x3f <o_right+0x27>
+  10f918: 08 00 82 fc  	sd	$2, 0x8($4)
+  10f91c: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10f920: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10f924: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10f928: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10f92c: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f930: 21 18 62 00  	addu	$3, $3, $2
+  10f934: 28 00 c3 af  	sw	$3, 0x28($fp)
+  10f938: 04 00 c2 8f  	lw	$2, 0x4($fp)
+  10f93c: 3c 10 02 00  	dsll32	$2, $2, 0x0 <o_c>
+  10f940: 30 00 c2 ff  	sd	$2, 0x30($fp)
+  10f944: 08 00 c2 8f  	lw	$2, 0x8($fp)
+  10f948: 38 00 c2 af  	sw	$2, 0x38($fp)
+  10f94c: 38 00 c2 8f  	lw	$2, 0x38($fp)
+  10f950: 04 00 41 04  	bgez	$2, 0x10f964 <loadImage32bit+0x120>
+  10f954: 00 00 00 00  	nop <o_c>
+  10f958: 38 00 c3 8f  	lw	$3, 0x38($fp)
+  10f95c: 3f 00 63 24  	addiu	$3, $3, 0x3f <o_right+0x27>
+  10f960: 38 00 c3 af  	sw	$3, 0x38($fp)
+  10f964: 38 00 c3 8f  	lw	$3, 0x38($fp)
+  10f968: 83 11 03 00  	sra	$2, $3, 0x6 <o_fx_int+0x2>
+  10f96c: 3c 14 02 00  	dsll32	$2, $2, 0x10 <o_sadd>
+  10f970: 30 00 c3 df  	ld	$3, 0x30($fp)
+  10f974: 25 10 62 00  	or	$2, $3, $2
+  10f978: 28 00 c3 8f  	lw	$3, 0x28($fp)
+  10f97c: 00 00 62 fc  	sd	$2, 0x0($3)
+  10f980: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10f984: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10f988: 2d 10 60 00  	move	$2, $3
+  10f98c: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10f990: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f994: 21 20 82 00  	addu	$4, $4, $2
+  10f998: 50 00 02 24  	addiu	$2, $zero, 0x50 <o_right+0x38>
+  10f99c: 08 00 82 fc  	sd	$2, 0x8($4)
+  10f9a0: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10f9a4: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10f9a8: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10f9ac: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10f9b0: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f9b4: 21 10 62 00  	addu	$2, $3, $2
+  10f9b8: 00 00 40 fc  	sd	$zero, 0x0($2)
+  10f9bc: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10f9c0: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10f9c4: 2d 10 60 00  	move	$2, $3
+  10f9c8: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10f9cc: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f9d0: 21 20 82 00  	addu	$4, $4, $2
+  10f9d4: 51 00 02 24  	addiu	$2, $zero, 0x51 <o_right+0x39>
+  10f9d8: 08 00 82 fc  	sd	$2, 0x8($4)
+  10f9dc: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10f9e0: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10f9e4: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10f9e8: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10f9ec: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10f9f0: 21 20 62 00  	addu	$4, $3, $2
+  10f9f4: 08 00 c3 8f  	lw	$3, 0x8($fp)
+  10f9f8: 0c 00 c2 8f  	lw	$2, 0xc($fp)
+  10f9fc: 3c 10 02 00  	dsll32	$2, $2, 0x0 <o_c>
+  10fa00: 25 10 62 00  	or	$2, $3, $2
+  10fa04: 00 00 82 fc  	sd	$2, 0x0($4)
+  10fa08: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fa0c: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fa10: 2d 10 60 00  	move	$2, $3
+  10fa14: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fa18: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fa1c: 21 20 82 00  	addu	$4, $4, $2
+  10fa20: 52 00 02 24  	addiu	$2, $zero, 0x52 <o_right+0x3a>
+  10fa24: 08 00 82 fc  	sd	$2, 0x8($4)
+  10fa28: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fa2c: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fa30: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fa34: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fa38: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fa3c: 21 10 62 00  	addu	$2, $3, $2
+  10fa40: 00 00 40 fc  	sd	$zero, 0x0($2)
+  10fa44: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fa48: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fa4c: 2d 10 60 00  	move	$2, $3
+  10fa50: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fa54: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fa58: 21 20 82 00  	addu	$4, $4, $2
+  10fa5c: 53 00 02 24  	addiu	$2, $zero, 0x53 <o_right+0x3b>
+  10fa60: 08 00 82 fc  	sd	$2, 0x8($4)
+  10fa64: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fa68: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fa6c: 24 88 85 8f  	lw	$5, -0x77dc($gp)
+  10fa70: 24 88 84 8f  	lw	$4, -0x77dc($gp)
+  10fa74: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fa78: ff ff 43 24  	addiu	$3, $2, -0x1 <key_value+0xffffffffff605cb7>
+  10fa7c: 00 00 82 8c  	lw	$2, 0x0($4)
+  10fa80: 25 10 43 00  	or	$2, $2, $3
+  10fa84: 00 00 a2 ac  	sw	$2, 0x0($5)
+  10fa88: 14 00 c2 8f  	lw	$2, 0x14($fp)
+  10fa8c: 3c 00 c2 af  	sw	$2, 0x3c($fp)
+  10fa90: 3c 00 c2 8f  	lw	$2, 0x3c($fp)
+  10fa94: 04 00 41 04  	bgez	$2, 0x10faa8 <loadImage32bit+0x264>
+  10fa98: 00 00 00 00  	nop <o_c>
+  10fa9c: 3c 00 c3 8f  	lw	$3, 0x3c($fp)
+  10faa0: 03 00 63 24  	addiu	$3, $3, 0x3 <o_c+0x3>
+  10faa4: 3c 00 c3 af  	sw	$3, 0x3c($fp)
+  10faa8: 3c 00 c3 8f  	lw	$3, 0x3c($fp)
+  10faac: 83 10 03 00  	sra	$2, $3, 0x2 <o_c+0x2>
+  10fab0: 18 00 c2 af  	sw	$2, 0x18($fp)
+  10fab4: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  10fab8: 03 00 40 1c  	bgtz	$2, 0x10fac8 <loadImage32bit+0x284>
+  10fabc: 00 00 00 00  	nop <o_c>
+  10fac0: 65 00 00 10  	b	0x10fc58 <loadImage32bit+0x414>
+  10fac4: 00 00 00 00  	nop <o_c>
+  10fac8: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10facc: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fad0: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fad4: 21 10 62 00  	addu	$2, $3, $2
+  10fad8: a9 1c 00 70  	<unknown>
+  10fadc: 00 00 43 7c  	ext	$3, $2, 0x0, 0x1 <o_c+0x1>
+  10fae0: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fae4: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fae8: 2d 10 60 00  	move	$2, $3
+  10faec: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10faf0: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10faf4: 21 20 82 00  	addu	$4, $4, $2
+  10faf8: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  10fafc: 01 00 42 34  	ori	$2, $2, 0x1 <o_c+0x1>
+  10fb00: 00 00 82 ac  	sw	$2, 0x0($4)
+  10fb04: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fb08: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fb0c: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  10fb10: 01 20 42 28  	slti	$2, $2, 0x2001 <o_right+0x1fe9>
+  10fb14: 03 00 40 10  	beqz	$2, 0x10fb24 <loadImage32bit+0x2e0>
+  10fb18: 00 00 00 00  	nop <o_c>
+  10fb1c: 01 00 02 24  	addiu	$2, $zero, 0x1 <o_c+0x1>
+  10fb20: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  10fb24: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  10fb28: 01 20 42 28  	slti	$2, $2, 0x2001 <o_right+0x1fe9>
+  10fb2c: 07 00 40 14  	bnez	$2, 0x10fb4c <loadImage32bit+0x308>
+  10fb30: 00 00 00 00  	nop <o_c>
+  10fb34: 00 20 02 24  	addiu	$2, $zero, 0x2000 <o_right+0x1fe8>
+  10fb38: 20 00 c2 af  	sw	$2, 0x20($fp)
+  10fb3c: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  10fb40: 00 e0 42 24  	addiu	$2, $2, -0x2000 <key_value+0xffffffffff603cb8>
+  10fb44: 04 00 00 10  	b	0x10fb58 <loadImage32bit+0x314>
+  10fb48: 18 00 c2 af  	sw	$2, 0x18($fp)
+  10fb4c: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  10fb50: 20 00 c2 af  	sw	$2, 0x20($fp)
+  10fb54: 18 00 c0 af  	sw	$zero, 0x18($fp)
+  10fb58: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fb5c: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fb60: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fb64: 21 20 62 00  	addu	$4, $3, $2
+  10fb68: 20 00 c3 8f  	lw	$3, 0x20($fp)
+  10fb6c: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  10fb70: f8 13 02 00  	dsll	$2, $2, 0xf <o_cd+0x3>
+  10fb74: 25 18 62 00  	or	$3, $3, $2
+  10fb78: 00 80 02 34  	ori	$2, $zero, 0x8000 <o_right+0x7fe8>
+  10fb7c: 3c 13 02 00  	dsll32	$2, $2, 0xc <o_cd>
+  10fb80: 25 10 62 00  	or	$2, $3, $2
+  10fb84: 00 00 82 fc  	sd	$2, 0x0($4)
+  10fb88: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fb8c: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fb90: 2d 10 60 00  	move	$2, $3
+  10fb94: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fb98: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fb9c: 21 10 82 00  	addu	$2, $4, $2
+  10fba0: 08 00 40 fc  	sd	$zero, 0x8($2)
+  10fba4: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fba8: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fbac: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fbb0: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fbb4: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fbb8: 21 10 62 00  	addu	$2, $3, $2
+  10fbbc: a9 1c 00 70  	<unknown>
+  10fbc0: 00 00 43 7c  	ext	$3, $2, 0x0, 0x1 <o_c+0x1>
+  10fbc4: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  10fbc8: 07 00 40 14  	bnez	$2, 0x10fbe8 <loadImage32bit+0x3a4>
+  10fbcc: 00 00 00 00  	nop <o_c>
+  10fbd0: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fbd4: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fbd8: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fbdc: 21 18 62 00  	addu	$3, $3, $2
+  10fbe0: 00 30 02 3c  	lui	$2, 0x3000 <o_right+0x2fe8>
+  10fbe4: 00 00 62 ac  	sw	$2, 0x0($3)
+  10fbe8: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fbec: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fbf0: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fbf4: 21 20 62 00  	addu	$4, $3, $2
+  10fbf8: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fbfc: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fc00: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fc04: 21 10 62 00  	addu	$2, $3, $2
+  10fc08: 00 00 43 8c  	lw	$3, 0x0($2)
+  10fc0c: 20 00 c2 8f  	lw	$2, 0x20($fp)
+  10fc10: 25 10 62 00  	or	$2, $3, $2
+  10fc14: 00 00 82 ac  	sw	$2, 0x0($4)
+  10fc18: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fc1c: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fc20: 2d 10 60 00  	move	$2, $3
+  10fc24: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fc28: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fc2c: 21 20 82 00  	addu	$4, $4, $2
+  10fc30: 24 00 c2 8f  	lw	$2, 0x24($fp)
+  10fc34: 04 00 82 ac  	sw	$2, 0x4($4)
+  10fc38: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fc3c: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fc40: 20 00 c2 8f  	lw	$2, 0x20($fp)
+  10fc44: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fc48: 24 00 c2 8f  	lw	$2, 0x24($fp)
+  10fc4c: 21 10 43 00  	addu	$2, $2, $3
+  10fc50: 98 ff 00 10  	b	0x10fab4 <loadImage32bit+0x270>
+  10fc54: 24 00 c2 af  	sw	$2, 0x24($fp)
+  10fc58: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fc5c: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fc60: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fc64: 21 10 62 00  	addu	$2, $3, $2
+  10fc68: a9 1c 00 70  	<unknown>
+  10fc6c: 00 00 43 7c  	ext	$3, $2, 0x0, 0x1 <o_c+0x1>
+  10fc70: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fc74: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fc78: 2d 10 60 00  	move	$2, $3
+  10fc7c: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fc80: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fc84: 21 20 82 00  	addu	$4, $4, $2
+  10fc88: 00 70 02 3c  	lui	$2, 0x7000 <o_right+0x6fe8>
+  10fc8c: 00 00 82 ac  	sw	$2, 0x0($4)
+  10fc90: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fc94: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fc98: d8 90 04 0c  	jal	0x124360 <FlushCache>
+  10fc9c: 2d 20 00 00  	move	$4, $zero
+  10fca0: 2d 20 00 00  	move	$4, $zero
+  10fca4: aa 8a 04 0c  	jal	0x122aa8 <sceGsSyncPath>
+  10fca8: 2d 28 00 00  	move	$5, $zero
+  10fcac: 18 8a 84 8f  	lw	$4, -0x75e8($gp)
+  10fcb0: 2d 28 00 00  	move	$5, $zero
+  10fcb4: b2 8e 04 0c  	jal	0x123ac8 <sceDmaSync>
+  10fcb8: 2d 30 00 00  	move	$6, $zero
+  10fcbc: 24 88 83 8f  	lw	$3, -0x77dc($gp)
+  10fcc0: ff 0f 02 3c  	lui	$2, 0xfff <o_right+0xfe7>
+  10fcc4: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  10fcc8: 24 10 62 00  	and	$2, $3, $2
+  10fccc: 18 8a 84 8f  	lw	$4, -0x75e8($gp)
+  10fcd0: 5e 8d 04 0c  	jal	0x123578 <sceDmaSend>
+  10fcd4: 2d 28 40 00  	move	$5, $2
+  10fcd8: 2d 20 00 00  	move	$4, $zero
+  10fcdc: aa 8a 04 0c  	jal	0x122aa8 <sceGsSyncPath>
+  10fce0: 2d 28 00 00  	move	$5, $zero
+  10fce4: 14 00 c2 8f  	lw	$2, 0x14($fp)
+  10fce8: 40 00 c2 af  	sw	$2, 0x40($fp)
+  10fcec: 40 00 c2 8f  	lw	$2, 0x40($fp)
+  10fcf0: 04 00 41 04  	bgez	$2, 0x10fd04 <loadImage32bit+0x4c0>
+  10fcf4: 00 00 00 00  	nop <o_c>
+  10fcf8: 40 00 c3 8f  	lw	$3, 0x40($fp)
+  10fcfc: ff 03 63 24  	addiu	$3, $3, 0x3ff <o_right+0x3e7>
+  10fd00: 40 00 c3 af  	sw	$3, 0x40($fp)
+  10fd04: 40 00 c3 8f  	lw	$3, 0x40($fp)
+  10fd08: 83 12 03 00  	sra	$2, $3, 0xa <o_cu+0x2>
+  10fd0c: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fd10: 04 00 c2 8f  	lw	$2, 0x4($fp)
+  10fd14: 21 10 62 00  	addu	$2, $3, $2
+  10fd18: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  10fd1c: 04 00 c2 af  	sw	$2, 0x4($fp)
+  10fd20: 04 00 c2 8f  	lw	$2, 0x4($fp)
+  10fd24: 2d e8 c0 03  	move	$sp, $fp
+  10fd28: 50 00 be df  	ld	$fp, 0x50($sp)
+  10fd2c: 58 00 bf df  	ld	$ra, 0x58($sp)
+  10fd30: 08 00 e0 03  	jr	$ra
+  10fd34: 60 00 bd 27  	addiu	$sp, $sp, 0x60 <o_right+0x48>
+
+
+===== loadImage24bit address=0x0010FD38 size=1304 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+0010fd38 <loadImage24bit>:
+  10fd38: a0 ff bd 27  	addiu	$sp, $sp, -0x60 <key_value+0xffffffffff605c58>
+  10fd3c: 50 00 be ff  	sd	$fp, 0x50($sp)
+  10fd40: 58 00 bf ff  	sd	$ra, 0x58($sp)
+  10fd44: 2d f0 a0 03  	move	$fp, $sp
+  10fd48: 00 00 c4 af  	sw	$4, 0x0($fp)
+  10fd4c: 04 00 c5 af  	sw	$5, 0x4($fp)
+  10fd50: 08 00 c6 af  	sw	$6, 0x8($fp)
+  10fd54: 0c 00 c7 af  	sw	$7, 0xc($fp)
+  10fd58: 01 00 02 24  	addiu	$2, $zero, 0x1 <o_c+0x1>
+  10fd5c: 10 00 c2 af  	sw	$2, 0x10($fp)
+  10fd60: 1c 00 c0 af  	sw	$zero, 0x1c($fp)
+  10fd64: 00 00 c2 8f  	lw	$2, 0x0($fp)
+  10fd68: 24 00 c2 af  	sw	$2, 0x24($fp)
+  10fd6c: 08 00 c3 8f  	lw	$3, 0x8($fp)
+  10fd70: 0c 00 c2 8f  	lw	$2, 0xc($fp)
+  10fd74: 18 10 62 00  	<unknown>
+  10fd78: 14 00 c2 af  	sw	$2, 0x14($fp)
+  10fd7c: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fd80: a9 1c 00 70  	<unknown>
+  10fd84: 00 00 43 7c  	ext	$3, $2, 0x0, 0x1 <o_c+0x1>
+  10fd88: 24 88 83 8f  	lw	$3, -0x77dc($gp)
+  10fd8c: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  10fd90: 00 00 62 ac  	sw	$2, 0x0($3)
+  10fd94: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fd98: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fd9c: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fda0: 21 18 62 00  	addu	$3, $3, $2
+  10fda4: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  10fda8: 3c 10 02 00  	dsll32	$2, $2, 0x0 <o_c>
+  10fdac: 05 00 42 34  	ori	$2, $2, 0x5 <o_fx_int+0x1>
+  10fdb0: 00 00 62 fc  	sd	$2, 0x0($3)
+  10fdb4: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fdb8: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fdbc: 2d 10 60 00  	move	$2, $3
+  10fdc0: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fdc4: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fdc8: 21 20 82 00  	addu	$4, $4, $2
+  10fdcc: 0e 00 02 24  	addiu	$2, $zero, 0xe <o_cd+0x2>
+  10fdd0: 08 00 82 fc  	sd	$2, 0x8($4)
+  10fdd4: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fdd8: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fddc: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fde0: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fde4: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fde8: 21 10 62 00  	addu	$2, $3, $2
+  10fdec: 00 00 40 fc  	sd	$zero, 0x0($2)
+  10fdf0: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fdf4: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fdf8: 2d 10 60 00  	move	$2, $3
+  10fdfc: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fe00: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fe04: 21 20 82 00  	addu	$4, $4, $2
+  10fe08: 3f 00 02 24  	addiu	$2, $zero, 0x3f <o_right+0x27>
+  10fe0c: 08 00 82 fc  	sd	$2, 0x8($4)
+  10fe10: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fe14: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fe18: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fe1c: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10fe20: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fe24: 21 18 62 00  	addu	$3, $3, $2
+  10fe28: 28 00 c3 af  	sw	$3, 0x28($fp)
+  10fe2c: 04 00 c2 8f  	lw	$2, 0x4($fp)
+  10fe30: 3c 10 02 00  	dsll32	$2, $2, 0x0 <o_c>
+  10fe34: 30 00 c2 ff  	sd	$2, 0x30($fp)
+  10fe38: 08 00 c2 8f  	lw	$2, 0x8($fp)
+  10fe3c: 38 00 c2 af  	sw	$2, 0x38($fp)
+  10fe40: 38 00 c4 8f  	lw	$4, 0x38($fp)
+  10fe44: 04 00 81 04  	bgez	$4, 0x10fe58 <loadImage24bit+0x120>
+  10fe48: 00 00 00 00  	nop <o_c>
+  10fe4c: 38 00 c2 8f  	lw	$2, 0x38($fp)
+  10fe50: 3f 00 42 24  	addiu	$2, $2, 0x3f <o_right+0x27>
+  10fe54: 38 00 c2 af  	sw	$2, 0x38($fp)
+  10fe58: 38 00 c3 8f  	lw	$3, 0x38($fp)
+  10fe5c: 83 11 03 00  	sra	$2, $3, 0x6 <o_fx_int+0x2>
+  10fe60: 3c 14 02 00  	dsll32	$2, $2, 0x10 <o_sadd>
+  10fe64: 30 00 c4 df  	ld	$4, 0x30($fp)
+  10fe68: 25 18 82 00  	or	$3, $4, $2
+  10fe6c: 00 80 02 34  	ori	$2, $zero, 0x8000 <o_right+0x7fe8>
+  10fe70: 7c 12 02 00  	dsll32	$2, $2, 0x9 <o_cu+0x1>
+  10fe74: 25 10 62 00  	or	$2, $3, $2
+  10fe78: 28 00 c3 8f  	lw	$3, 0x28($fp)
+  10fe7c: 00 00 62 fc  	sd	$2, 0x0($3)
+  10fe80: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fe84: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fe88: 2d 10 60 00  	move	$2, $3
+  10fe8c: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fe90: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fe94: 21 20 82 00  	addu	$4, $4, $2
+  10fe98: 50 00 02 24  	addiu	$2, $zero, 0x50 <o_right+0x38>
+  10fe9c: 08 00 82 fc  	sd	$2, 0x8($4)
+  10fea0: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fea4: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fea8: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10feac: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10feb0: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10feb4: 21 10 62 00  	addu	$2, $3, $2
+  10feb8: 00 00 40 fc  	sd	$zero, 0x0($2)
+  10febc: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fec0: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fec4: 2d 10 60 00  	move	$2, $3
+  10fec8: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fecc: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fed0: 21 20 82 00  	addu	$4, $4, $2
+  10fed4: 51 00 02 24  	addiu	$2, $zero, 0x51 <o_right+0x39>
+  10fed8: 08 00 82 fc  	sd	$2, 0x8($4)
+  10fedc: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10fee0: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10fee4: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10fee8: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10feec: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10fef0: 21 20 62 00  	addu	$4, $3, $2
+  10fef4: 08 00 c3 8f  	lw	$3, 0x8($fp)
+  10fef8: 0c 00 c2 8f  	lw	$2, 0xc($fp)
+  10fefc: 3c 10 02 00  	dsll32	$2, $2, 0x0 <o_c>
+  10ff00: 25 10 62 00  	or	$2, $3, $2
+  10ff04: 00 00 82 fc  	sd	$2, 0x0($4)
+  10ff08: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10ff0c: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10ff10: 2d 10 60 00  	move	$2, $3
+  10ff14: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10ff18: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10ff1c: 21 20 82 00  	addu	$4, $4, $2
+  10ff20: 52 00 02 24  	addiu	$2, $zero, 0x52 <o_right+0x3a>
+  10ff24: 08 00 82 fc  	sd	$2, 0x8($4)
+  10ff28: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10ff2c: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10ff30: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10ff34: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10ff38: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10ff3c: 21 10 62 00  	addu	$2, $3, $2
+  10ff40: 00 00 40 fc  	sd	$zero, 0x0($2)
+  10ff44: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10ff48: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10ff4c: 2d 10 60 00  	move	$2, $3
+  10ff50: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10ff54: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10ff58: 21 20 82 00  	addu	$4, $4, $2
+  10ff5c: 53 00 02 24  	addiu	$2, $zero, 0x53 <o_right+0x3b>
+  10ff60: 08 00 82 fc  	sd	$2, 0x8($4)
+  10ff64: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  10ff68: 00 00 a3 ac  	sw	$3, 0x0($5)
+  10ff6c: 24 88 85 8f  	lw	$5, -0x77dc($gp)
+  10ff70: 24 88 84 8f  	lw	$4, -0x77dc($gp)
+  10ff74: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10ff78: ff ff 43 24  	addiu	$3, $2, -0x1 <key_value+0xffffffffff605cb7>
+  10ff7c: 00 00 82 8c  	lw	$2, 0x0($4)
+  10ff80: 25 10 43 00  	or	$2, $2, $3
+  10ff84: 00 00 a2 ac  	sw	$2, 0x0($5)
+  10ff88: 14 00 c3 8f  	lw	$3, 0x14($fp)
+  10ff8c: 2d 10 60 00  	move	$2, $3
+  10ff90: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  10ff94: 21 10 43 00  	addu	$2, $2, $3
+  10ff98: 3c 00 c2 af  	sw	$2, 0x3c($fp)
+  10ff9c: 3c 00 c4 8f  	lw	$4, 0x3c($fp)
+  10ffa0: 04 00 81 04  	bgez	$4, 0x10ffb4 <loadImage24bit+0x27c>
+  10ffa4: 00 00 00 00  	nop <o_c>
+  10ffa8: 3c 00 c2 8f  	lw	$2, 0x3c($fp)
+  10ffac: 0f 00 42 24  	addiu	$2, $2, 0xf <o_cd+0x3>
+  10ffb0: 3c 00 c2 af  	sw	$2, 0x3c($fp)
+  10ffb4: 3c 00 c3 8f  	lw	$3, 0x3c($fp)
+  10ffb8: 03 11 03 00  	sra	$2, $3, 0x4 <o_fx_int>
+  10ffbc: 18 00 c2 af  	sw	$2, 0x18($fp)
+  10ffc0: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  10ffc4: 03 00 40 1c  	bgtz	$2, 0x10ffd4 <loadImage24bit+0x29c>
+  10ffc8: 00 00 00 00  	nop <o_c>
+  10ffcc: 65 00 00 10  	b	0x110164 <loadImage24bit+0x42c>
+  10ffd0: 00 00 00 00  	nop <o_c>
+  10ffd4: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  10ffd8: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  10ffdc: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  10ffe0: 21 10 62 00  	addu	$2, $3, $2
+  10ffe4: a9 24 00 70  	<unknown>
+  10ffe8: 00 00 44 7c  	ext	$4, $2, 0x0, 0x1 <o_c+0x1>
+  10ffec: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  10fff0: 00 00 a3 8c  	lw	$3, 0x0($5)
+  10fff4: 2d 10 60 00  	move	$2, $3
+  10fff8: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  10fffc: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  110000: 21 20 82 00  	addu	$4, $4, $2
+  110004: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  110008: 01 00 42 34  	ori	$2, $2, 0x1 <o_c+0x1>
+  11000c: 00 00 82 ac  	sw	$2, 0x0($4)
+  110010: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  110014: 00 00 a3 ac  	sw	$3, 0x0($5)
+  110018: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  11001c: 01 20 42 28  	slti	$2, $2, 0x2001 <o_right+0x1fe9>
+  110020: 03 00 40 10  	beqz	$2, 0x110030 <loadImage24bit+0x2f8>
+  110024: 00 00 00 00  	nop <o_c>
+  110028: 01 00 02 24  	addiu	$2, $zero, 0x1 <o_c+0x1>
+  11002c: 1c 00 c2 af  	sw	$2, 0x1c($fp)
+  110030: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  110034: 01 20 42 28  	slti	$2, $2, 0x2001 <o_right+0x1fe9>
+  110038: 07 00 40 14  	bnez	$2, 0x110058 <loadImage24bit+0x320>
+  11003c: 00 00 00 00  	nop <o_c>
+  110040: 00 20 02 24  	addiu	$2, $zero, 0x2000 <o_right+0x1fe8>
+  110044: 20 00 c2 af  	sw	$2, 0x20($fp)
+  110048: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  11004c: 00 e0 42 24  	addiu	$2, $2, -0x2000 <key_value+0xffffffffff603cb8>
+  110050: 04 00 00 10  	b	0x110064 <loadImage24bit+0x32c>
+  110054: 18 00 c2 af  	sw	$2, 0x18($fp)
+  110058: 18 00 c2 8f  	lw	$2, 0x18($fp)
+  11005c: 20 00 c2 af  	sw	$2, 0x20($fp)
+  110060: 18 00 c0 af  	sw	$zero, 0x18($fp)
+  110064: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  110068: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  11006c: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  110070: 21 20 62 00  	addu	$4, $3, $2
+  110074: 20 00 c3 8f  	lw	$3, 0x20($fp)
+  110078: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  11007c: f8 13 02 00  	dsll	$2, $2, 0xf <o_cd+0x3>
+  110080: 25 18 62 00  	or	$3, $3, $2
+  110084: 00 80 02 34  	ori	$2, $zero, 0x8000 <o_right+0x7fe8>
+  110088: 3c 13 02 00  	dsll32	$2, $2, 0xc <o_cd>
+  11008c: 25 10 62 00  	or	$2, $3, $2
+  110090: 00 00 82 fc  	sd	$2, 0x0($4)
+  110094: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  110098: 00 00 a3 8c  	lw	$3, 0x0($5)
+  11009c: 2d 10 60 00  	move	$2, $3
+  1100a0: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  1100a4: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  1100a8: 21 10 82 00  	addu	$2, $4, $2
+  1100ac: 08 00 40 fc  	sd	$zero, 0x8($2)
+  1100b0: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  1100b4: 00 00 a3 ac  	sw	$3, 0x0($5)
+  1100b8: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  1100bc: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  1100c0: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  1100c4: 21 10 62 00  	addu	$2, $3, $2
+  1100c8: a9 1c 00 70  	<unknown>
+  1100cc: 00 00 43 7c  	ext	$3, $2, 0x0, 0x1 <o_c+0x1>
+  1100d0: 1c 00 c2 8f  	lw	$2, 0x1c($fp)
+  1100d4: 07 00 40 14  	bnez	$2, 0x1100f4 <loadImage24bit+0x3bc>
+  1100d8: 00 00 00 00  	nop <o_c>
+  1100dc: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  1100e0: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  1100e4: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  1100e8: 21 18 62 00  	addu	$3, $3, $2
+  1100ec: 00 30 02 3c  	lui	$2, 0x3000 <o_right+0x2fe8>
+  1100f0: 00 00 62 ac  	sw	$2, 0x0($3)
+  1100f4: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  1100f8: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  1100fc: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  110100: 21 20 62 00  	addu	$4, $3, $2
+  110104: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  110108: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  11010c: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  110110: 21 10 62 00  	addu	$2, $3, $2
+  110114: 00 00 43 8c  	lw	$3, 0x0($2)
+  110118: 20 00 c2 8f  	lw	$2, 0x20($fp)
+  11011c: 25 10 62 00  	or	$2, $3, $2
+  110120: 00 00 82 ac  	sw	$2, 0x0($4)
+  110124: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  110128: 00 00 a3 8c  	lw	$3, 0x0($5)
+  11012c: 2d 10 60 00  	move	$2, $3
+  110130: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  110134: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  110138: 21 20 82 00  	addu	$4, $4, $2
+  11013c: 24 00 c2 8f  	lw	$2, 0x24($fp)
+  110140: 04 00 82 ac  	sw	$2, 0x4($4)
+  110144: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  110148: 00 00 a3 ac  	sw	$3, 0x0($5)
+  11014c: 20 00 c2 8f  	lw	$2, 0x20($fp)
+  110150: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  110154: 24 00 c2 8f  	lw	$2, 0x24($fp)
+  110158: 21 10 43 00  	addu	$2, $2, $3
+  11015c: 98 ff 00 10  	b	0x10ffc0 <loadImage24bit+0x288>
+  110160: 24 00 c2 af  	sw	$2, 0x24($fp)
+  110164: 10 00 c2 8f  	lw	$2, 0x10($fp)
+  110168: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  11016c: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  110170: 21 10 62 00  	addu	$2, $3, $2
+  110174: a9 24 00 70  	<unknown>
+  110178: 00 00 44 7c  	ext	$4, $2, 0x0, 0x1 <o_c+0x1>
+  11017c: 10 00 c5 27  	addiu	$5, $fp, 0x10 <o_sadd>
+  110180: 00 00 a3 8c  	lw	$3, 0x0($5)
+  110184: 2d 10 60 00  	move	$2, $3
+  110188: 00 21 02 00  	sll	$4, $2, 0x4 <o_fx_int>
+  11018c: 24 88 82 8f  	lw	$2, -0x77dc($gp)
+  110190: 21 20 82 00  	addu	$4, $4, $2
+  110194: 00 70 02 3c  	lui	$2, 0x7000 <o_right+0x6fe8>
+  110198: 00 00 82 ac  	sw	$2, 0x0($4)
+  11019c: 01 00 63 24  	addiu	$3, $3, 0x1 <o_c+0x1>
+  1101a0: 00 00 a3 ac  	sw	$3, 0x0($5)
+  1101a4: d8 90 04 0c  	jal	0x124360 <FlushCache>
+  1101a8: 2d 20 00 00  	move	$4, $zero
+  1101ac: 2d 20 00 00  	move	$4, $zero
+  1101b0: aa 8a 04 0c  	jal	0x122aa8 <sceGsSyncPath>
+  1101b4: 2d 28 00 00  	move	$5, $zero
+  1101b8: 18 8a 84 8f  	lw	$4, -0x75e8($gp)
+  1101bc: 2d 28 00 00  	move	$5, $zero
+  1101c0: b2 8e 04 0c  	jal	0x123ac8 <sceDmaSync>
+  1101c4: 2d 30 00 00  	move	$6, $zero
+  1101c8: 24 88 83 8f  	lw	$3, -0x77dc($gp)
+  1101cc: ff 0f 02 3c  	lui	$2, 0xfff <o_right+0xfe7>
+  1101d0: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  1101d4: 24 10 62 00  	and	$2, $3, $2
+  1101d8: 18 8a 84 8f  	lw	$4, -0x75e8($gp)
+  1101dc: 5e 8d 04 0c  	jal	0x123578 <sceDmaSend>
+  1101e0: 2d 28 40 00  	move	$5, $2
+  1101e4: 2d 20 00 00  	move	$4, $zero
+  1101e8: aa 8a 04 0c  	jal	0x122aa8 <sceGsSyncPath>
+  1101ec: 2d 28 00 00  	move	$5, $zero
+  1101f0: 14 00 c3 8f  	lw	$3, 0x14($fp)
+  1101f4: 2d 10 60 00  	move	$2, $3
+  1101f8: 40 10 02 00  	sll	$2, $2, 0x1 <o_c+0x1>
+  1101fc: 21 10 43 00  	addu	$2, $2, $3
+  110200: 40 00 c2 af  	sw	$2, 0x40($fp)
+  110204: 40 00 c2 8f  	lw	$2, 0x40($fp)
+  110208: 04 00 41 04  	bgez	$2, 0x11021c <loadImage24bit+0x4e4>
+  11020c: 00 00 00 00  	nop <o_c>
+  110210: 40 00 c3 8f  	lw	$3, 0x40($fp)
+  110214: ff 0f 63 24  	addiu	$3, $3, 0xfff <o_right+0xfe7>
+  110218: 40 00 c3 af  	sw	$3, 0x40($fp)
+  11021c: 40 00 c4 8f  	lw	$4, 0x40($fp)
+  110220: 03 13 04 00  	sra	$2, $4, 0xc <o_cd>
+  110224: 00 19 02 00  	sll	$3, $2, 0x4 <o_fx_int>
+  110228: 04 00 c2 8f  	lw	$2, 0x4($fp)
+  11022c: 21 10 62 00  	addu	$2, $3, $2
+  110230: 10 00 42 24  	addiu	$2, $2, 0x10 <o_sadd>
+  110234: 04 00 c2 af  	sw	$2, 0x4($fp)
+  110238: 04 00 c2 8f  	lw	$2, 0x4($fp)
+  11023c: 2d e8 c0 03  	move	$sp, $fp
+  110240: 50 00 be df  	ld	$fp, 0x50($sp)
+  110244: 58 00 bf df  	ld	$ra, 0x58($sp)
+  110248: 08 00 e0 03  	jr	$ra
+  11024c: 60 00 bd 27  	addiu	$sp, $sp, 0x60 <o_right+0x48>
+
+
+===== sceGsSetDefLoadImage address=0x00122DC0 size=484 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+00122dc0 <sceGsSetDefLoadImage>:
+  122dc0: 00 3c 07 00  	sll	$7, $7, 0x10 <o_sadd>
+  122dc4: 00 34 06 00  	sll	$6, $6, 0x10 <o_sadd>
+  122dc8: 00 44 08 00  	sll	$8, $8, 0x10 <o_sadd>
+  122dcc: 03 6c 07 00  	sra	$13, $7, 0x10 <o_sadd>
+  122dd0: f0 ff bd 27  	addiu	$sp, $sp, -0x10 <key_value+0xffffffffff605ca8>
+  122dd4: 00 2c 05 00  	sll	$5, $5, 0x10 <o_sadd>
+  122dd8: 00 4c 09 00  	sll	$9, $9, 0x10 <o_sadd>
+  122ddc: 00 54 0a 00  	sll	$10, $10, 0x10 <o_sadd>
+  122de0: 00 5c 0b 00  	sll	$11, $11, 0x10 <o_sadd>
+  122de4: 03 64 06 00  	sra	$12, $6, 0x10 <o_sadd>
+  122de8: 03 7c 08 00  	sra	$15, $8, 0x10 <o_sadd>
+  122dec: 00 00 bf ff  	sd	$ra, 0x0($sp)
+  122df0: 03 3c 05 00  	sra	$7, $5, 0x10 <o_sadd>
+  122df4: 03 c4 09 00  	sra	$24, $9, 0x10 <o_sadd>
+  122df8: 03 54 0a 00  	sra	$10, $10, 0x10 <o_sadd>
+  122dfc: 03 44 0b 00  	sra	$8, $11, 0x10 <o_sadd>
+  122e00: 2d 70 80 00  	move	$14, $4
+  122e04: 3b 00 a2 2d  	sltiu	$2, $13, 0x3b <o_right+0x23>
+  122e08: 18 00 40 10  	beqz	$2, 0x122e6c <sceGsSetDefLoadImage+0xac>
+  122e0c: 2d 30 00 00  	move	$6, $zero
+  122e10: 2a 00 02 3c  	lui	$2, 0x2a <o_right+0x12>
+  122e14: 80 18 0d 00  	sll	$3, $13, 0x2 <o_c+0x2>
+  122e18: c0 2a 42 24  	addiu	$2, $2, 0x2ac0 <o_right+0x2aa8>
+  122e1c: 21 18 62 00  	addu	$3, $3, $2
+  122e20: 00 00 64 8c  	lw	$4, 0x0($3)
+  122e24: 08 00 80 00  	jr	$4
+  122e28: 00 00 00 00  	nop <o_c>
+  122e2c: 18 10 48 01  	<unknown>
+  122e30: 0e 00 00 10  	b	0x122e6c <sceGsSetDefLoadImage+0xac>
+  122e34: 83 30 02 00  	sra	$6, $2, 0x2 <o_c+0x2>
+  122e38: 18 18 48 01  	<unknown>
+  122e3c: 40 10 03 00  	sll	$2, $3, 0x1 <o_c+0x1>
+  122e40: 21 10 43 00  	addu	$2, $2, $3
+  122e44: 09 00 00 10  	b	0x122e6c <sceGsSetDefLoadImage+0xac>
+  122e48: 03 31 02 00  	sra	$6, $2, 0x4 <o_fx_int>
+  122e4c: 18 10 48 01  	<unknown>
+  122e50: 06 00 00 10  	b	0x122e6c <sceGsSetDefLoadImage+0xac>
+  122e54: c3 30 02 00  	sra	$6, $2, 0x3 <o_c+0x3>
+  122e58: 18 10 48 01  	<unknown>
+  122e5c: 03 00 00 10  	b	0x122e6c <sceGsSetDefLoadImage+0xac>
+  122e60: 03 31 02 00  	sra	$6, $2, 0x4 <o_fx_int>
+  122e64: 18 10 48 01  	<unknown>
+  122e68: 43 31 02 00  	sra	$6, $2, 0x5 <o_fx_int+0x1>
+  122e6c: ff 7f 02 24  	addiu	$2, $zero, 0x7fff <o_right+0x7fe7>
+  122e70: 2a 10 46 00  	slt	$2, $2, $6
+  122e74: 05 00 40 10  	beqz	$2, 0x122e8c <sceGsSetDefLoadImage+0xcc>
+  122e78: 2a 00 04 3c  	lui	$4, 0x2a <o_right+0x12>
+  122e7c: a2 07 05 0c  	jal	0x141e88 <printf>
+  122e80: 90 2a 84 24  	addiu	$4, $4, 0x2a90 <o_right+0x2a78>
+  122e84: 44 00 00 10  	b	0x122f98 <sceGsSetDefLoadImage+0x1d8>
+  122e88: 2d 10 00 00  	move	$2, $zero
+  122e8c: a9 14 00 70  	<unknown>
+  122e90: ff 7f c3 30  	andi	$3, $6, 0x7fff <o_right+0x7fe7>
+  122e94: 50 00 c2 7d  	<unknown>
+  122e98: 3c 34 07 00  	dsll32	$6, $7, 0x10 <o_sadd>
+  122e9c: 00 00 c2 7d  	ext	$2, $14, 0x0, 0x1 <o_c+0x1>
+  122ea0: ff f3 07 3c  	lui	$7, 0xf3ff <o_right+0xf3e7>
+  122ea4: ff ff e7 34  	ori	$7, $7, 0xffff <o_right+0xffe7>
+  122ea8: 38 3c 07 00  	dsll	$7, $7, 0x10 <o_sadd>
+  122eac: ff ff e7 34  	ori	$7, $7, 0xffff <o_right+0xffe7>
+  122eb0: 38 3c 07 00  	dsll	$7, $7, 0x10 <o_sadd>
+  122eb4: ff ff e7 34  	ori	$7, $7, 0xffff <o_right+0xffe7>
+  122eb8: 50 00 c4 dd  	ld	$4, 0x50($14)
+  122ebc: 00 80 02 24  	addiu	$2, $zero, -0x8000 <key_value+0xffffffffff5fdcb8>
+  122ec0: 00 00 c5 dd  	ld	$5, 0x0($14)
+  122ec4: 3c 64 0c 00  	dsll32	$12, $12, 0x10 <o_sadd>
+  122ec8: 24 20 82 00  	and	$4, $4, $2
+  122ecc: 08 00 cb dd  	ld	$11, 0x8($14)
+  122ed0: 24 28 a2 00  	and	$5, $5, $2
+  122ed4: 25 20 83 00  	or	$4, $4, $3
+  122ed8: 04 00 02 24  	addiu	$2, $zero, 0x4 <o_fx_int>
+  122edc: 00 80 03 34  	ori	$3, $zero, 0x8000 <o_right+0x7fe8>
+  122ee0: 25 28 a2 00  	or	$5, $5, $2
+  122ee4: 25 20 83 00  	or	$4, $4, $3
+  122ee8: ff ff 02 24  	addiu	$2, $zero, -0x1 <key_value+0xffffffffff605cb7>
+  122eec: 3a 11 02 00  	dsrl	$2, $2, 0x4 <o_fx_int>
+  122ef0: f0 ff 03 24  	addiu	$3, $zero, -0x10 <key_value+0xffffffffff605ca8>
+  122ef4: 24 28 a2 00  	and	$5, $5, $2
+  122ef8: 24 58 63 01  	and	$11, $11, $3
+  122efc: 24 20 87 00  	and	$4, $4, $7
+  122f00: 3b 34 06 00  	dsra	$6, $6, 0x10 <o_sadd>
+  122f04: 3c 54 0a 00  	dsll32	$10, $10, 0x10 <o_sadd>
+  122f08: 3c 44 08 00  	dsll32	$8, $8, 0x10 <o_sadd>
+  122f0c: 25 30 cc 00  	or	$6, $6, $12
+  122f10: 3b 44 08 00  	dsra	$8, $8, 0x10 <o_sadd>
+  122f14: 00 80 02 34  	ori	$2, $zero, 0x8000 <o_right+0x7fe8>
+  122f18: 7c 13 02 00  	dsll32	$2, $2, 0xd <o_cd+0x1>
+  122f1c: 0e 00 03 24  	addiu	$3, $zero, 0xe <o_cd+0x2>
+  122f20: 00 80 07 34  	ori	$7, $zero, 0x8000 <o_right+0x7fe8>
+  122f24: 3c 3b 07 00  	dsll32	$7, $7, 0xc <o_cd>
+  122f28: 3c 4c 0f 00  	dsll32	$9, $15, 0x10 <o_sadd>
+  122f2c: 3f 54 0a 00  	dsra32	$10, $10, 0x10 <o_sadd>
+  122f30: 25 28 a2 00  	or	$5, $5, $2
+  122f34: 25 50 48 01  	or	$10, $10, $8
+  122f38: 25 58 63 01  	or	$11, $11, $3
+  122f3c: 25 20 87 00  	or	$4, $4, $7
+  122f40: 3c 6e 0d 00  	dsll32	$13, $13, 0x18 <o_right>
+  122f44: 3b 4c 09 00  	dsra	$9, $9, 0x10 <o_sadd>
+  122f48: 3c 64 18 00  	dsll32	$12, $24, 0x10 <o_sadd>
+  122f4c: 25 30 cd 00  	or	$6, $6, $13
+  122f50: 25 48 2c 01  	or	$9, $9, $12
+  122f54: 50 00 02 24  	addiu	$2, $zero, 0x50 <o_right+0x38>
+  122f58: 51 00 03 24  	addiu	$3, $zero, 0x51 <o_right+0x39>
+  122f5c: 52 00 07 24  	addiu	$7, $zero, 0x52 <o_right+0x3a>
+  122f60: 53 00 08 24  	addiu	$8, $zero, 0x53 <o_right+0x3b>
+  122f64: 50 00 c4 fd  	sd	$4, 0x50($14)
+  122f68: 00 00 c5 fd  	sd	$5, 0x0($14)
+  122f6c: 08 00 cb fd  	sd	$11, 0x8($14)
+  122f70: 10 00 c6 fd  	sd	$6, 0x10($14)
+  122f74: 18 00 c2 fd  	sd	$2, 0x18($14)
+  122f78: 20 00 c9 fd  	sd	$9, 0x20($14)
+  122f7c: 28 00 c3 fd  	sd	$3, 0x28($14)
+  122f80: 30 00 ca fd  	sd	$10, 0x30($14)
+  122f84: 38 00 c7 fd  	sd	$7, 0x38($14)
+  122f88: 48 00 c8 fd  	sd	$8, 0x48($14)
+  122f8c: 40 00 c0 fd  	sd	$zero, 0x40($14)
+  122f90: 0f 00 00 00  	sync <o_c>
+  122f94: 06 00 02 24  	addiu	$2, $zero, 0x6 <o_fx_int+0x2>
+  122f98: 00 00 bf df  	ld	$ra, 0x0($sp)
+  122f9c: 08 00 e0 03  	jr	$ra
+  122fa0: 10 00 bd 27  	addiu	$sp, $sp, 0x10 <o_sadd>
+
+
+===== sceGsExecLoadImage address=0x00122FA8 size=380 =====
+
+/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/NORG_000.00:	file format elf32-mips
+
+Disassembly of section .text:
+
+00122fa8 <sceGsExecLoadImage>:
+  122fa8: f0 ff bd 27  	addiu	$sp, $sp, -0x10 <key_value+0xffffffffff605ca8>
+  122fac: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  122fb0: 00 00 bf ff  	sd	$ra, 0x0($sp)
+  122fb4: 00 a0 63 34  	ori	$3, $3, 0xa000 <o_right+0x9fe8>
+  122fb8: 2d 38 80 00  	move	$7, $4
+  122fbc: 2d 40 a0 00  	move	$8, $5
+  122fc0: 00 00 62 8c  	lw	$2, 0x0($3)
+  122fc4: 00 01 42 30  	andi	$2, $2, 0x100 <o_right+0xe8>
+  122fc8: 0c 00 40 10  	beqz	$2, 0x122ffc <sceGsExecLoadImage+0x54>
+  122fcc: 2d 30 00 00  	move	$6, $zero
+  122fd0: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  122fd4: 00 01 04 3c  	lui	$4, 0x100 <o_right+0xe8>
+  122fd8: 00 a0 63 34  	ori	$3, $3, 0xa000 <o_right+0x9fe8>
+  122fdc: 2d 10 c0 00  	move	$2, $6
+  122fe0: 2b 10 82 00  	sltu	$2, $4, $2
+  122fe4: 3d 00 40 14  	bnez	$2, 0x1230dc <sceGsExecLoadImage+0x134>
+  122fe8: 01 00 c6 24  	addiu	$6, $6, 0x1 <o_c+0x1>
+  122fec: 00 00 62 8c  	lw	$2, 0x0($3)
+  122ff0: 00 01 42 30  	andi	$2, $2, 0x100 <o_right+0xe8>
+  122ff4: fa ff 40 14  	bnez	$2, 0x122fe0 <sceGsExecLoadImage+0x38>
+  122ff8: 2d 10 c0 00  	move	$2, $6
+  122ffc: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  123000: 06 00 05 24  	addiu	$5, $zero, 0x6 <o_fx_int+0x2>
+  123004: 20 a0 42 34  	ori	$2, $2, 0xa020 <o_right+0xa008>
+  123008: 00 70 04 3c  	lui	$4, 0x7000 <o_right+0x6fe8>
+  12300c: 00 00 45 ac  	sw	$5, 0x0($2)
+  123010: 24 18 e4 00  	and	$3, $7, $4
+  123014: 08 00 64 14  	bne	$3, $4, 0x123038 <sceGsExecLoadImage+0x90>
+  123018: ff 0f 02 3c  	lui	$2, 0xfff <o_right+0xfe7>
+  12301c: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  123020: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  123024: 00 80 04 3c  	lui	$4, 0x8000 <o_right+0x7fe8>
+  123028: 24 10 e2 00  	and	$2, $7, $2
+  12302c: 10 a0 63 34  	ori	$3, $3, 0xa010 <o_right+0x9ff8>
+  123030: 05 00 00 10  	b	0x123048 <sceGsExecLoadImage+0xa0>
+  123034: 25 10 44 00  	or	$2, $2, $4
+  123038: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  12303c: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  123040: 10 a0 63 34  	ori	$3, $3, 0xa010 <o_right+0x9ff8>
+  123044: 24 10 e2 00  	and	$2, $7, $2
+  123048: 00 00 62 ac  	sw	$2, 0x0($3)
+  12304c: 00 10 02 3c  	lui	$2, 0x1000 <o_right+0xfe8>
+  123050: 01 01 04 24  	addiu	$4, $zero, 0x101 <o_right+0xe9>
+  123054: 00 a0 42 34  	ori	$2, $2, 0xa000 <o_right+0x9fe8>
+  123058: 00 00 44 ac  	sw	$4, 0x0($2)
+  12305c: 00 00 43 8c  	lw	$3, 0x0($2)
+  123060: 00 01 63 30  	andi	$3, $3, 0x100 <o_right+0xe8>
+  123064: 0b 00 60 10  	beqz	$3, 0x123094 <sceGsExecLoadImage+0xec>
+  123068: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  12306c: 00 01 04 3c  	lui	$4, 0x100 <o_right+0xe8>
+  123070: 00 a0 63 34  	ori	$3, $3, 0xa000 <o_right+0x9fe8>
+  123074: 2d 10 c0 00  	move	$2, $6
+  123078: 2b 10 82 00  	sltu	$2, $4, $2
+  12307c: 17 00 40 14  	bnez	$2, 0x1230dc <sceGsExecLoadImage+0x134>
+  123080: 01 00 c6 24  	addiu	$6, $6, 0x1 <o_c+0x1>
+  123084: 00 00 62 8c  	lw	$2, 0x0($3)
+  123088: 00 01 42 30  	andi	$2, $2, 0x100 <o_right+0xe8>
+  12308c: fa ff 40 14  	bnez	$2, 0x123078 <sceGsExecLoadImage+0xd0>
+  123090: 2d 10 c0 00  	move	$2, $6
+  123094: 50 00 e2 dc  	ld	$2, 0x50($7)
+  123098: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  12309c: 20 a0 63 34  	ori	$3, $3, 0xa020 <o_right+0xa008>
+  1230a0: 00 70 05 3c  	lui	$5, 0x7000 <o_right+0x6fe8>
+  1230a4: ff 7f 42 30  	andi	$2, $2, 0x7fff <o_right+0x7fe7>
+  1230a8: 24 20 05 01  	and	$4, $8, $5
+  1230ac: 3c 10 02 00  	dsll32	$2, $2, 0x0 <o_c>
+  1230b0: 3f 10 02 00  	dsra32	$2, $2, 0x0 <o_c>
+  1230b4: 00 00 62 ac  	sw	$2, 0x0($3)
+  1230b8: 0d 00 85 14  	bne	$4, $5, 0x1230f0 <sceGsExecLoadImage+0x148>
+  1230bc: ff 0f 02 3c  	lui	$2, 0xfff <o_right+0xfe7>
+  1230c0: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  1230c4: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  1230c8: 00 80 04 3c  	lui	$4, 0x8000 <o_right+0x7fe8>
+  1230cc: 24 10 02 01  	and	$2, $8, $2
+  1230d0: 10 a0 63 34  	ori	$3, $3, 0xa010 <o_right+0x9ff8>
+  1230d4: 0a 00 00 10  	b	0x123100 <sceGsExecLoadImage+0x158>
+  1230d8: 25 10 44 00  	or	$2, $2, $4
+  1230dc: 2a 00 04 3c  	lui	$4, 0x2a <o_right+0x12>
+  1230e0: a2 07 05 0c  	jal	0x141e88 <printf>
+  1230e4: b0 2b 84 24  	addiu	$4, $4, 0x2bb0 <o_right+0x2b98>
+  1230e8: 0b 00 00 10  	b	0x123118 <sceGsExecLoadImage+0x170>
+  1230ec: ff ff 02 24  	addiu	$2, $zero, -0x1 <key_value+0xffffffffff605cb7>
+  1230f0: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  1230f4: ff ff 42 34  	ori	$2, $2, 0xffff <o_right+0xffe7>
+  1230f8: 10 a0 63 34  	ori	$3, $3, 0xa010 <o_right+0x9ff8>
+  1230fc: 24 10 02 01  	and	$2, $8, $2
+  123100: 00 00 62 ac  	sw	$2, 0x0($3)
+  123104: 00 10 03 3c  	lui	$3, 0x1000 <o_right+0xfe8>
+  123108: 01 01 04 24  	addiu	$4, $zero, 0x101 <o_right+0xe9>
+  12310c: 00 a0 63 34  	ori	$3, $3, 0xa000 <o_right+0x9fe8>
+  123110: 2d 10 00 00  	move	$2, $zero
+  123114: 00 00 64 ac  	sw	$4, 0x0($3)
+  123118: 00 00 bf df  	ld	$ra, 0x0($sp)
+  12311c: 08 00 e0 03  	jr	$ra
+  123120: 10 00 bd 27  	addiu	$sp, $sp, 0x10 <o_sadd>

@@ -1,0 +1,22 @@
+{
+  "xml": {
+    "files": 874,
+    "trigger_occurrences": 5740,
+    "tendency_occurrences": 2409,
+    "trigger_word_occurrences": 3646,
+    "valid_xml": 786,
+    "parse_errors": 88
+  },
+  "binary": {
+    "files": 32287,
+    "bytes": 2908605354,
+    "token_trigger": 154,
+    "files_with_tokens": 154
+  },
+  "unique_trigger_ids": 145,
+  "unique_tendency_ids": 311,
+  "behavior_xml_files": 0,
+  "xml_files_with_identifiers": 357,
+  "binary_hits_saved": 154,
+  "elapsed_seconds": 58.56
+}

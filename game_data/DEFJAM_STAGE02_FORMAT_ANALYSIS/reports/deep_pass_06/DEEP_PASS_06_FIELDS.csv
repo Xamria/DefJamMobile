@@ -1,0 +1,87 @@
+tag,field,record_count,examples
+artficial_intelligence,tendency_list,194,[]
+artficial_intelligence,trigger_list,194,[]
+artficial_intelligence,Attribute_list,194,[]
+artficial_intelligence,AI_difficulty,194,[]
+tendency_list,easy,194,[]
+tendency_list,normal,194,[]
+tendency_list,hard,194,[]
+trigger_list,stage00,194,"[[""trig0001"", 175], [""trig0000"", 5], [""trig5037"", 2], [""trig5036"", 2], [""trig5038"", 2]]"
+trigger_list,stage01,194,"[[""trig0002"", 182], [""trig0001"", 5], [""trig5114"", 2], [""trig5107"", 2], [""trig5108"", 2]]"
+trigger_list,stage02,194,"[[""trig0003"", 170], [""trig0002"", 5], [""trig5053"", 2], [""trig5056"", 2], [""trig5055"", 2]]"
+trigger_list,stage03,194,"[[""trig0004"", 169], [""trig0003"", 5], [""trig5051"", 2], [""trig5050"", 2], [""trig5052"", 2]]"
+trigger_list,stage04,194,"[[""trig0005"", 186], [""trig0004"", 5], [""trig5029"", 2], [""trig9998"", 1]]"
+trigger_list,stage05,194,"[[""trig0006"", 180], [""trig0005"", 5], [""trig5026"", 2], [""trig5025"", 2], [""trig5024"", 2]]"
+trigger_list,stage06,194,"[[""trig0007"", 178], [""trig0006"", 5], [""trig5077"", 2], [""trig5078"", 2], [""trig5079"", 2]]"
+trigger_list,stage07,194,"[[""trig0008"", 186], [""trig0007"", 5], [""trig5109"", 2], [""trig9998"", 1]]"
+trigger_list,stage08,194,"[[""trig0009"", 187], [""trig0008"", 5], [""trig9998"", 1], [""trig5008"", 1]]"
+trigger_list,stage09,194,"[[""trig0010"", 186], [""trig0009"", 5], [""trig5106"", 2], [""trig9998"", 1]]"
+trigger_list,stage10,194,"[[""trig0011"", 186], [""trig0010"", 5], [""trig5059"", 2], [""trig9998"", 1]]"
+trigger_list,stage11,194,"[[""trig0012"", 170], [""trig0011"", 5], [""trig5081"", 2], [""trig5082"", 2], [""trig5083"", 2]]"
+trigger_list,stage12,194,"[[""trig0013"", 188], [""trig0012"", 5], [""trig9998"", 1]]"
+trigger_list,stage13,194,"[[""trig0014"", 161], [""trig0013"", 5], [""trig5039"", 3], [""trig5041"", 2], [""trig5042"", 2]]"
+trigger_list,stage14,194,"[[""trig0015"", 178], [""trig0014"", 5], [""trig5069"", 2], [""trig5068"", 2], [""trig5070"", 2]]"
+trigger_list,stage15,194,"[[""trig0016"", 186], [""trig0015"", 5], [""trig5028"", 2], [""trig9998"", 1]]"
+trigger_list,stage16,194,"[[""trig0017"", 186], [""trig0016"", 5], [""trig5110"", 2], [""trig9998"", 1]]"
+trigger_list,stage17,194,"[[""trig0018"", 188], [""trig0017"", 5], [""trig9998"", 1]]"
+trigger_list,stage18,194,"[[""trig0019"", 186], [""trig0018"", 5], [""trig5060"", 2], [""trig9998"", 1]]"
+trigger_list,stage19,194,"[[""trig0020"", 188], [""trig0019"", 5], [""trig9998"", 1]]"
+trigger_list,stage20,194,"[[""trig0021"", 180], [""trig0020"", 5], [""trig5030"", 2], [""trig5031"", 2], [""trig5032"", 2]]"
+trigger_list,stage21,194,"[[""trig0022"", 176], [""trig0021"", 5], [""trig5067"", 2], [""trig5096"", 2], [""trig5095"", 2]]"
+trigger_list,stage22,194,"[[""trig0023"", 188], [""trig0022"", 5], [""trig9998"", 1]]"
+trigger_list,stage23,194,"[[""trig0024"", 158], [""trig0023"", 5], [""trig5015"", 2], [""trig5014"", 2], [""trig5016"", 2]]"
+trigger_list,stage24,194,"[[""trig0025"", 182], [""trig0024"", 5], [""trig5061"", 2], [""trig5062"", 2], [""trig5063"", 2]]"
+trigger_list,stage25,194,"[[""trig0026"", 186], [""trig0025"", 5], [""trig5104"", 2], [""trig9998"", 1]]"
+trigger_list,stage26,194,"[[""trig0027"", 186], [""trig0026"", 5], [""trig5027"", 2], [""trig9998"", 1]]"
+trigger_list,stage27,194,"[[""trig0028"", 188], [""trig0027"", 5], [""trig9998"", 1]]"
+trigger_list,trigger,140,[]
+Attribute_list,easy,194,[]
+Attribute_list,normal,194,[]
+Attribute_list,hard,194,[]
+tendencies,Preferred_Fighting_Distance,392,"[[""4"", 125], [""3"", 109], [""5"", 80], [""2"", 63], [""1"", 15]]"
+tendencies,Attack_versus_Defend,392,"[[""2"", 159], [""3"", 138], [""1"", 67], [""4"", 22], [""5"", 6]]"
+tendencies,Strike_versus_Grapple,392,"[[""2"", 103], [""3"", 91], [""1"", 72], [""4"", 65], [""5"", 61]]"
+tendencies,Punch_versus_Kick,392,"[[""3"", 131], [""4"", 72], [""2"", 72], [""1"", 71], [""5"", 46]]"
+tendencies,Strong_Punch_versus_Normal_Punch,392,"[[""1"", 93], [""3"", 91], [""4"", 81], [""2"", 75], [""5"", 52]]"
+tendencies,Strong_Kick_versus_Normal_Kick,392,"[[""4"", 87], [""3"", 86], [""5"", 83], [""2"", 75], [""1"", 61]]"
+tendencies,Strong_Grapple_versus_Normal_Grapple,392,"[[""3"", 110], [""2"", 106], [""1"", 72], [""5"", 64], [""4"", 40]]"
+tendencies,Shove_versus_Grapple_Move,392,"[[""4"", 89], [""1"", 84], [""5"", 73], [""3"", 73], [""2"", 73]]"
+tendencies,Counter_Attempt_versus_Block,392,"[[""4"", 108], [""5"", 106], [""3"", 78], [""2"", 68], [""1"", 32]]"
+tendencies,Sticky_Grapple_versus_Strike,392,"[[""1"", 107], [""5"", 92], [""3"", 67], [""2"", 67], [""4"", 59]]"
+tendencies,Env_Grapple_versus_Grapple_Move,392,"[[""1"", 119], [""3"", 93], [""2"", 87], [""4"", 63], [""5"", 30]]"
+tendencies,Env_Attack_Frequency,392,"[[""1"", 124], [""3"", 122], [""2"", 74], [""5"", 45], [""4"", 27]]"
+tendencies,Weapon_Frequency,392,"[[""3"", 118], [""1"", 91], [""2"", 75], [""4"", 71], [""5"", 37]]"
+tendencies,Climb_Object_Frequency,392,"[[""5"", 120], [""3"", 87], [""4"", 72], [""1"", 57], [""2"", 56]]"
+tendencies,Running_Attack_Frequency,392,"[[""4"", 102], [""3"", 97], [""2"", 76], [""1"", 66], [""5"", 51]]"
+tendencies,Combo_Attack_Frequency,392,"[[""5"", 110], [""4"", 96], [""3"", 71], [""2"", 63], [""1"", 52]]"
+tendencies,Grapple_Defense_Proficiency,392,"[[""3"", 126], [""4"", 96], [""5"", 83], [""2"", 80], [""1"", 7]]"
+tendencies,Strike_Defense_Proficiency,392,"[[""3"", 117], [""2"", 101], [""5"", 82], [""4"", 76], [""1"", 16]]"
+tendencies,Distance_Use_Proficiency,392,"[[""3"", 164], [""2"", 77], [""4"", 74], [""5"", 43], [""1"", 34]]"
+tendencies,Appeal_Frequency,392,"[[""3"", 236], [""5"", 55], [""4"", 51], [""2"", 42], [""1"", 8]]"
+tendencies,Blazin_Frequency,392,"[[""1"", 190], [""2"", 105], [""4"", 58], [""3"", 37], [""5"", 2]]"
+tendencies,Submit_use_Proficiency,392,"[[""5"", 124], [""2"", 98], [""4"", 82], [""1"", 49], [""3"", 39]]"
+tendencies,Specification_environment,392,"[[""2"", 344], [""5"", 25], [""3"", 9], [""1"", 8], [""4"", 6]]"
+tendencies,Counter_Use_Frequency,392,"[[""3"", 392]]"
+icrowd,model,1,"[[""icrowd01"", 1]]"
+icrowd,idle,1,"[[""240"", 1]]"
+icrowd,excited,1,"[[""140"", 1]]"
+blazin,count,1,"[[""4"", 1]]"
+blazin,shot1,1,[]
+blazin,shot2,1,[]
+blazin,shot3,1,[]
+blazin,shot4,1,[]
+blazin_ko,shot,4,[]
+animation,count,65,"[[""3"", 29], [""1"", 24], [""2"", 6], [""11"", 2], [""4"", 2]]"
+animation,name,65,"[[""HBS2_011"", 3], [""HBS2_012"", 3], [""V2GA_011"", 3], [""V2GA_013"", 3], [""V2GA_014"", 3]]"
+animation,camera,40,"[[""HBS2_01"", 3], [""HBS1_01"", 1], [""HBS1_02"", 1], [""HBS1_03"", 1], [""BK_04A01"", 1]]"
+animation,shot,33,[]
+animation,type,4,"[[""chain"", 4]]"
+fly_in,venue,25,"[[""V2BG_01A"", 1], [""V2BG_01B"", 1], [""V2BG_02A"", 1], [""V2BG_03A"", 1], [""V2BG_04A"", 1]]"
+fly_in,count,25,"[[""1"", 20], [""3"", 3], [""2"", 2]]"
+fly_in,animation,25,[]
+tauntslist,taunt,1,[]
+taunt,name,71,"[[""default"", 1], [""HERO"", 1], [""V2IP_001A"", 1], [""V2IP_002A"", 1], [""V2IP_003A"", 1]]"
+taunt,intro,71,"[[""CI_123A"", 2], [""CI_001A"", 1], [""CI_002A"", 1], [""CI_003A"", 1], [""CI_004A"", 1]]"
+taunt,extro,71,"[[""CE_123A"", 2], [""CE_001A"", 1], [""CE_002A"", 1], [""CE_003A"", 1], [""CE_004A"", 1]]"
+partslist,head,2,"[[""5.3.X"", 12], [""1.4.2"", 4], [""3.4.X"", 4], [""5.4.1"", 2], [""5.4.2"", 2]]"
+partslist,parts,2,[]

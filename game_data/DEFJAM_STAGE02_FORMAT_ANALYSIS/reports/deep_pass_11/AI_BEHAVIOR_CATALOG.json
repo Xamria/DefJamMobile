@@ -1,0 +1,105 @@
+{
+  "counts": [
+    [
+      "Aggressive Attack",
+      348
+    ],
+    [
+      "Blazin Attack",
+      280
+    ],
+    [
+      "Appeal to Blazin",
+      233
+    ],
+    [
+      "Normal",
+      152
+    ],
+    [
+      "Rescue Ally",
+      108
+    ],
+    [
+      "Setup Sticky Grapple",
+      103
+    ],
+    [
+      "Seek Weapon",
+      81
+    ],
+    [
+      "Counter Attack",
+      79
+    ],
+    [
+      "Cautious Attack",
+      68
+    ],
+    [
+      "Target Change Low",
+      65
+    ],
+    [
+      "Target Change Normal",
+      49
+    ],
+    [
+      "Avoid",
+      38
+    ],
+    [
+      "Setup Env. Grapple",
+      38
+    ],
+    [
+      "Special Conditions",
+      28
+    ],
+    [
+      "Use Hazard",
+      20
+    ],
+    [
+      "Defend",
+      19
+    ],
+    [
+      "Target Change High",
+      5
+    ],
+    [
+      "Rescue",
+      3
+    ],
+    [
+      "Tutorial Move A",
+      1
+    ],
+    [
+      "Tutorial Move B",
+      1
+    ],
+    [
+      "Tutorial Move C",
+      1
+    ],
+    [
+      "2",
+      1
+    ],
+    [
+      "Use Sticky Grapple",
+      1
+    ],
+    [
+      "Tutorial Move E",
+      1
+    ],
+    [
+      "Tutorial Move D",
+      1
+    ]
+  ],
+  "profile_xml_occurrences": {}
+}

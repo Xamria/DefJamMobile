@@ -1,0 +1,21 @@
+{
+  "xml_files": 874,
+  "trigger_files": 152,
+  "profile_files": 194,
+  "profile_roots": {
+    "icrowd": 1,
+    "list": 18,
+    "debuglist": 8,
+    "partslist": 2,
+    "blazin": 1,
+    "blazin_ko": 4,
+    "fly_in": 25,
+    "tauntslist": 1,
+    "artficial_intelligence": 194,
+    "trigger_list": 11,
+    "tendencies": 392
+  },
+  "behavior_nodes": 0,
+  "behavior_nonempty_text_values": {},
+  "trigger_parse_failures": 9
+}

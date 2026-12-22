@@ -1,0 +1,75 @@
+{
+  "trigger_files_found": 152,
+  "valid_xml": 140,
+  "invalid_xml": 12,
+  "decoded_available": 152,
+  "unique_trigger_ids_in_profiles": 145,
+  "trigger_ids_with_files": 145,
+  "profile_ids_without_files": 0,
+  "trigger_files_not_referenced": 7,
+  "total_elements": 13504,
+  "root_tags": {
+    "None": 12,
+    "trigger_list": 140
+  },
+  "top_tags": [
+    [
+      "tendency",
+      1710
+    ],
+    [
+      "test",
+      1708
+    ],
+    [
+      "behavior",
+      1708
+    ],
+    [
+      "param",
+      1707
+    ],
+    [
+      "variety",
+      1707
+    ],
+    [
+      "Attribute",
+      1707
+    ],
+    [
+      "trigger",
+      1703
+    ],
+    [
+      "test2",
+      475
+    ],
+    [
+      "param2",
+      475
+    ],
+    [
+      "test3",
+      231
+    ],
+    [
+      "param3",
+      231
+    ],
+    [
+      "trigger_list",
+      140
+    ],
+    [
+      "test4",
+      1
+    ],
+    [
+      "param4",
+      1
+    ]
+  ],
+  "top_attributes": [],
+  "elapsed_seconds": 3.68
+}

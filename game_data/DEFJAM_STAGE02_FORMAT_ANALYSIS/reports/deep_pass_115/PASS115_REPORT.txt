@@ -1,0 +1,311 @@
+PASS115 COLOR / ALPHA HYPOTHESIS
+Tables=36 records=9216
+
+BYTE0: unique=207 top=[('00', 2963), ('28', 224), ('02', 203), ('03', 201), ('1B', 192), ('04', 189), ('25', 161), ('05', 146), ('33', 129), ('4E', 129), ('21', 122), ('06', 99), ('14', 98), ('10', 95), ('12', 94), ('29', 93), ('70', 92), ('7A', 84), ('2A', 82), ('A0', 81)]
+BYTE1: unique=205 top=[('00', 4363), ('33', 187), ('3E', 169), ('70', 167), ('A0', 161), ('7A', 154), ('68', 152), ('28', 116), ('25', 102), ('11', 96), ('16', 94), ('17', 88), ('38', 87), ('57', 65), ('06', 63), ('13', 62), ('04', 59), ('44', 59), ('7B', 59), ('4B', 57)]
+BYTE2: unique=204 top=[('00', 4617), ('03', 225), ('02', 213), ('04', 168), ('28', 154), ('05', 149), ('70', 127), ('7A', 119), ('A0', 118), ('3E', 99), ('17', 97), ('25', 95), ('06', 87), ('4E', 84), ('09', 76), ('13', 71), ('33', 68), ('2A', 61), ('30', 61), ('43', 59)]
+BYTE3: unique=110 top=[('80', 1584), ('00', 720), ('72', 180), ('7D', 180), ('6A', 144), ('7B', 144), ('6E', 144), ('04', 108), ('2C', 108), ('32', 108), ('20', 108), ('64', 108), ('67', 108), ('74', 108), ('10', 108), ('77', 108), ('79', 108), ('7C', 108), ('38', 108), ('70', 108)]
+
+=== B3 / ALPHA CANDIDATE ===
+unique=110 distribution=[('00', 720), ('01', 36), ('02', 72), ('03', 36), ('04', 108), ('05', 36), ('06', 36), ('07', 36), ('08', 72), ('09', 36), ('0A', 36), ('0B', 36), ('0C', 36), ('0D', 72), ('10', 108), ('11', 36), ('12', 36), ('13', 72), ('15', 36), ('16', 72), ('17', 36), ('18', 72), ('19', 72), ('1A', 72), ('1B', 36), ('1D', 72), ('1E', 36), ('1F', 36), ('20', 108), ('21', 36), ('22', 36), ('23', 36), ('24', 36), ('25', 72), ('26', 36), ('27', 36), ('28', 36), ('29', 72), ('2A', 36), ('2B', 36), ('2C', 108), ('2E', 36), ('2F', 72), ('31', 36), ('32', 108), ('35', 72), ('36', 72), ('38', 108), ('39', 36), ('3A', 36), ('3B', 36), ('3C', 36), ('3D', 72), ('3E', 72), ('3F', 36), ('40', 36), ('41', 36), ('42', 36), ('43', 72), ('44', 36), ('46', 72), ('47', 36), ('48', 36), ('4A', 72), ('4B', 72), ('4D', 72), ('4E', 36), ('4F', 72), ('50', 36), ('51', 72), ('52', 36), ('54', 72), ('55', 36), ('56', 72), ('57', 36), ('58', 36), ('59', 72), ('5A', 36), ('5B', 36), ('5C', 72), ('5D', 36), ('5E', 72), ('60', 72), ('61', 72), ('62', 72), ('64', 108), ('65', 36), ('66', 36), ('67', 108), ('68', 36), ('6A', 144), ('6B', 72), ('6D', 72), ('6E', 144), ('6F', 72), ('70', 108), ('72', 180), ('73', 36), ('74', 108), ('75', 108), ('76', 108), ('77', 108), ('78', 108), ('79', 108), ('7A', 72), ('7B', 144), ('7C', 108), ('7D', 180), ('7E', 36), ('80', 1584)]
+zero=720 80=1584 FF=0
+
+RGB: grayscale=2999 black=2495 white=0 channel_equal01=3924 equal12=5127 equal02=3634
+BGR: grayscale=2999 black=2495 white=0 channel_equal01=5127 equal12=3924 equal02=3634
+
+=== MOST COMMON RGB TRIPLETS ===
+000000: 2495
+1B0000: 94
+140000: 87
+120000: 83
+001600: 80
+210000: 77
+0C0000: 61
+1F0000: 50
+100000: 49
+2F2F2F: 49
+1D0000: 46
+282828: 45
+240000: 44
+111102: 44
+021111: 44
+2A0000: 43
+000016: 43
+060606: 41
+330000: 41
+131313: 40
+020000: 40
+221E09: 40
+333302: 40
+707025: 40
+1B3302: 40
+4B7025: 40
+023312: 40
+25703E: 40
+023333: 40
+257070: 40
+254B70: 40
+702570: 40
+29240D: 38
+494430: 38
+1A0800: 38
+575757: 38
+270500: 38
+171704: 38
+3E3E03: 38
+7A7A28: 38
+
+=== B3 CONDITIONAL COLOR STATISTICS ===
+B3=00: n=720 unique_RGB=551 zero_RGB=106 gray=155 black=106
+B3=01: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=02: n=72 unique_RGB=50 zero_RGB=19 gray=23 black=19
+B3=03: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=04: n=108 unique_RGB=54 zero_RGB=55 gray=58 black=55
+B3=05: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=06: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=07: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=08: n=72 unique_RGB=37 zero_RGB=36 gray=38 black=36
+B3=09: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=0A: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=0B: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=0C: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=0D: n=72 unique_RGB=50 zero_RGB=19 gray=23 black=19
+B3=10: n=108 unique_RGB=70 zero_RGB=33 gray=38 black=33
+B3=11: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=12: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=13: n=72 unique_RGB=50 zero_RGB=19 gray=23 black=19
+B3=15: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=16: n=72 unique_RGB=35 zero_RGB=38 gray=40 black=38
+B3=17: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=18: n=72 unique_RGB=35 zero_RGB=38 gray=40 black=38
+B3=19: n=72 unique_RGB=53 zero_RGB=16 gray=20 black=16
+B3=1A: n=72 unique_RGB=35 zero_RGB=38 gray=40 black=38
+B3=1B: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=1D: n=72 unique_RGB=35 zero_RGB=38 gray=40 black=38
+B3=1E: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=1F: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=20: n=108 unique_RGB=66 zero_RGB=40 gray=45 black=40
+B3=21: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=22: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=23: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=24: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=25: n=72 unique_RGB=51 zero_RGB=17 gray=21 black=17
+B3=26: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=27: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=28: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=29: n=72 unique_RGB=35 zero_RGB=38 gray=40 black=38
+B3=2A: n=36 unique_RGB=31 zero_RGB=2 gray=5 black=2
+B3=2B: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=2C: n=108 unique_RGB=54 zero_RGB=55 gray=58 black=55
+B3=2E: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=2F: n=72 unique_RGB=50 zero_RGB=19 gray=23 black=19
+B3=31: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=32: n=108 unique_RGB=73 zero_RGB=28 gray=34 black=28
+B3=35: n=72 unique_RGB=49 zero_RGB=19 gray=23 black=19
+B3=36: n=72 unique_RGB=37 zero_RGB=36 gray=38 black=36
+B3=38: n=108 unique_RGB=74 zero_RGB=28 gray=34 black=28
+B3=39: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=3A: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=3B: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=3C: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=3D: n=72 unique_RGB=46 zero_RGB=23 gray=27 black=23
+B3=3E: n=72 unique_RGB=52 zero_RGB=17 gray=21 black=17
+B3=3F: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=40: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=41: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=42: n=36 unique_RGB=25 zero_RGB=9 gray=11 black=9
+B3=43: n=72 unique_RGB=50 zero_RGB=19 gray=23 black=19
+B3=44: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=46: n=72 unique_RGB=50 zero_RGB=19 gray=23 black=19
+B3=47: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=48: n=36 unique_RGB=26 zero_RGB=9 gray=11 black=9
+B3=4A: n=72 unique_RGB=35 zero_RGB=38 gray=40 black=38
+B3=4B: n=72 unique_RGB=60 zero_RGB=4 gray=10 black=4
+B3=4D: n=72 unique_RGB=37 zero_RGB=36 gray=38 black=36
+B3=4E: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=4F: n=72 unique_RGB=49 zero_RGB=19 gray=23 black=19
+B3=50: n=36 unique_RGB=31 zero_RGB=2 gray=5 black=2
+B3=51: n=72 unique_RGB=37 zero_RGB=36 gray=38 black=36
+B3=52: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=54: n=72 unique_RGB=51 zero_RGB=19 gray=23 black=19
+B3=55: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=56: n=72 unique_RGB=42 zero_RGB=26 gray=29 black=26
+B3=57: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=58: n=36 unique_RGB=33 zero_RGB=1 gray=4 black=1
+B3=59: n=72 unique_RGB=35 zero_RGB=38 gray=40 black=38
+B3=5A: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=5B: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=5C: n=72 unique_RGB=45 zero_RGB=26 gray=29 black=26
+B3=5D: n=36 unique_RGB=18 zero_RGB=19 gray=20 black=19
+B3=5E: n=72 unique_RGB=48 zero_RGB=21 gray=25 black=21
+B3=60: n=72 unique_RGB=50 zero_RGB=19 gray=23 black=19
+B3=61: n=72 unique_RGB=37 zero_RGB=36 gray=38 black=36
+B3=62: n=72 unique_RGB=60 zero_RGB=9 gray=14 black=9
+B3=64: n=108 unique_RGB=66 zero_RGB=38 gray=43 black=38
+B3=65: n=36 unique_RGB=30 zero_RGB=4 gray=7 black=4
+B3=66: n=36 unique_RGB=20 zero_RGB=17 gray=18 black=17
+B3=67: n=108 unique_RGB=58 zero_RGB=47 gray=51 black=47
+B3=68: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=6A: n=144 unique_RGB=85 zero_RGB=56 gray=62 black=56
+B3=6B: n=72 unique_RGB=59 zero_RGB=5 gray=11 black=5
+B3=6D: n=72 unique_RGB=35 zero_RGB=38 gray=40 black=38
+B3=6E: n=144 unique_RGB=127 zero_RGB=9 gray=20 black=9
+B3=6F: n=72 unique_RGB=49 zero_RGB=20 gray=24 black=20
+B3=70: n=108 unique_RGB=68 zero_RGB=36 gray=41 black=36
+B3=72: n=180 unique_RGB=112 zero_RGB=56 gray=65 black=56
+B3=73: n=36 unique_RGB=32 zero_RGB=0 gray=3 black=0
+B3=74: n=108 unique_RGB=54 zero_RGB=55 gray=58 black=55
+B3=75: n=108 unique_RGB=101 zero_RGB=0 gray=9 black=0
+B3=76: n=108 unique_RGB=90 zero_RGB=11 gray=19 black=11
+B3=77: n=108 unique_RGB=70 zero_RGB=38 gray=43 black=38
+B3=78: n=108 unique_RGB=72 zero_RGB=33 gray=38 black=33
+B3=79: n=108 unique_RGB=68 zero_RGB=38 gray=43 black=38
+B3=7A: n=72 unique_RGB=54 zero_RGB=13 gray=18 black=13
+B3=7B: n=144 unique_RGB=120 zero_RGB=17 gray=27 black=17
+B3=7C: n=108 unique_RGB=69 zero_RGB=38 gray=43 black=38
+B3=7D: n=180 unique_RGB=126 zero_RGB=30 gray=42 black=30
+B3=7E: n=36 unique_RGB=20 zero_RGB=17 gray=18 black=17
+B3=80: n=1584 unique_RGB=1150 zero_RGB=146 gray=263 black=146
+
+=== PER TABLE ===
+pl01: unique_RGB=34 grayscale=256 black=124 unique_alpha=110
+pl02: unique_RGB=52 grayscale=143 black=143 unique_alpha=110
+pl03: unique_RGB=48 grayscale=157 black=157 unique_alpha=110
+pl04: unique_RGB=49 grayscale=151 black=151 unique_alpha=110
+pl05: unique_RGB=59 grayscale=117 black=117 unique_alpha=110
+pl06: unique_RGB=80 grayscale=0 black=0 unique_alpha=110
+pl07: unique_RGB=44 grayscale=162 black=162 unique_alpha=110
+pl08: unique_RGB=84 grayscale=0 black=0 unique_alpha=110
+pl09: unique_RGB=49 grayscale=151 black=151 unique_alpha=110
+pl10: unique_RGB=58 grayscale=256 black=0 unique_alpha=110
+pl11: unique_RGB=43 grayscale=256 black=140 unique_alpha=110
+pl12: unique_RGB=66 grayscale=95 black=95 unique_alpha=110
+pl13: unique_RGB=54 grayscale=122 black=122 unique_alpha=110
+pl14: unique_RGB=58 grayscale=124 black=124 unique_alpha=110
+pl15: unique_RGB=61 grayscale=0 black=0 unique_alpha=110
+pl16: unique_RGB=54 grayscale=122 black=122 unique_alpha=110
+pl17: unique_RGB=58 grayscale=124 black=124 unique_alpha=110
+pl18: unique_RGB=85 grayscale=0 black=0 unique_alpha=110
+pl19: unique_RGB=70 grayscale=0 black=0 unique_alpha=110
+pl20: unique_RGB=73 grayscale=0 black=0 unique_alpha=110
+pl21: unique_RGB=94 grayscale=0 black=0 unique_alpha=110
+pl22: unique_RGB=50 grayscale=140 black=140 unique_alpha=110
+pl23: unique_RGB=73 grayscale=0 black=0 unique_alpha=110
+pl24: unique_RGB=94 grayscale=0 black=0 unique_alpha=110
+pl25: unique_RGB=50 grayscale=140 black=140 unique_alpha=110
+pl26: unique_RGB=73 grayscale=0 black=0 unique_alpha=110
+pl27: unique_RGB=95 grayscale=0 black=0 unique_alpha=110
+pl28: unique_RGB=70 grayscale=0 black=0 unique_alpha=110
+pl29: unique_RGB=73 grayscale=0 black=0 unique_alpha=110
+pl30: unique_RGB=94 grayscale=0 black=0 unique_alpha=110
+pl31: unique_RGB=50 grayscale=140 black=140 unique_alpha=110
+pl32: unique_RGB=66 grayscale=95 black=95 unique_alpha=110
+pl33: unique_RGB=94 grayscale=0 black=0 unique_alpha=110
+pl34: unique_RGB=54 grayscale=124 black=124 unique_alpha=110
+pl35: unique_RGB=58 grayscale=124 black=124 unique_alpha=110
+pl36: unique_RGB=94 grayscale=0 black=0 unique_alpha=110
+
+=== RECORD EXAMPLES FROM pl01 ===
+000: 00 00 00 00
+001: 00 00 00 02
+002: 00 00 00 04
+003: 00 00 00 06
+004: 00 00 00 08
+005: 00 00 00 0B
+006: 00 00 00 0D
+007: 00 00 00 11
+008: 00 00 00 29
+009: 00 00 00 2C
+010: 00 00 00 2F
+011: 00 00 00 32
+012: 00 00 00 36
+013: 00 00 00 39
+014: 00 00 00 3D
+015: 00 00 00 41
+016: 00 00 00 13
+017: 00 00 00 16
+018: 00 00 00 18
+019: 00 00 00 1A
+020: 00 00 00 1D
+021: 00 00 00 20
+022: 00 00 00 23
+023: 00 00 00 26
+024: 00 00 00 44
+025: 00 00 00 47
+026: 00 00 00 4A
+027: 00 00 00 4E
+028: 00 00 00 51
+029: 00 00 00 55
+030: 00 00 00 59
+031: 00 00 00 5D
+032: 00 00 00 60
+033: 00 00 00 64
+034: 00 00 00 67
+035: 00 00 00 6A
+036: 00 00 00 6D
+037: 00 00 00 6F
+038: 00 00 00 72
+039: 00 00 00 74
+048: 00 00 00 00
+052: 00 00 00 80
+053: 00 00 00 00
+074: 00 00 00 80
+093: 00 00 00 80
+100: 00 00 00 80
+102: 00 00 00 00
+103: 00 00 00 80
+110: 00 00 00 80
+121: 00 00 00 00
+128: 01 01 01 80
+134: 01 01 01 00
+137: 02 02 02 80
+143: 02 02 02 80
+144: 01 01 01 80
+148: 01 01 01 00
+149: 01 01 01 80
+150: 01 01 01 80
+155: 02 02 02 00
+158: 02 02 02 80
+162: 03 03 03 80
+164: 03 03 03 80
+166: 03 03 03 80
+167: 03 03 03 00
+177: 04 04 04 80
+178: 04 04 04 80
+179: 05 05 05 00
+180: 05 05 05 80
+182: 06 06 06 80
+183: 06 06 06 00
+203: 06 06 06 80
+206: 06 06 06 80
+207: 07 07 07 80
+216: 07 07 07 80
+217: 08 08 08 80
+218: 09 09 09 80
+219: 09 09 09 00
+221: 09 09 09 80
+224: 0A 0A 0A 80
+225: 0C 0C 0C 00
+226: 0C 0C 0C 80
+229: 0D 0D 0D 80
+231: 0F 0F 0F 00
+232: 1A 1A 1A 80
+234: 1C 1C 1C 00
+235: 1C 1C 1C 80
+236: 20 20 20 80
+237: 23 23 23 00
+238: 25 25 25 80
+240: 0F 0F 0F 80
+242: 12 12 12 80
+243: 13 13 13 00
+245: 14 14 14 80
+246: 16 16 16 00
+247: 17 17 17 80
+248: 2B 2B 2B 80
+249: 2C 2C 2C 00
+250: 32 32 32 80
+251: 3A 3A 3A 00
+252: 3C 3C 3C 80
+253: 47 47 47 80
+254: 54 54 54 80
+255: 70 70 70 80

@@ -1,0 +1,10 @@
+PASS124 — FULL 256-RECORD TRANSFORMATION CHECK
+pl22 active positions: 116
+pl31 active positions: 116
+Common active positions: 116
+Active transformed matches: 116/116
+Identity matches across all records: 140/256
+Rotated matches across all records: 256/256
+Full-table mismatches: 0
+
+FIRST MISMATCHES (index, pl22, pl31, transformed pl22):

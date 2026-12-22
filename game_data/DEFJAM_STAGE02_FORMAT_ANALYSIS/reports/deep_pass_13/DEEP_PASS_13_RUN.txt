@@ -1,0 +1,250 @@
+===== DEEP PASS 13 SUMMARY =====
+{
+  "profiles_found": 119,
+  "trigger_files_found": 152,
+  "profile_trigger_references": 144,
+  "trigger_ids_with_definition_files": 144,
+  "profile_trigger_ids_missing_files": [],
+  "definition_files_not_referenced": [
+    "trig0000",
+    "trig1000",
+    "trig1001",
+    "trig1002",
+    "trig1003",
+    "trig1004",
+    "trig1005",
+    "trig9999"
+  ],
+  "stage_assignments": 3332,
+  "stage_fields": {
+    "stage00": 119,
+    "stage01": 119,
+    "stage02": 119,
+    "stage03": 119,
+    "stage04": 119,
+    "stage05": 119,
+    "stage06": 119,
+    "stage07": 119,
+    "stage08": 119,
+    "stage09": 119,
+    "stage10": 119,
+    "stage11": 119,
+    "stage12": 119,
+    "stage13": 119,
+    "stage14": 119,
+    "stage15": 119,
+    "stage16": 119,
+    "stage17": 119,
+    "stage18": 119,
+    "stage19": 119,
+    "stage20": 119,
+    "stage21": 119,
+    "stage22": 119,
+    "stage23": 119,
+    "stage24": 119,
+    "stage25": 119,
+    "stage26": 119,
+    "stage27": 119
+  },
+  "rules_in_trigger_files": 1811,
+  "behavior_rule_counts": {
+    "Aggressive Attack": 9948,
+    "Blazin Attack": 5664,
+    "Appeal to Blazin": 5614,
+    "Normal": 4072,
+    "Cautious Attack": 2761,
+    "Avoid": 2611,
+    "Rescue Ally": 2452,
+    "Target Change Normal": 2390,
+    "Setup Sticky Grapple": 2377,
+    "Seek Weapon": 1958,
+    "Use Hazard": 1296,
+    "Special Conditions": 1171,
+    "Counter Attack": 1103,
+    "Setup Env. Grapple": 814,
+    "Target Change Low": 67,
+    "Tutorial Move E": 28,
+    "Tutorial Move D": 28,
+    "Defend": 17,
+    "Target Change High": 5,
+    "Rescue": 3,
+    "Tutorial Move A": 1,
+    "Tutorial Move B": 1,
+    "Tutorial Move C": 1,
+    "2": 1,
+    "Use Sticky Grapple": 1
+  },
+  "condition_test_counts": {
+    "MOMENTUM_GREATER": 8499,
+    "BLAZIN": 5664,
+    "OPPHEALTH_LESS": 5559,
+    "ALWAYS": 2978,
+    "TIME_GREATER": 2960,
+    "OPPBLAZIN": 2805,
+    "TARGET_CHANGE": 2462,
+    "ALLHEALTH_LESS": 2448,
+    "HEALTH_LESS": 2436,
+    "SUBIMMINENT": 2408,
+    "OPPSUBIMMINENT": 2384,
+    "OPPWEAPON_USE": 1730,
+    "TIME_LESS": 996,
+    "OPPMOMENTUM_GREATER": 381,
+    "FENCE": 236,
+    "WINDOW": 235,
+    "TRAIN": 118,
+    "TUTORIAL_HOUSE_B": 28,
+    "TUTORIAL_HOUSE_A": 28,
+    "MOMENTUM_LESS": 12,
+    "OPPHEALTH_GREATER": 6,
+    "ALLMOMENTUM_GREATER": 5,
+    "OPPMOMENTUM_LESS": 3,
+    "ALLMOMENTUM_LESS": 2,
+    "HEALTH_GREATER": 1
+  },
+  "condition_parameter_counts": {
+    "BLAZIN|0": 5662,
+    "MOMENTUM_GREATER|99": 5604,
+    "ALWAYS|0": 2978,
+    "OPPHEALTH_LESS|20": 2831,
+    "TIME_GREATER|150": 2830,
+    "OPPBLAZIN|0": 2804,
+    "TARGET_CHANGE|0": 2462,
+    "SUBIMMINENT|0": 2408,
+    "HEALTH_LESS|20": 2406,
+    "OPPSUBIMMINENT|0": 2384,
+    "ALLHEALTH_LESS|20": 2364,
+    "OPPHEALTH_LESS|10": 2027,
+    "OPPWEAPON_USE|0": 1729,
+    "MOMENTUM_GREATER|90": 1716,
+    "OPPHEALTH_LESS|30": 693,
+    "MOMENTUM_GREATER|80": 679,
+    "TIME_LESS|30": 596,
+    "OPPMOMENTUM_GREATER|90": 369,
+    "MOMENTUM_GREATER|65": 236,
+    "MOMENTUM_GREATER|25": 236,
+    "TIME_LESS|60": 232,
+    "TIME_LESS|20": 128,
+    "TRAIN|0": 118,
+    "FENCE|5": 118,
+    "WINDOW|10": 118,
+    "WINDOW|25": 117,
+    "TIME_GREATER|100": 117,
+    "FENCE|30": 115,
+    "ALLHEALTH_LESS|30": 81,
+    "TUTORIAL_HOUSE_B|0": 28,
+    "TUTORIAL_HOUSE_A|0": 28,
+    "HEALTH_LESS|30": 21,
+    "TIME_LESS|45": 18,
+    "MOMENTUM_GREATER|96": 10,
+    "MOMENTUM_GREATER|85": 7,
+    "MOMENTUM_LESS|30": 5,
+    "MOMENTUM_LESS|40": 5,
+    "OPPMOMENTUM_GREATER|80": 5,
+    "TIME_LESS|25": 5,
+    "ALLMOMENTUM_GREATER|90": 4,
+    "HEALTH_LESS|40": 4,
+    "OPPMOMENTUM_GREATER|85": 3,
+    "FENCE|20": 3,
+    "TIME_GREATER|60": 3,
+    "MOMENTUM_GREATER|81": 3,
+    "OPPHEALTH_LESS|40": 3,
+    "TIME_LESS|40": 3,
+    "TIME_LESS|50": 2,
+    "TIME_GREATER|90": 2,
+    "TIME_GREATER|31": 2,
+    "TIME_LESS|100": 2,
+    "OPPHEALTH_LESS|25": 2,
+    "OPPHEALTH_LESS|35": 2,
+    "ALLHEALTH_LESS|10": 2,
+    "ALLMOMENTUM_LESS|30": 2,
+    "TIME_LESS|90": 2,
+    "OPPHEALTH_GREATER|70": 2,
+    "OPPHEALTH_GREATER|40": 2,
+    "BLAZIN|-1": 2,
+    "TIME_GREATER|149": 2,
+    "TIME_LESS|10": 2,
+    "TIME_GREATER|300": 2,
+    "MOMENTUM_GREATER|50": 2,
+    "HEALTH_LESS|10": 2,
+    "TIME_LESS|33": 2,
+    "HEALTH_LESS|15": 2,
+    "HEALTH_GREATER|80": 1,
+    "OPPMOMENTUM_LESS|40": 1,
+    "TIME_LESS|80": 1,
+    "TIME_GREATER|45": 1,
+    "MOMENTUM_LESS|45": 1,
+    "OPPMOMENTUM_LESS|30": 1,
+    "MOMENTUM_GREATER|60": 1,
+    "OPPHEALTH_GREATER|60": 1,
+    "OPPBLAZIN|1": 1,
+    "ALLMOMENTUM_GREATER|91": 1,
+    "TIME_GREATER|61": 1,
+    "OPPMOMENTUM_GREATER|95": 1,
+    "MOMENTUM_GREATER|40": 1,
+    "MOMENTUM_GREATER|61": 1,
+    "TIME_LESS|35": 1,
+    "TIME_LESS|55": 1,
+    "OPPMOMENTUM_LESS|45": 1,
+    "OPPHEALTH_GREATER|90": 1,
+    "OPPHEALTH_LESS|50": 1,
+    "OPPMOMENTUM_GREATER|70": 1,
+    "MOMENTUM_GREATER|75": 1,
+    "MOMENTUM_GREATER|86": 1,
+    "OPPMOMENTUM_GREATER|87": 1,
+    "HEALTH_LESS|31": 1,
+    "OPPMOMENTUM_GREATER|75": 1,
+    "TIME_LESS|15": 1,
+    "MOMENTUM_GREATER|30": 1,
+    "ALLHEALTH_LESS|0": 1,
+    "MOMENTUM_LESS|35": 1
+  },
+  "tendency_counts": {
+    "0": 27516,
+    "3": 15542,
+    "2": 2542,
+    "1": 199
+  },
+  "trigger_parse_errors": 12,
+  "profile_parse_errors": 0
+}
+
+===== SAMPLE PROFILE MAPPING =====
+cha10063 stage00 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage01 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage02 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage03 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage04 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage05 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage06 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage07 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage08 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage09 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage10 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+cha10063 stage11 trig9998 rules= 3
+    {'index': 0, 'test': 'TUTORIAL_HOUSE_B', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move E', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+    {'index': 1, 'test': 'TUTORIAL_HOUSE_A', 'param': '0', 'variety': '1', 'behavior': 'Tutorial Move D', 'tendency': '1', 'children': ['test', 'param', 'variety', 'behavior', 'tendency', 'Attribute'], 'recovered_fragment': True}
+
+===== OUTPUT =====
+/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_13

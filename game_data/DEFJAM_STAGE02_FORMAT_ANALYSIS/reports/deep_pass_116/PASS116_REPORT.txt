@@ -1,0 +1,524 @@
+PASS116 — B3 POSITIONAL STRUCTURE
+Tables=36 positions=256 unique_codes=110
+
+=== CODE -> POSITIONS ===
+00: count=20 positions=[0, 48, 53, 102, 121, 134, 148, 155, 167, 179, 183, 219, 225, 231, 234, 237, 243, 246, 249, 251]
+01: count=1 positions=[54]
+02: count=2 positions=[1, 168]
+03: count=1 positions=[55]
+04: count=3 positions=[2, 40, 99]
+05: count=1 positions=[169]
+06: count=1 positions=[3]
+07: count=1 positions=[41]
+08: count=2 positions=[4, 115]
+09: count=1 positions=[170]
+0A: count=1 positions=[42]
+0B: count=1 positions=[5]
+0C: count=1 positions=[43]
+0D: count=2 positions=[6, 171]
+10: count=3 positions=[44, 123, 172]
+11: count=1 positions=[7]
+12: count=1 positions=[75]
+13: count=2 positions=[16, 173]
+15: count=1 positions=[174]
+16: count=2 positions=[17, 76]
+17: count=1 positions=[175]
+18: count=2 positions=[18, 45]
+19: count=2 positions=[120, 184]
+1A: count=2 positions=[19, 46]
+1B: count=1 positions=[185]
+1D: count=2 positions=[20, 47]
+1E: count=1 positions=[186]
+1F: count=1 positions=[56]
+20: count=3 positions=[21, 104, 138]
+21: count=1 positions=[57]
+22: count=1 positions=[187]
+23: count=1 positions=[22]
+24: count=1 positions=[58]
+25: count=2 positions=[107, 188]
+26: count=1 positions=[23]
+27: count=1 positions=[77]
+28: count=1 positions=[189]
+29: count=2 positions=[8, 59]
+2A: count=1 positions=[154]
+2B: count=1 positions=[190]
+2C: count=3 positions=[9, 60, 116]
+2E: count=1 positions=[61]
+2F: count=2 positions=[10, 191]
+31: count=1 positions=[78]
+32: count=3 positions=[11, 132, 192]
+35: count=2 positions=[62, 193]
+36: count=2 positions=[12, 112]
+38: count=3 positions=[63, 129, 194]
+39: count=1 positions=[13]
+3A: count=1 positions=[94]
+3B: count=1 positions=[195]
+3C: count=1 positions=[64]
+3D: count=2 positions=[14, 152]
+3E: count=2 positions=[117, 196]
+3F: count=1 positions=[65]
+40: count=1 positions=[197]
+41: count=1 positions=[15]
+42: count=1 positions=[145]
+43: count=2 positions=[79, 198]
+44: count=1 positions=[24]
+46: count=2 positions=[88, 199]
+47: count=1 positions=[25]
+48: count=1 positions=[124]
+4A: count=2 positions=[26, 91]
+4B: count=2 positions=[139, 208]
+4D: count=2 positions=[66, 108]
+4E: count=1 positions=[27]
+4F: count=2 positions=[67, 209]
+50: count=1 positions=[153]
+51: count=2 positions=[28, 105]
+52: count=1 positions=[68]
+54: count=2 positions=[69, 205]
+55: count=1 positions=[29]
+56: count=2 positions=[113, 133]
+57: count=1 positions=[70]
+58: count=1 positions=[159]
+59: count=2 positions=[30, 92]
+5A: count=1 positions=[210]
+5B: count=1 positions=[89]
+5C: count=2 positions=[106, 146]
+5D: count=1 positions=[31]
+5E: count=2 positions=[71, 156]
+60: count=2 positions=[32, 211]
+61: count=2 positions=[80, 95]
+62: count=2 positions=[131, 228]
+64: count=3 positions=[33, 81, 181]
+65: count=1 positions=[141]
+66: count=1 positions=[114]
+67: count=3 positions=[34, 82, 130]
+68: count=1 positions=[212]
+6A: count=4 positions=[35, 83, 118, 160]
+6B: count=2 positions=[147, 213]
+6D: count=2 positions=[36, 90]
+6E: count=4 positions=[125, 214, 223, 241]
+6F: count=2 positions=[37, 161]
+70: count=3 positions=[84, 119, 215]
+72: count=5 positions=[38, 85, 122, 151, 200]
+73: count=1 positions=[165]
+74: count=3 positions=[39, 86, 96]
+75: count=3 positions=[201, 222, 233]
+76: count=3 positions=[126, 142, 239]
+77: count=3 positions=[49, 87, 230]
+78: count=3 positions=[101, 109, 202]
+79: count=3 positions=[50, 72, 176]
+7A: count=2 positions=[127, 140]
+7B: count=4 positions=[97, 204, 227, 244]
+7C: count=3 positions=[51, 73, 220]
+7D: count=5 positions=[111, 135, 136, 157, 163]
+7E: count=1 positions=[98]
+80: count=44 positions=[52, 74, 93, 100, 103, 110, 128, 137, 143, 144, 149, 150, 158, 162, 164, 166, 177, 178, 180, 182, 203, 206, 207, 216, 217, 218, 221, 224, 226, 229, 232, 235, 236, 238, 240, 242, 245, 247, 248, 250, 252, 253, 254, 255]
+
+=== CONTIGUOUS RUNS ===
+run_count=244
+000-000: code=00 length=1
+001-001: code=02 length=1
+002-002: code=04 length=1
+003-003: code=06 length=1
+004-004: code=08 length=1
+005-005: code=0B length=1
+006-006: code=0D length=1
+007-007: code=11 length=1
+008-008: code=29 length=1
+009-009: code=2C length=1
+010-010: code=2F length=1
+011-011: code=32 length=1
+012-012: code=36 length=1
+013-013: code=39 length=1
+014-014: code=3D length=1
+015-015: code=41 length=1
+016-016: code=13 length=1
+017-017: code=16 length=1
+018-018: code=18 length=1
+019-019: code=1A length=1
+020-020: code=1D length=1
+021-021: code=20 length=1
+022-022: code=23 length=1
+023-023: code=26 length=1
+024-024: code=44 length=1
+025-025: code=47 length=1
+026-026: code=4A length=1
+027-027: code=4E length=1
+028-028: code=51 length=1
+029-029: code=55 length=1
+030-030: code=59 length=1
+031-031: code=5D length=1
+032-032: code=60 length=1
+033-033: code=64 length=1
+034-034: code=67 length=1
+035-035: code=6A length=1
+036-036: code=6D length=1
+037-037: code=6F length=1
+038-038: code=72 length=1
+039-039: code=74 length=1
+040-040: code=04 length=1
+041-041: code=07 length=1
+042-042: code=0A length=1
+043-043: code=0C length=1
+044-044: code=10 length=1
+045-045: code=18 length=1
+046-046: code=1A length=1
+047-047: code=1D length=1
+048-048: code=00 length=1
+049-049: code=77 length=1
+050-050: code=79 length=1
+051-051: code=7C length=1
+052-052: code=80 length=1
+053-053: code=00 length=1
+054-054: code=01 length=1
+055-055: code=03 length=1
+056-056: code=1F length=1
+057-057: code=21 length=1
+058-058: code=24 length=1
+059-059: code=29 length=1
+060-060: code=2C length=1
+061-061: code=2E length=1
+062-062: code=35 length=1
+063-063: code=38 length=1
+064-064: code=3C length=1
+065-065: code=3F length=1
+066-066: code=4D length=1
+067-067: code=4F length=1
+068-068: code=52 length=1
+069-069: code=54 length=1
+070-070: code=57 length=1
+071-071: code=5E length=1
+072-072: code=79 length=1
+073-073: code=7C length=1
+074-074: code=80 length=1
+075-075: code=12 length=1
+076-076: code=16 length=1
+077-077: code=27 length=1
+078-078: code=31 length=1
+079-079: code=43 length=1
+080-080: code=61 length=1
+081-081: code=64 length=1
+082-082: code=67 length=1
+083-083: code=6A length=1
+084-084: code=70 length=1
+085-085: code=72 length=1
+086-086: code=74 length=1
+087-087: code=77 length=1
+088-088: code=46 length=1
+089-089: code=5B length=1
+090-090: code=6D length=1
+091-091: code=4A length=1
+092-092: code=59 length=1
+093-093: code=80 length=1
+094-094: code=3A length=1
+095-095: code=61 length=1
+096-096: code=74 length=1
+097-097: code=7B length=1
+098-098: code=7E length=1
+099-099: code=04 length=1
+100-100: code=80 length=1
+101-101: code=78 length=1
+102-102: code=00 length=1
+103-103: code=80 length=1
+104-104: code=20 length=1
+105-105: code=51 length=1
+106-106: code=5C length=1
+107-107: code=25 length=1
+108-108: code=4D length=1
+109-109: code=78 length=1
+110-110: code=80 length=1
+111-111: code=7D length=1
+112-112: code=36 length=1
+113-113: code=56 length=1
+114-114: code=66 length=1
+115-115: code=08 length=1
+116-116: code=2C length=1
+117-117: code=3E length=1
+118-118: code=6A length=1
+119-119: code=70 length=1
+120-120: code=19 length=1
+121-121: code=00 length=1
+122-122: code=72 length=1
+123-123: code=10 length=1
+124-124: code=48 length=1
+125-125: code=6E length=1
+126-126: code=76 length=1
+127-127: code=7A length=1
+128-128: code=80 length=1
+129-129: code=38 length=1
+130-130: code=67 length=1
+131-131: code=62 length=1
+132-132: code=32 length=1
+133-133: code=56 length=1
+134-134: code=00 length=1
+135-136: code=7D length=2
+137-137: code=80 length=1
+138-138: code=20 length=1
+139-139: code=4B length=1
+140-140: code=7A length=1
+141-141: code=65 length=1
+142-142: code=76 length=1
+143-144: code=80 length=2
+145-145: code=42 length=1
+146-146: code=5C length=1
+147-147: code=6B length=1
+148-148: code=00 length=1
+149-150: code=80 length=2
+151-151: code=72 length=1
+152-152: code=3D length=1
+153-153: code=50 length=1
+154-154: code=2A length=1
+155-155: code=00 length=1
+156-156: code=5E length=1
+157-157: code=7D length=1
+158-158: code=80 length=1
+159-159: code=58 length=1
+160-160: code=6A length=1
+161-161: code=6F length=1
+162-162: code=80 length=1
+163-163: code=7D length=1
+164-164: code=80 length=1
+165-165: code=73 length=1
+166-166: code=80 length=1
+167-167: code=00 length=1
+168-168: code=02 length=1
+169-169: code=05 length=1
+170-170: code=09 length=1
+171-171: code=0D length=1
+172-172: code=10 length=1
+173-173: code=13 length=1
+174-174: code=15 length=1
+175-175: code=17 length=1
+176-176: code=79 length=1
+177-178: code=80 length=2
+179-179: code=00 length=1
+180-180: code=80 length=1
+181-181: code=64 length=1
+182-182: code=80 length=1
+183-183: code=00 length=1
+184-184: code=19 length=1
+185-185: code=1B length=1
+186-186: code=1E length=1
+187-187: code=22 length=1
+188-188: code=25 length=1
+189-189: code=28 length=1
+190-190: code=2B length=1
+191-191: code=2F length=1
+192-192: code=32 length=1
+193-193: code=35 length=1
+194-194: code=38 length=1
+195-195: code=3B length=1
+196-196: code=3E length=1
+197-197: code=40 length=1
+198-198: code=43 length=1
+199-199: code=46 length=1
+200-200: code=72 length=1
+201-201: code=75 length=1
+202-202: code=78 length=1
+203-203: code=80 length=1
+204-204: code=7B length=1
+205-205: code=54 length=1
+206-207: code=80 length=2
+208-208: code=4B length=1
+209-209: code=4F length=1
+210-210: code=5A length=1
+211-211: code=60 length=1
+212-212: code=68 length=1
+213-213: code=6B length=1
+214-214: code=6E length=1
+215-215: code=70 length=1
+216-218: code=80 length=3
+219-219: code=00 length=1
+220-220: code=7C length=1
+221-221: code=80 length=1
+222-222: code=75 length=1
+223-223: code=6E length=1
+224-224: code=80 length=1
+225-225: code=00 length=1
+226-226: code=80 length=1
+227-227: code=7B length=1
+228-228: code=62 length=1
+229-229: code=80 length=1
+230-230: code=77 length=1
+231-231: code=00 length=1
+232-232: code=80 length=1
+233-233: code=75 length=1
+234-234: code=00 length=1
+235-236: code=80 length=2
+237-237: code=00 length=1
+238-238: code=80 length=1
+239-239: code=76 length=1
+240-240: code=80 length=1
+241-241: code=6E length=1
+242-242: code=80 length=1
+243-243: code=00 length=1
+244-244: code=7B length=1
+245-245: code=80 length=1
+246-246: code=00 length=1
+247-248: code=80 length=2
+249-249: code=00 length=1
+250-250: code=80 length=1
+251-251: code=00 length=1
+252-255: code=80 length=4
+
+=== ADJACENT CODE TRANSITIONS ===
+unique_transitions=204
+80->00: 11
+80->80: 11
+00->80: 10
+7C->80: 3
+7D->80: 3
+00->02: 2
+29->2C: 2
+2F->32: 2
+18->1A: 2
+1A->1D: 2
+64->67: 2
+67->6A: 2
+72->74: 2
+79->7C: 2
+35->38: 2
+6A->70: 2
+80->20: 2
+78->80: 2
+80->7D: 2
+76->80: 2
+80->7B: 2
+80->75: 2
+6E->80: 2
+02->04: 1
+04->06: 1
+06->08: 1
+08->0B: 1
+0B->0D: 1
+0D->11: 1
+11->29: 1
+2C->2F: 1
+32->36: 1
+36->39: 1
+39->3D: 1
+3D->41: 1
+41->13: 1
+13->16: 1
+16->18: 1
+1D->20: 1
+20->23: 1
+
+=== DELTAS MOD 256 ===
+unique_deltas=84
+most_common=[('03', 55), ('02', 25), ('04', 21), ('80', 21), ('00', 12), ('12', 6), ('08', 5), ('07', 4), ('06', 4), ('1E', 3), ('05', 3), ('11', 3), ('0A', 3), ('2C', 3), ('FB', 3), ('1C', 2), ('0F', 2), ('27', 2), ('13', 2), ('7C', 2), ('A0', 2), ('0B', 2), ('2B', 2), ('FD', 2), ('10', 2), ('24', 2), ('E7', 2), ('2F', 2), ('CB', 2), ('F5', 2)]
+
+=== POSITION WINDOWS ===
+000-015: 00 02 04 06 08 0B 0D 11 29 2C 2F 32 36 39 3D 41
+016-031: 13 16 18 1A 1D 20 23 26 44 47 4A 4E 51 55 59 5D
+032-047: 60 64 67 6A 6D 6F 72 74 04 07 0A 0C 10 18 1A 1D
+048-063: 00 77 79 7C 80 00 01 03 1F 21 24 29 2C 2E 35 38
+064-079: 3C 3F 4D 4F 52 54 57 5E 79 7C 80 12 16 27 31 43
+080-095: 61 64 67 6A 70 72 74 77 46 5B 6D 4A 59 80 3A 61
+096-111: 74 7B 7E 04 80 78 00 80 20 51 5C 25 4D 78 80 7D
+112-127: 36 56 66 08 2C 3E 6A 70 19 00 72 10 48 6E 76 7A
+128-143: 80 38 67 62 32 56 00 7D 7D 80 20 4B 7A 65 76 80
+144-159: 80 42 5C 6B 00 80 80 72 3D 50 2A 00 5E 7D 80 58
+160-175: 6A 6F 80 7D 80 73 80 00 02 05 09 0D 10 13 15 17
+176-191: 79 80 80 00 80 64 80 00 19 1B 1E 22 25 28 2B 2F
+192-207: 32 35 38 3B 3E 40 43 46 72 75 78 80 7B 54 80 80
+208-223: 4B 4F 5A 60 68 6B 6E 70 80 80 80 00 7C 80 75 6E
+224-239: 80 00 80 7B 62 80 77 00 80 75 00 80 80 00 80 76
+240-255: 80 6E 80 00 7B 80 00 80 80 00 80 00 80 80 80 80
+
+=== REPEATED SUBSEQUENCES ===
+width=2: repeated_patterns=23
+  80 00 positions=[52, 166, 178, 182, 218, 224, 236, 242, 245, 248, 250]
+  80 80 positions=[143, 149, 177, 206, 216, 217, 235, 247, 252, 253, 254]
+  00 80 positions=[102, 148, 179, 225, 231, 234, 237, 246, 249, 251]
+  7C 80 positions=[51, 73, 220]
+  7D 80 positions=[136, 157, 163]
+  00 02 positions=[0, 167]
+  29 2C positions=[8, 59]
+  2F 32 positions=[10, 191]
+  18 1A positions=[18, 45]
+  1A 1D positions=[19, 46]
+  64 67 positions=[33, 81]
+  67 6A positions=[34, 82]
+  72 74 positions=[38, 85]
+  79 7C positions=[50, 72]
+  35 38 positions=[62, 193]
+width=3: repeated_patterns=8
+  80 00 80 positions=[178, 224, 236, 245, 248, 250]
+  00 80 80 positions=[148, 234, 246, 251]
+  80 80 00 positions=[177, 217, 235, 247]
+  80 80 80 positions=[216, 252, 253]
+  18 1A 1D positions=[18, 45]
+  64 67 6A positions=[33, 81]
+  79 7C 80 positions=[50, 72]
+  6E 80 00 positions=[223, 241]
+width=4: repeated_patterns=3
+  80 80 00 80 positions=[177, 235, 247]
+  00 80 80 00 positions=[234, 246]
+  80 00 80 80 positions=[245, 250]
+width=5: repeated_patterns=1
+  00 80 80 00 80 positions=[234, 246]
+width=6: repeated_patterns=0
+width=8: repeated_patterns=0
+
+=== SAME-CODE B0-B2 VARIATION ===
+00: positions=20 distinct_B012_per_position=Counter({36: 5, 18: 3, 32: 3, 35: 3, 20: 1, 21: 1, 25: 1, 28: 1, 33: 1, 34: 1})
+02: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+04: positions=3 distinct_B012_per_position=Counter({18: 2, 20: 1})
+08: positions=2 distinct_B012_per_position=Counter({18: 1, 20: 1})
+0D: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+10: positions=3 distinct_B012_per_position=Counter({18: 1, 22: 1, 32: 1})
+13: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+16: positions=2 distinct_B012_per_position=Counter({18: 2})
+18: positions=2 distinct_B012_per_position=Counter({18: 2})
+19: positions=2 distinct_B012_per_position=Counter({21: 1, 32: 1})
+1A: positions=2 distinct_B012_per_position=Counter({18: 2})
+1D: positions=2 distinct_B012_per_position=Counter({18: 2})
+20: positions=3 distinct_B012_per_position=Counter({18: 1, 20: 1, 30: 1})
+25: positions=2 distinct_B012_per_position=Counter({20: 1, 32: 1})
+29: positions=2 distinct_B012_per_position=Counter({18: 2})
+2C: positions=3 distinct_B012_per_position=Counter({18: 2, 20: 1})
+2F: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+32: positions=3 distinct_B012_per_position=Counter({18: 1, 24: 1, 32: 1})
+35: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+36: positions=2 distinct_B012_per_position=Counter({18: 1, 20: 1})
+38: positions=3 distinct_B012_per_position=Counter({18: 1, 26: 1, 32: 1})
+3D: positions=2 distinct_B012_per_position=Counter({18: 1, 30: 1})
+3E: positions=2 distinct_B012_per_position=Counter({20: 1, 32: 1})
+43: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+46: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+4A: positions=2 distinct_B012_per_position=Counter({18: 2})
+4B: positions=2 distinct_B012_per_position=Counter({30: 1, 32: 1})
+4D: positions=2 distinct_B012_per_position=Counter({18: 1, 20: 1})
+4F: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+51: positions=2 distinct_B012_per_position=Counter({18: 1, 20: 1})
+54: positions=2 distinct_B012_per_position=Counter({18: 1, 34: 1})
+56: positions=2 distinct_B012_per_position=Counter({20: 1, 24: 1})
+59: positions=2 distinct_B012_per_position=Counter({18: 2})
+5C: positions=2 distinct_B012_per_position=Counter({20: 1, 26: 1})
+5E: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+60: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+61: positions=2 distinct_B012_per_position=Counter({18: 1, 20: 1})
+62: positions=2 distinct_B012_per_position=Counter({25: 1, 35: 1})
+64: positions=3 distinct_B012_per_position=Counter({18: 2, 32: 1})
+67: positions=3 distinct_B012_per_position=Counter({18: 2, 25: 1})
+6A: positions=4 distinct_B012_per_position=Counter({18: 2, 20: 1, 32: 1})
+6B: positions=2 distinct_B012_per_position=Counter({28: 1, 32: 1})
+6D: positions=2 distinct_B012_per_position=Counter({18: 2})
+6E: positions=4 distinct_B012_per_position=Counter({35: 2, 26: 1, 32: 1})
+6F: positions=2 distinct_B012_per_position=Counter({18: 1, 32: 1})
+70: positions=3 distinct_B012_per_position=Counter({18: 1, 20: 1, 32: 1})
+72: positions=5 distinct_B012_per_position=Counter({18: 2, 22: 1, 30: 1, 32: 1})
+74: positions=3 distinct_B012_per_position=Counter({18: 2, 20: 1})
+75: positions=3 distinct_B012_per_position=Counter({32: 1, 33: 1, 36: 1})
+76: positions=3 distinct_B012_per_position=Counter({26: 1, 31: 1, 36: 1})
+77: positions=3 distinct_B012_per_position=Counter({18: 2, 35: 1})
+78: positions=3 distinct_B012_per_position=Counter({20: 1, 21: 1, 32: 1})
+79: positions=3 distinct_B012_per_position=Counter({18: 2, 33: 1})
+7A: positions=2 distinct_B012_per_position=Counter({26: 1, 30: 1})
+7B: positions=4 distinct_B012_per_position=Counter({20: 1, 34: 1, 35: 1, 32: 1})
+7C: positions=3 distinct_B012_per_position=Counter({18: 2, 35: 1})
+7D: positions=5 distinct_B012_per_position=Counter({33: 2, 21: 1, 25: 1, 30: 1})
+80: positions=44 distinct_B012_per_position=Counter({36: 10, 34: 8, 33: 6, 32: 5, 18: 3, 35: 3, 20: 2, 21: 1, 26: 1, 30: 1, 31: 1, 25: 1, 28: 1, 24: 1})
+
+=== TEMPLATE HASH ===
+c2a690c67d6c926c23bf0a89278eb5678b930b64509cb836c1a2165fc53e2a30

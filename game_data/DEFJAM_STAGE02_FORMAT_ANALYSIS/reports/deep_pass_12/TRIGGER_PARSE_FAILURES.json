@@ -1,0 +1,74 @@
+[
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0020.xml",
+    "size": 198,
+    "sha256": "b180675745b9f3800784acc3bb826ecae5c978474f5598f612b952de28403e10",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6973743e0d0a3c747269676765723e0d0a3c74656e64656e63793e333c2f74656e64656e63793e0d0a3c2f7472",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<trigger_list>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n",
+    "suffix_hex": "63793e0d0a3c2f747269676765723e0d0a3c747269676765723e0d0a3c74656e64656e63793e333c2f74656e64656e63793e0d0a3c2f747269676765723e0d0a"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0023.xml",
+    "size": 198,
+    "sha256": "b180675745b9f3800784acc3bb826ecae5c978474f5598f612b952de28403e10",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6973743e0d0a3c747269676765723e0d0a3c74656e64656e63793e333c2f74656e64656e63793e0d0a3c2f7472",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<trigger_list>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n",
+    "suffix_hex": "63793e0d0a3c2f747269676765723e0d0a3c747269676765723e0d0a3c74656e64656e63793e333c2f74656e64656e63793e0d0a3c2f747269676765723e0d0a"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1000.xml",
+    "size": 2975,
+    "sha256": "f4b2c1a71dfead765983cdfe184a99763e51058f939c8c74b6cde3d2671415b3",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d38223f3e0d0a3c3f464f522045332044454d4f204f4e4c593f3e0d0a0d0a3c747269676765725f6c6973743e0d0a093c747269676765723e0d0a09093c74",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Avoid</behavior>\r\n\t\t<tendency>2</tendency>",
+    "suffix_hex": "6e63793e0d0a09093c4174747269627574653e303c2f4174747269627574653e0d0a093c2f747269676765723e0d0a3c2f747269676765725f6c6973743e0d0a"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1004.xml",
+    "size": 3000,
+    "sha256": "2d9ea3836613c421106969636e1fb2647e5458652ceea36a187d577fda07a548",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d38223f3e0d0a3c3f464f522045332044454d4f204f4e4c593f3e0d0a0d0a3c747269676765725f6c6973743e0d0a093c747269676765723e0d0a09093c74",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Agressive Attack</behavior>\r\n\t\t<tendency>1",
+    "suffix_hex": "6e63793e0d0a09093c4174747269627574653e303c2f4174747269627574653e0d0a093c2f747269676765723e0d0a3c2f747269676765725f6c6973743e0d0a"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1005.xml",
+    "size": 3010,
+    "sha256": "37fdc0a7fb0d64d28f8396796e8a0618293afd541bb84773c6aefc16819c3a04",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d38223f3e0d0a3c3f464f522045332044454d4f204f4e4c593f3e0d0a0d0a3c747269676765725f6c6973743e0d0a093c747269676765723e0d0a09093c74",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>1<",
+    "suffix_hex": "6e63793e0d0a09093c4174747269627574653e303c2f4174747269627574653e0d0a093c2f747269676765723e0d0a3c2f747269676765725f6c6973743e0d0a"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0018.xml",
+    "size": 198,
+    "sha256": "b180675745b9f3800784acc3bb826ecae5c978474f5598f612b952de28403e10",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6973743e0d0a3c747269676765723e0d0a3c74656e64656e63793e333c2f74656e64656e63793e0d0a3c2f7472",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<trigger_list>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n",
+    "suffix_hex": "63793e0d0a3c2f747269676765723e0d0a3c747269676765723e0d0a3c74656e64656e63793e333c2f74656e64656e63793e0d0a3c2f747269676765723e0d0a"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1001.xml",
+    "size": 2785,
+    "sha256": "0af28028ba53f985df4fbf9d90d9d113310822a67edc0ad3d0fafca42622270e",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d38223f3e0d0a3c3f464f522045332044454d4f204f4e4c593f3e0d0a0d0a3c747269676765725f6c6973743e0d0a093c747269676765723e0d0a09093c74",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Avoid</behavior>\r\n\t\t<tendency>2</tendency>",
+    "suffix_hex": "6e63793e0d0a09093c4174747269627574653e303c2f4174747269627574653e0d0a093c2f747269676765723e0d0a3c2f747269676765725f6c6973743e0d0a"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1002.xml",
+    "size": 2789,
+    "sha256": "8c7c3e50ebeb38baac85ccc79c1071544a10a2720c7ea0a224cc69916eeb53fd",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d38223f3e0d0a3c3f464f522045332044454d4f204f4e4c593f3e0d0a0d0a3c747269676765725f6c6973743e0d0a093c747269676765723e0d0a09093c74",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<t",
+    "suffix_hex": "6e63793e0d0a09093c4174747269627574653e303c2f4174747269627574653e0d0a093c2f747269676765723e0d0a3c2f747269676765725f6c6973743e0d0a"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1003.xml",
+    "size": 2788,
+    "sha256": "4571f895d7f0324caeb0bae37aed253f0c5d92b5ab1b2010326451b0c011d097",
+    "prefix_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574662d38223f3e0d0a3c3f464f522045332044454d4f204f4e4c593f3e0d0a0d0a3c747269676765725f6c6973743e0d0a093c747269676765723e0d0a09093c74",
+    "prefix_text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Counter Attack</behavior>\r\n\t\t<tendency>2</",
+    "suffix_hex": "6e63793e0d0a09093c4174747269627574653e303c2f4174747269627574653e0d0a093c2f747269676765723e0d0a3c2f747269676765725f6c6973743e0d0a"
+  }
+]

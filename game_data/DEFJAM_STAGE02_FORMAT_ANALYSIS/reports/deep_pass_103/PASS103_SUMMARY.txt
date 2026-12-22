@@ -1,0 +1,11 @@
+PASS103 CROSS-FAMILY BYTE ANALYSIS
+Families: ['541', '551', '561', '571', '581']
+Compared block names: 7
+
+pl01: size=1408, changed=980, invariant=428, prefix=16, suffix=369
+pl02: size=1408, changed=980, invariant=428, prefix=16, suffix=369
+pl03: size=1408, changed=976, invariant=432, prefix=16, suffix=369
+pl04: size=1408, changed=980, invariant=428, prefix=16, suffix=369
+pl05: size=1408, changed=980, invariant=428, prefix=16, suffix=369
+pl06: size=1408, changed=962, invariant=446, prefix=16, suffix=369
+pl07: size=1408, changed=979, invariant=429, prefix=16, suffix=369

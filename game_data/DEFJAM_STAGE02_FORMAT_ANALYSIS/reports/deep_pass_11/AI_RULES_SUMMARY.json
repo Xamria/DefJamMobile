@@ -1,0 +1,63 @@
+{
+  "trigger_files": 152,
+  "parsed_trigger_files": 143,
+  "parse_methods": {
+    "trigger_fragment": 3,
+    "direct": 140,
+    "failed": 9
+  },
+  "trigger_rules_extracted": 1727,
+  "unique_condition_tests": 26,
+  "unique_behaviors": 25,
+  "unique_profile_ids_from_matrix": 145,
+  "profile_ids_without_files": [],
+  "trigger_files_not_in_matrix": [
+    "trig1000",
+    "trig1001",
+    "trig1002",
+    "trig1003",
+    "trig1004",
+    "trig1005",
+    "trig9999"
+  ],
+  "behavior_xml_occurrences": 0,
+  "elapsed_scope_xml_files": 874,
+  "parse_errors": [
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0018.xml",
+      "error": "unparseable"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0020.xml",
+      "error": "unparseable"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0023.xml",
+      "error": "unparseable"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1000.xml",
+      "error": "unparseable"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1001.xml",
+      "error": "unparseable"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1002.xml",
+      "error": "unparseable"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1003.xml",
+      "error": "unparseable"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1004.xml",
+      "error": "unparseable"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1005.xml",
+      "error": "unparseable"
+    }
+  ]
+}

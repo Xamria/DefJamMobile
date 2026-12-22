@@ -1,0 +1,1003 @@
+[
+  {
+    "file": "trig0000",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0000.xml",
+    "parse_method": "trigger_fragment",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig0001",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0002",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0002.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0003",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0003.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0004",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0004.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0005",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0005.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0006",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0006.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0007",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0007.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0008",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0008.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig0009",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0009.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0010",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0010.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0011",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0011.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0012",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0012.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0013",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0013.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0014",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0014.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0015",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0015.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0016",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0016.xml",
+    "parse_method": "direct",
+    "trigger_count": 15,
+    "unique_rule_count": 15
+  },
+  {
+    "file": "trig0017",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0017.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0019",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0019.xml",
+    "parse_method": "direct",
+    "trigger_count": 15,
+    "unique_rule_count": 15
+  },
+  {
+    "file": "trig0021",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0021.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0022",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0022.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0024",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0024.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0025",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0025.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0026",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0026.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0027",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0027.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig0028",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0028.xml",
+    "parse_method": "direct",
+    "trigger_count": 4,
+    "unique_rule_count": 2
+  },
+  {
+    "file": "trig5000",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5000.xml",
+    "parse_method": "direct",
+    "trigger_count": 6,
+    "unique_rule_count": 6
+  },
+  {
+    "file": "trig5001",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5001.xml",
+    "parse_method": "direct",
+    "trigger_count": 6,
+    "unique_rule_count": 6
+  },
+  {
+    "file": "trig5002",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5002.xml",
+    "parse_method": "direct",
+    "trigger_count": 6,
+    "unique_rule_count": 6
+  },
+  {
+    "file": "trig5003",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5003.xml",
+    "parse_method": "direct",
+    "trigger_count": 9,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5004",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5004.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5005",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5005.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5006",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5006.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5007",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5007.xml",
+    "parse_method": "direct",
+    "trigger_count": 9,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5008",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5008.xml",
+    "parse_method": "direct",
+    "trigger_count": 9,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5009",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5009.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5010",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5010.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5011",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5011.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5012",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5012.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5013",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5013.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5014",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5014.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5015",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5015.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5016",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5016.xml",
+    "parse_method": "direct",
+    "trigger_count": 7,
+    "unique_rule_count": 7
+  },
+  {
+    "file": "trig5017",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5017.xml",
+    "parse_method": "direct",
+    "trigger_count": 7,
+    "unique_rule_count": 7
+  },
+  {
+    "file": "trig5018",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5018.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5019",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5019.xml",
+    "parse_method": "direct",
+    "trigger_count": 7,
+    "unique_rule_count": 7
+  },
+  {
+    "file": "trig5020",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5020.xml",
+    "parse_method": "direct",
+    "trigger_count": 7,
+    "unique_rule_count": 7
+  },
+  {
+    "file": "trig5021",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5021.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5022",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5022.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5023",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5023.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5024",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5024.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5025",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5025.xml",
+    "parse_method": "direct",
+    "trigger_count": 15,
+    "unique_rule_count": 15
+  },
+  {
+    "file": "trig5026",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5026.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5027",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5027.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5028",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5028.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig5029",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5029.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5030",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5030.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5031",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5031.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5032",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5032.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5033",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5033.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5034",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5034.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 7
+  },
+  {
+    "file": "trig5035",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5035.xml",
+    "parse_method": "direct",
+    "trigger_count": 9,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5036",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5036.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5037",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5037.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5038",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5038.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5039",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5039.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5040",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5040.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5041",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5041.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5042",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5042.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5043",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5043.xml",
+    "parse_method": "direct",
+    "trigger_count": 9,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5044",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5044.xml",
+    "parse_method": "direct",
+    "trigger_count": 9,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5045",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5045.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5046",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5046.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5047",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5047.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5048",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5048.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5049",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5049.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5050",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5050.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5051",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5051.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5052",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5052.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5053",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5053.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5054",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5054.xml",
+    "parse_method": "direct",
+    "trigger_count": 9,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5055",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5055.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5056",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5056.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5057",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5057.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5058",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5058.xml",
+    "parse_method": "direct",
+    "trigger_count": 8,
+    "unique_rule_count": 8
+  },
+  {
+    "file": "trig5059",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5059.xml",
+    "parse_method": "direct",
+    "trigger_count": 15,
+    "unique_rule_count": 15
+  },
+  {
+    "file": "trig5060",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5060.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig5061",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5061.xml",
+    "parse_method": "direct",
+    "trigger_count": 9,
+    "unique_rule_count": 9
+  },
+  {
+    "file": "trig5062",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5062.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5063",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5063.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5064",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5064.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5065",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5065.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5066",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5066.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5067",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5067.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5068",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5068.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5069",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5069.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5070",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5070.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5071",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5071.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5072",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5072.xml",
+    "parse_method": "direct",
+    "trigger_count": 10,
+    "unique_rule_count": 10
+  },
+  {
+    "file": "trig5073",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5073.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5074",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5074.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5075",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5075.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5076",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5076.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5077",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5077.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5078",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5078.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5079",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5079.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5080",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5080.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5081",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5081.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5082",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5082.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5083",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5083.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5084",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5084.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5085",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5085.xml",
+    "parse_method": "direct",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  },
+  {
+    "file": "trig5086",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5086.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5087",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5087.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5088",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5088.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5089",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5089.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5090",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5090.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5091",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5091.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5092",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5092.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5093",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5093.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig5094",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5094.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5095",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5095.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5096",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5096.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5097",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5097.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5098",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5098.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5099",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5099.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5100",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5100.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5101",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5101.xml",
+    "parse_method": "direct",
+    "trigger_count": 12,
+    "unique_rule_count": 12
+  },
+  {
+    "file": "trig5102",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5102.xml",
+    "parse_method": "direct",
+    "trigger_count": 15,
+    "unique_rule_count": 15
+  },
+  {
+    "file": "trig5103",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5103.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5104",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5104.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig5105",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5105.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig5106",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5106.xml",
+    "parse_method": "direct",
+    "trigger_count": 16,
+    "unique_rule_count": 16
+  },
+  {
+    "file": "trig5107",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5107.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5108",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5108.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5109",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5109.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5110",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5110.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5111",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5111.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5112",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5112.xml",
+    "parse_method": "direct",
+    "trigger_count": 14,
+    "unique_rule_count": 14
+  },
+  {
+    "file": "trig5113",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5113.xml",
+    "parse_method": "direct",
+    "trigger_count": 13,
+    "unique_rule_count": 13
+  },
+  {
+    "file": "trig5114",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5114.xml",
+    "parse_method": "direct",
+    "trigger_count": 15,
+    "unique_rule_count": 15
+  },
+  {
+    "file": "trig9998",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9998.xml",
+    "parse_method": "trigger_fragment",
+    "trigger_count": 3,
+    "unique_rule_count": 3
+  },
+  {
+    "file": "trig9999",
+    "path": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9999.xml",
+    "parse_method": "trigger_fragment",
+    "trigger_count": 11,
+    "unique_rule_count": 11
+  }
+]

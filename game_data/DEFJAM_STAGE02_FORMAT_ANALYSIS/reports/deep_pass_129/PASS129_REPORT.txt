@@ -1,0 +1,117 @@
+PASS129 — B3 CROSS-FAMILY COMPARISON
+Total blocks discovered: 68
+
+FAMILY 541
+Tables: 8
+Unique B3 sequences: 1
+Positions invariant within family: 256/256
+Reference table: pl01
+Reference SHA256: 5a5f307aa9ce504d9235634f15cf382e8914c49fbd8dd4d4c47136c917886f7b
+  pl01: identical
+  pl02: identical
+  pl03: identical
+  pl04: identical
+  pl05: identical
+  pl06: identical
+  pl07: identical
+  pl08: identical
+
+FAMILY 551
+Tables: 36
+Unique B3 sequences: 1
+Positions invariant within family: 256/256
+Reference table: pl01
+Reference SHA256: c2a690c67d6c926c23bf0a89278eb5678b930b64509cb836c1a2165fc53e2a30
+  pl01: identical
+  pl02: identical
+  pl03: identical
+  pl04: identical
+  pl05: identical
+  pl06: identical
+  pl07: identical
+  pl08: identical
+  pl09: identical
+  pl10: identical
+  pl11: identical
+  pl12: identical
+  pl13: identical
+  pl14: identical
+  pl15: identical
+  pl16: identical
+  pl17: identical
+  pl18: identical
+  pl19: identical
+  pl20: identical
+  pl21: identical
+  pl22: identical
+  pl23: identical
+  pl24: identical
+  pl25: identical
+  pl26: identical
+  pl27: identical
+  pl28: identical
+  pl29: identical
+  pl30: identical
+  pl31: identical
+  pl32: identical
+  pl33: identical
+  pl34: identical
+  pl35: identical
+  pl36: identical
+
+FAMILY 561
+Tables: 8
+Unique B3 sequences: 1
+Positions invariant within family: 256/256
+Reference table: pl01
+Reference SHA256: 5a5f307aa9ce504d9235634f15cf382e8914c49fbd8dd4d4c47136c917886f7b
+  pl01: identical
+  pl02: identical
+  pl03: identical
+  pl04: identical
+  pl05: identical
+  pl06: identical
+  pl07: identical
+  pl08: identical
+
+FAMILY 571
+Tables: 8
+Unique B3 sequences: 1
+Positions invariant within family: 256/256
+Reference table: pl01
+Reference SHA256: 5a5f307aa9ce504d9235634f15cf382e8914c49fbd8dd4d4c47136c917886f7b
+  pl01: identical
+  pl02: identical
+  pl03: identical
+  pl04: identical
+  pl05: identical
+  pl06: identical
+  pl07: identical
+  pl08: identical
+
+FAMILY 581
+Tables: 8
+Unique B3 sequences: 1
+Positions invariant within family: 256/256
+Reference table: pl01
+Reference SHA256: 5a5f307aa9ce504d9235634f15cf382e8914c49fbd8dd4d4c47136c917886f7b
+  pl01: identical
+  pl02: identical
+  pl03: identical
+  pl04: identical
+  pl05: identical
+  pl06: identical
+  pl07: identical
+  pl08: identical
+
+CROSS-FAMILY REFERENCE COMPARISON:
+541: SHA256=5a5f307aa9ce504d9235634f15cf382e8914c49fbd8dd4d4c47136c917886f7b
+551: SHA256=c2a690c67d6c926c23bf0a89278eb5678b930b64509cb836c1a2165fc53e2a30
+561: SHA256=5a5f307aa9ce504d9235634f15cf382e8914c49fbd8dd4d4c47136c917886f7b
+571: SHA256=5a5f307aa9ce504d9235634f15cf382e8914c49fbd8dd4d4c47136c917886f7b
+581: SHA256=5a5f307aa9ce504d9235634f15cf382e8914c49fbd8dd4d4c47136c917886f7b
+541/541: 256/256 equal; mismatch indices=[]
+541/551: 44/256 equal; mismatch indices=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+541/561: 256/256 equal; mismatch indices=[]
+541/571: 256/256 equal; mismatch indices=[]
+541/581: 256/256 equal; mismatch indices=[]

@@ -1,0 +1,977 @@
+[
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0002.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0003.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0076.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0077.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0078.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0079.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0080.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0082.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0083.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0085.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0086.xml",
+    "size": 3344,
+    "sha256": "50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig0014</stage14>\r\n\t\t<stage15>trig0015</stage15>\r\n\t\t<stage16>trig0016</stage16>\r\n\t\t<stage17>trig0017</stage17>\r\n\t\t<stage18>trig0018</stage18>\r\n\t\t<stage19>trig0019</stage19>\r\n\t\t<stage20>trig0020</stage20>\r\n\t\t<stage21>trig0021</stage21>\r\n\t\t<stage22>trig0022</stage22>\r\n\t\t<stage23>trig0023</stage23>\r\n\t\t<stage24>trig0024</stage24>\r\n\t\t<stage25>trig0025</stage25>\r\n\t\t<stage26>trig0026</stage26>\r\n\t\t<stage27>trig0027</stage27>\r\n\t</trigger_list>\r\n\r\n\t<Attribute_list>\r\n\t\t<easy>\r\n\t\t\t<attribute0>\r\n\t\t\t\t<Upper_Power>"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/combs.xml",
+    "size": 31712,
+    "sha256": "da8a695a19f97430c122baf6ac244887e28ee461d02b8cb5248711054fa2a91a",
+    "error": "not well-formed (invalid token): line 3, column 10",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\" ?>",
+      "<?As for TAB, 4 is desirable. ?>",
+      "<? 1 ?>",
+      "<? 2 ?>",
+      "<? 3 ?>",
+      "<? 4 ?>",
+      "<? 5 ?>",
+      "<? 6 ?>",
+      "<? 7 ?>",
+      "<? 8 ?>",
+      "<? 9 ?>",
+      "<? 10 ?>",
+      "<? 11 ?>",
+      "<? 12 ?>",
+      "<? 13 ?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<?As for TAB, 4 is desirable. ?>\r\n<comb list>\r\n<basic comb list>\r\n<? 1 ?>\r\n<comb entry>\r\n<skill no>54</skill no>\r\n<skill no>57</skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<score bonus>1000</score bonus>\r\n<mp bonus>3</mp bonus>\r\n<name>HUD_2HIT</name>\r\n</comb entry>\r\n<? 2 ?>\r\n<comb entry>\r\n<skill no>54</skill no>\r\n<skill no>58</skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<score bonus>1000</score bonus>\r\n<mp bonus>3</mp bonus>\r\n<name>HUD_2HIT</name>\r\n</comb entry>\r\n<? 3 ?>\r\n<comb entry>\r\n<skill no>55</skill no>\r\n<skill no>74</skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<score bonus>1000</score bonus>\r\n<mp bonus>3</mp bonus>\r\n<name>HUD_2HIT</name>\r\n</comb entry>\r\n<? 4 ?>\r\n<comb entry>\r\n<skill no>56</skill no>\r\n<skill no>57</skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<score bonus>1000</score bonus>\r\n<mp bonus>3</mp bonus>\r\n<name>HUD_2HIT</name>\r\n</comb entry>\r\n<? 5 ?>\r\n<comb entry>\r\n<skill no>54</skill no>\r\n<skill no>57</skill no>\r\n<skill no>59</skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<score bonus>2000</score bonus>\r\n<mp bonus>5</mp bonus>\r\n<name>HUD_3HIT</name>\r\n</comb entry>\r\n<? 6 ?>\r\n<comb entry>\r\n<skill no>54</skill no>\r\n<skill no>57</skill no>\r\n<skill no>60</skill no>\r\n<skill no></skill no>\r\n<skill no></skill no>\r\n<score bonus>2000</score bonus>\r\n<mp bonus>5</mp bonus>\r\n<name"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0000.xml",
+    "size": 2123,
+    "sha256": "7b76cc0b2bbd1e55230567ed650669dc55a90a3ada595d19a6244a70605a15b0",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by SUGIURA</comment>\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>OPPHEALTH_LESS</test>\r\n\t\t<param>15</param>\r\n\t\t<test2>BLAZIN</test2>\r\n\t\t<param2>0</param2>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Aggressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>99</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Counter Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<test2>HEALTH_LESS</test2>\r\n\t\t<param2>30</param2>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Defend</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPWEAPON_USE</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Counter Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPHEALTH_LESS</test>\r\n\t\t<param>40</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Setup Sticky Grapple</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Att"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0018.xml",
+    "size": 198,
+    "sha256": "b180675745b9f3800784acc3bb826ecae5c978474f5598f612b952de28403e10",
+    "error": "no element found: line 12, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\" ?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<trigger_list>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0020.xml",
+    "size": 198,
+    "sha256": "b180675745b9f3800784acc3bb826ecae5c978474f5598f612b952de28403e10",
+    "error": "no element found: line 12, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\" ?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<trigger_list>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0023.xml",
+    "size": 198,
+    "sha256": "b180675745b9f3800784acc3bb826ecae5c978474f5598f612b952de28403e10",
+    "error": "no element found: line 12, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\" ?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<trigger_list>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n<trigger>\r\n<tendency>3</tendency>\r\n</trigger>\r\n"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1000.xml",
+    "size": 2975,
+    "sha256": "f4b2c1a71dfead765983cdfe184a99763e51058f939c8c74b6cde3d2671415b3",
+    "error": "not well-formed (invalid token): line 53, column 10",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "<?FOR E3 DEMO ONLY?>",
+      "<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>",
+      "<?trigger>\r\n\t\t<test>OPPMOMENTUM_LESS</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Avoid</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPWEAPON_USE</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>3</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>0</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>MOMENTUM_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Aggressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>HEALTH_GREATER</test>\r\n\t\t<param>80</param>\r\n\t\t<variety>2</variety>\r\n\t\t<behavior>Seek Weapon</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>\r\n\t<trigger>\r\n\t\t<test>HEALTH_LESS</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</var"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1001.xml",
+    "size": 2785,
+    "sha256": "0af28028ba53f985df4fbf9d90d9d113310822a67edc0ad3d0fafca42622270e",
+    "error": "not well-formed (invalid token): line 53, column 10",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "<?FOR E3 DEMO ONLY?>",
+      "<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>",
+      "<?trigger>\r\n\t\t<test>OPPMOMENTUM_LESS</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Avoid</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPWEAPON_USE</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>3</variety>\r\n\t\t<behavior>Counter Attack</behavior>\r\n\t\t<tendency>0</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>MOMENTUM_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Aggressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>HEALTH_GREATER</test>\r\n\t\t<param>80</param>\r\n\t\t<variety>2</variety>\r\n\t\t<behavior>Seek Weapon</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>\r\n\t<trigger>\r\n\t\t<test>HEALTH_LESS</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</vari"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1002.xml",
+    "size": 2789,
+    "sha256": "8c7c3e50ebeb38baac85ccc79c1071544a10a2720c7ea0a224cc69916eeb53fd",
+    "error": "not well-formed (invalid token): line 69, column 10",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "<?FOR E3 DEMO ONLY?>",
+      "<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>",
+      "<?trigger>\r\n\t\t<test>OPPMOMENTUM_LESS</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>MOMENTUM_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Aggressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Normal</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPWEAPON_USE</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>3</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>HEALTH_LESS</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>3</variety>\r\n\t\t<behavior>Counter Attack</behavior>\r\n\t\t<tendency>0</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPHEALTH_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Setup Sticky Grapple</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n  </trigger>\r\n\t<trigger>\r\n\t\t<test>HEALTH_GREATER</test>\r\n\t\t<param>80</param>\r\n\t\t<variety>2"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1003.xml",
+    "size": 2788,
+    "sha256": "4571f895d7f0324caeb0bae37aed253f0c5d92b5ab1b2010326451b0c011d097",
+    "error": "not well-formed (invalid token): line 53, column 10",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "<?FOR E3 DEMO ONLY?>",
+      "<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>",
+      "<?trigger>\r\n\t\t<test>OPPMOMENTUM_LESS</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Counter Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPWEAPON_USE</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>3</variety>\r\n\t\t<behavior>Defend</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>MOMENTUM_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Aggressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>HEALTH_GREATER</test>\r\n\t\t<param>80</param>\r\n\t\t<variety>2</variety>\r\n\t\t<behavior>Seek Weapon</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>\r\n\t<trigger>\r\n\t\t<test>HEALTH_LESS</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</var"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1004.xml",
+    "size": 3000,
+    "sha256": "2d9ea3836613c421106969636e1fb2647e5458652ceea36a187d577fda07a548",
+    "error": "not well-formed (invalid token): line 77, column 10",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "<?FOR E3 DEMO ONLY?>",
+      "<?trigger>\r\n\t\t<test>OPPMOMENTUM_LESS</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger?>",
+      "<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Agressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPWEAPON_USE</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>3</variety>\r\n\t\t<behavior>Seek Weapon</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>99</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Agressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>MOMENTUM_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Aggressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>HEALTH_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Agressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPHEALTH_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<var"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1005.xml",
+    "size": 3010,
+    "sha256": "37fdc0a7fb0d64d28f8396796e8a0618293afd541bb84773c6aefc16819c3a04",
+    "error": "not well-formed (invalid token): line 61, column 10",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "<?FOR E3 DEMO ONLY?>",
+      "<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</param>\r\n\t\t<variety>4</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger?>",
+      "<?trigger>\r\n\t\t<test>OPPMOMENTUM_LESS</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>2</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<?FOR E3 DEMO ONLY?>\r\n\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Cautious Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPWEAPON_USE</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>3</variety>\r\n\t\t<behavior>Counter Attack</behavior>\r\n\t\t<tendency>0</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>99</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n  <trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>90</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Agressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>MOMENTUM_LESS</test>\r\n\t\t<param>20</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Aggressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>HEALTH_GREATER</test>\r\n\t\t<param>80</param>\r\n\t\t<variety>2</variety>\r\n\t\t<behavior>Setup Env. Grapple</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n\t<?trigger>\r\n\t\t<test>OPPHEALTH_GREATER</test>\r\n\t\t<param>30</par"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9998.xml",
+    "size": 682,
+    "sha256": "1d897913b3e9c509de34774b7bee4286c3c59493dca66551545fddb6300073e3",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by SUGIURA</comment>\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>TUTORIAL_HOUSE_B</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Tutorial Move E</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>TUTORIAL_HOUSE_A</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Tutorial Move D</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>ALWAYS</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>1</variety>\r\n\t\t<behavior>Normal</behavior>\r\n\t\t<tendency>0</tendency>\r\n\t\t<Attribute>0</Attribute>\r\n\t</trigger>\r\n</trigger_list>\r\n"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9999.xml",
+    "size": 2465,
+    "sha256": "af6203232dbddcd11c8ddbcb75b5d7227a87576070b57ee42b47f3a049e44ec4",
+    "error": "junk after document element: line 3, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<comment>VER. 1.1 by SUGIURA</comment>\r\n<trigger_list>\r\n\t<trigger>\r\n\t\t<test>OPPHEALTH_LESS</test>\r\n\t\t<param>10</param>\r\n\t\t<test2>BLAZIN</test2>\r\n\t\t<param2>0</param2>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Blazin Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<test2>HEALTH_LESS</test2>\r\n\t\t<param2>49</param2>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Normal</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>BLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<test2>HEALTH_GREATER</test2>\r\n\t\t<param2>50</param2>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Aggressive Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>MOMENTUM_GREATER</test>\r\n\t\t<param>99</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Appeal to Blazin</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Counter Attack</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>1</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPBLAZIN</test>\r\n\t\t<param>0</param>\r\n\t\t<test2>HEALTH_LESS</test2>\r\n\t\t<param2>30</param2>\r\n\t\t<variety>5</variety>\r\n\t\t<behavior>Defend</behavior>\r\n\t\t<tendency>1</tendency>\r\n\t\t<Attribute>2</Attribute>\r\n\t</trigger>\r\n\t<trigger>\r\n\t\t<test>OPPWEAPON_USE</test>\r\n\t\t<param>0</param>\r\n\t\t<variet"
+  },
+  {
+    "file": "ASSETS/NIS.VIV.contents/assets/Team.xml",
+    "size": 1817,
+    "sha256": "e59fb3c76598d1cfcde546969fce6ad79faf1fc5eefb88ec559aced86ddbd24e",
+    "error": "junk after document element: line 48, column 0",
+    "custom_comments": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\" ?>"
+    ],
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n\r\n<team_introlist>\r\n    <count>5</count>\r\n    <shot>\r\n    \t<name>TI_01</name>\r\n    \t<animation>\r\n    \t\t<count>2</count>\r\n    \t\t<name>TI_011</name>\r\n    \t\t<name>TI_012</name>\r\n    \t</animation>\r\n    </shot>\r\n    <shot>\r\n    \t<name>TI_02</name>\r\n    \t<animation>\r\n    \t\t<count>2</count>\r\n    \t\t<name>TI_021</name>\r\n    \t\t<name>TI_022</name>\r\n    \t</animation>\r\n    </shot>\r\n    <shot>\r\n    \t<name>TI_03</name>\r\n    \t<animation>\r\n    \t\t<count>2</count>\r\n    \t\t<name>TI_031</name>\r\n    \t\t<name>TI_032</name>\r\n    \t</animation>\r\n    </shot>\r\n    <shot>\r\n    \t<name>TI_04</name>\r\n    \t<animation>\r\n    \t\t<count>2</count>\r\n    \t\t<name>TI_041</name>\r\n    \t\t<name>TI_042</name>\r\n    \t</animation>\r\n    </shot>\r\n    <shot>\r\n    \t<name>TI_05</name>\r\n    \t<animation>\r\n    \t\t<count>2</count>\r\n    \t\t<name>TI_051</name>\r\n    \t\t<name>TI_052</name>\r\n    \t</animation>\r\n    </shot>\r\n</team_introlist>\r\n\r\n\r\n<team_extrolist>\r\n    <count>5</count>\r\n    <shot>\r\n    \t<name>TE_01</name>\r\n    \t<animation>\r\n    \t\t<count>2</count>\r\n    \t\t<name>TE_011</name>\r\n    \t\t<name>TE_012</name>\r\n    \t</animation>\r\n    </shot>\r\n    <shot>\r\n    \t<name>TE_02</name>\r\n    \t<animation>\r\n    \t\t<count>2</count>\r\n    \t\t<name>TE_021</name>\r\n    \t\t<name>TE_022</name>\r\n    \t</animation>\r\n    </shot>\r\n    <shot>\r\n    \t<name>TE_03</name>\r\n    \t<animation>\r\n    \t\t<count>2</count>\r\n    \t\t<name>TE_031</name>\r\n    \t\t<name>TE_032</name>\r\n    \t</animation>\r\n    </shot>\r\n    <shot>\r\n    \t<name>TE_04</name"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_00A.xml",
+    "size": 473,
+    "sha256": "f122fc7dbe25d571451fda127f8cd1f3a45b08c0a47203432f847eafe9acde9f",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_00B ?>"
+    ],
+    "preview": "<? V2BG_00B ?>\r\n\r\n\r\n<stageenvironment>\r\n\t<?\t\r\n\t<environmentattack>\r\n\t\t<name>\t</name>\r\n\t\t<geometry>-1,\t</geometry>\r\n\t\t<particle>-1,\t</particle>\r\n\t\t<particle>-1,\t</particle>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\r\n\r\n\r\n</stageenvironment>\r\n\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>90,10</sex>\r\n\t<class>20,80</class>\r\n\t<seasonal>20,80</seasonal>\r\n\t<racial>40,60</racial>\r\n\t<brightness>20,80,0</brightness>\r\n\t<temperature>80,20</temperature>\r\n\t<vividness>0,100</vividness>\r\n</crowdsmodelratio>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_00A_O.xml",
+    "size": 119,
+    "sha256": "4f0ebf424d560875889e18548c0c47e2a1c1a9274264feb6c2e593372c177ef5",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_00A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_00A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_00A_objects.xml\" ?>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_00A.ea3\" ?>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01A.xml",
+    "size": 2868,
+    "sha256": "71a49f22da9dddd657516a200c472f949ad395998e19299bf911017e10b4cc0a",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_01A JUNKYARD REGULAR ?>"
+    ],
+    "preview": "<? V2BG_01A JUNKYARD REGULAR ?>\r\n\r\n<stageenvironment>\r\n\t<?\t01A_1A\tレッカー車のドア\t（３段階）\r\n\t<environmentattack>\r\n\t\t<name>01A_1A</name>\r\n\t\t<geometry>-1,V2BG_01A_A,break1</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>01A_1B</name>\r\n\t\t<geometry>-1,V2BG_01A_A,break2</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>01A_1C</name>\r\n\t\t<geometry>-1,V2BG_01A_A,break3</geometry>\r\n\t\t<particle>-1,fx_window1,-66,16,2,-95,100,-180</particle>\r\n\t\t<particle>-1,fx_window2,-66,16,2,-95,100,-180</particle>\r\n\t\t<venueweapon> -1,02_015C,call,V2WA_26A_21_01A</venueweapon>\r\n\t\t<weaponsound>-1, 02_015C, hit </weaponsound>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>01A_1D</name>\r\n\t\t<animation>0,V2BG_01A_A_A1</animation>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t01A_2\tブルドーザーのシャベル\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>01A_2</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t01A_3A\tクレーン車のフック\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>01A_3A</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t01A_4\t鉄くずコンテナー\r\n\t<environmentattack>\r\n\t\t<name>01A_4</name>\r\n\t\t<venueweapon>-1,1C_008B,call,V2WA_08A_21_01A</venueweapon>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t\t<weaponsound>19,1C_008B,hit</weaponsound>\r\n\t</environmentattack>\r\n\r\n\r\n\t<?\t01A_5A\tジープのフロントグリル\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>01A_5A</name>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n</stageenvi"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01A_O.xml",
+    "size": 5466,
+    "sha256": "3417843f78009ac8464e0441ed2bace3b26813616f93e4bf0b4f408768566e0d",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_01A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_01A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_01A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_01A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01A_A</name>\r\n\t\t<animation>0</animation>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01A_E</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01A_F</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01A_G</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01A_H</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01A_I</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01A_J</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<venueanimation>V2BG_01A</venueanimation>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_01A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>23</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_13</name>\r\n\t\t<translate>22.21,0.00,-56.27</translate>\r\n\t\t<rotate>0.00,-19.12,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_14</name>\r\n\t\t<translate>32.61,0.00,-52.66</translate>\r\n\t\t<rotate>0.00,-22.50,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_15</name>\r\n\t\t<translate>42.96,0.00,-44.95</translate>\r\n\t\t<rotate>0.00,-40.50,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C1_16</name>\r\n\t\t<translate>50.66,0.00,-37.09</translate>\r\n\t\t<rotate>0.00,-45.56,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act2_C0_18</name>\r\n\t\t<translate>56.20,0.00,22.48</translate>\r\n\t\t<rotate>0.00,229.50,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act2_C0_17</name>\r\n\t"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01B.xml",
+    "size": 2798,
+    "sha256": "98ef345f1f5f6751f16da4e68c00cf2a3996fe55abec8c1c68c4efb23673ecb8",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_01B JUNKYARD AFTERHOURS ?>"
+    ],
+    "preview": "<? V2BG_01B JUNKYARD AFTERHOURS ?>\r\n\r\n<stageenvironment>\r\n\t<?\t01B_1A\tレッカー車のドア\t【３段階＋１】\r\n\t<environmentattack>\r\n\t\t<name>01B_1A</name>\r\n\t\t<geometry>-1,V2BG_01B_A,break1</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>01B_1B</name>\r\n\t\t<geometry>-1,V2BG_01B_A,break2</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>01B_1C</name>\r\n\t\t<geometry>-1,V2BG_01B_A,break3</geometry>\r\n\t\t<particle>-1,fx_window1,-66,16,2,-95,100,-180</particle>\r\n\t\t<particle>-1,fx_window2,-66,16,2,-95,100,-180</particle>\r\n\t\t<venueweapon> -1,02_015C,call,V2WA_26A_21_01B</venueweapon>\r\n\t\t<weaponsound>-1,02_015C,hit</weaponsound>\r\n\t\t<sound>-1,break\t</sound>\r\n<?\t\t<weapon>-1,15B,-60,5,0</weapon>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>01B_1D</name>\r\n<?\t\t<cameraoff>0</cameraoff>\r\n\t\t<animation>0,V2BG_01B_A_A1</animation>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t01B_2\tブルドーザーのシャベル\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>01B_2</name>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t01B_3A\tクレーン車のフック\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>01B_3A</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t01B_4\tゴミ集積箱\r\n\t<?\t\t<environmentattack>\r\n\t<?\t\t\t<name>01B_4</name>\r\n\t<?\t\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t01B_5\t金網フェンス\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>01B_5</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t01B_6\t鉄くずコンテナー・改\r\n\t<environmentattack>\r\n\t\t<name>01B_6</name>\r\n\t\t"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01B_O.xml",
+    "size": 1677,
+    "sha256": "f72fecdb65f27c614f85407a126852236d260132f79b79b520f126f720d43cd1",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_01B_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_01B.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_01B_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_01B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01B_A</name>\r\n\t\t<animation>0</animation>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01B_D</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01B_E</name>\r\n\t\t<animation>0</animation>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01B_I</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01B_J</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01B_K</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_01B_L</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<venueanimation>V2BG_01B</venueanimation>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_01B.ea3\" ?>\r\n<alphaposition>\r\n\t<counts>4</counts>\r\n\t<alpha>\r\n\t\t<name>alpha_01B_I</name>\r\n\t\t<translate>0.00,0.00,-3000.00</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</alpha>\r\n\t<alpha>\r\n\t\t<name>alpha_01B_K</name>\r\n\t\t<translate>-2500.00,0.00,-470.00</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</alpha>\r\n\t<alpha>\r\n\t\t<name>alpha_01B_J</name>\r\n\t\t<translate>0.00,0.00,2000.00</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</alpha>\r\n\t<alpha>\r\n\t\t<name>alpha_01B_L</name>\r\n\t\t<translate>2500.00,0.00,-470.00</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</alpha>\r\n</alphaposition>\r\n<weaponposition>\r\n\t<counts>2</counts>\r\n\t<weapon>\r\n\t\t<name>weapon_02_015C</name>\r\n\t\t<translate>-67.10,4.61,-26.20</translate>\r\n\t\t<rotate>179.00,-6.75,0.00"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_02A.xml",
+    "size": 8581,
+    "sha256": "70e7fa76e0242badd83cb5fe7178984c17253ac61008d7d64a8dd01dbb0041e6",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_02A FIGHT CLUB BASEMENT ?>"
+    ],
+    "preview": "<? V2BG_02A FIGHT CLUB BASEMENT ?>\r\n\r\n<stageenvironment>\r\n\t<?\t02A_1//\t柱破壊アタック１\t右手前\r\n\t<environmentattack>\r\n\t\t<name>02A_1A</name>\r\n\t\t<geometry> -1, V2BG_02A_D, break1</geometry>\r\n\t\t<particle>-1,fx_pillerl1,50,15,39.75,-180,0,130</particle>\r\n\t\t<particle>-1,fx_pillers1,50,15,39.75,-180,0,130</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>02A_1B</name>\r\n\t\t<geometry> -1, V2BG_02A_D, break2</geometry>\r\n\t\t<particle>-1,fx_pillerl1,50,15,39.75,-180,0,130</particle>\r\n\t\t<particle>-1,fx_pillers1,50,15,39.75,-180,0,130</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>02A_1C</name>\r\n\t\t<geometry> -1, V2BG_02A_D, break3</geometry>\r\n\t\t<particle>-1,fx_pillerl,50,15,39.75,-180,0,130</particle>\r\n\t\t<particle>-1,fx_pillers,50,15,39.75,-180,0,130</particle>\r\n\t\t<movparticle>-1,fx_pllight3,26.5,28,43.45</movparticle>\r\n\t\t<venueweapon> -1, 1C_011D, position, 42, 19, 35</venueweapon>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t02A_2A//\tスピーカー\t右\tビンあり\r\n\t<environmentattack>\r\n\t\t<name>02A_2A</name>\r\n\t\t<geometry> -1, V2BG_02A_I, break</geometry>\r\n\t\t<particle> -1,fx_speakers,18.8,7.7,-47,90,-12.5,0</particle>\r\n\t\t<particle> -1,fx_speakerl,18.8,7.7,-47,90,-12.5,0</particle>\r\n\t\t<venueweapon> -1, 02_029A, delete, V2WA_029_11_02A</venueweapon>\r\n\t\t<sound>-1,break\t</sound>\r\n\t\t<weaponsound>155,02_029A,break</weaponsound>\r\n\t\t<particle> 155, fx_bottlel,12.72,0,-47,0,0,0</particle>\r\n\t\t<particle> 155, fx_bottles,12.72"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_02A_O.xml",
+    "size": 7885,
+    "sha256": "eb281f2b7c702bdcac51531062b49aaa444e2751350fb000ce71a2987f03d3ac",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_02A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_02A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_02A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_02A_A</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<morph>V2BG_02A_A1</morph>\r\n\t\t<morph>V2BG_02A_A2</morph>\r\n\t\t<morph>V2BG_02A_A3</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_02A_B</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<morph>V2BG_02A_B1</morph>\r\n\t\t<morph>V2BG_02A_B2</morph>\r\n\t\t<morph>V2BG_02A_B3</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_02A_C</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<morph>V2BG_02A_C1</morph>\r\n\t\t<morph>V2BG_02A_C2</morph>\r\n\t\t<morph>V2BG_02A_C3</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_02A_D</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<morph>V2BG_02A_D1</morph>\r\n\t\t<morph>V2BG_02A_D2</morph>\r\n\t\t<morph>V2BG_02A_D3</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_02A_E</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_02A_F</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_02A_H</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<morph>V"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_03A.xml",
+    "size": 3099,
+    "sha256": "cd5449d7bce2bc472564ad180b8c4e651a0a95c93dd34e90674aa39df7246c72",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_03A POWERPLANT ?>"
+    ],
+    "preview": "<? V2BG_03A POWERPLANT ?>\r\n\r\n\r\n\r\n\t<?\t<?\t03A_1\t金網フェンス１：左側（通電中）\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>03A_1</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t03A_2\t金網フェンス２：左側（停電中）\r\n\t<environmentattack>\r\n\t\t<name>03A_2</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t03A_3\t金網フェンス３：右側（通電中）\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>03A_3</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t03A_4\t金網フェンス４：右側（停電中）\r\n\t<environmentattack>\r\n\t\t<name>03A_4</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n<stageweapon>\r\n  \t<weakcatch>29A</weakcatch>\r\n  \t<strongcatch>02A</strongcatch>\r\n  \t\r\n\t<drop>13A</drop>\r\n\r\n\t<life>75</life>\r\n\t<life>50</life>\r\n\t<life>25</life>\r\n\r\n\t<time>2,20</time>\r\n<?\t<time>1,1</time>\r\n\r\n\t<pass>07A,10</pass>\r\n\t<pass>08A,40</pass>\r\n\t<pass>10B,30</pass>\r\n\t<pass>28A,20</pass>\r\n\r\n\r\n<?\t<pass>\t01A\t</pass>\r\n<?\t<pass>\t02A\t</pass>\r\n<?\t<pass>\t03A\t</pass>\r\n<?\t<pass>\t04A\t</pass>\r\n<?\t<pass>\t05A\t</pass>\r\n<?\t<pass>\t06A\t</pass>\r\n<?\t<pass>\t07A\t</pass>\r\n<?\t<pass>\t08A\t</pass>\r\n<?\t<pass>\t09A\t</pass>\r\n<?\t<pass>\t10A\t</pass>\r\n\r\n<?\t<pass>\t11A\t</pass>\r\n<?\t<pass>\t12A\t</pass>\r\n<?\t<pass>\t13A\t</pass>\r\n<?\t<pass>\t14A\t</pass>\r\n<?\t<pass>\t15A\t</pass>\r\n<?\t<pass>\t16A\t</pass>\r\n<?\t<pass>\t17A\t</pass>\r\n<?\t<pass>\t18A\t</pass>\r\n<?\t<pass>\t19A\t</pass>\r\n<?\t<pass>\t20A\t</pass>\r\n\r\n<?\t<pass>\t21A\t</pass>\r\n<?\t<pass>\t22A\t</pass>\r\n<?\t<pass>\t23A\t</pass>\r\n<?\t<pass>\t24A\t</pass>\r\n<?\t<pass>\t25A\t</pass>\r\n<?\t<pass>\t26A\t</pass>\r\n<?\t<pass>\t27A\t</pass>\r\n<?\t<pa"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_03A_O.xml",
+    "size": 5574,
+    "sha256": "72a4bb0d3d9fd78117122dc82ca6d87146a210ab4def05799d472463e2c9bf2e",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_03A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_03A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_03A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_03A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_03A_A</name>\r\n\t\t<animation>0.1</animation>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_03A_L</name>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_03A_M</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_03A_N</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<venueanimation>V2BG_03A</venueanimation>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_03A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>30</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_18</name>\r\n\t\t<translate>-40.36,-0.00,-37.78</translate>\r\n\t\t<rotate>0.00,30.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_17</name>\r\n\t\t<translate>-30.83,-0.00,-43.28</translate>\r\n\t\t<rotate>0.00,30.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_16</name>\r\n\t\t<translate>-15.90,-0.00,-48.10</translate>\r\n\t\t<rotate>0.00,20.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_15</name>\r\n\t\t<translate>-5.27,-0.00,-50.95</translate>\r\n\t\t<rotate>0.00,15.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_14</name>\r\n\t\t<translate>10.22,-0.00,-50.76</translate>\r\n\t\t<rotate>0.00,-5.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_13</name>\r\n\t\t<translate>21.14,-0.00,-49.42</translate>\r\n\t\t<rotate>0.00,-7.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_12</name>\r\n\t\t<translate>35.91,0.00,-44.93</translate>\r\n\t\t<rotate>0.00,-30.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>c"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_04A.xml",
+    "size": 5135,
+    "sha256": "98f9d41796488f00043757469e3028d14c7fdd65355d735e2e1ae202085d3d16",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_04A SUBWAY ?>",
+      "<?\t04A_1//\tゴミ箱\t【３段階】?>",
+      "<?\t04A_2\t柱破壊アタック1（上）\r\n\t<environmentattack>\r\n\t\t<name>04A_2</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_3\t線路\r\n\t<environmentattack>\r\n\t\t<name>04A_3</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_4//\t新聞販売機\tビンあり【３段階】?>",
+      "<?\t04A_4//\t新聞販売機\tビンなし【３段階】?>",
+      "<?\t04A_5//\tボトルスマッシュ?>",
+      "<?\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t04A_6//\t配電盤スマッシュ\t【３段階】?>",
+      "<?\t<environmentattack>\r\n\t<?\t\t<name>04A_6A</name>\r\n\t<?\t\t<geometry>-1,V2BG_04A_D,break1</geometry>\r\n\t<?\t\t<animation>-1,V2BG_04A_D_A1</animation>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_7//\tジュース販売機【３段階】?>",
+      "<?\t04A_8//\t広告看板\t右側?>",
+      "<?\t04A_10\t柱を使用した攻撃（下右）\r\n\t<environmentattack>\r\n\t\t<name>04A_10</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_11\t柱を使用した攻撃（下左）\r\n\t<environmentattack>\r\n\t\t<name>04A_11</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_12//\t広告看板\t左側?>"
+    ],
+    "preview": "<? V2BG_04A SUBWAY ?>\r\n\r\n<stageenvironment>\r\n\t<?\t04A_1//\tゴミ箱\t【３段階】?>\r\n\t<environmentattack>\r\n\t\t<name>04A_1A</name>\r\n\t\t<geometry>-1,V2BG_04A_A,break1</geometry>\r\n\t\t<particle>-1,fx_dust,-70.8,13.9,-9.25,0,0,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>04A_1B</name>\r\n\t\t<geometry>-1,V2BG_04A_A,break2</geometry>\r\n\t\t<particle>-1,fx_dust,-70.8,13.9,-9.25,0,0,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>04A_1C</name>\r\n\t\t<geometry>-1,V2BG_04A_A,break3</geometry>\r\n\t\t<particle>-1,fx_dust,-70.8,13.9,-9.25,0,0,0</particle>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_2\t柱破壊アタック1（上）\r\n\t<environmentattack>\r\n\t\t<name>04A_2</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_3\t線路\r\n\t<environmentattack>\r\n\t\t<name>04A_3</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_4//\t新聞販売機\tビンあり【３段階】?>\r\n\t<environmentattack>\r\n\t\t<name>04A_4A</name>\r\n\t\t<geometry>-1,V2BG_04A_B,break1</geometry>\r\n\t\t<particle>-1,fx_newss,-30.04,10.95,-31.01,25,0,0</particle>\r\n\t\t<particle>-1,fx_newsl,-30.04,10.95,-31.01,25,0,0</particle>\r\n\t\t<venueweapon> -1,05_029A,delete,V2WA_029_11_02A</venueweapon>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t\t<weaponsound>155,05_029A,break</weaponsound>\r\n\t\t<particle> 155, fx_bottles,-37,0,-32,0,0,0</particle>\r\n\t\t<particle> 155, fx_bottlel,-37,0,-32,0,0,0</particle>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t04A_4//\t新聞販売機\tビンなし【３段階】?>\r\n\t<environmentattack>\r\n\t\t<name>04"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_04A_O.xml",
+    "size": 4175,
+    "sha256": "3d74529ff7a12026d05c998601e78d139705fe3226cd3c6a5adb88540d186aa5",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_04A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_04A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_04A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_04A</name>\r\n\t\t<morph>V2BG_04A1</morph>\r\n\t\t<morph>V2BG_04A2</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_A</name>\r\n\t\t<morph>V2BG_04A_A1</morph>\r\n\t\t<morph>V2BG_04A_A2</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_B</name>\r\n\t\t<morph>V2BG_04A_B1</morph>\r\n\t\t<morph>V2BG_04A_B2</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_E</name>\r\n\t\t<morph>V2BG_04A_E1</morph>\r\n\t\t<morph>V2BG_04A_E2</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_F</name>\r\n\t\t<morph>V2BG_04A_F1</morph>\r\n\t\t<morph>V2BG_04A_F2</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_G</name>\r\n\t\t<morph>V2BG_04A_G1</morph>\r\n\t\t<morph>V2BG_04A_G2</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_H</name>\r\n\t\t<animation>-1</animation>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_I</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_J</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_K</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_04A_L</name>\r\n\t</object>\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_05A.xml",
+    "size": 19376,
+    "sha256": "8ced0492aa842c2595fda52bf10e92b61dcc51eb472d0268d00d1ac16e96e3c8",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_05A DRAGON HOUSE REMIX ?>"
+    ],
+    "preview": "<? V2BG_05A DRAGON HOUSE REMIX ?>\r\n\r\n\r\n<stageenvironment>\r\n\t<?\t05A_1A\t木製フェンス１（左側４段目）【３段階】\r\n\t<environmentattack>\r\n\t\t<name>05A_1A</name>\r\n\t\t<geometry>-1,V2BG_05A_B,break1</geometry>\r\n\t\t<particle>-1,fx_rwoodl,-43,18,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_rwoods,-43,18,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_woodl,-43,24,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_woods,-43,24,32,90,-90,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>05A_1B</name>\r\n\t\t<geometry>-1,V2BG_05A_B,break2</geometry>\r\n\t\t<particle>-1,fx_rwoodl,-43,18,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_rwoods,-43,18,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_woodl,-43,24,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_woods,-43,24,32,90,-90,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>05A_1C</name>\r\n\t\t<geometry>-1,V2BG_05A_B,break3</geometry>\r\n\t\t<particle>-1,fx_rwoodl1,-43,24,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_rwoods1,-43,24,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_woodl1,-43,24,32,90,-90,0</particle>\r\n\t\t<particle>-1,fx_woods1,-43,24,32,90,-90,0</particle>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?05A_2A\t木製フェンス２（左側３段目）\t【３段階】\r\n\t<environmentattack>\r\n\t\t<name>05A_2A</name>\r\n\t\t<geometry>-1,V2BG_05A_C,break1</geometry>\r\n\t\t<particle>-1,fx_rwoodl,-43,18,11,90,-90,0</particle>\r\n\t\t<particle>-1,fx_rwoods,-43,18,11,90,-90,0</particle>\r\n\t\t<particle>-1,fx_woodl,-43,24,11,90,-90,0</particle>\r\n\t\t<particle>-1,fx_woo"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_05A_O.xml",
+    "size": 8595,
+    "sha256": "9d473efad630dc400be971d7ccb59545923b988e7860c51b7ad3fa19dbca7384",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_05A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_05A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_05A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_05A_A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_05A_B</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_05A_C</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_05A_D</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_05A_E</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_05A_F</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_05A_G</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_05A_H</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_05A_I</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</obje"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_06A.xml",
+    "size": 1875,
+    "sha256": "6d317c035fbb8157c38632822cc274aea17ceaec532821ed85af0f9f5d015ded",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_06A LEFRAK REMIX?>"
+    ],
+    "preview": "<? V2BG_06A LEFRAK REMIX?>\r\n\r\n<stageenvironment>\r\n\r\n\t<?\t06A_1\t有刺鉄線に激突\r\n\t<environmentattack>\r\n\t\t<name>06A_1</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t06A_2\t有刺鉄線に激突\r\n\t<environmentattack>\r\n\t\t<name>06A_2</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n<?\t<?\t06A_3A\tレンガの壁\t【３段階】\r\n<?\t<environmentattack>\r\n<?\t\t<name>06A_3A</name>\r\n<?\t\t<weapon>-1,27A,-30,0,30</weapon>\r\n<?\t</environmentattack>\r\n\r\n<?\t<environmentattack>\r\n<?\t\t<name>06A_3B</name>\r\n<?\t</environmentattack>\r\n\r\n<?\t<environmentattack>\r\n<?\t\t<name>06A_3C</name>\r\n<?\t</environmentattack>\r\n\r\n\r\n\r\n</stageenvironment>\r\n\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n\r\n\t<weakcatch>20A</weakcatch>\r\n\t<strongcatch>14C</strongcatch>\r\n\r\n\t<life>80</life>\r\n\t<life>60</life>\r\n\t<life>40</life>\r\n\t<life>20</life>\r\n\t<life>0</life>\r\n\r\n\t<time>2,20</time>\r\n\r\n\t<pass>10B,10</pass>\r\n\t<pass>17C,10</pass>\r\n\t<pass>25A,60</pass>\r\n\t<pass>27A,10</pass>\r\n\t<pass>28A,10</pass>\r\n\r\n\t<limit>3</limit>\r\n\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>8</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>8</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>70,30</sex>\r\n\t<class>0,100</class>\r\n\t<seasonal>20,80</seasonal>\r\n\t<racial>100,0</racial>\r\n\t<brightness>30,50,20</brightness>\r\n\t<temperature>70,30</temperature>\r\n\t<vividness>40,60</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_06A_O.xml",
+    "size": 5507,
+    "sha256": "456ad246a426ef8ddf3c9bcc8b538d516afa2ff322ceed045155b87e8a713157",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_06A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_06A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_06A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_06A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_06A_C</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_06A_D</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_06A_E</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_06A_J</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_06A_L</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_06A_M</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_06A_O</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_06A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>29</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C1_126</name>\r\n\t\t<translate>-7.02,0.00,-37.21</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_127</name>\r\n\t\t<translate>3.98,0.00,-37.21</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_128</name>\r\n\t\t<translate>16.28,0.00,-36.80</translate>\r\n\t\t<rotate>0.00,-6.19,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_129</name>\r\n\t\t<translate>26.90,0.00,-33.92</translate>\r\n\t\t<rotate>0.00,-20.81,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_130</name>\r\n\t\t<translate>37.43,0.00,-27.23</translate>\r\n\t\t<rotate>0.00,-41.06,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_131</name>\r\n\t\t<translate>44.32,0.00,-18.66</translate>\r\n\t\t<rotate>0.00,-52.31,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act1_C0_132</name>\r\n\t\t<translate>49.30,0.00,-6.71</translate>\r\n\t\t<rotate>0.00"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_07A.xml",
+    "size": 5049,
+    "sha256": "3af92b20a45244d5c093b058fc69047600b26e487b1bb18d834250b0c33b4509",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_07A INFERNO WAREHOUSE ?>"
+    ],
+    "preview": "<? V2BG_07A INFERNO WAREHOUSE ?>\r\n\r\n<stageenvironment>\r\n\t<?\t07A_1//\t柱破壊アタック３\t左手前\r\n\t<environmentattack>\r\n\t\t<name>07A_1A</name>\r\n\t\t<geometry>-1,V2BG_07A_D, break1</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>07A_1B</name>\r\n\t\t<geometry>-1,V2BG_07A_D, break2</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>07A_1C</name>\r\n\t\t<geometry>-1,V2BG_07A_D, break3</geometry>\r\n\t\t<particle>-1,fx_pillerl,-34,15,39.75,0,0,50</particle>\r\n\t\t<particle>-1,fx_pillers,-34,15,39.75,0,0,50</particle>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>07A_1D</name>\r\n\t\t<geometry>-1,V2BG_07A_D, break4</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>07A_1E</name>\r\n\t\t<geometry>-1,V2BG_07A_D, break5</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>07A_1F</name>\r\n\t\t<geometry>-1,V2BG_07A_D, break6</geometry>\r\n\t\t<particle>-1,fx_pillerl,-34,15,39.75,0,0,50</particle>\r\n\t\t<particle>-1,fx_pillers,-34,15,39.75,0,0,50</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t07A_2//\t柱破壊アタック\t左奥\r\n\t<environmentattack>\r\n\t\t<name>07A_2A</name>\r\n\t\t<geometry>-1,V2BG_07A_A,break1</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>07A_2B</name>\r\n\t\t<geometry>-1,V2BG_07A_A,break2</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_07A_O.xml",
+    "size": 2311,
+    "sha256": "432dfa4f4c48e7de28c96283526710ee0edffecd183ab8261d69ed3d7ef809ab",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_07A_objects.xml\" ?>",
+      "<?scorch1>V2BG_07A_F</scorch1>\r\n\t</roundfire>\r\n\t<eventobject>V2BG_07A_E</eventobject>\r\n\t<eventparticle>fx_plfire1</eventparticle>\r\n\t<eventparticle>fx_plfire2</eventparticle>\r\n</infernomatch>\r\n\r\n<venueanimation>V2BG_07A</venueanimation>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_07A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_07A_objects.xml\" ?>\r\n\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_07A</name>\r\n\t\t<morph>V2BG_07A1</morph>\r\n\t\t<morph>V2BG_07A2</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_07A_A</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<geometry>break4</geometry>\r\n\t\t<geometry>break5</geometry>\r\n\t\t<geometry>break6</geometry>\r\n\t\t<morph>V2BG_07A_A1</morph>\r\n\t\t<morph>V2BG_07A_A2</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_07A_B</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<geometry>break4</geometry>\r\n\t\t<geometry>break5</geometry>\r\n\t\t<geometry>break6</geometry>\r\n\t\t<morph>V2BG_07A_B1</morph>\r\n\t\t<morph>V2BG_07A_B2</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_07A_C</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<morph>V2BG_07A_C1</morph>\r\n\t\t<morph>V2BG_07A_C2</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_07A_E</name>\r\n\t\t<animation>-1</animation>\r\n\t</object>\r\n</stageobjects>\r\n\r\n\r\n<defaultparticles>\r\n\t<off>fx_fireG1</off>\r\n\t<off>fx_plfire1</off>\r\n\t<off>fx_plfire2</off>\r\n</defaultparticles>\r\n\r\n<infernomatch>\r\n\t<roundfire>\r\n\t\t<particle>fx_fireG2</particle>\r\n\t\t<start> 0.0, 0.0, 0.0, 1.0</start>\r\n\t\t<stop> -1.4, 0.0, 3.5, 0.7</stop>\r\n\t\t<?scorch0>V2BG_07A_E</scorch0>\r\n\t\t<?scorch1>V2BG_07A_F</scorch1>\r\n\t</roundfire>\r\n\t<eventobject>V2BG_07A_E</eventobject>\r\n\t<eventparticle>"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_08A.xml",
+    "size": 173,
+    "sha256": "1ae36e44087cd45fbe0e7feaf21b6f05398ffb8418a7ae9969be4f447235d60b",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_08A D-MOB ALLEY(kill) ?>"
+    ],
+    "preview": "<? V2BG_08A D-MOB ALLEY(kill) ?>\r\n\r\n\t\t\r\n<camera>\t\r\n\t<fov>45.0</fov>\r\n\t<lowangle>-25.0</lowangle>\r\n\t<highangle>-35.0</highangle>\r\n\t<changepos>15.0</changepos>\r\n</camera>\t\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_08A_O.xml",
+    "size": 119,
+    "sha256": "21d7d04ea000824ca5dd4562ebbca646faf9b1feb46c8ea64acdd45e4c0948b7",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_08A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_08A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_08A_objects.xml\" ?>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_08A.ea3\" ?>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09A.xml",
+    "size": 1182,
+    "sha256": "fe98036a674c360e1a6582f0dbbc76094ed669c8aecf50389ae4b19ab9aa5d55",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_09A D-MOB CLUB ?>"
+    ],
+    "preview": "<? V2BG_09A D-MOB CLUB ?>\r\n\r\n<stageweapon>\r\n\t<drop>01A</drop>\r\n\t<drop>29A</drop>\r\n\t<drop>30A</drop>\r\n\t<drop>13A</drop>\r\n\r\n\t<life>75</life>\r\n\t<life>50</life>\r\n\t<life>25</life>\r\n\r\n\t<time>2,20</time>\r\n\r\n\t<pass>07A,10</pass>\r\n\t<pass>29A,40</pass>\r\n\t<pass>30A,50</pass>\r\n\r\n\t<limit>1</limit>\r\n\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>4</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>4</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>70,30</sex>\r\n\t<class>40,60</class>\r\n\t<seasonal>90,10</seasonal>\r\n\t<racial>80,20</racial>\r\n\t<brightness>20,70,10</brightness>\r\n\t<temperature>20,80</temperature>\r\n\t<vividness>0,100</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t28\t</lowfov>\r\n\t<lowangle>\t8\t</lowangle>\r\n\t<lowoffset>\t-35\t</lowoffset>\r\n\t<highfov>\t29\t</highfov>\r\n\t<highangle>\t10\t</highangle>\r\n\t<highoffset>\t-35\t</highoffset>\r\n\t<changepos>\t-8\t</changepos>\r\n\t<upcamera>\t4.0\t</upcamera>\r\n</camera>\t\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09A_O.xml",
+    "size": 5993,
+    "sha256": "108b5f7a4cbb5a6af8912aa6a25aa02a4b9a0990040f08c68a638c08fd2ef15d",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_09A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_09A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_09A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_09A_A</name>\r\n\t\t<animation>1.0</animation>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_09A</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<venueanimation>V2BG_09A</venueanimation>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_09A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>30</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst28</name>\r\n\t\t<translate>-44.00,0.00,-14.73</translate>\r\n\t\t<rotate>0.00,90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst30</name>\r\n\t\t<translate>-45.35,0.00,-36.33</translate>\r\n\t\t<rotate>0.00,90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst1</name>\r\n\t\t<translate>-32.36,0.00,-44.92</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst2</name>\r\n\t\t<translate>-26.22,-0.00,-53.83</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst5</name>\r\n\t\t<translate>-15.48,0.00,-48.99</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst3</name>\r\n\t\t<translate>-7.82,0.00,-43.77</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst3</name>\r\n\t\t<translate>1.30,0.00,-48.99</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst4</name>\r\n\t\t<translate>20.12,0.00,-49.66</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst8</name>\r\n\t\t<trans"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09B.xml",
+    "size": 1290,
+    "sha256": "993cd178117057c418ec40ee01acff53b3fa6f6dfe14d296d0fb4a01cd4951ce",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_09B D-MOB CLUB INTENCE ?>"
+    ],
+    "preview": "<? V2BG_09B D-MOB CLUB INTENCE ?>\r\n\r\n\r\n<stageweapon>\r\n\r\n\t<drop>01A</drop>\r\n\t<drop>29A</drop>\r\n\t<drop>30A</drop>\r\n\t<drop>13A</drop>\r\n\r\n\t<life>75</life>\r\n\t<life>50</life>\r\n\t<life>25</life>\r\n\r\n\t<time>2,20</time>\r\n\r\n\t<pass>07A,40</pass>\r\n\t<pass>29A,30</pass>\r\n\t<pass>30A,30</pass>\r\n\r\n\t<limit>1</limit>\r\n\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>5</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>5</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>80,20</sex>\r\n\t<class>20,80</class>\r\n\t<seasonal>80,20</seasonal>\r\n\t<racial>80,20</racial>\r\n\t<brightness>50,30,20</brightness>\r\n\t<temperature>30,70</temperature>\r\n\t<vividness>0,100</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t28\t</lowfov>\r\n\t<lowangle>\t8\t</lowangle>\r\n\t<lowoffset>\t-35\t</lowoffset>\r\n\t<highfov>\t29\t</highfov>\r\n\t<highangle>\t10\t</highangle>\r\n\t<highoffset>\t-35\t</highoffset>\r\n\t<changepos>\t-8\t</changepos>\r\n\t<upcamera>\t4.0\t</upcamera>\r\n</camera>\t\r\n\r\n\r\n\r\n<defaultlighting>\r\n\t<flicker> 0, 2, 5, 3, 5, 2, 4, 60, 180</flicker>\r\n</defaultlighting>\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09B_O.xml",
+    "size": 6012,
+    "sha256": "4f6777e5ae229482b6289d3888cc05922ca61efe1e76acc5dd46151243eaadf9",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_09B_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_09B.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_09B_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_09B_A</name>\r\n\t\t<animation>1.0</animation>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_09B</name>\r\n\t\t<morph>V2BG_09B1</morph>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<venueanimation>V2BG_09B</venueanimation>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_09B.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>30</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst6</name>\r\n\t\t<translate>-15.00,0.00,-48.50</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst3</name>\r\n\t\t<translate>-6.08,0.00,-43.77</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst7</name>\r\n\t\t<translate>12.14,0.00,-45.96</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst7</name>\r\n\t\t<translate>25.49,0.00,-48.50</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst11</name>\r\n\t\t<translate>43.93,0.00,-33.49</translate>\r\n\t\t<rotate>0.00,-90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst9</name>\r\n\t\t<translate>48.50,0.00,-21.98</translate>\r\n\t\t<rotate>0.00,-90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst13</name>\r\n\t\t<translate>44.11,-0.00,-10.24</translate>\r\n\t\t<rotate>0.00,-90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst10</name>\r\n\t\t<translate>48.50,-0.00,9.90</translate>\r\n\t\t<rotate>0.00,-90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_st"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10A.xml",
+    "size": 1311,
+    "sha256": "d00fbeb4b5ea2502ea22fca4cf9ac0c8fd0c8a4413cbbef2e2d6ca1e427ff9a4",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_10A GAUNTLET CROW ?>"
+    ],
+    "preview": "<? V2BG_10A GAUNTLET CROW ?>\r\n\r\n\r\n<stageenvironment>\r\n\t<?\t10A_1\t金網フェンス１\r\n\t<environmentattack>\r\n\t\t<name>10A_1</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t10A_2\t金網の扉\r\n\t<environmentattack>\r\n\t\t<name>10A_2</name>\r\n<?\t\t<cameraoff>0</cameraoff>\r\n\t\t<animation>0,V2BG_10A_A_A1</animation>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n</stageenvironment>\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n</stageweapon>\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>9</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>9</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n<crowdsmodelratio>\r\n\t<sex>80,20</sex>\r\n\t<class>40,60</class>\r\n\t<seasonal>60,40</seasonal>\r\n\t<racial>70,30</racial>\r\n\t<brightness>10,50,40</brightness>\r\n\t<temperature>70,30</temperature>\r\n\t<vividness>60,40</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t30\t</lowfov>\r\n\t<lowangle>\t10\t</lowangle>\r\n\t<lowoffset>\t-30\t</lowoffset>\r\n\t<highfov>\t31\t</highfov>\r\n\t<highangle>\t14\t</highangle>\r\n\t<highoffset>\t-30\t</highoffset>\r\n\t<changepos>\t15\t</changepos>\r\n\t<upcamera>\t4.0\t</upcamera>\r\n</camera>\t\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10A_O.xml",
+    "size": 6197,
+    "sha256": "60afd154d2245fa41f5e0427017fdddb5cfecba7c4f3018fc6e3477db4d9f6d8",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_10A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_10A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_10A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_10A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10A_A</name>\r\n\t\t<animation>0</animation>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10A_B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10A_C</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10A_D</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10A_H</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10A_I</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10A_J</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n\r\n<venueanimation>V2BG_10A</venueanimation>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_10A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>36</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst1</name>\r\n\t\t<translate>-10.88,0.00,43.63</translate>\r\n\t\t<rotate>0.00,177.19,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst2</name>\r\n\t\t<translate>3.09,0.00,44.44</translate>\r\n\t\t<rotate>0.00,180.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst3</name>\r\n\t\t<translate>25.01,0.00,37.42</translate>\r\n\t\t<rotate>0.00,200.81,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst4</name>\r\n\t\t<translate>-4.43,0.00,51.57</translate>\r\n\t\t<rotate>0.00,180.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst5</name>\r\n\t\t<translate>34.32,0.00,27.59</translate>\r\n\t\t<rotate>0.00,228.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst6</name>\r\n\t\t<translate>-38.57,0.00,23.53</translate>\r\n\t\t<rotate>0.00,140.06,0.00</rotate>\r\n\t</crowd>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10B.xml",
+    "size": 1288,
+    "sha256": "287d0d13b878b4fa48071b001fdc175db38a34399df529c86a1f9c9d87242974",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_10B GAUNTLET D-MOB ?>"
+    ],
+    "preview": "<? V2BG_10B GAUNTLET D-MOB ?>\r\n\r\n\r\n<stageenvironment>\r\n\t<?\t10B_1\t金網フェンス１\r\n\t<environmentattack>\r\n\t\t<name>10B_1</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t10B_2\t金網の扉\r\n\t<environmentattack>\r\n\t\t<name>10B_2</name>\r\n\t\t<animation>0,V2BG_10B_A_A1</animation>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n</stageenvironment>\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>8</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>8</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>80,20</sex>\r\n\t<class>40,60</class>\r\n\t<seasonal>60,40</seasonal>\r\n\t<racial>70,30</racial>\r\n\t<brightness>10,50,40</brightness>\r\n\t<temperature>30,70</temperature>\r\n\t<vividness>30,70</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t28\t</lowfov>\r\n\t<lowangle>\t10\t</lowangle>\r\n\t<lowoffset>\t-35\t</lowoffset>\r\n\t<highfov>\t29\t</highfov>\r\n\t<highangle>\t14\t</highangle>\r\n\t<highoffset>\t-35\t</highoffset>\r\n\t<changepos>\t15\t</changepos>\r\n\t<upcamera>\t4.0\t</upcamera>\r\n</camera>\t\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10B_O.xml",
+    "size": 5905,
+    "sha256": "2e13ec27bf3261f3ac5a35800def41cc26da46ed6c95f569270069e2affc775a",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_10B_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_10B.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_10B_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_10B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_A</name>\r\n\t\t<animation>0</animation>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_C</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_D</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_H</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_I</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_J</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_K</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_L</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_10B_M</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<venueanimation>V2BG_10B</venueanimation>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_10B.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>30</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst19</name>\r\n\t\t<translate>-44.58,0.00,-10.53</translate>\r\n\t\t<rotate>0.00,79.31,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst17</name>\r\n\t\t<translate>-40.14,0.00,-23.30</translate>\r\n\t\t<rotate>0.00,63.56,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst29</name>\r\n\t\t<translate>-39.72,0.00,-35.02</translate>\r\n\t\t<rotate>0.00,54.37,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst18</name>\r\n\t\t<translate>-31.32,0.00,-31.48</translate>\r\n\t\t<rotate>0.00,43.87,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst23</name>\r\n\t\t<translate>-29.70,0.00,-43.55</translate>\r\n\t\t<rotate>0.00,31.50,0.00<"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_11A.xml",
+    "size": 1893,
+    "sha256": "bc89e50791da88622a8c9102f689349bc2a72f78484306097fe0458c9ab96c72",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_11A BLAZE'S GYM ?>"
+    ],
+    "preview": "<? V2BG_11A BLAZE'S GYM ?>\r\n\r\n\r\n\r\n\t<?\t<?\t11A_1A\tポスト飛び技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>11A_1A</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t11A_1B\tコーナー組み技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>11A_1B</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t11A_2A\tロープバウンド技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>11A_2A</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t11A_2B\tロープ際組み技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>11A_2B</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n</stageweapon>\r\n\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_11A</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t29\t</lowfov>\r\n\t<lowangle>\t8\t</lowangle>\r\n\t<lowoffset>\t-35\t</lowoffset>\r\n\t<highfov>\t30\t</highfov>\r\n\t<highangle>\t10\t</highangle>\r\n\t<highoffset>\t-35\t</highoffset>\r\n\t<changepos>\t-8\t</changepos>\r\n\t<upcam>\t4.0\t</upcam>\r\n</camera>\t\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>6</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>6</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>100,0</sex>\r\n\t<class>0,100</class>\r\n\t<seasonal>100,0</seasonal>\r\n\t<racial>70,30</racial>\r\n\t<brightness>20,40,40</brightness>\r\n\t<temperature>20,80</temperature>\r\n\t<vividness>20,80</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t28\t</lowfov>\r\n\t<lowangle>\t8\t</lowangle>\r\n\t<lowoffset>\t-35\t</lowoffset>\r\n\t<highfov>\t30\t</highfov>\r\n\t<highangle>\t10\t</highangle>\r\n\t<higho"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_11A_O.xml",
+    "size": 3316,
+    "sha256": "ed6606352cc78506b00e674be487e5ff5e893167ea8a668780e9f13a04fd01fe",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_11A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_11A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_11A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_11A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_11A_A</name>\r\n\t\t<animation>2.0</animation>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<sandbagcontroll>\r\n\t<sandbagmodel>V2BG_11A_A</sandbagmodel>\r\n\t<sandbagcrowd>crowd_gym1_Inst1</sandbagcrowd>\r\n</sandbagcontroll>\r\n\r\n<venueanimation>V2BG_11A</venueanimation>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_11A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>6</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_gym1_Inst1</name>\r\n\t\t<translate>48.96,0.00,-77.49</translate>\r\n\t\t<rotate>0.00,218.25,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_sit1_Inst1</name>\r\n\t\t<translate>20.27,-2.84,-66.79</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst1</name>\r\n\t\t<translate>-4.90,0.00,-107.27</translate>\r\n\t\t<rotate>0.00,20.65,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand4_Inst1</name>\r\n\t\t<translate>-26.02,0.00,-103.63</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst2</name>\r\n\t\t<translate>-67.34,0.00,-48.40</translate>\r\n\t\t<rotate>0.00,44.69,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst3</name>\r\n\t\t<translate>-69.63,0.00,-38.26</translate>\r\n\t\t<rotate>0.00,69.99,0.00</rotate>\r\n\t</crowd>\r\n</crowdposition>\r\n<guestposition>\r\n\t<counts>3</counts>\r\n\t<guest>\r\n\t\t<name>guest_V2IP_113A</name>\r\n\t\t<translate>17.62,-0.00,66.20</translate>\r\n\t\t<rotate>0.00,190.00,0.00</rotate>\r\n\t</guest>\r"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12A.xml",
+    "size": 1591,
+    "sha256": "d789c1f31a021cf772c4fcf8aca5d8912fcabbef48ea31cd107dbd65c2b516ae",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_12A CHOPSHOP ?>"
+    ],
+    "preview": "<? V2BG_12A CHOPSHOP ?>\r\n\r\n\r\n\r\n\t<?\t12A_1\tレール（壁面）\r\n\t<environmentattack>\r\n\t\t<name>12A_1</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t12A_2A\tポスト飛び技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>2A_2A</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n\r\n\t<life>75</life>\r\n\t<life>50</life>\r\n\t<life>25</life>\r\n\r\n\t<time>2,20</time>\r\n\r\n\t<pass>03B,5</pass>\r\n\t<pass>05A,10</pass>\r\n\t<pass>06A,10</pass>\r\n\t<pass>06B,5</pass>\r\n\r\n\t<pass>07B,5</pass>\r\n\t<pass>08A,5</pass>\r\n\t<pass>09A,5</pass>\r\n\t<pass>10A,15</pass>\r\n\r\n\t<pass>10B,5</pass>\r\n\t<pass>16B,15</pass>\r\n\t<pass>16C,5</pass>\r\n\t<pass>20B,15</pass>\r\n\r\n\r\n\t<limit>8</limit>\r\n\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>6</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>6</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>60,40</sex>\r\n\t<class>20,80</class>\r\n\t<seasonal>30,70</seasonal>\r\n\t<racial>70,30</racial>\r\n\t<brightness>60,10,30</brightness>\r\n\t<temperature>10,90</temperature>\r\n\t<vividness>20,80</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t28\t</lowfov>\r\n\t<lowangle>\t14\t</lowangle>\r\n\t<lowoffset>\t-35\t</lowoffset>\r\n\t<highfov>\t29\t</highfov>\r\n\t<highangle>\t25\t</highangle>\r\n\t<highoffset>\t-35\t</highoffs"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12A_O.xml",
+    "size": 5356,
+    "sha256": "6d275028584545109a565faef1470a20f60909414d292813d59ba74d4e8e4bd9",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_12A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_12A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_12A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_12A_A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_12A_C</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_12A_E</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_12A</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_12A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>34</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_act4_Inst2</name>\r\n\t\t<translate>-50.60,0.00,-23.03</translate>\r\n\t\t<rotate>0.00,90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst20</name>\r\n\t\t<translate>-56.26,0.00,-31.25</translate>\r\n\t\t<rotate>0.00,75.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst1</name>\r\n\t\t<translate>-45.46,0.00,-53.55</translate>\r\n\t\t<rotate>0.00,12.94,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act4_Inst3</name>\r\n\t\t<translate>-36.00,0.00,-50.63</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst24</name>\r\n\t\t<translate>-23.09,0.00,-58.26</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst2</name>\r\n\t\t<translate>-3.62,0.00,-57.18</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act4_Inst4</name>\r\n\t\t<translate>1.84,0.00,-50.64</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act4_Inst5</name>\r\n\t\t<translate>13.18,0.00,-50.63</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_I"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12B.xml",
+    "size": 1331,
+    "sha256": "f8c63a2af4df16cbe6d096290d80873fc10e3d625c11e63f1d399799f9924d42",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_12B CHOPSHOP ?>"
+    ],
+    "preview": "<? V2BG_12B CHOPSHOP ?>\r\n\r\n\r\n\r\n\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n\r\n\t<life>75</life>\r\n\t<life>50</life>\r\n\t<life>25</life>\r\n\r\n\t<time>2,20</time>\r\n\r\n\t<pass>03B,5</pass>\r\n\t<pass>05A,10</pass>\r\n\t<pass>06A,10</pass>\r\n\t<pass>06B,5</pass>\r\n\r\n\t<pass>07B,5</pass>\r\n\t<pass>08A,5</pass>\r\n\t<pass>09A,5</pass>\r\n\t<pass>10A,15</pass>\r\n\r\n\t<pass>10B,5</pass>\r\n\t<pass>16B,15</pass>\r\n\t<pass>16C,5</pass>\r\n\t<pass>20B,15</pass>\r\n\r\n\r\n\t<limit>8</limit>\r\n\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>6</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>6</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>60,40</sex>\r\n\t<class>20,80</class>\r\n\t<seasonal>30,70</seasonal>\r\n\t<racial>70,30</racial>\r\n\t<brightness>60,10,30</brightness>\r\n\t<temperature>10,90</temperature>\r\n\t<vividness>20,80</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t28\t</lowfov>\r\n\t<lowangle>\t10\t</lowangle>\r\n\t<lowoffset>\t-35\t</lowoffset>\r\n\t<highfov>\t30\t</highfov>\r\n\t<highangle>\t30\t</highangle>\r\n\t<highoffset>\t-35\t</highoffset>\r\n\t<changepos>\t45\t</changepos>\r\n\t<upcamera>\t4.0\t</upcamera>\r\n</camera>\t\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12B_O.xml",
+    "size": 5126,
+    "sha256": "83ffebd37e8bf36a7d8fed152f1daeda2fec2805edd6f2429b2ee68cd628e765",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_12B_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_12B.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_12B_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_12B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_12B_A</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_12B.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>34</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_act4_Inst2</name>\r\n\t\t<translate>-50.60,0.00,-23.03</translate>\r\n\t\t<rotate>0.00,90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst20</name>\r\n\t\t<translate>-56.26,0.00,-31.25</translate>\r\n\t\t<rotate>0.00,75.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst1</name>\r\n\t\t<translate>-45.46,0.00,-53.55</translate>\r\n\t\t<rotate>0.00,12.94,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act4_Inst3</name>\r\n\t\t<translate>-36.00,0.00,-50.63</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst24</name>\r\n\t\t<translate>-23.09,0.00,-58.26</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst2</name>\r\n\t\t<translate>-3.62,0.00,-57.18</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act4_Inst4</name>\r\n\t\t<translate>1.84,0.00,-50.64</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act4_Inst5</name>\r\n\t\t<translate>13.18,0.00,-50.63</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst3</name>\r\n\t\t<translate>23.06,0.00,-53.88</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_13A.xml",
+    "size": 17274,
+    "sha256": "063ba0a8ad2bc1b95a410a03b4208e73e7ab489a9f3436209ceb6916726bf2ec",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_13A CONSTRUCTION SITE ?>"
+    ],
+    "preview": "<? V2BG_13A CONSTRUCTION SITE ?>\r\n\r\n\r\n<stageenvironment>\r\n\r\n\r\n\r\n\t<?\t13A_1A\t壁面１（左・左面）第１段階\r\n\t<environmentattack>\t\t\r\n\t\t<name>13A_1A</name>\t\r\n\t\t<geometry>-1,V2BG_13A_I,break1</geometry>\r\n\t\t<geometry>-1,V2BG_13A_P,break1</geometry>\r\n\t\t<particle>-1,fx_pillarl5,-64,13.5,-11,45,0,-60</partcile>\r\n\t\t<particle>-1,fx_pillars5,-64,13.5,-11,45,0,-60</partcile>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\t\t\r\n\r\n\t<?\t13A_1B\t壁面１（左・左面）第２段階\r\n\t<environmentattack>\t\t\r\n\t\t<name>13A_1B</name>\t\r\n\t\t<geometry>-1,V2BG_13A_I,break1</geometry>\r\n\t\t<geometry>-1,V2BG_13A_P,break1</geometry>\r\n\t\t<particle>-1,fx_pillarl5,-64,13.5,-11,45,0,-60</partcile>\r\n\t\t<particle>-1,fx_pillars5,-64,13.5,-11,45,0,-60</partcile>\r\n<?\t\t<geometry>-1,V2BG_13A_I,break2</geometry>\r\n<?\t\t<geometry>-1,V2BG_13A_P,break2</geometry>\r\n<?\t\t<particle>-1,fx_pillarl5,-64,13.5,-11,45,0,-60</partcile>\r\n<?\t\t<particle>-1,fx_pillars5,-64,13.5,-11,45,0,-60</partcile>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\t\t\r\n\r\n\t<?\t13A_1C\t壁面１（左・左面）第３段階\r\n\t<environmentattack>\t\t\r\n\t\t<name>13A_1C</name>\t\r\n\t\t<geometry>-1,V2BG_13A_I,break1</geometry>\r\n\t\t<geometry>-1,V2BG_13A_P,break1</geometry>\r\n\t\t<particle>-1,fx_pillarl5,-64,13.5,-11,45,0,-60</partcile>\r\n\t\t<particle>-1,fx_pillars5,-64,13.5,-11,45,0,-60</partcile>\r\n<?\t\t<geometry>-1,V2BG_13A_I,break3</geometry>\r\n<?\t\t<geometry>-1,V2BG_13A_P,break3</geometry>\r\n<?\t\t<particle>-1,fx_pillarl5,-64,13.5,-11,45,0,-60</partcile>\r\n<?\t\t<particle>-1,fx_pillars5,-64,13.5,-11,45,0,-60</partcile>\r\n\t\t<sound>-1,break\t</sound>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_13A_O.xml",
+    "size": 7899,
+    "sha256": "abd80529fed77213bd6f3e849550fa8bc1f424b482ef23ff86d74cb679e5041b",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_13A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_13A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_13A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_13A_A</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_B</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_C</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_D</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_E</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_F</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\r\n\t<object>\r\n\t\t<name>V2BG_13A_G</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_H</name>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_I</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_J</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_K</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_L</name>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_13A_M</name>\r\n\t\t<alpha>on</alpha>\r\n\t\t<geometry>base</geometry>\r\n\t\t"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_14A.xml",
+    "size": 1083,
+    "sha256": "bb3fb43789abdacdb8a7d90ab1280c4cb620e8ffea8f9209c54ce2c114628d9f",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_14A CROW'S CAGE ?>"
+    ],
+    "preview": "<? V2BG_14A CROW'S CAGE ?>\r\n\r\n\r\n\r\n\t<?\t14A_1\t金網フェンス\r\n\t<environmentattack>\r\n\t\t<name>14A_1</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>8</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>8</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>60,40</sex>\r\n\t<class>40,60</class>\r\n\t<seasonal>70,30</seasonal>\r\n\t<racial>60,40</racial>\r\n\t<brightness>60,20,20</brightness>\r\n\t<temperature>70,30</temperature>\r\n\t<vividness>40,60</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t38\t</lowfov>\r\n\t<lowangle>\t6\t</lowangle>\r\n\t<lowoffset>\t-30\t</lowoffset>\r\n\t<highfov>\t40\t</highfov>\r\n\t<highangle>\t12\t</highangle>\r\n\t<highoffset>-30\t</highoffset>\r\n\t<changepos>\t-5\t</changepos>\r\n\t<upcamera>\t4.0\t</upcamera>\r\n</camera>\t\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_14A_O.xml",
+    "size": 5557,
+    "sha256": "54f5b3d86766704bffa79d83f2cb322985463d5369638a297a8859ef2ff1efdd",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_14A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_14A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_14A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_14A_A</name>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_D</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_E</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_F</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_G</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_H</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_I</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_J</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_14A_K</name>\r\n\t</object>\r\n\r\n\t<object>\r\n\t\t<name>V2BG_14A</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<instancecrowd>\r\n\t<xml>icrowd01.xml</xml>\r\n\t<locator>icl_14A.o</locator>\r\n</instancecrowd>\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_14A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>30</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst17</name>\r\n\t\t<translate>-46.56,0.00,-10.93</translate>\r\n\t\t<rotate>0.00,90.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst15</name>\r\n\t\t<translate>-43.44,0.00,-21.86</translate>\r\n\t\t<rotate>0.00,75.37,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst14</name>\r\n\t\t<translate>-42.92,0.00,-33.83</translate>\r\n\t\t<rotate>0.00,78.75,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst32</name>\r\n\t\t<translate>-34.92,0.00,-49.54</translate>\r\n\t\t<rotate>0.00,11.25,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst13</name>\r\n\t\t<translate>-23.41,0.00,-44.50</translate>\r\n\t\t<"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_15A.xml",
+    "size": 3953,
+    "sha256": "a66d3b04c152c90bb731a70bb9ee8f6c99031062928f07de3fb3c41b7a3cf505",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_15A CROW'S OFFICE ?>"
+    ],
+    "preview": "<? V2BG_15A CROW'S OFFICE ?>\r\n\r\n<stageenvironment>\r\n\t<?\t15A_1A\tWINDOW（左）\t【３段階】\r\n\t<environmentattack>\r\n\t\t<name>15A_1A</name>\r\n\t\t<geometry>-1,V2BG_15A_E,break1</geometry>\r\n\t\t<particle>-1,fx_windowL1,-26,15,-49,90,0,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>15A_1B</name>\r\n\t\t<geometry>-1,V2BG_15A_E,break2</geometry>\r\n\t\t<particle>-1,fx_windowL1,-26,15,-49,90,0,0</particle>\r\n\t\t<particle>-1,fx_windowL2,-26,15,-49,90,0,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>15A_1C</name>\r\n\t\t<geometry>-1,V2BG_15A_E,break3</geometry>\r\n\t\t<particle>-1,fx_windowL1,-26,15,-49,90,0,0</particle>\r\n\t\t<particle>-1,fx_windowL2,-26,15,-49,90,0,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t15A_2A\tWINDOW（中）\t【３段階】\r\n\t<environmentattack>\r\n\t\t<name>15A_2A</name>\r\n\t\t<geometry>-1,V2BG_15A_F,break1</geometry>\r\n\t\t<particle>-1,fx_windowM1,0,15,-49,90,0,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>15A_2B</name>\r\n\t\t<geometry>-1,V2BG_15A_F,break2</geometry>\r\n\t\t<particle>-1,fx_windowM1,0,15,-49,90,0,0</particle>\r\n\t\t<particle>-1,fx_windowM2,0,15,-49,90,0,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>15A_2C</name>\r\n\t\t<geometry>-1,V2BG_15A_F,break3</geometry>\r\n\t\t<particle>-1,fx_windowM1,0,15,-49,90,0,0</particle>\r\n\t\t<particle>-1,fx_windowM2,0,15,-49,90,0,0</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</envi"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_15A_O.xml",
+    "size": 5004,
+    "sha256": "9aad29bf0faf48713f0a2b83801bc02c30a57e08256cbe84e4d7115a8cb19b49",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_15A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_15A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_15A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_15A_A</name>\r\n\t\t<morph>V2BG_15A_A1</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_15A_B</name>\r\n\t\t<morph>V2BG_15A_B1</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_15A_C</name>\r\n\t\t<morph>V2BG_15A_C1</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_15A_D</name>\r\n\t\t<morph>V2BG_15A_D1</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_15A_E</name>\r\n\t\t<morph>V2BG_15A_E1</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_15A_F</name>\r\n\t\t<morph>V2BG_15A_F1</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_15A_G</name>\r\n\t\t<morph>V2BG_15A_G1</morph>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_15A_H</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_15A_I</name>\r\n\t\t<morph>V2BG_15A_I1</morph>\r\n\t</object>\r\n\r\n\t<object>\r\n\t\t<name>V2BG_15A_K</name>\r\n\t\t<morph>V2BG_15A_K1</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2B"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_16A.xml",
+    "size": 275,
+    "sha256": "3ffd1289317c0bcd0a66ea454e24e02d76be18e32e7da953b33ab3d5d0ea6f6e",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_16A CROW'S ALLEY ?>"
+    ],
+    "preview": "<? V2BG_16A CROW'S ALLEY ?>\r\n\r\n<stageweapon>\r\n\t<drop>15A</drop>\r\n\t<drop>07A</drop>\r\n\t<drop>16C</drop>\r\n\t<drop>13A</drop>\r\n</stageweapon>\r\n\r\n\r\n<camera>\t\r\n\t<fov>45.0</fov>\r\n\t<lowangle>-25.0</lowangle>\r\n\t<highangle>-35.0</highangle>\r\n\t<changepos>15.0</changepos>\r\n</camera>\t\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_16A_O.xml",
+    "size": 302,
+    "sha256": "5ca55b4ee0f3aab44506ca09158b475dadc1a754100e2f4be474df2dc98b00e9",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_16A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_16A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_16A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_16A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_16A_A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_16A_B</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_16A.ea3\" ?>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_17A.xml",
+    "size": 33373,
+    "sha256": "3b4c3c6ca8e2526b42f309bb0dc2791161b25ad1e1dd3f4aace3634fe8cfad36",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_17A PARKADE ?>"
+    ],
+    "preview": "<? V2BG_17A PARKADE ?>\r\n\r\n<stageenvironment>\r\n\t<?\t17A_1A\t左車：リア・クオータ・パネル\t【３段階】\r\n\t<environmentattack>\r\n\t\t<name>17A_1A</name>\r\n<?\t\t<cameraoff>0</cameraoff>\r\n\t\t<animation>0,V2BG_17A_B_A5</animation>\r\n\t\t<geometry>-1,V2BG_17A_B_J,break1</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_U,break1</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_V,break1</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_W,break1</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n<?\t\t<animation>-1,V2BG_17A_B_AD</animation>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>17A_1B</name>\r\n<?\t\t<cameraoff>0</cameraoff>\r\n\t\t<animation>0,V2BG_17A_B_A5</animation>\r\n\t\t<geometry>-1,V2BG_17A_B_J,break2</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_U,break2</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_V,break2</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_W,break2</geometry>\r\n\t\t<sound>-1,hit\t</sound>\r\n<?\t\t<animation>-1,V2BG_17A_B_AD</animation>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>17A_1C</name>\r\n<?\t\t<cameraoff>0</cameraoff>\r\n\t\t<animation>0,V2BG_17A_B_A5</animation>\r\n\t\t<geometry>-1,V2BG_17A_B_J,break3</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_U,break3</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_V,break3</geometry>\r\n\t\t<geometry>-1,V2BG_17A_B_W,break3</geometry>\r\n\t\t<sound>-1,break\t</sound>\r\n<?\t\t<animation>-1,V2BG_17A_B_AD</animation>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t17A_2A\t左車：リア・タイヤ・リム\t【３段階】\r\n\t<environmentattack>\r\n\t\t<name>17A_2A</name>\r\n<?\t\t<cameraoff>0</cameraoff>\r\n\t\t<animation>0,V2BG_17A_B_A5</animation>\r\n\t\t<geometry>-1,V2BG_17A_B_J,break1</geometry>\r\n\t\t<geometry>-1,V2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_17A_O.xml",
+    "size": 17728,
+    "sha256": "65678b026a8d30292733eadd4878b9b9957b1496d4f389f9ed185cfcc15b1daa",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_17A_objects.xml\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_17A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_17A_A</name>\r\n\t\t<container>V2BG_17A_A</container>\r\n\t\t<animation>0</animation>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_17A_A_A</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<container>V2BG_17A_A</container>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_17A_A_B</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<container>V2BG_17A_A</container>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_17A_A_C</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<container>V2BG_17A_A</container>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_17A_A_D</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<container>V2BG_17A_A</container>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_17A_A_E</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<container>V2BG_17A_A</container>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_17A_A_F</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<container>V2BG_17A_A</container>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_17A_A_G</name>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_18A.xml",
+    "size": 730,
+    "sha256": "63062bbbfe4532f28d74928358ffb1067db568c34c7e1c641d03deb5fbcd567c",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_18A 50/50 WAREHOUSE ?>"
+    ],
+    "preview": "<? V2BG_18A 50/50 WAREHOUSE ?>\r\n\r\n<stageweapon>\r\n\t<drop>10A</drop>\r\n\t<drop>13A</drop>\r\n</stageweapon>\r\n\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>100,0</sex>\r\n\t<class>80,20</class>\r\n\t<seasonal>80,20</seasonal>\r\n\t<racial>80,20</racial>\r\n\t<brightness>0,100,0</brightness>\r\n\t<temperature>20,80</temperature>\r\n\t<vividness>20,80</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n<camera>\t\r\n\t<fov>45.0</fov>\r\n\t<lowangle>-25.0</lowangle>\r\n\t<highangle>-35.0</highangle>\r\n\t<changepos>15.0</changepos>\r\n</camera>\t\r\n\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_18A_O.xml",
+    "size": 119,
+    "sha256": "fb5d9e066b66167aba5683910bf64d045fc555933c71493f179fee682d16dbcc",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_18A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_18A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_18A_objects.xml\" ?>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_18A.ea3\" ?>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_19A.xml",
+    "size": 1395,
+    "sha256": "7a45ad1f540e96f52c960736b42fbd11c9babc8f97aa0afb44303424a3e4db83",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_19A OLD SCHOOL CLUB ?>"
+    ],
+    "preview": "<? V2BG_19A OLD SCHOOL CLUB ?>\r\n\r\n\r\n\r\n\t<?\t19A_1\tコンクリートの壁\r\n\t<environmentattack>\r\n\t\t<name>19A_1</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t19A_2A\t鉄柱\r\n\t<environmentattack>\r\n\t\t<name>19A_2A</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t19A_2B\t鉄柱\r\n\t<environmentattack>\r\n\t\t<name>19A_2B</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>5</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>5</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>100,0</sex>\r\n\t<class>0,100</class>\r\n\t<seasonal>20,80</seasonal>\r\n\t<racial>60,40</racial>\r\n\t<brightness>0,30,70</brightness>\r\n\t<temperature>100,0</temperature>\r\n\t<vividness>0,100</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t40\t</lowfov>\r\n\t<lowangle>\t18\t</lowangle>\r\n\t<lowoffset>\t-28\t</lowoffset>\r\n\t<highfov>\t40\t</highfov>\r\n\t<highangle>\t30\t</highangle>\r\n\t<highoffset>\t-35\t</highoffset>\r\n\t<changepos>\t40\t</changepos>\r\n\t<upcamera>\t4.0\t</upcamera>\r\n</camera>\t\r\n\r\n\r\n\r\n<defaultlighting>\r\n\t<morph> 36, 72 </morph>\r\n</defaultlighting>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_19A_O.xml",
+    "size": 6224,
+    "sha256": "38996c825af79d58ec456eab76077c68112cbecfd517b00e8b0f709ca5ca73c2",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_19A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_19A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_19A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_19A</name>\r\n\t\t<morph>V2BG_19A1</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_A</name>\r\n\t\t<morph>V2BG_19A_A1</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_B</name>\r\n\t\t<morph>V2BG_19A_B1</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_C</name>\r\n\t\t<morph>V2BG_19A_C1</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_D</name>\r\n\t\t<morph>V2BG_19A_D1</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_E</name>\r\n\t\t<morph>V2BG_19A_E1</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_F</name>\r\n\t\t<morph>V2BG_19A_F1</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_G</name>\r\n\t\t<morph>V2BG_19A_G1</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_I</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_19A_J</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_19A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>30</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst50</name>\r\n\t\t<translate>-61.83,24.00,-60.63</translate>\r\n\t\t<rotate>0.00,43.87,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst1</name>\r\n\t\t<translate>-50.56,24.00,-63.84</translate>\r\n\t\t<rotate>0.00,18.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst2</name>\r\n\t\t<translate>-41.30,24.00,-62.82</translate>\r\n\t\t<rotate>0.00,10.12,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst4</name>\r\n\t\t<translate>-27.32,24.00,-62.11</translate>\r\n\t\t<r"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20A.xml",
+    "size": 3942,
+    "sha256": "2a2cc4d1102e433b443b2c79683c9001e7c890f66c51b5b72f45aadb4b502a2e",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_20A THE LIMIT CLUB ?>"
+    ],
+    "preview": "<? V2BG_20A THE LIMIT CLUB ?>\r\n\r\n<stageenvironment>\r\n\t<?\t20A_1A\tジュークボックス【３段階】\r\n\t<environmentattack>\r\n\t\t<name>20A_1A</name>\r\n\t\t<geometry>-1,V2BG_20A_A,break1</geometry>\r\n\t\t<particle>-1,fx_Jukes,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>20A_1B</name>\r\n\t\t<geometry>-1,V2BG_20A_A,break2</geometry>\r\n\t\t<particle>-1,fx_Jukes,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<particle>-1,fx_Jukered,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<environmentattack>\r\n\t\t<name>20A_1C</name>\r\n\t\t<geometry>-1,V2BG_20A_A,break3</geometry>\r\n\t\t<particle>-1,fx_Jukes,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<particle>-1,fx_Jukel,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<particle>-1,fx_Juket1,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<particle>-1,fx_Jukered,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<particle>-1,fx_Jukeflare2,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<particle>-1,fx_Juke_smoke1,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<particle>-1,fx_Juke_smoke2,-65.37,14.4,5.7,0,0,-65</particle>\r\n\t\t<delparticle>-1,fx_light14</delparticle>\r\n\t\t<light>-1,\t1,\t0,0,\t0,0,\t0,0,\t0,0,\t0,0,\t0,0\t\t0,0</light>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t20A_3\tネオンサインに激突\r\n\t<environmentattack>\r\n\t\t<name>20A_3</name>\r\n\t\t<geometry>-1,V2BG_20A_D,break1</geometry>\r\n\t\t<particle>-1,fx_neonl,-42,21,-26,50,0,0</particle>\r\n\t\t<particle>-1,fx_neont,-42,21,-26,50,0,0</particle>\r\n\t\t<delparticle>-1,fx_light13</delparticle>\r\n<?\t\t<"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20A_O.xml",
+    "size": 10744,
+    "sha256": "63caa09e3c57eeee40bf6dd2948f77813439c22529fa60d2ccdf80c94f368cbc",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_20A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_20A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_20A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_20A_A</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<geometry>break3</geometry>\r\n\t\t<morph>V2BG_20A_A1</morph>\r\n\t\t<morph>V2BG_20A_A2</morph>\r\n\t\t<morph>V2BG_20A_A3</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_20A_B</name>\r\n\t\t<animation>1.0</animation>\r\n\t\t<morph>V2BG_20A_B1</morph>\r\n\t\t<morph>V2BG_20A_B2</morph>\r\n\t\t<morph>V2BG_20A_B3</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_20A_C</name>\r\n\t\t<animation>1.0</animation>\r\n\t\t<morph>V2BG_20A_C1</morph>\r\n\t\t<morph>V2BG_20A_C2</morph>\r\n\t\t<morph>V2BG_20A_C3</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_20A_D</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<morph>V2BG_20A_D1</morph>\r\n\t\t<morph>V2BG_20A_D2</morph>\r\n\t\t<morph>V2BG_20A_D3</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_20A_E</name>\r\n\t\t<morph>V2BG_20A_E1</morph>\r\n\t\t<morph>V2BG_20A_E2</morph>\r\n\t\t<morph>V2BG_20A_E3</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_20A_F</name>\r\n\t\t<morph>V2BG_20A_F1</morph>\r\n\t\t<morph>V2BG_20A_F2</morph>\r\n\t\t<morph>V2BG_20A_F3</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_20A_G</name>\r\n\t\t<morph>V2BG_20A_G1</morph>\r\n\t\t<morph>V2BG_20A_G2</morph>\r\n\t\t<morph>V2BG_20A_G3</morph>\r\n\t\t<alpha>on</alpha>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_20A_H</name>\r\n\t\t<morph>V2BG_"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20B.xml",
+    "size": 941,
+    "sha256": "6e6f45d09a7baee1f0983241045b26a170b1c4827d9429ddfd684dd4b44a8bf1",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_20B THE LIMIT CLUB INTENCE ?>"
+    ],
+    "preview": "<? V2BG_20B THE LIMIT CLUB INTENCE ?>\r\n\r\n\r\n<stageweapon>\r\n\t<drop>01A</drop>\r\n\r\n\t<weakcatch>30A</weakcatch>\r\n\t<strongcatch>22A</strongcatch>\r\n\r\n\t<life>75</life>\r\n\t<life>50</life>\r\n\t<life>25</life>\r\n\r\n\t<time>2,20</time>\r\n\r\n\t<pass>01A</pass>\r\n\t<pass>01B</pass>\r\n\t<pass>29A</pass>\r\n\t<pass>30A</pass>\r\n</stageweapon>\r\n\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>80,20</sex>\r\n\t<class>10,90</class>\r\n\t<seasonal>50,50</seasonal>\r\n\t<racial>50,50</racial>\r\n\t<brightness>30,20,50</brightness>\r\n\t<temperature>50,50</temperature>\r\n\t<vividness>40,60</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<fov>45.0</fov>\r\n\t<lowangle>-25.0</lowangle>\r\n\t<highangle>-35.0</highangle>\r\n\t<changepos>15.0</changepos>\r\n</camera>\t\r\n\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20B_O.xml",
+    "size": 119,
+    "sha256": "8e88bba9a528029478a4e8ab495108c6bc8ee58e1287bfaa698ad54e2bb8eabf",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_20B_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_20B.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_20B_objects.xml\" ?>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_20B.ea3\" ?>\r\n"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_21A.xml",
+    "size": 7420,
+    "sha256": "9e7e008a5202322bee31f1bce738b6c676ba05ab7971befe1449b47334702ca9",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_21A CARIBBEAN CLUB ?>"
+    ],
+    "preview": "<? V2BG_21A CARIBBEAN CLUB ?>\r\n\r\n<stageenvironment>\r\n\t<?\t21A_1A\t配電盤スマッシュ（１回目）\r\n\t<environmentattack>\r\n\t\t<name>21A_1A</name>\r\n\t\t<animation>-1,V2BG_21A_K_A1</animation>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\t<?\t21A_1B\t配電盤スマッシュ（２回目）\r\n\t<environmentattack>\r\n\t\t<name>21A_1B</name>\r\n\t\t<particle>-1,fx_expl_smoke1,-59.65,15,-3.64,0,0,-60</particle>\r\n\t\t<particle>-1,fx_expl_smoke2,-59.65,15,-3.64,0,0,-60</particle>\r\n\t\t<particle>-1,fx_flare1,-59.65,15,-3.64,0,0,-60</particle>\r\n\t\t<particle>-1,fx_flare2,-59.65,15,-3.64,0,0,-60</particle>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t21A_2\t蛍光灯を剥ぎ取って殴る（左・下面）\r\n\t<environmentattack>\r\n\t\t<name>21A_2</name>\r\n\t\t<geometry>27,V2BG_21A_C,break2</geometry>\r\n\t\t<delparticle>27,fx_pilllight3</delparticle>\r\n\t\t<light>-1,\t0,\t0,0,\t0,0,\t0,0,\t0,0,\t0,0,\t0,0</light>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t21A_3\t蛍光灯への激突（左・下面）\r\n\t<environmentattack>\r\n\t\t<name>21A_3</name>\r\n\t\t<geometry>-1,V2BG_21A_C,break1</geometry>\r\n\t\t<particle>-1,fx_flu_hahen1,0,42,0,60,0,0</particle>\r\n\t\t<particle>-1,fx_flu_smoke1,0,42,0,60,0,0</particle>\r\n\t\t<delparticle>-1,fx_pilllight3</delparticle>\r\n\t\t<light>-1,\t0,\t0,0,\t0,0,\t0,0,\t0,0,\t0,0,\t0,0</light>\r\n\t\t<sound>-1,break\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t21A_4\t蛍光灯を剥ぎ取って殴る（左・右面）\r\n\t<environmentattack>\r\n\t\t<name>21A_4</name>\r\n\t\t<geometry>27,V2BG_21A_D,break2</geometry>\r\n\t\t<delparticle>27,fx_pilllight4</delparticle>\r\n\t\t<light>-1,\t0,\t0,0,\t0,0,\t0,0,\t0,0,\t0,0,\t0,0</light>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t21A_5\t蛍光灯への激突（左・右面）\r"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_21A_O.xml",
+    "size": 6464,
+    "sha256": "fcbd0a899db771a3f9d65ccfbdef63334bd3f80e38d28b99971090cf96651156",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_21A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_21A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_21A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_21A_C</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<morph>V2BG_21A_C1</morph>\r\n\t\t<morph>V2BG_21A_C2</morph>\r\n\t\t<morph>V2BG_21A_C3</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A_D</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<morph>V2BG_21A_D1</morph>\r\n\t\t<morph>V2BG_21A_D2</morph>\r\n\t\t<morph>V2BG_21A_D3</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A_E</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<morph>V2BG_21A_E1</morph>\r\n\t\t<morph>V2BG_21A_E2</morph>\r\n\t\t<morph>V2BG_21A_E3</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A_F</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t\t<geometry>break2</geometry>\r\n\t\t<morph>V2BG_21A_F1</morph>\r\n\t\t<morph>V2BG_21A_F2</morph>\r\n\t\t<morph>V2BG_21A_F3</morph>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A_G</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A_H</name>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A_K</name>\r\n\t\t<animation>0</animation>\r\n\t\t<geometry>base</geometry>\r\n\t\t<geometry>break1</geometry>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A_L</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A_M</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_21A</name>\r\n\t\t<morph>V2BG_21A1</morph>\r\n\t\t<morph>V2BG_21A2</morph>\r\n\t\t<morph>V2BG_21A3</morph>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<venueanimat"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22A.xml",
+    "size": 3299,
+    "sha256": "c41f79976c0eaed74d0990ba450d843b6c00fd4da773f2b5dfcb5efb87060a90",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_22A CLUB DTP ?>"
+    ],
+    "preview": "<? V2BG_22A CLUB DTP ?>\r\n\r\n<stageenvironment>\r\n\t<?\t22A_1\t壁面利用攻撃\r\n\t<environmentattack>\r\n\t\t<name>22A_1</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22A_2\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22A_2</name>\r\n\t\t<venueweapon>-1,02_029A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22A_D,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22A_3\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22A_3</name>\r\n\t\t<venueweapon>-1,03_030A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22A_E,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22A_4\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22A_4</name>\r\n\t\t<venueweapon>-1,04_030A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22A_F,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22A_5\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22A_5</name>\r\n\t\t<venueweapon>-1,05_030A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22A_G,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22A_6\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22A_6</name>\r\n\t\t<venueweapon>-1,06_029A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22A_H,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22A_7\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22A_7</name>\r\n\t\t<venueweapon>-1,07_030A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22A_I,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22A_8\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22A_8</name>\r\n\t\t<venueweapon>-1,08_029A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22A_J,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22A_9\tボトルスマッシュ\r\n\t<environmenta"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22A_O.xml",
+    "size": 8587,
+    "sha256": "ea6d5cb3ec6b63d2e3570f405e182daf9de24e1705ac766040f4932ce099d62d",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_22A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_22A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_22A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_22A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22A_A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22A_B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22A_C</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22A_D</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22A_E</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22A_F</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<clublight>\r\n\t<object>\r\n\t\t<model>V2BG_22A_A</model>\r\n\t\t<default>DTP_screen1.pic</default>\r\n\t\t<type>uv</type>\r\n\t\t<change>voltage</change>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_screen1.pic</shape>\r\n\t\t\t<move>0.0, 0.0625</move>\r\n\t\t\t<wait>20</wait>\r\n\t\t\t<limit>0,34</limit>\r\n\t\t</pattern>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_screen2.pic</shape>\r\n\t\t\t<move>0.0625, 0.0f</move>\r\n\t\t\t<wait>20</wait>\r\n\t\t\t<limit>34,67</limit>\r\n\t\t</pattern>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_screen3.pic</shape>\r\n\t\t\t<move>0.0625, 0.0</move>\r\n\t\t\t<wait>20</wait>\r\n\t\t\t<limit>67,100</limit>\r\n\t\t</pattern>\r\n\t</object>\r\n\t<object>\r\n\t\t<model>V2BG_22A_C</model>\r\n\t\t<default>DTP_neon_fire1.pic</default>\r\n\t\t<type>shape</type>\r\n\t\t<change>voltage</change>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_neon_fire1.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire2.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire3.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire4.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire4.pic</shape>\r\n\t\t\t<wait>60</wait>\r\n\t\t\t<limit>0,34</limit>\r\n\t\t</pattern>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_neon_fire1.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire2.pic</shape>\r\n\t\t\t<shape>DTP_"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22B.xml",
+    "size": 3309,
+    "sha256": "ed31708e56b08d996170925ff6df6fbfb9d86608fd96842410804a76f2be922c",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_22B CLUB DTP INTENCE?>"
+    ],
+    "preview": "<? V2BG_22B CLUB DTP INTENCE?>\r\n\r\n<stageenvironment>\r\n\r\n\t<?\t22B_1\t壁面利用攻撃\r\n\t<environmentattack>\r\n\t\t<name>22B_1</name>\r\n\t\t<sound>-1,hit\t</sound>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22B_2\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22B_2</name>\r\n\t\t<venueweapon>-1,02_029A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22B_D,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22B_3\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22B_3</name>\r\n\t\t<venueweapon>-1,03_030A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22B_E,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22B_4\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22B_4</name>\r\n\t\t<venueweapon>-1,04_030A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22B_F,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22B_5\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22B_5</name>\r\n\t\t<venueweapon>-1,05_030A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22B_G,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22B_6\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22B_6</name>\r\n\t\t<venueweapon>-1,06_029A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22B_H,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22B_7\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22B_7</name>\r\n\t\t<venueweapon>-1,07_030A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22B_I,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22B_8\tボトルスマッシュ\r\n\t<environmentattack>\r\n\t\t<name>22B_8</name>\r\n\t\t<venueweapon>-1,08_029A,delete</venueweapon>\r\n<?\t\t<geometry>29,V2BG_22B_J,null</geometry>\r\n\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t22B_9\tボトルスマッシュ\r\n\t<env"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22B_O.xml",
+    "size": 8584,
+    "sha256": "c777c6116d3d8fd728be5e1ea2f574de614fd485b8c2152aceb055ff334fb20c",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_22B_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_22B.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_22B_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_22B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22B_A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22B_B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22B_C</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22B_D</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22B_E</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_22B_F</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<clublight>\r\n\t<object>\r\n\t\t<model>V2BG_22B_A</model>\r\n\t\t<default>DTP_screen1.pic</default>\r\n\t\t<type>uv</type>\r\n\t\t<change>voltage</change>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_screen1.pic</shape>\r\n\t\t\t<move>0.0, 0.0625</move>\r\n\t\t\t<wait>20</wait>\r\n\t\t\t<limit>0,34</limit>\r\n\t\t</pattern>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_screen2.pic</shape>\r\n\t\t\t<move>0.0625, 0.0f</move>\r\n\t\t\t<wait>20</wait>\r\n\t\t\t<limit>34,67</limit>\r\n\t\t</pattern>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_screen3.pic</shape>\r\n\t\t\t<move>0.0625, 0.0</move>\r\n\t\t\t<wait>20</wait>\r\n\t\t\t<limit>67,100</limit>\r\n\t\t</pattern>\r\n\t</object>\r\n\t<object>\r\n\t\t<model>V2BG_22B_C</model>\r\n\t\t<default>DTP_neon_fire1.pic</default>\r\n\t\t<type>shape</type>\r\n\t\t<change>voltage</change>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_neon_fire1.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire2.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire3.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire4.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire4.pic</shape>\r\n\t\t\t<wait>60</wait>\r\n\t\t\t<limit>0,34</limit>\r\n\t\t</pattern>\r\n\t\t<pattern>\r\n\t\t\t<shape>DTP_neon_fire1.pic</shape>\r\n\t\t\t<shape>DTP_neon_fire2.pic</shape>\r\n\t\t\t<shape>DTP_"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_23A.xml",
+    "size": 1727,
+    "sha256": "8e3e548e4d7ebdb909dd5b6230bacdabbdebeef0420d5eeec96e907849db6b8f",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? V2BG_23A CROW'S CLUB ?>"
+    ],
+    "preview": "<? V2BG_23A CROW'S CLUB ?>\r\n\r\n\r\n\r\n\t<?\t<?\t23A_1A\tポスト飛び技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>23A_1A</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t23A_1B\tコーナー組み技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>23A_1B</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t23A_2A\tロープバウンド技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>23A_2A</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n\t<?\t<?\t23A_2B\tロープ際組み技\r\n\t<?\t<environmentattack>\r\n\t<?\t\t<name>23A_2B</name>\r\n\t<?\t\t<cameraoff>0</cameraoff>\r\n\t<?\t</environmentattack>\r\n\r\n\r\n\r\n<stageweapon>\r\n\t<drop>13A</drop>\r\n\r\n\t<life>75</life>\r\n\t<life>50</life>\r\n\t<life>25</life>\r\n\r\n\t<time>2,20</time>\r\n\r\n\t<pass>03A,5</pass>\r\n\t<pass>22A,5</pass>\r\n\t<pass>29A,40</pass>\r\n\t<pass>30A,50</pass>\r\n\r\n\t<limit>1</limit>\r\n\r\n</stageweapon>\r\n\r\n\r\n<crowdgroup>\r\n\t<crowdgroupnormalnum>10</crowdgroupnormalnum>\r\n\t<crowdgroupreducednum>10</crowdgroupreducednum>\r\n</crowdgroup>\r\n\r\n\r\n<crowdsmodelratio>\r\n\t<sex>70,30</sex>\r\n\t<class>40,60</class>\r\n\t<seasonal>80,20</seasonal>\r\n\t<racial>70,30</racial>\r\n\t<brightness>40,50,10</brightness>\r\n\t<temperature>90,10</temperature>\r\n\t<vividness>20,80</vividness>\r\n</crowdsmodelratio>\r\n\r\n\r\n<crowdvoltage>\r\n\t<default>75</default>\r\n\t<negative>50</negative>\r\n\t<decrease>-0.03</decrease>\r\n\t<strike>3</strike>\r\n\t<throw>3</throw>\r\n\r\n\t<encourage>0,50</encourage>\r\n\t<cheer>50,100</cheer>\r\n\t<catchweapon>20</catchweapon>\r\n</crowdvoltage>\r\n\r\n\r\n\r\n<camera>\t\r\n\t<lowfov>\t28\t</lowfov>\r\n\t<lowangle>\t8\t</lowa"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_23A_O.xml",
+    "size": 7414,
+    "sha256": "279949f256ee41ffc821e79032277a220d8055ce2a48846cd36f37db5bea18cd",
+    "error": "not well-formed (invalid token): line 1, column 2",
+    "custom_comments": [
+      "<? \"c:/DJV2/assets/StageDatas/export/V2BG_23A_objects.xml\" ?>",
+      "<? \"c:/DJV2/assets/objects/export/V2BG_23A.ea3\" ?>"
+    ],
+    "preview": "<? \"c:/DJV2/assets/StageDatas/export/V2BG_23A_objects.xml\" ?>\r\n<stageobjects>\r\n\t<object>\r\n\t\t<name>V2BG_23A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_A</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_B</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_C</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_D</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_E</name>\r\n\t\t<animation>1.0</animation>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_F</name>\r\n\t\t<animation>1.0</animation>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_K</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_L</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_M</name>\r\n\t</object>\r\n\t<object>\r\n\t\t<name>V2BG_23A_N</name>\r\n\t</object>\r\n</stageobjects>\r\n\r\n<venueanimation>V2BG_23A</venueanimation>\r\n\r\n\r\n<? \"c:/DJV2/assets/objects/export/V2BG_23A.ea3\" ?>\r\n<crowdposition>\r\n\t<counts>29</counts>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst11</name>\r\n\t\t<translate>-15.00,0.00,-48.50</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst31</name>\r\n\t\t<translate>-6.08,0.00,-43.77</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst7</name>\r\n\t\t<translate>12.14,0.00,-45.96</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_act3_Inst12</name>\r\n\t\t<translate>25.49,0.00,-48.50</translate>\r\n\t\t<rotate>0.00,0.00,0.00</rotate>\r\n\t</crowd>\r\n\t<crowd>\r\n\t\t<name>crowd_stand1_Inst32</name>\r\n\t\t<translate>43.93,0.00,-33.49</translate>\r\n\t\t<rotate>0.00,-90.00,0.00"
+  },
+  {
+    "file": "ASSETS/V2WP.VIV.contents/weapon.xml",
+    "size": 18810,
+    "sha256": "f14a03459bdde39729c4020c7565a3289bb685d54a49148a3d9c36b015c93700",
+    "error": "not well-formed (invalid token): line 2, column 3",
+    "custom_comments": [],
+    "preview": "<weapondatas>\r\n\t<? 栗色の木製ビリヤードキュー >\r\n\t<weapon>\r\n\t\t<nm>01A</nm>\r\n\t\t<an>1</an>\r\n\t\t<pt>WOOD</pt>\r\n\t\t<hd>W</hd>\r\n\t\t<fp>1.15,-0.35,-5</fp>\r\n\t\t<fr>0,180,0</fr>\r\n\t\t<bp>1.15,-0.35,0.82</bp>\r\n\t\t<br>0,180,0</br>\r\n\t\t<cp>3.9,6,-0.3</cp>\r\n\t\t<cr>-90,0,0</cr>\r\n\t\t<dp>3.9,0.18,-0.3</dp>\r\n\t\t<dr>-90,0,0</dr>\r\n\t</weapon>\r\n\r\n\t<? 汚い茶色の木製ビリヤードキュー >\r\n\t<weapon>\r\n\t\t<nm>01B</nm>\r\n\t\t<an>1</an>\r\n\t\t<pt>WOOD</pt>\r\n\t\t<hd>W</hd>\r\n\t\t<fp>1.15,-0.35,-5</fp>\r\n\t\t<fr>0,180,0</fr>\r\n\t\t<bp>1.15,-0.35,0.82</bp>\r\n\t\t<br>0,180,0</br>\r\n\t\t<cp>4,6,-0.3</cp>\r\n\t\t<cr>-90,0,0</cr>\r\n\t\t<dp>3.9,0.18,-0.3</dp>\r\n\t\t<dr>-90,0,0</dr>\r\n\t</weapon>\r\n\r\n\t<? 木製の取っ手のシャベル >\r\n\t<weapon>\r\n\t\t<nm>02A</nm>\r\n\t\t<an>2</an>\r\n\t\t<pt>NONE</pt>\r\n\t\t<hd>W</hd>\r\n\t\t<fp>1.2,-0.3,-3.3</fp>\r\n\t\t<fr>0,180,60</fr>\r\n\t\t<bp>0.32,1.3,-1.68</bp>\r\n\t\t<br>-7,210,-5</br>\r\n\t\t<cp>4.6,3.8,-0.2</cp>\r\n\t\t<cr>-75,90,0</cr>\r\n\t\t<dp>4,2.5,1.5</dp>\r\n\t\t<dr>-100,185,0</dr>\r\n\t</weapon>\r\n\r\n\t<? 汚い木製取っ手のシャベル >\r\n\t<weapon>\r\n\t\t<nm>02B</nm>\r\n\t\t<an>2</an>\r\n\t\t<pt>NONE</pt>\r\n\t\t<hd>W</hd>\r\n\t\t<fp>1.2,-0.3,-3.3</fp>\r\n\t\t<fr>0,180,60</fr>\r\n\t\t<bp>0.32,1.3,-1.68</bp>\r\n\t\t<br>-7,210,-5</br>\r\n\t\t<cp>4.6,3.8,-0.2</cp>\r\n\t\t<cr>-75,90,0</cr>\r\n\t\t<dp>4,2.5,1.5</dp>\r\n\t\t<dr>-100,185,0</dr>\r\n\t</weapon>\r\n\r\n\t<? 木製ほうき >\r\n\t<weapon>\r\n\t\t<nm>03A</nm>\r\n\t\t<an>3</an>\r\n\t\t<pt>WOOD</pt>\r\n\t\t<hd>W</hd>\r\n\t\t<fp>1.1,-0.4,-4.3</fp>\r\n\t\t<fr>-170,2,0</fr>\r\n\t\t<bp>1.25,-0.6,0.91</bp>\r\n\t\t<br>-173.5,2,0</br>\r\n\t\t<cp>3.6,4.5,-0.4</cp>\r\n\t\t<cr>-85,60,0</cr>\r\n\t\t<dp>3.85,-0.7,-0.29</dp>\r\n\t\t<dr>-89,60,0</dr>\r\n\t</weapon>\r\n\r\n\t<? 黒い木製ほうき >\r\n\t<weapon>\r\n\t\t<"
+  },
+  {
+    "file": "SCREENS/ECREENS.VIV.contents/screens/feflow.xml",
+    "size": 26988,
+    "sha256": "56316affe9a26f9fd33a004f15db9cad181f76493fb64df8d0fb4187272be61c",
+    "error": "not well-formed (invalid token): line 2, column 6",
+    "custom_comments": [
+      "<? This is the screens flow database ?>",
+      "<? transition types?>",
+      "<? kSwap=0 ?>",
+      "<? kPanUp=1 ?>",
+      "<? kPanDown=2 ?>",
+      "<? kDoorZoomIn=3 ?>",
+      "<? 0.intMain/preStart ?>",
+      "<? 1.intMain/mainMenu ?>",
+      "<? 2.battle/cmtype ?>",
+      "<? 3.battle/chooseF2 ?>",
+      "<? 4.battle/chsVenue ?>",
+      "<? 5.battle/oldMLoad ?>",
+      "<? 6.story/charDec ?>",
+      "<? 7.story/sketch ?>",
+      "<? 8.story/storyID ?>"
+    ],
+    "preview": "<feflow>\r\n    <? This is the screens flow database ?>\r\n\t<? transition types?>\r\n\t<? kSwap=0 ?>\r\n\t<? kPanUp=1 ?>\r\n\t<? kPanDown=2 ?>\r\n\t<? kDoorZoomIn=3 ?>\r\n\r\n\t<screen>\r\n\t\t<name>xHead</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t<screen>\r\n\t\t<name>pageHead</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t<screen>\r\n\t\t<name>trans/t1</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\r\n\t<screen>\r\n\t\t<name>trans/empty2</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t\r\n\t<screen>\r\n\t\t<name>trans/empty</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\r\n\t<screen>\r\n\t\t<name>intMain/message</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t\r\n\t<screen>\r\n\t\t<name>memoryCard/memory</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t\r\n\r\n\t<? 0.intMain/preStart ?>\r\n\t<screen>\r\n\t\t<name>intMain/preStart</name>\r\n\t\t<priority>20</priority>\r\n\t\t<transtionlist>\r\n\t\t\t<count>1</count>\r\n\t\t\t<transition>\r\n\t\t\t\t<to>intMain/mainMenu</to>\r\n\t\t\t\t<between>trans/t1</between>\r\n\t\t\t\t<userdata>2514</userdata>\r\n\t\t\t\t<type>2</type>\r\n\t\t\t\t<class>0</class>\r\n\t\t\t</transition>\r\n\t\t</transtionlist>\r\n\t</screen>\r\n\r\n\t<? 1.intMain/mainMenu ?>\r\n\t<screen>\r\n\t\t<name>intMain/mainMenu</name> \r\n\t\t<priority>20</priority>\r\n\t\t<transtionlist>\r\n\t\t\t<count>9</count>\r\n\t\t\t<transition>\r\n\t\t\t\t<to>intMain/preStart</to>\r\n\t\t\t\t<between>trans/t1</between>\r\n\t\t\t\t<userdata>2514</userdata>\r\n\t\t\t\t<type>1</type>\r\n\t\t\t\t<class>0</class>\r\n\t\t\t</transition>\r\n\r\n\t\t\t<transition>\r\n\t\t\t\t<to>battle/cmtype</to>\r\n\t\t\t\t<between>trans/empty</between>\r\n\t\t\t\t<userdata>0</userdata>\r\n\t\t\t\t<type>3</type>\r\n\t\t\t\t<c"
+  },
+  {
+    "file": "SCREENS/SCREENS.VIV.contents/screens/feflow.xml",
+    "size": 26988,
+    "sha256": "56316affe9a26f9fd33a004f15db9cad181f76493fb64df8d0fb4187272be61c",
+    "error": "not well-formed (invalid token): line 2, column 6",
+    "custom_comments": [
+      "<? This is the screens flow database ?>",
+      "<? transition types?>",
+      "<? kSwap=0 ?>",
+      "<? kPanUp=1 ?>",
+      "<? kPanDown=2 ?>",
+      "<? kDoorZoomIn=3 ?>",
+      "<? 0.intMain/preStart ?>",
+      "<? 1.intMain/mainMenu ?>",
+      "<? 2.battle/cmtype ?>",
+      "<? 3.battle/chooseF2 ?>",
+      "<? 4.battle/chsVenue ?>",
+      "<? 5.battle/oldMLoad ?>",
+      "<? 6.story/charDec ?>",
+      "<? 7.story/sketch ?>",
+      "<? 8.story/storyID ?>"
+    ],
+    "preview": "<feflow>\r\n    <? This is the screens flow database ?>\r\n\t<? transition types?>\r\n\t<? kSwap=0 ?>\r\n\t<? kPanUp=1 ?>\r\n\t<? kPanDown=2 ?>\r\n\t<? kDoorZoomIn=3 ?>\r\n\r\n\t<screen>\r\n\t\t<name>xHead</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t<screen>\r\n\t\t<name>pageHead</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t<screen>\r\n\t\t<name>trans/t1</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\r\n\t<screen>\r\n\t\t<name>trans/empty2</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t\r\n\t<screen>\r\n\t\t<name>trans/empty</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\r\n\t<screen>\r\n\t\t<name>intMain/message</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t\r\n\t<screen>\r\n\t\t<name>memoryCard/memory</name>\r\n\t\t<priority>1</priority>\r\n\t</screen>\r\n\t\r\n\r\n\t<? 0.intMain/preStart ?>\r\n\t<screen>\r\n\t\t<name>intMain/preStart</name>\r\n\t\t<priority>20</priority>\r\n\t\t<transtionlist>\r\n\t\t\t<count>1</count>\r\n\t\t\t<transition>\r\n\t\t\t\t<to>intMain/mainMenu</to>\r\n\t\t\t\t<between>trans/t1</between>\r\n\t\t\t\t<userdata>2514</userdata>\r\n\t\t\t\t<type>2</type>\r\n\t\t\t\t<class>0</class>\r\n\t\t\t</transition>\r\n\t\t</transtionlist>\r\n\t</screen>\r\n\r\n\t<? 1.intMain/mainMenu ?>\r\n\t<screen>\r\n\t\t<name>intMain/mainMenu</name> \r\n\t\t<priority>20</priority>\r\n\t\t<transtionlist>\r\n\t\t\t<count>9</count>\r\n\t\t\t<transition>\r\n\t\t\t\t<to>intMain/preStart</to>\r\n\t\t\t\t<between>trans/t1</between>\r\n\t\t\t\t<userdata>2514</userdata>\r\n\t\t\t\t<type>1</type>\r\n\t\t\t\t<class>0</class>\r\n\t\t\t</transition>\r\n\r\n\t\t\t<transition>\r\n\t\t\t\t<to>battle/cmtype</to>\r\n\t\t\t\t<between>trans/empty</between>\r\n\t\t\t\t<userdata>0</userdata>\r\n\t\t\t\t<type>3</type>\r\n\t\t\t\t<c"
+  }
+]

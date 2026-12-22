@@ -1,0 +1,5144 @@
+{
+  "files_checked": 23,
+  "decoded_ok": 23,
+  "shps_ok": 23,
+  "total_entries": 324,
+  "total_pl_blocks": 324,
+  "samples": [
+    {
+      "file": "V2CP_541_0002_A01_01.ssh",
+      "source_size": 9775,
+      "refpack_expected": 15248,
+      "decoded_size": 15248,
+      "compressed_sha256": "19159b28c92d6bac5c8409ccb228470ae48228b52924da835620fce13a5620d3",
+      "decoded_sha256": "e6465fee2164689ad7b229c58ec4ae76278902dc44eb3ddf86398f92adf95929",
+      "refpack_consumed": 9775,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053903b00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_541_0002_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_541_0003_A01_01.ssh",
+      "source_size": 9806,
+      "refpack_expected": 15248,
+      "decoded_size": 15248,
+      "compressed_sha256": "11ee704d945e0927075d45c63149b45ec5a814ebd721e50cdf8aeb7f9d45da7f",
+      "decoded_sha256": "df8ebb020f33ce37e095037bd868eea4509cc1396426132367c518ee4fe0ffa3",
+      "refpack_consumed": 9806,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053903b00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_541_0003_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_541_0004_A01_01.ssh",
+      "source_size": 9797,
+      "refpack_expected": 15248,
+      "decoded_size": 15248,
+      "compressed_sha256": "25e3adf886b8e193a6241e3ff2e8234cbd1934ecb4119d25822868d7bce1f188",
+      "decoded_sha256": "cadf537652d035c15772f545a1983dfbf75068d4bff6c761281fbecf2ea3774d",
+      "refpack_consumed": 9797,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053903b00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_541_0004_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_541_0005_A01_01.ssh",
+      "source_size": 9858,
+      "refpack_expected": 15248,
+      "decoded_size": 15248,
+      "compressed_sha256": "bcc38b84cc9cc0221d685e3b819b62db57c64a67636255570da01547dede9877",
+      "decoded_sha256": "105ea98ae2b033b9ba0e2af5120ed1b9e9593998adc2d85c3f0913fa4f97c7f7",
+      "refpack_consumed": 9858,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053903b00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_541_0005_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_541_0006_A01_01.ssh",
+      "source_size": 9833,
+      "refpack_expected": 15248,
+      "decoded_size": 15248,
+      "compressed_sha256": "a4ca18940d0f28b4cc86e5b90b7985c0a3a7481b794b86aa09a25016645e1497",
+      "decoded_sha256": "8d0ebc417f428c5092a6c6e8112a4cd3d6231b95db7fa5e76f70410df45c9601",
+      "refpack_consumed": 9833,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053903b00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_541_0006_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13936,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13936,
+          "valid_offset": true,
+          "end": 15248,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_551_0001_A01_01.ssh",
+      "source_size": 23573,
+      "refpack_expected": 55440,
+      "decoded_size": 55440,
+      "compressed_sha256": "a504258db06077187d88ef595a8bb65a1bf9a13b0882de7eff5832d593cae3ca",
+      "decoded_sha256": "7297c18d165ece2ff546838a60ad17d7f3bbdb6e6740f23d66db59b5f44ac660",
+      "refpack_consumed": 23573,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "5348505390d800002500000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_551_0001_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 37,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 36,
+      "pl_blocks": 36,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_551_0002_A01_01.ssh",
+      "source_size": 23628,
+      "refpack_expected": 55440,
+      "decoded_size": 55440,
+      "compressed_sha256": "c2bf0f1e4da60ebef7cfe9c1f5462a382ba308547957a1069de11ce2334574f7",
+      "decoded_sha256": "6a92f00435f921356b0f44bd1c8b6cd2614581cb237b843609bb72d9690c6a0b",
+      "refpack_consumed": 23628,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "5348505390d800002500000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_551_0002_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 37,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 36,
+      "pl_blocks": 36,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_551_0003_A01_01.ssh",
+      "source_size": 23858,
+      "refpack_expected": 55440,
+      "decoded_size": 55440,
+      "compressed_sha256": "6cb332351c3804a52bef3ee53b85682fc907bdad0cb4b5a1fa8be11949c6a4a4",
+      "decoded_sha256": "7dae4b524c5b1e243cab46d377eba1dd94674c706e9e7271d9a84cfa2fe28401",
+      "refpack_consumed": 23858,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "5348505390d800002500000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_551_0003_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 37,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 36,
+      "pl_blocks": 36,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_551_0004_A01_01.ssh",
+      "source_size": 24067,
+      "refpack_expected": 55440,
+      "decoded_size": 55440,
+      "compressed_sha256": "3a0a2181a0d5b9b490781cfc1b623e6438a32eb890f1fcc1debd26542dd0c35d",
+      "decoded_sha256": "2a1837316d7a93d43400de8aebac9d1ebd6c58c78a74ef90e44e3406ee4aa3a4",
+      "refpack_consumed": 24067,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "5348505390d800002500000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_551_0004_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 37,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 36,
+      "pl_blocks": 36,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_551_0005_A01_01.ssh",
+      "source_size": 23420,
+      "refpack_expected": 55440,
+      "decoded_size": 55440,
+      "compressed_sha256": "542a2f809ae62c98a212f013c8d296639e68e24d010ca6223d38e3bd6c5cbd19",
+      "decoded_sha256": "496358de51a3c7b5f44014bf515b4656c5ec0f174c4a01b1f4a5b0cb09a1c4d7",
+      "refpack_consumed": 23420,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "5348505390d800002500000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_551_0005_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 37,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 36,
+      "pl_blocks": 36,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 4848,
+          "valid_offset": true,
+          "end": 6256,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 6256,
+          "valid_offset": true,
+          "end": 7664,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 7664,
+          "valid_offset": true,
+          "end": 9072,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 9072,
+          "valid_offset": true,
+          "end": 10480,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 10480,
+          "valid_offset": true,
+          "end": 11888,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 11888,
+          "valid_offset": true,
+          "end": 13296,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 13296,
+          "valid_offset": true,
+          "end": 14704,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 14704,
+          "valid_offset": true,
+          "end": 16112,
+          "size": 1408
+        },
+        {
+          "name": "pl09",
+          "offset": 16112,
+          "valid_offset": true,
+          "end": 17520,
+          "size": 1408
+        },
+        {
+          "name": "pl10",
+          "offset": 17520,
+          "valid_offset": true,
+          "end": 18928,
+          "size": 1408
+        },
+        {
+          "name": "pl11",
+          "offset": 18928,
+          "valid_offset": true,
+          "end": 20336,
+          "size": 1408
+        },
+        {
+          "name": "pl12",
+          "offset": 20336,
+          "valid_offset": true,
+          "end": 21744,
+          "size": 1408
+        },
+        {
+          "name": "pl13",
+          "offset": 21744,
+          "valid_offset": true,
+          "end": 23152,
+          "size": 1408
+        },
+        {
+          "name": "pl14",
+          "offset": 23152,
+          "valid_offset": true,
+          "end": 24560,
+          "size": 1408
+        },
+        {
+          "name": "pl15",
+          "offset": 24560,
+          "valid_offset": true,
+          "end": 25968,
+          "size": 1408
+        },
+        {
+          "name": "pl16",
+          "offset": 25968,
+          "valid_offset": true,
+          "end": 27376,
+          "size": 1408
+        },
+        {
+          "name": "pl17",
+          "offset": 27376,
+          "valid_offset": true,
+          "end": 28784,
+          "size": 1408
+        },
+        {
+          "name": "pl18",
+          "offset": 28784,
+          "valid_offset": true,
+          "end": 30192,
+          "size": 1408
+        },
+        {
+          "name": "pl19",
+          "offset": 30192,
+          "valid_offset": true,
+          "end": 31600,
+          "size": 1408
+        },
+        {
+          "name": "pl20",
+          "offset": 31600,
+          "valid_offset": true,
+          "end": 33008,
+          "size": 1408
+        },
+        {
+          "name": "pl21",
+          "offset": 33008,
+          "valid_offset": true,
+          "end": 34416,
+          "size": 1408
+        },
+        {
+          "name": "pl22",
+          "offset": 34416,
+          "valid_offset": true,
+          "end": 35824,
+          "size": 1408
+        },
+        {
+          "name": "pl23",
+          "offset": 35824,
+          "valid_offset": true,
+          "end": 37232,
+          "size": 1408
+        },
+        {
+          "name": "pl24",
+          "offset": 37232,
+          "valid_offset": true,
+          "end": 38640,
+          "size": 1408
+        },
+        {
+          "name": "pl25",
+          "offset": 38640,
+          "valid_offset": true,
+          "end": 40048,
+          "size": 1408
+        },
+        {
+          "name": "pl26",
+          "offset": 40048,
+          "valid_offset": true,
+          "end": 41456,
+          "size": 1408
+        },
+        {
+          "name": "pl27",
+          "offset": 41456,
+          "valid_offset": true,
+          "end": 42864,
+          "size": 1408
+        },
+        {
+          "name": "pl28",
+          "offset": 42864,
+          "valid_offset": true,
+          "end": 44272,
+          "size": 1408
+        },
+        {
+          "name": "pl29",
+          "offset": 44272,
+          "valid_offset": true,
+          "end": 45680,
+          "size": 1408
+        },
+        {
+          "name": "pl30",
+          "offset": 45680,
+          "valid_offset": true,
+          "end": 47088,
+          "size": 1408
+        },
+        {
+          "name": "pl31",
+          "offset": 47088,
+          "valid_offset": true,
+          "end": 48496,
+          "size": 1408
+        },
+        {
+          "name": "pl32",
+          "offset": 48496,
+          "valid_offset": true,
+          "end": 49904,
+          "size": 1408
+        },
+        {
+          "name": "pl33",
+          "offset": 49904,
+          "valid_offset": true,
+          "end": 51312,
+          "size": 1408
+        },
+        {
+          "name": "pl34",
+          "offset": 51312,
+          "valid_offset": true,
+          "end": 52720,
+          "size": 1408
+        },
+        {
+          "name": "pl35",
+          "offset": 52720,
+          "valid_offset": true,
+          "end": 54128,
+          "size": 1408
+        },
+        {
+          "name": "pl36",
+          "offset": 54128,
+          "valid_offset": true,
+          "end": 55440,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_561_0002_A01_01.ssh",
+      "source_size": 9677,
+      "refpack_expected": 14864,
+      "decoded_size": 14864,
+      "compressed_sha256": "7591e25bb8b89a5e90941e0f2b9fbf1674374e5d6616f72dd36d460c1f3644f3",
+      "decoded_sha256": "e43eb1474190ce5c620c16f68cc40deb4f88a616acef5d5dc73c998a7721eda9",
+      "refpack_consumed": 9677,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103a00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_561_0002_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_561_0003_A01_01.ssh",
+      "source_size": 9664,
+      "refpack_expected": 14864,
+      "decoded_size": 14864,
+      "compressed_sha256": "bd3ba934ac8bb87d03425be98b626e80f32869e41c2c9c170312798d8735240e",
+      "decoded_sha256": "116380f320191e7c8a8ba589ea53ac3131d3e4c8a06ef73bd1fe64e5d022a7b6",
+      "refpack_consumed": 9664,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103a00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_561_0003_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_561_0004_A01_01.ssh",
+      "source_size": 9590,
+      "refpack_expected": 14864,
+      "decoded_size": 14864,
+      "compressed_sha256": "0582a48d80959ff125afacee75bb27a905c1e0234b59a1b0db4833b48f917d80",
+      "decoded_sha256": "ff88e3ee930475bab76464c172825f9af27fb1c40e6746c6f2e40c2a4e5071ce",
+      "refpack_consumed": 9590,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103a00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_561_0004_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_561_0005_A01_01.ssh",
+      "source_size": 9641,
+      "refpack_expected": 14864,
+      "decoded_size": 14864,
+      "compressed_sha256": "15c75e6ebc539d1f7ae116f7f1afc073da26410fd881a0eb40d532bc43b24e79",
+      "decoded_sha256": "f2261591013e2f1ce03f81881c366c007ad837e878294021aff0018c3576d6db",
+      "refpack_consumed": 9641,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103a00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_561_0005_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_561_0006_A01_01.ssh",
+      "source_size": 9634,
+      "refpack_expected": 14864,
+      "decoded_size": 14864,
+      "compressed_sha256": "d2b31b37f8fba1d203603076b75fcf62a5875c2c8ec630c3d22b406ebd201ff4",
+      "decoded_sha256": "d65eb10c2837d118cefce1cf25a756914b530c0e084b7f07e15e310c6007de8b",
+      "refpack_consumed": 9634,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103a00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_561_0006_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_571_0002_A01_01.ssh",
+      "source_size": 8748,
+      "refpack_expected": 13840,
+      "decoded_size": 13840,
+      "compressed_sha256": "cd41aff86fe80644b423a78fd71c601a1d17d2ff93fdec6d5f05d062a7fc3a73",
+      "decoded_sha256": "a5f0df71ae95255f703e6dfdf6f1abcba2e2f36ab7d34fa9ffb9c233dc368e79",
+      "refpack_consumed": 8748,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103600000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_571_0002_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_571_0003_A01_01.ssh",
+      "source_size": 8729,
+      "refpack_expected": 13840,
+      "decoded_size": 13840,
+      "compressed_sha256": "ee16d2f4e852209a70088b9a447b5b84f9e51534a9892d80f5c94927003353eb",
+      "decoded_sha256": "2e9385cd50ce416be3d498fdb495e446bd4df1d5b8a92b5c2479fd369ee67ebf",
+      "refpack_consumed": 8729,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103600000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_571_0003_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_571_0004_A01_01.ssh",
+      "source_size": 8767,
+      "refpack_expected": 13840,
+      "decoded_size": 13840,
+      "compressed_sha256": "d91bf2009864938b2385231cb249f89925a4d7f66c58418abc3c15f04663aa81",
+      "decoded_sha256": "c28fe53620fe16085d4870568392947600da767dbc3d82f5f62892fdb87c26a9",
+      "refpack_consumed": 8767,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103600000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_571_0004_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_571_0005_A01_01.ssh",
+      "source_size": 8741,
+      "refpack_expected": 13840,
+      "decoded_size": 13840,
+      "compressed_sha256": "36200339cd25f9e116a088114251138bfc662a341af27dbfc35289b3931ecdd1",
+      "decoded_sha256": "72b3f52aa8ba5db49f3e5b7934c716702037f4123a4a97c36c4fdb044ee2a859",
+      "refpack_consumed": 8741,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103600000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_571_0005_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_571_0006_A01_01.ssh",
+      "source_size": 8759,
+      "refpack_expected": 13840,
+      "decoded_size": 13840,
+      "compressed_sha256": "aa77480a476ed1dae42294d759741e6f031225da03906f143db9bb7f70283144",
+      "decoded_sha256": "b4150724ffb96d1ab180c47ae1a3b4d0258eb333d828bd03eb9b535a60d802a0",
+      "refpack_consumed": 8759,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103600000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_571_0006_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 2672,
+          "valid_offset": true,
+          "end": 4080,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 4080,
+          "valid_offset": true,
+          "end": 5488,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 5488,
+          "valid_offset": true,
+          "end": 6896,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 6896,
+          "valid_offset": true,
+          "end": 8304,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 8304,
+          "valid_offset": true,
+          "end": 9712,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 9712,
+          "valid_offset": true,
+          "end": 11120,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 11120,
+          "valid_offset": true,
+          "end": 12528,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 12528,
+          "valid_offset": true,
+          "end": 13840,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_581_0003_A01_01.ssh",
+      "source_size": 9711,
+      "refpack_expected": 14864,
+      "decoded_size": 14864,
+      "compressed_sha256": "27e67eee89cafd6a38ae439cb22f8ecd8d10355d5a03d2d4fd99a7742f81fce6",
+      "decoded_sha256": "d9720ecc2ab273b9bc3e5f3b4c9916c35a3b309fa26cb34bbe26f759a266ed32",
+      "refpack_consumed": 9711,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103a00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_581_0003_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_581_0005_A01_01.ssh",
+      "source_size": 9712,
+      "refpack_expected": 14864,
+      "decoded_size": 14864,
+      "compressed_sha256": "ee62d9b93cce91084d722c4b36275fb77df7dfe4bfbaa5deb4697d80171edf06",
+      "decoded_sha256": "35e3d3aa543576b74e18cc020bb1ae1bae80a5cc372f566d2ce519d08a1108c0",
+      "refpack_consumed": 9712,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103a00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_581_0005_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        }
+      ]
+    },
+    {
+      "file": "V2CP_581_0007_A01_01.ssh",
+      "source_size": 9721,
+      "refpack_expected": 14864,
+      "decoded_size": 14864,
+      "compressed_sha256": "c951b548506266a74c2a77be089623b636537256d08dfc95eb3a9a9e712f8994",
+      "decoded_sha256": "e29769a39f03122782cc59ddd3c6decb86a5ff072635b66007248f63062f3e9f",
+      "refpack_consumed": 9721,
+      "refpack_trailing": 0,
+      "decoded_signature": "SHPS",
+      "decoded_first16": "53485053103a00000900000047333539",
+      "decoded_path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_581_0007_A01_01.SHPS.decoded",
+      "status": "SHPS_DIRECTORY_PARTIAL",
+      "directory_count": 9,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "valid_offset": false
+        }
+      ],
+      "valid_entries": 8,
+      "pl_blocks": 8,
+      "pl_details": [
+        {
+          "name": "pl01",
+          "offset": 3696,
+          "valid_offset": true,
+          "end": 5104,
+          "size": 1408
+        },
+        {
+          "name": "pl02",
+          "offset": 5104,
+          "valid_offset": true,
+          "end": 6512,
+          "size": 1408
+        },
+        {
+          "name": "pl03",
+          "offset": 6512,
+          "valid_offset": true,
+          "end": 7920,
+          "size": 1408
+        },
+        {
+          "name": "pl04",
+          "offset": 7920,
+          "valid_offset": true,
+          "end": 9328,
+          "size": 1408
+        },
+        {
+          "name": "pl05",
+          "offset": 9328,
+          "valid_offset": true,
+          "end": 10736,
+          "size": 1408
+        },
+        {
+          "name": "pl06",
+          "offset": 10736,
+          "valid_offset": true,
+          "end": 12144,
+          "size": 1408
+        },
+        {
+          "name": "pl07",
+          "offset": 12144,
+          "valid_offset": true,
+          "end": 13552,
+          "size": 1408
+        },
+        {
+          "name": "pl08",
+          "offset": 13552,
+          "valid_offset": true,
+          "end": 14864,
+          "size": 1312
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

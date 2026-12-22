@@ -1,0 +1,3008 @@
+[
+  {
+    "file": "V2CP_541_0002_A01_01.SHPS.decoded",
+    "size": 15248,
+    "header24": "53485053903b000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13936,
+        "offset_hex": "0x00003670",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_541_0003_A01_01.SHPS.decoded",
+    "size": 15248,
+    "header24": "53485053903b000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13936,
+        "offset_hex": "0x00003670",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_541_0004_A01_01.SHPS.decoded",
+    "size": 15248,
+    "header24": "53485053903b000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13936,
+        "offset_hex": "0x00003670",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_541_0005_A01_01.SHPS.decoded",
+    "size": 15248,
+    "header24": "53485053903b000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13936,
+        "offset_hex": "0x00003670",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_541_0006_A01_01.SHPS.decoded",
+    "size": 15248,
+    "header24": "53485053903b000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13936,
+        "offset_hex": "0x00003670",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_551_0001_A01_01.SHPS.decoded",
+    "size": 55440,
+    "header24": "5348505390d8000025000000473335393030303070010000",
+    "directory_count": 37,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4848,
+        "offset_hex": "0x000012F0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 6256,
+        "offset_hex": "0x00001870",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 7664,
+        "offset_hex": "0x00001DF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 9072,
+        "offset_hex": "0x00002370",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 10480,
+        "offset_hex": "0x000028F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11888,
+        "offset_hex": "0x00002E70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 13296,
+        "offset_hex": "0x000033F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 14704,
+        "offset_hex": "0x00003970",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "706c3039",
+        "name_ascii": "pl09",
+        "offset": 16112,
+        "offset_hex": "0x00003EF0",
+        "valid": true
+      },
+      {
+        "index": 9,
+        "name_hex": "706c3130",
+        "name_ascii": "pl10",
+        "offset": 17520,
+        "offset_hex": "0x00004470",
+        "valid": true
+      },
+      {
+        "index": 10,
+        "name_hex": "706c3131",
+        "name_ascii": "pl11",
+        "offset": 18928,
+        "offset_hex": "0x000049F0",
+        "valid": true
+      },
+      {
+        "index": 11,
+        "name_hex": "706c3132",
+        "name_ascii": "pl12",
+        "offset": 20336,
+        "offset_hex": "0x00004F70",
+        "valid": true
+      },
+      {
+        "index": 12,
+        "name_hex": "706c3133",
+        "name_ascii": "pl13",
+        "offset": 21744,
+        "offset_hex": "0x000054F0",
+        "valid": true
+      },
+      {
+        "index": 13,
+        "name_hex": "706c3134",
+        "name_ascii": "pl14",
+        "offset": 23152,
+        "offset_hex": "0x00005A70",
+        "valid": true
+      },
+      {
+        "index": 14,
+        "name_hex": "706c3135",
+        "name_ascii": "pl15",
+        "offset": 24560,
+        "offset_hex": "0x00005FF0",
+        "valid": true
+      },
+      {
+        "index": 15,
+        "name_hex": "706c3136",
+        "name_ascii": "pl16",
+        "offset": 25968,
+        "offset_hex": "0x00006570",
+        "valid": true
+      },
+      {
+        "index": 16,
+        "name_hex": "706c3137",
+        "name_ascii": "pl17",
+        "offset": 27376,
+        "offset_hex": "0x00006AF0",
+        "valid": true
+      },
+      {
+        "index": 17,
+        "name_hex": "706c3138",
+        "name_ascii": "pl18",
+        "offset": 28784,
+        "offset_hex": "0x00007070",
+        "valid": true
+      },
+      {
+        "index": 18,
+        "name_hex": "706c3139",
+        "name_ascii": "pl19",
+        "offset": 30192,
+        "offset_hex": "0x000075F0",
+        "valid": true
+      },
+      {
+        "index": 19,
+        "name_hex": "706c3230",
+        "name_ascii": "pl20",
+        "offset": 31600,
+        "offset_hex": "0x00007B70",
+        "valid": true
+      },
+      {
+        "index": 20,
+        "name_hex": "706c3231",
+        "name_ascii": "pl21",
+        "offset": 33008,
+        "offset_hex": "0x000080F0",
+        "valid": true
+      },
+      {
+        "index": 21,
+        "name_hex": "706c3232",
+        "name_ascii": "pl22",
+        "offset": 34416,
+        "offset_hex": "0x00008670",
+        "valid": true
+      },
+      {
+        "index": 22,
+        "name_hex": "706c3233",
+        "name_ascii": "pl23",
+        "offset": 35824,
+        "offset_hex": "0x00008BF0",
+        "valid": true
+      },
+      {
+        "index": 23,
+        "name_hex": "706c3234",
+        "name_ascii": "pl24",
+        "offset": 37232,
+        "offset_hex": "0x00009170",
+        "valid": true
+      },
+      {
+        "index": 24,
+        "name_hex": "706c3235",
+        "name_ascii": "pl25",
+        "offset": 38640,
+        "offset_hex": "0x000096F0",
+        "valid": true
+      },
+      {
+        "index": 25,
+        "name_hex": "706c3236",
+        "name_ascii": "pl26",
+        "offset": 40048,
+        "offset_hex": "0x00009C70",
+        "valid": true
+      },
+      {
+        "index": 26,
+        "name_hex": "706c3237",
+        "name_ascii": "pl27",
+        "offset": 41456,
+        "offset_hex": "0x0000A1F0",
+        "valid": true
+      },
+      {
+        "index": 27,
+        "name_hex": "706c3238",
+        "name_ascii": "pl28",
+        "offset": 42864,
+        "offset_hex": "0x0000A770",
+        "valid": true
+      },
+      {
+        "index": 28,
+        "name_hex": "706c3239",
+        "name_ascii": "pl29",
+        "offset": 44272,
+        "offset_hex": "0x0000ACF0",
+        "valid": true
+      },
+      {
+        "index": 29,
+        "name_hex": "706c3330",
+        "name_ascii": "pl30",
+        "offset": 45680,
+        "offset_hex": "0x0000B270",
+        "valid": true
+      },
+      {
+        "index": 30,
+        "name_hex": "706c3331",
+        "name_ascii": "pl31",
+        "offset": 47088,
+        "offset_hex": "0x0000B7F0",
+        "valid": true
+      },
+      {
+        "index": 31,
+        "name_hex": "706c3332",
+        "name_ascii": "pl32",
+        "offset": 48496,
+        "offset_hex": "0x0000BD70",
+        "valid": true
+      },
+      {
+        "index": 32,
+        "name_hex": "706c3333",
+        "name_ascii": "pl33",
+        "offset": 49904,
+        "offset_hex": "0x0000C2F0",
+        "valid": true
+      },
+      {
+        "index": 33,
+        "name_hex": "706c3334",
+        "name_ascii": "pl34",
+        "offset": 51312,
+        "offset_hex": "0x0000C870",
+        "valid": true
+      },
+      {
+        "index": 34,
+        "name_hex": "706c3335",
+        "name_ascii": "pl35",
+        "offset": 52720,
+        "offset_hex": "0x0000CDF0",
+        "valid": true
+      },
+      {
+        "index": 35,
+        "name_hex": "706c3336",
+        "name_ascii": "pl36",
+        "offset": 54128,
+        "offset_hex": "0x0000D370",
+        "valid": true
+      },
+      {
+        "index": 36,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 36,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_551_0002_A01_01.SHPS.decoded",
+    "size": 55440,
+    "header24": "5348505390d8000025000000473335393030303070010000",
+    "directory_count": 37,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4848,
+        "offset_hex": "0x000012F0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 6256,
+        "offset_hex": "0x00001870",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 7664,
+        "offset_hex": "0x00001DF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 9072,
+        "offset_hex": "0x00002370",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 10480,
+        "offset_hex": "0x000028F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11888,
+        "offset_hex": "0x00002E70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 13296,
+        "offset_hex": "0x000033F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 14704,
+        "offset_hex": "0x00003970",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "706c3039",
+        "name_ascii": "pl09",
+        "offset": 16112,
+        "offset_hex": "0x00003EF0",
+        "valid": true
+      },
+      {
+        "index": 9,
+        "name_hex": "706c3130",
+        "name_ascii": "pl10",
+        "offset": 17520,
+        "offset_hex": "0x00004470",
+        "valid": true
+      },
+      {
+        "index": 10,
+        "name_hex": "706c3131",
+        "name_ascii": "pl11",
+        "offset": 18928,
+        "offset_hex": "0x000049F0",
+        "valid": true
+      },
+      {
+        "index": 11,
+        "name_hex": "706c3132",
+        "name_ascii": "pl12",
+        "offset": 20336,
+        "offset_hex": "0x00004F70",
+        "valid": true
+      },
+      {
+        "index": 12,
+        "name_hex": "706c3133",
+        "name_ascii": "pl13",
+        "offset": 21744,
+        "offset_hex": "0x000054F0",
+        "valid": true
+      },
+      {
+        "index": 13,
+        "name_hex": "706c3134",
+        "name_ascii": "pl14",
+        "offset": 23152,
+        "offset_hex": "0x00005A70",
+        "valid": true
+      },
+      {
+        "index": 14,
+        "name_hex": "706c3135",
+        "name_ascii": "pl15",
+        "offset": 24560,
+        "offset_hex": "0x00005FF0",
+        "valid": true
+      },
+      {
+        "index": 15,
+        "name_hex": "706c3136",
+        "name_ascii": "pl16",
+        "offset": 25968,
+        "offset_hex": "0x00006570",
+        "valid": true
+      },
+      {
+        "index": 16,
+        "name_hex": "706c3137",
+        "name_ascii": "pl17",
+        "offset": 27376,
+        "offset_hex": "0x00006AF0",
+        "valid": true
+      },
+      {
+        "index": 17,
+        "name_hex": "706c3138",
+        "name_ascii": "pl18",
+        "offset": 28784,
+        "offset_hex": "0x00007070",
+        "valid": true
+      },
+      {
+        "index": 18,
+        "name_hex": "706c3139",
+        "name_ascii": "pl19",
+        "offset": 30192,
+        "offset_hex": "0x000075F0",
+        "valid": true
+      },
+      {
+        "index": 19,
+        "name_hex": "706c3230",
+        "name_ascii": "pl20",
+        "offset": 31600,
+        "offset_hex": "0x00007B70",
+        "valid": true
+      },
+      {
+        "index": 20,
+        "name_hex": "706c3231",
+        "name_ascii": "pl21",
+        "offset": 33008,
+        "offset_hex": "0x000080F0",
+        "valid": true
+      },
+      {
+        "index": 21,
+        "name_hex": "706c3232",
+        "name_ascii": "pl22",
+        "offset": 34416,
+        "offset_hex": "0x00008670",
+        "valid": true
+      },
+      {
+        "index": 22,
+        "name_hex": "706c3233",
+        "name_ascii": "pl23",
+        "offset": 35824,
+        "offset_hex": "0x00008BF0",
+        "valid": true
+      },
+      {
+        "index": 23,
+        "name_hex": "706c3234",
+        "name_ascii": "pl24",
+        "offset": 37232,
+        "offset_hex": "0x00009170",
+        "valid": true
+      },
+      {
+        "index": 24,
+        "name_hex": "706c3235",
+        "name_ascii": "pl25",
+        "offset": 38640,
+        "offset_hex": "0x000096F0",
+        "valid": true
+      },
+      {
+        "index": 25,
+        "name_hex": "706c3236",
+        "name_ascii": "pl26",
+        "offset": 40048,
+        "offset_hex": "0x00009C70",
+        "valid": true
+      },
+      {
+        "index": 26,
+        "name_hex": "706c3237",
+        "name_ascii": "pl27",
+        "offset": 41456,
+        "offset_hex": "0x0000A1F0",
+        "valid": true
+      },
+      {
+        "index": 27,
+        "name_hex": "706c3238",
+        "name_ascii": "pl28",
+        "offset": 42864,
+        "offset_hex": "0x0000A770",
+        "valid": true
+      },
+      {
+        "index": 28,
+        "name_hex": "706c3239",
+        "name_ascii": "pl29",
+        "offset": 44272,
+        "offset_hex": "0x0000ACF0",
+        "valid": true
+      },
+      {
+        "index": 29,
+        "name_hex": "706c3330",
+        "name_ascii": "pl30",
+        "offset": 45680,
+        "offset_hex": "0x0000B270",
+        "valid": true
+      },
+      {
+        "index": 30,
+        "name_hex": "706c3331",
+        "name_ascii": "pl31",
+        "offset": 47088,
+        "offset_hex": "0x0000B7F0",
+        "valid": true
+      },
+      {
+        "index": 31,
+        "name_hex": "706c3332",
+        "name_ascii": "pl32",
+        "offset": 48496,
+        "offset_hex": "0x0000BD70",
+        "valid": true
+      },
+      {
+        "index": 32,
+        "name_hex": "706c3333",
+        "name_ascii": "pl33",
+        "offset": 49904,
+        "offset_hex": "0x0000C2F0",
+        "valid": true
+      },
+      {
+        "index": 33,
+        "name_hex": "706c3334",
+        "name_ascii": "pl34",
+        "offset": 51312,
+        "offset_hex": "0x0000C870",
+        "valid": true
+      },
+      {
+        "index": 34,
+        "name_hex": "706c3335",
+        "name_ascii": "pl35",
+        "offset": 52720,
+        "offset_hex": "0x0000CDF0",
+        "valid": true
+      },
+      {
+        "index": 35,
+        "name_hex": "706c3336",
+        "name_ascii": "pl36",
+        "offset": 54128,
+        "offset_hex": "0x0000D370",
+        "valid": true
+      },
+      {
+        "index": 36,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 36,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_551_0003_A01_01.SHPS.decoded",
+    "size": 55440,
+    "header24": "5348505390d8000025000000473335393030303070010000",
+    "directory_count": 37,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4848,
+        "offset_hex": "0x000012F0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 6256,
+        "offset_hex": "0x00001870",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 7664,
+        "offset_hex": "0x00001DF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 9072,
+        "offset_hex": "0x00002370",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 10480,
+        "offset_hex": "0x000028F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11888,
+        "offset_hex": "0x00002E70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 13296,
+        "offset_hex": "0x000033F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 14704,
+        "offset_hex": "0x00003970",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "706c3039",
+        "name_ascii": "pl09",
+        "offset": 16112,
+        "offset_hex": "0x00003EF0",
+        "valid": true
+      },
+      {
+        "index": 9,
+        "name_hex": "706c3130",
+        "name_ascii": "pl10",
+        "offset": 17520,
+        "offset_hex": "0x00004470",
+        "valid": true
+      },
+      {
+        "index": 10,
+        "name_hex": "706c3131",
+        "name_ascii": "pl11",
+        "offset": 18928,
+        "offset_hex": "0x000049F0",
+        "valid": true
+      },
+      {
+        "index": 11,
+        "name_hex": "706c3132",
+        "name_ascii": "pl12",
+        "offset": 20336,
+        "offset_hex": "0x00004F70",
+        "valid": true
+      },
+      {
+        "index": 12,
+        "name_hex": "706c3133",
+        "name_ascii": "pl13",
+        "offset": 21744,
+        "offset_hex": "0x000054F0",
+        "valid": true
+      },
+      {
+        "index": 13,
+        "name_hex": "706c3134",
+        "name_ascii": "pl14",
+        "offset": 23152,
+        "offset_hex": "0x00005A70",
+        "valid": true
+      },
+      {
+        "index": 14,
+        "name_hex": "706c3135",
+        "name_ascii": "pl15",
+        "offset": 24560,
+        "offset_hex": "0x00005FF0",
+        "valid": true
+      },
+      {
+        "index": 15,
+        "name_hex": "706c3136",
+        "name_ascii": "pl16",
+        "offset": 25968,
+        "offset_hex": "0x00006570",
+        "valid": true
+      },
+      {
+        "index": 16,
+        "name_hex": "706c3137",
+        "name_ascii": "pl17",
+        "offset": 27376,
+        "offset_hex": "0x00006AF0",
+        "valid": true
+      },
+      {
+        "index": 17,
+        "name_hex": "706c3138",
+        "name_ascii": "pl18",
+        "offset": 28784,
+        "offset_hex": "0x00007070",
+        "valid": true
+      },
+      {
+        "index": 18,
+        "name_hex": "706c3139",
+        "name_ascii": "pl19",
+        "offset": 30192,
+        "offset_hex": "0x000075F0",
+        "valid": true
+      },
+      {
+        "index": 19,
+        "name_hex": "706c3230",
+        "name_ascii": "pl20",
+        "offset": 31600,
+        "offset_hex": "0x00007B70",
+        "valid": true
+      },
+      {
+        "index": 20,
+        "name_hex": "706c3231",
+        "name_ascii": "pl21",
+        "offset": 33008,
+        "offset_hex": "0x000080F0",
+        "valid": true
+      },
+      {
+        "index": 21,
+        "name_hex": "706c3232",
+        "name_ascii": "pl22",
+        "offset": 34416,
+        "offset_hex": "0x00008670",
+        "valid": true
+      },
+      {
+        "index": 22,
+        "name_hex": "706c3233",
+        "name_ascii": "pl23",
+        "offset": 35824,
+        "offset_hex": "0x00008BF0",
+        "valid": true
+      },
+      {
+        "index": 23,
+        "name_hex": "706c3234",
+        "name_ascii": "pl24",
+        "offset": 37232,
+        "offset_hex": "0x00009170",
+        "valid": true
+      },
+      {
+        "index": 24,
+        "name_hex": "706c3235",
+        "name_ascii": "pl25",
+        "offset": 38640,
+        "offset_hex": "0x000096F0",
+        "valid": true
+      },
+      {
+        "index": 25,
+        "name_hex": "706c3236",
+        "name_ascii": "pl26",
+        "offset": 40048,
+        "offset_hex": "0x00009C70",
+        "valid": true
+      },
+      {
+        "index": 26,
+        "name_hex": "706c3237",
+        "name_ascii": "pl27",
+        "offset": 41456,
+        "offset_hex": "0x0000A1F0",
+        "valid": true
+      },
+      {
+        "index": 27,
+        "name_hex": "706c3238",
+        "name_ascii": "pl28",
+        "offset": 42864,
+        "offset_hex": "0x0000A770",
+        "valid": true
+      },
+      {
+        "index": 28,
+        "name_hex": "706c3239",
+        "name_ascii": "pl29",
+        "offset": 44272,
+        "offset_hex": "0x0000ACF0",
+        "valid": true
+      },
+      {
+        "index": 29,
+        "name_hex": "706c3330",
+        "name_ascii": "pl30",
+        "offset": 45680,
+        "offset_hex": "0x0000B270",
+        "valid": true
+      },
+      {
+        "index": 30,
+        "name_hex": "706c3331",
+        "name_ascii": "pl31",
+        "offset": 47088,
+        "offset_hex": "0x0000B7F0",
+        "valid": true
+      },
+      {
+        "index": 31,
+        "name_hex": "706c3332",
+        "name_ascii": "pl32",
+        "offset": 48496,
+        "offset_hex": "0x0000BD70",
+        "valid": true
+      },
+      {
+        "index": 32,
+        "name_hex": "706c3333",
+        "name_ascii": "pl33",
+        "offset": 49904,
+        "offset_hex": "0x0000C2F0",
+        "valid": true
+      },
+      {
+        "index": 33,
+        "name_hex": "706c3334",
+        "name_ascii": "pl34",
+        "offset": 51312,
+        "offset_hex": "0x0000C870",
+        "valid": true
+      },
+      {
+        "index": 34,
+        "name_hex": "706c3335",
+        "name_ascii": "pl35",
+        "offset": 52720,
+        "offset_hex": "0x0000CDF0",
+        "valid": true
+      },
+      {
+        "index": 35,
+        "name_hex": "706c3336",
+        "name_ascii": "pl36",
+        "offset": 54128,
+        "offset_hex": "0x0000D370",
+        "valid": true
+      },
+      {
+        "index": 36,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 36,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_551_0004_A01_01.SHPS.decoded",
+    "size": 55440,
+    "header24": "5348505390d8000025000000473335393030303070010000",
+    "directory_count": 37,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4848,
+        "offset_hex": "0x000012F0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 6256,
+        "offset_hex": "0x00001870",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 7664,
+        "offset_hex": "0x00001DF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 9072,
+        "offset_hex": "0x00002370",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 10480,
+        "offset_hex": "0x000028F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11888,
+        "offset_hex": "0x00002E70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 13296,
+        "offset_hex": "0x000033F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 14704,
+        "offset_hex": "0x00003970",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "706c3039",
+        "name_ascii": "pl09",
+        "offset": 16112,
+        "offset_hex": "0x00003EF0",
+        "valid": true
+      },
+      {
+        "index": 9,
+        "name_hex": "706c3130",
+        "name_ascii": "pl10",
+        "offset": 17520,
+        "offset_hex": "0x00004470",
+        "valid": true
+      },
+      {
+        "index": 10,
+        "name_hex": "706c3131",
+        "name_ascii": "pl11",
+        "offset": 18928,
+        "offset_hex": "0x000049F0",
+        "valid": true
+      },
+      {
+        "index": 11,
+        "name_hex": "706c3132",
+        "name_ascii": "pl12",
+        "offset": 20336,
+        "offset_hex": "0x00004F70",
+        "valid": true
+      },
+      {
+        "index": 12,
+        "name_hex": "706c3133",
+        "name_ascii": "pl13",
+        "offset": 21744,
+        "offset_hex": "0x000054F0",
+        "valid": true
+      },
+      {
+        "index": 13,
+        "name_hex": "706c3134",
+        "name_ascii": "pl14",
+        "offset": 23152,
+        "offset_hex": "0x00005A70",
+        "valid": true
+      },
+      {
+        "index": 14,
+        "name_hex": "706c3135",
+        "name_ascii": "pl15",
+        "offset": 24560,
+        "offset_hex": "0x00005FF0",
+        "valid": true
+      },
+      {
+        "index": 15,
+        "name_hex": "706c3136",
+        "name_ascii": "pl16",
+        "offset": 25968,
+        "offset_hex": "0x00006570",
+        "valid": true
+      },
+      {
+        "index": 16,
+        "name_hex": "706c3137",
+        "name_ascii": "pl17",
+        "offset": 27376,
+        "offset_hex": "0x00006AF0",
+        "valid": true
+      },
+      {
+        "index": 17,
+        "name_hex": "706c3138",
+        "name_ascii": "pl18",
+        "offset": 28784,
+        "offset_hex": "0x00007070",
+        "valid": true
+      },
+      {
+        "index": 18,
+        "name_hex": "706c3139",
+        "name_ascii": "pl19",
+        "offset": 30192,
+        "offset_hex": "0x000075F0",
+        "valid": true
+      },
+      {
+        "index": 19,
+        "name_hex": "706c3230",
+        "name_ascii": "pl20",
+        "offset": 31600,
+        "offset_hex": "0x00007B70",
+        "valid": true
+      },
+      {
+        "index": 20,
+        "name_hex": "706c3231",
+        "name_ascii": "pl21",
+        "offset": 33008,
+        "offset_hex": "0x000080F0",
+        "valid": true
+      },
+      {
+        "index": 21,
+        "name_hex": "706c3232",
+        "name_ascii": "pl22",
+        "offset": 34416,
+        "offset_hex": "0x00008670",
+        "valid": true
+      },
+      {
+        "index": 22,
+        "name_hex": "706c3233",
+        "name_ascii": "pl23",
+        "offset": 35824,
+        "offset_hex": "0x00008BF0",
+        "valid": true
+      },
+      {
+        "index": 23,
+        "name_hex": "706c3234",
+        "name_ascii": "pl24",
+        "offset": 37232,
+        "offset_hex": "0x00009170",
+        "valid": true
+      },
+      {
+        "index": 24,
+        "name_hex": "706c3235",
+        "name_ascii": "pl25",
+        "offset": 38640,
+        "offset_hex": "0x000096F0",
+        "valid": true
+      },
+      {
+        "index": 25,
+        "name_hex": "706c3236",
+        "name_ascii": "pl26",
+        "offset": 40048,
+        "offset_hex": "0x00009C70",
+        "valid": true
+      },
+      {
+        "index": 26,
+        "name_hex": "706c3237",
+        "name_ascii": "pl27",
+        "offset": 41456,
+        "offset_hex": "0x0000A1F0",
+        "valid": true
+      },
+      {
+        "index": 27,
+        "name_hex": "706c3238",
+        "name_ascii": "pl28",
+        "offset": 42864,
+        "offset_hex": "0x0000A770",
+        "valid": true
+      },
+      {
+        "index": 28,
+        "name_hex": "706c3239",
+        "name_ascii": "pl29",
+        "offset": 44272,
+        "offset_hex": "0x0000ACF0",
+        "valid": true
+      },
+      {
+        "index": 29,
+        "name_hex": "706c3330",
+        "name_ascii": "pl30",
+        "offset": 45680,
+        "offset_hex": "0x0000B270",
+        "valid": true
+      },
+      {
+        "index": 30,
+        "name_hex": "706c3331",
+        "name_ascii": "pl31",
+        "offset": 47088,
+        "offset_hex": "0x0000B7F0",
+        "valid": true
+      },
+      {
+        "index": 31,
+        "name_hex": "706c3332",
+        "name_ascii": "pl32",
+        "offset": 48496,
+        "offset_hex": "0x0000BD70",
+        "valid": true
+      },
+      {
+        "index": 32,
+        "name_hex": "706c3333",
+        "name_ascii": "pl33",
+        "offset": 49904,
+        "offset_hex": "0x0000C2F0",
+        "valid": true
+      },
+      {
+        "index": 33,
+        "name_hex": "706c3334",
+        "name_ascii": "pl34",
+        "offset": 51312,
+        "offset_hex": "0x0000C870",
+        "valid": true
+      },
+      {
+        "index": 34,
+        "name_hex": "706c3335",
+        "name_ascii": "pl35",
+        "offset": 52720,
+        "offset_hex": "0x0000CDF0",
+        "valid": true
+      },
+      {
+        "index": 35,
+        "name_hex": "706c3336",
+        "name_ascii": "pl36",
+        "offset": 54128,
+        "offset_hex": "0x0000D370",
+        "valid": true
+      },
+      {
+        "index": 36,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 36,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_551_0005_A01_01.SHPS.decoded",
+    "size": 55440,
+    "header24": "5348505390d8000025000000473335393030303070010000",
+    "directory_count": 37,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 4848,
+        "offset_hex": "0x000012F0",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 6256,
+        "offset_hex": "0x00001870",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 7664,
+        "offset_hex": "0x00001DF0",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 9072,
+        "offset_hex": "0x00002370",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 10480,
+        "offset_hex": "0x000028F0",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 11888,
+        "offset_hex": "0x00002E70",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 13296,
+        "offset_hex": "0x000033F0",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 14704,
+        "offset_hex": "0x00003970",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "706c3039",
+        "name_ascii": "pl09",
+        "offset": 16112,
+        "offset_hex": "0x00003EF0",
+        "valid": true
+      },
+      {
+        "index": 9,
+        "name_hex": "706c3130",
+        "name_ascii": "pl10",
+        "offset": 17520,
+        "offset_hex": "0x00004470",
+        "valid": true
+      },
+      {
+        "index": 10,
+        "name_hex": "706c3131",
+        "name_ascii": "pl11",
+        "offset": 18928,
+        "offset_hex": "0x000049F0",
+        "valid": true
+      },
+      {
+        "index": 11,
+        "name_hex": "706c3132",
+        "name_ascii": "pl12",
+        "offset": 20336,
+        "offset_hex": "0x00004F70",
+        "valid": true
+      },
+      {
+        "index": 12,
+        "name_hex": "706c3133",
+        "name_ascii": "pl13",
+        "offset": 21744,
+        "offset_hex": "0x000054F0",
+        "valid": true
+      },
+      {
+        "index": 13,
+        "name_hex": "706c3134",
+        "name_ascii": "pl14",
+        "offset": 23152,
+        "offset_hex": "0x00005A70",
+        "valid": true
+      },
+      {
+        "index": 14,
+        "name_hex": "706c3135",
+        "name_ascii": "pl15",
+        "offset": 24560,
+        "offset_hex": "0x00005FF0",
+        "valid": true
+      },
+      {
+        "index": 15,
+        "name_hex": "706c3136",
+        "name_ascii": "pl16",
+        "offset": 25968,
+        "offset_hex": "0x00006570",
+        "valid": true
+      },
+      {
+        "index": 16,
+        "name_hex": "706c3137",
+        "name_ascii": "pl17",
+        "offset": 27376,
+        "offset_hex": "0x00006AF0",
+        "valid": true
+      },
+      {
+        "index": 17,
+        "name_hex": "706c3138",
+        "name_ascii": "pl18",
+        "offset": 28784,
+        "offset_hex": "0x00007070",
+        "valid": true
+      },
+      {
+        "index": 18,
+        "name_hex": "706c3139",
+        "name_ascii": "pl19",
+        "offset": 30192,
+        "offset_hex": "0x000075F0",
+        "valid": true
+      },
+      {
+        "index": 19,
+        "name_hex": "706c3230",
+        "name_ascii": "pl20",
+        "offset": 31600,
+        "offset_hex": "0x00007B70",
+        "valid": true
+      },
+      {
+        "index": 20,
+        "name_hex": "706c3231",
+        "name_ascii": "pl21",
+        "offset": 33008,
+        "offset_hex": "0x000080F0",
+        "valid": true
+      },
+      {
+        "index": 21,
+        "name_hex": "706c3232",
+        "name_ascii": "pl22",
+        "offset": 34416,
+        "offset_hex": "0x00008670",
+        "valid": true
+      },
+      {
+        "index": 22,
+        "name_hex": "706c3233",
+        "name_ascii": "pl23",
+        "offset": 35824,
+        "offset_hex": "0x00008BF0",
+        "valid": true
+      },
+      {
+        "index": 23,
+        "name_hex": "706c3234",
+        "name_ascii": "pl24",
+        "offset": 37232,
+        "offset_hex": "0x00009170",
+        "valid": true
+      },
+      {
+        "index": 24,
+        "name_hex": "706c3235",
+        "name_ascii": "pl25",
+        "offset": 38640,
+        "offset_hex": "0x000096F0",
+        "valid": true
+      },
+      {
+        "index": 25,
+        "name_hex": "706c3236",
+        "name_ascii": "pl26",
+        "offset": 40048,
+        "offset_hex": "0x00009C70",
+        "valid": true
+      },
+      {
+        "index": 26,
+        "name_hex": "706c3237",
+        "name_ascii": "pl27",
+        "offset": 41456,
+        "offset_hex": "0x0000A1F0",
+        "valid": true
+      },
+      {
+        "index": 27,
+        "name_hex": "706c3238",
+        "name_ascii": "pl28",
+        "offset": 42864,
+        "offset_hex": "0x0000A770",
+        "valid": true
+      },
+      {
+        "index": 28,
+        "name_hex": "706c3239",
+        "name_ascii": "pl29",
+        "offset": 44272,
+        "offset_hex": "0x0000ACF0",
+        "valid": true
+      },
+      {
+        "index": 29,
+        "name_hex": "706c3330",
+        "name_ascii": "pl30",
+        "offset": 45680,
+        "offset_hex": "0x0000B270",
+        "valid": true
+      },
+      {
+        "index": 30,
+        "name_hex": "706c3331",
+        "name_ascii": "pl31",
+        "offset": 47088,
+        "offset_hex": "0x0000B7F0",
+        "valid": true
+      },
+      {
+        "index": 31,
+        "name_hex": "706c3332",
+        "name_ascii": "pl32",
+        "offset": 48496,
+        "offset_hex": "0x0000BD70",
+        "valid": true
+      },
+      {
+        "index": 32,
+        "name_hex": "706c3333",
+        "name_ascii": "pl33",
+        "offset": 49904,
+        "offset_hex": "0x0000C2F0",
+        "valid": true
+      },
+      {
+        "index": 33,
+        "name_hex": "706c3334",
+        "name_ascii": "pl34",
+        "offset": 51312,
+        "offset_hex": "0x0000C870",
+        "valid": true
+      },
+      {
+        "index": 34,
+        "name_hex": "706c3335",
+        "name_ascii": "pl35",
+        "offset": 52720,
+        "offset_hex": "0x0000CDF0",
+        "valid": true
+      },
+      {
+        "index": 35,
+        "name_hex": "706c3336",
+        "name_ascii": "pl36",
+        "offset": 54128,
+        "offset_hex": "0x0000D370",
+        "valid": true
+      },
+      {
+        "index": 36,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 36,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_561_0002_A01_01.SHPS.decoded",
+    "size": 14864,
+    "header24": "53485053103a000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 3696,
+        "offset_hex": "0x00000E70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5104,
+        "offset_hex": "0x000013F0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6512,
+        "offset_hex": "0x00001970",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 7920,
+        "offset_hex": "0x00001EF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9328,
+        "offset_hex": "0x00002470",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 10736,
+        "offset_hex": "0x000029F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12144,
+        "offset_hex": "0x00002F70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13552,
+        "offset_hex": "0x000034F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_561_0003_A01_01.SHPS.decoded",
+    "size": 14864,
+    "header24": "53485053103a000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 3696,
+        "offset_hex": "0x00000E70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5104,
+        "offset_hex": "0x000013F0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6512,
+        "offset_hex": "0x00001970",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 7920,
+        "offset_hex": "0x00001EF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9328,
+        "offset_hex": "0x00002470",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 10736,
+        "offset_hex": "0x000029F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12144,
+        "offset_hex": "0x00002F70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13552,
+        "offset_hex": "0x000034F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_561_0004_A01_01.SHPS.decoded",
+    "size": 14864,
+    "header24": "53485053103a000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 3696,
+        "offset_hex": "0x00000E70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5104,
+        "offset_hex": "0x000013F0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6512,
+        "offset_hex": "0x00001970",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 7920,
+        "offset_hex": "0x00001EF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9328,
+        "offset_hex": "0x00002470",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 10736,
+        "offset_hex": "0x000029F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12144,
+        "offset_hex": "0x00002F70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13552,
+        "offset_hex": "0x000034F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_561_0005_A01_01.SHPS.decoded",
+    "size": 14864,
+    "header24": "53485053103a000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 3696,
+        "offset_hex": "0x00000E70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5104,
+        "offset_hex": "0x000013F0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6512,
+        "offset_hex": "0x00001970",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 7920,
+        "offset_hex": "0x00001EF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9328,
+        "offset_hex": "0x00002470",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 10736,
+        "offset_hex": "0x000029F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12144,
+        "offset_hex": "0x00002F70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13552,
+        "offset_hex": "0x000034F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_561_0006_A01_01.SHPS.decoded",
+    "size": 14864,
+    "header24": "53485053103a000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 3696,
+        "offset_hex": "0x00000E70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5104,
+        "offset_hex": "0x000013F0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6512,
+        "offset_hex": "0x00001970",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 7920,
+        "offset_hex": "0x00001EF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9328,
+        "offset_hex": "0x00002470",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 10736,
+        "offset_hex": "0x000029F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12144,
+        "offset_hex": "0x00002F70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13552,
+        "offset_hex": "0x000034F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_571_0002_A01_01.SHPS.decoded",
+    "size": 13840,
+    "header24": "534850531036000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 2672,
+        "offset_hex": "0x00000A70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_571_0003_A01_01.SHPS.decoded",
+    "size": 13840,
+    "header24": "534850531036000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 2672,
+        "offset_hex": "0x00000A70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_571_0004_A01_01.SHPS.decoded",
+    "size": 13840,
+    "header24": "534850531036000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 2672,
+        "offset_hex": "0x00000A70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_571_0005_A01_01.SHPS.decoded",
+    "size": 13840,
+    "header24": "534850531036000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 2672,
+        "offset_hex": "0x00000A70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_571_0006_A01_01.SHPS.decoded",
+    "size": 13840,
+    "header24": "534850531036000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 2672,
+        "offset_hex": "0x00000A70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 4080,
+        "offset_hex": "0x00000FF0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 5488,
+        "offset_hex": "0x00001570",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 6896,
+        "offset_hex": "0x00001AF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 8304,
+        "offset_hex": "0x00002070",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 9712,
+        "offset_hex": "0x000025F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 11120,
+        "offset_hex": "0x00002B70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 12528,
+        "offset_hex": "0x000030F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_581_0003_A01_01.SHPS.decoded",
+    "size": 14864,
+    "header24": "53485053103a000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 3696,
+        "offset_hex": "0x00000E70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5104,
+        "offset_hex": "0x000013F0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6512,
+        "offset_hex": "0x00001970",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 7920,
+        "offset_hex": "0x00001EF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9328,
+        "offset_hex": "0x00002470",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 10736,
+        "offset_hex": "0x000029F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12144,
+        "offset_hex": "0x00002F70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13552,
+        "offset_hex": "0x000034F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_581_0005_A01_01.SHPS.decoded",
+    "size": 14864,
+    "header24": "53485053103a000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 3696,
+        "offset_hex": "0x00000E70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5104,
+        "offset_hex": "0x000013F0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6512,
+        "offset_hex": "0x00001970",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 7920,
+        "offset_hex": "0x00001EF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9328,
+        "offset_hex": "0x00002470",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 10736,
+        "offset_hex": "0x000029F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12144,
+        "offset_hex": "0x00002F70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13552,
+        "offset_hex": "0x000034F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  },
+  {
+    "file": "V2CP_581_0007_A01_01.SHPS.decoded",
+    "size": 14864,
+    "header24": "53485053103a000009000000473335393030303070000000",
+    "directory_count": 9,
+    "entries": [
+      {
+        "index": 0,
+        "name_hex": "706c3031",
+        "name_ascii": "pl01",
+        "offset": 3696,
+        "offset_hex": "0x00000E70",
+        "valid": true
+      },
+      {
+        "index": 1,
+        "name_hex": "706c3032",
+        "name_ascii": "pl02",
+        "offset": 5104,
+        "offset_hex": "0x000013F0",
+        "valid": true
+      },
+      {
+        "index": 2,
+        "name_hex": "706c3033",
+        "name_ascii": "pl03",
+        "offset": 6512,
+        "offset_hex": "0x00001970",
+        "valid": true
+      },
+      {
+        "index": 3,
+        "name_hex": "706c3034",
+        "name_ascii": "pl04",
+        "offset": 7920,
+        "offset_hex": "0x00001EF0",
+        "valid": true
+      },
+      {
+        "index": 4,
+        "name_hex": "706c3035",
+        "name_ascii": "pl05",
+        "offset": 9328,
+        "offset_hex": "0x00002470",
+        "valid": true
+      },
+      {
+        "index": 5,
+        "name_hex": "706c3036",
+        "name_ascii": "pl06",
+        "offset": 10736,
+        "offset_hex": "0x000029F0",
+        "valid": true
+      },
+      {
+        "index": 6,
+        "name_hex": "706c3037",
+        "name_ascii": "pl07",
+        "offset": 12144,
+        "offset_hex": "0x00002F70",
+        "valid": true
+      },
+      {
+        "index": 7,
+        "name_hex": "706c3038",
+        "name_ascii": "pl08",
+        "offset": 13552,
+        "offset_hex": "0x000034F0",
+        "valid": true
+      },
+      {
+        "index": 8,
+        "name_hex": "42757920",
+        "name_ascii": "Buy ",
+        "offset": 1398035013,
+        "offset_hex": "0x53545245",
+        "valid": false
+      }
+    ],
+    "valid_count": 8,
+    "invalid_count": 1
+  }
+]

@@ -1,0 +1,354 @@
+[
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0002.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0003.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0076.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0077.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0078.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0079.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0080.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0082.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0083.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0085.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/char0086.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/combs.xml",
+    "error": "not well-formed (invalid token): line 3, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0020.xml",
+    "error": "no element found: line 12, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0023.xml",
+    "error": "no element found: line 12, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1000.xml",
+    "error": "not well-formed (invalid token): line 53, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1004.xml",
+    "error": "not well-formed (invalid token): line 77, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1005.xml",
+    "error": "not well-formed (invalid token): line 61, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0000.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0018.xml",
+    "error": "no element found: line 12, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1001.xml",
+    "error": "not well-formed (invalid token): line 53, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1002.xml",
+    "error": "not well-formed (invalid token): line 69, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1003.xml",
+    "error": "not well-formed (invalid token): line 53, column 10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9999.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9998.xml",
+    "error": "junk after document element: line 3, column 0"
+  },
+  {
+    "file": "ASSETS/NIS.VIV.contents/assets/Team.xml",
+    "error": "junk after document element: line 48, column 0"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_00A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_00A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01B.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01B_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_02A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_02A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_03A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_03A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_04A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_04A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_05A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_05A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_06A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_06A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_07A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_07A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_08A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_08A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09B.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09B_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10B.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10B_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_11A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_11A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12B.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12B_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_13A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_13A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_14A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_14A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_15A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_15A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_16A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_16A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_17A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_17A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_18A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_18A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_19A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_19A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20B.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20B_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_21A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_21A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22B.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22B_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_23A.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_23A_O.xml",
+    "error": "not well-formed (invalid token): line 1, column 2"
+  },
+  {
+    "file": "ASSETS/V2WP.VIV.contents/weapon.xml",
+    "error": "not well-formed (invalid token): line 2, column 3"
+  },
+  {
+    "file": "SCREENS/ECREENS.VIV.contents/screens/feflow.xml",
+    "error": "not well-formed (invalid token): line 2, column 6"
+  },
+  {
+    "file": "SCREENS/SCREENS.VIV.contents/screens/feflow.xml",
+    "error": "not well-formed (invalid token): line 2, column 6"
+  }
+]

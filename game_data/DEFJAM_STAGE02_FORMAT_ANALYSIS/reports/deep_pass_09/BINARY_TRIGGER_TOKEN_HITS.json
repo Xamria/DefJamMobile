@@ -1,0 +1,926 @@
+[
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0000.xml",
+    "offset": 81,
+    "token": "trigger",
+    "context": "522e20312e312062792053554749555241161c3c2f0027e1747269676765725f070f6c6973151009040b000c011565e34f50504845414c54485f4c4553533c2f0814081ee17061"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0002.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0003.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0011.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0012.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0015.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0016.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0017.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e157494e444f573c2f080c0014e1706172616d3e31300e093c2f00"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0018.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a0334656e64e0793e333c190b2f00178840232fc0002e53e0723e0d0afc"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0019.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0022.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0001.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0004.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1003.xml",
+    "offset": 69,
+    "token": "trigger",
+    "context": "0a3c3f464f522045332044454d4f204f4e06154c590017e2747269676765725f6c6973740011151009040b000c011565e1424c415a494e3c2f080c0816e1706172616d3e303c0d"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5005.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5010.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5011.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5018.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5019.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5023.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5029.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e0545241490b0b4e3c2f0013e1706172616d3e303c0d082f0011e1"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5033.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5038.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5040.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5045.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5049.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5056.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5064.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5070.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5072.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5078.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5079.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5084.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5091.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5093.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e046454e430b0b453c2f0013e1706172616d3e353c0d082f0011e0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5096.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5097.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5101.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5103.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5104.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5109.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5114.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e0424c415a020d494e090e2f0008e07061726107126d3e300c0a10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9999.xml",
+    "offset": 81,
+    "token": "trigger",
+    "context": "522e20312e312062792053554749555241161c3c2f0027e1747269676765725f070f6c6973151009040b000c011565e34f50504845414c54485f4c4553533c2f0814081ee17061"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0005.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e0545241490b0b4e3c2f0013e1706172616d3e303c0d082f0011e1"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0010.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0013.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0021.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0024.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0028.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a0334656e64e0793e333c190b2f00178840232fc0002e65009fe0414c5741"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1000.xml",
+    "offset": 69,
+    "token": "trigger",
+    "context": "0a3c3f464f522045332044454d4f204f4e06154c590017e2747269676765725f6c6973740011151009040b000c011565e1424c415a494e3c2f080c0816e1706172616d3e303c0d"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1004.xml",
+    "offset": 69,
+    "token": "trigger",
+    "context": "0a3c3f464f522045332044454d4f204f4e06154c590017e2747269676765725f6c6973740011151009040b000c011565e1424c415a494e3c2f080c0816e1706172616d3e303c0d"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1005.xml",
+    "offset": 69,
+    "token": "trigger",
+    "context": "0a3c3f464f522045332044454d4f204f4e06154c590017e2747269676765725f6c6973740011151009040b000c011565e1424c415a494e3c2f080c0816e1706172616d3e303c0d"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5000.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5003.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5004.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5014.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5017.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5020.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5025.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e046454e430b0b453c2f0013e1706172616d3e353c0d082f0011e0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5026.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e046454e430b0b453c2f0013e1706172616d3e353c0d082f0011e0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5031.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5032.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5035.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5036.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5037.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5039.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5042.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5046.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5050.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5052.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5054.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5057.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5059.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5061.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5066.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5073.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5075.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5077.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5083.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5085.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5087.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5095.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5099.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5108.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5111.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5113.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0025.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1001.xml",
+    "offset": 69,
+    "token": "trigger",
+    "context": "0a3c3f464f522045332044454d4f204f4e06154c590017e2747269676765725f6c6973740011151009040b000c011565e1424c415a494e3c2f080c0816e1706172616d3e303c0d"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1002.xml",
+    "offset": 69,
+    "token": "trigger",
+    "context": "0a3c3f464f522045332044454d4f204f4e06154c590017e2747269676765725f6c6973740011151009040b000c011565e1424c415a494e3c2f080c0816e1706172616d3e303c0d"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5001.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5002.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5008.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5009.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5012.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5013.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5016.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5021.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5022.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5024.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e046454e430b0b453c2f0013e1706172616d3e353c0d082f0011e0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5027.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5028.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5041.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5044.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5048.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5051.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5053.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5060.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5065.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5067.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5074.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5080.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5089.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5092.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5094.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5098.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5100.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5107.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig9998.xml",
+    "offset": 81,
+    "token": "trigger",
+    "context": "522e20312e312062792053554749555241161c3c2f0027e1747269676765725f070f6c6973151009040b000c011565e35455544f5249414c5f484f5553455f420a163c2f0820e1"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0006.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e046454e430b0b453c2f0013e1706172616d3e353c0d082f0011e0"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0007.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0008.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0009.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0014.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0020.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a0334656e64e0793e333c190b2f00178840232fc0002e53e0723e0d0afc"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0023.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a0334656e64e0793e333c190b2f00178840232fc0002e53e0723e0d0afc"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0026.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0027.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5006.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5007.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5015.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5030.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5034.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5043.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5047.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5055.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e2d310e093c2f10"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5058.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5062.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5063.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5068.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5069.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5071.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5076.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5081.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5082.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5086.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5088.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5090.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5102.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5105.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5106.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5110.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e157494e444f573c2f080c0014e1706172616d3e31300e093c2f00"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig5112.xml",
+    "offset": 48,
+    "token": "trigger",
+    "context": "2220656e636f64696e673d227574662d3822203f3e0d0a3c747269676765725f6c6987800f7374080a011265e1424c415a494e3c2f080c0014e1706172616d3e303c0d082f1026"
+  },
+  {
+    "file": "SCREENS/SCREENS.VIV.contents/screens/options/cSetDemo.big",
+    "offset": 5829,
+    "token": "trigger",
+    "context": "41435445520000000000000a000000242d00004c65667420547269676765720d5354524f4e472041545441434b000000000000526967687420547269676765720d424c4f434b00"
+  },
+  {
+    "file": "SCREENS/SCREENS.VIV.contents/screens/options/cSetDemo.big",
+    "offset": 5862,
+    "token": "trigger",
+    "context": "54524f4e472041545441434b000000000000526967687420547269676765720d424c4f434b0000000000547261646520476f74686963204c542053746420426f6c640000000050"
+  }
+]

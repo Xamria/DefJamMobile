@@ -1,0 +1,470 @@
+PASS117 — TWO GROUP STRUCTURE TEST
+Tables=36 GroupA=19 GroupB=17
+
+A-A: pairs=171 mean=123.19 median=124.0 min=95 max=238
+B-B: pairs=136 mean=0.00 median=0.0 min=0 max=0
+A-B: pairs=323 mean=0.01 median=0.0 min=0 max=2
+
+=== TOP 30 TABLE PAIRS ===
+pl14/pl17: 238/256 A-A
+pl22/pl25: 217/256 A-A
+pl13/pl16: 211/256 A-A
+pl04/pl07: 192/256 A-A
+pl03/pl07: 157/256 A-A
+pl03/pl04: 153/256 A-A
+pl07/pl09: 151/256 A-A
+pl04/pl09: 151/256 A-A
+pl03/pl09: 151/256 A-A
+pl02/pl04: 150/256 A-A
+pl02/pl03: 144/256 A-A
+pl02/pl09: 143/256 A-A
+pl02/pl07: 143/256 A-A
+pl25/pl31: 140/256 A-A
+pl22/pl31: 140/256 A-A
+pl11/pl31: 140/256 A-A
+pl11/pl25: 140/256 A-A
+pl11/pl22: 140/256 A-A
+pl09/pl31: 140/256 A-A
+pl09/pl25: 140/256 A-A
+pl09/pl22: 140/256 A-A
+pl09/pl11: 140/256 A-A
+pl07/pl31: 140/256 A-A
+pl07/pl25: 140/256 A-A
+pl07/pl22: 140/256 A-A
+pl07/pl11: 140/256 A-A
+pl04/pl31: 140/256 A-A
+pl04/pl25: 140/256 A-A
+pl04/pl22: 140/256 A-A
+pl04/pl11: 140/256 A-A
+
+=== LOWEST 20 TABLE PAIRS ===
+pl01/pl06: 0/256 A-B
+pl01/pl08: 0/256 A-B
+pl01/pl10: 0/256 A-B
+pl01/pl15: 0/256 A-B
+pl01/pl18: 0/256 A-B
+pl01/pl19: 0/256 A-B
+pl01/pl20: 0/256 A-B
+pl01/pl21: 0/256 A-B
+pl01/pl23: 0/256 A-B
+pl01/pl24: 0/256 A-B
+pl01/pl26: 0/256 A-B
+pl01/pl27: 0/256 A-B
+pl01/pl28: 0/256 A-B
+pl01/pl29: 0/256 A-B
+pl01/pl30: 0/256 A-B
+pl01/pl33: 0/256 A-B
+pl01/pl36: 0/256 A-B
+pl02/pl06: 0/256 A-B
+pl02/pl08: 0/256 A-B
+pl02/pl10: 0/256 A-B
+
+=== POSITION VARIATION BY GROUP ===
+Group A: variation=[(1, 95), (3, 22), (4, 5), (5, 2), (7, 3), (8, 6), (9, 7), (11, 3), (13, 8), (14, 4), (15, 49), (16, 11), (17, 11), (18, 13), (19, 17)]
+Group A: invariant_positions=95 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
+Group B: variation=[(17, 256)]
+Group B: invariant_positions=0 []
+
+=== BETWEEN-GROUP POSITION DIFFERENCES ===
+Position | A_unique | B_unique | shared | union
+000 |  1 | 17 |  0 | 18
+001 |  1 | 17 |  0 | 18
+002 |  1 | 17 |  0 | 18
+003 |  1 | 17 |  0 | 18
+004 |  1 | 17 |  0 | 18
+005 |  1 | 17 |  0 | 18
+006 |  1 | 17 |  0 | 18
+007 |  1 | 17 |  0 | 18
+008 |  1 | 17 |  0 | 18
+009 |  1 | 17 |  0 | 18
+010 |  1 | 17 |  0 | 18
+011 |  1 | 17 |  0 | 18
+012 |  1 | 17 |  0 | 18
+013 |  1 | 17 |  0 | 18
+014 |  1 | 17 |  0 | 18
+015 |  1 | 17 |  0 | 18
+016 |  1 | 17 |  0 | 18
+017 |  1 | 17 |  0 | 18
+018 |  1 | 17 |  0 | 18
+019 |  1 | 17 |  0 | 18
+020 |  1 | 17 |  0 | 18
+021 |  1 | 17 |  0 | 18
+022 |  1 | 17 |  0 | 18
+023 |  1 | 17 |  0 | 18
+024 |  1 | 17 |  0 | 18
+025 |  1 | 17 |  0 | 18
+026 |  1 | 17 |  0 | 18
+027 |  1 | 17 |  0 | 18
+028 |  1 | 17 |  0 | 18
+029 |  1 | 17 |  0 | 18
+030 |  1 | 17 |  0 | 18
+031 |  1 | 17 |  0 | 18
+032 |  1 | 17 |  0 | 18
+033 |  1 | 17 |  0 | 18
+034 |  1 | 17 |  0 | 18
+035 |  1 | 17 |  0 | 18
+036 |  1 | 17 |  0 | 18
+037 |  1 | 17 |  0 | 18
+038 |  1 | 17 |  0 | 18
+039 |  1 | 17 |  0 | 18
+040 |  1 | 17 |  0 | 18
+041 |  1 | 17 |  0 | 18
+042 |  1 | 17 |  0 | 18
+043 |  1 | 17 |  0 | 18
+044 |  1 | 17 |  0 | 18
+045 |  1 | 17 |  0 | 18
+046 |  1 | 17 |  0 | 18
+047 |  1 | 17 |  0 | 18
+048 |  1 | 17 |  0 | 18
+049 |  1 | 17 |  0 | 18
+050 |  1 | 17 |  0 | 18
+051 |  1 | 17 |  0 | 18
+052 |  1 | 17 |  0 | 18
+053 |  1 | 17 |  0 | 18
+054 |  1 | 17 |  0 | 18
+055 |  1 | 17 |  0 | 18
+056 |  1 | 17 |  0 | 18
+057 |  1 | 17 |  0 | 18
+058 |  1 | 17 |  0 | 18
+059 |  1 | 17 |  0 | 18
+060 |  1 | 17 |  0 | 18
+061 |  1 | 17 |  0 | 18
+062 |  1 | 17 |  0 | 18
+063 |  1 | 17 |  0 | 18
+064 |  1 | 17 |  0 | 18
+065 |  1 | 17 |  0 | 18
+066 |  1 | 17 |  0 | 18
+067 |  1 | 17 |  0 | 18
+068 |  1 | 17 |  0 | 18
+069 |  1 | 17 |  0 | 18
+070 |  1 | 17 |  0 | 18
+071 |  1 | 17 |  0 | 18
+072 |  1 | 17 |  0 | 18
+073 |  1 | 17 |  0 | 18
+074 |  1 | 17 |  0 | 18
+075 |  1 | 17 |  0 | 18
+076 |  1 | 17 |  0 | 18
+077 |  1 | 17 |  0 | 18
+078 |  1 | 17 |  0 | 18
+079 |  1 | 17 |  0 | 18
+080 |  1 | 17 |  0 | 18
+081 |  1 | 17 |  0 | 18
+082 |  1 | 17 |  0 | 18
+083 |  1 | 17 |  0 | 18
+084 |  1 | 17 |  0 | 18
+085 |  1 | 17 |  0 | 18
+086 |  1 | 17 |  0 | 18
+087 |  1 | 17 |  0 | 18
+088 |  1 | 17 |  0 | 18
+089 |  1 | 17 |  0 | 18
+090 |  1 | 17 |  0 | 18
+091 |  1 | 17 |  0 | 18
+092 |  1 | 17 |  0 | 18
+093 |  1 | 17 |  0 | 18
+094 |  1 | 17 |  0 | 18
+095 |  3 | 17 |  0 | 20
+096 |  3 | 17 |  0 | 20
+097 |  3 | 17 |  0 | 20
+098 |  3 | 17 |  0 | 20
+099 |  3 | 17 |  0 | 20
+100 |  3 | 17 |  0 | 20
+101 |  3 | 17 |  0 | 20
+102 |  3 | 17 |  0 | 20
+103 |  3 | 17 |  0 | 20
+104 |  3 | 17 |  0 | 20
+105 |  3 | 17 |  0 | 20
+106 |  3 | 17 |  0 | 20
+107 |  3 | 17 |  0 | 20
+108 |  3 | 17 |  0 | 20
+109 |  4 | 17 |  0 | 21
+110 |  4 | 17 |  0 | 21
+111 |  4 | 17 |  0 | 21
+112 |  3 | 17 |  0 | 20
+113 |  3 | 17 |  0 | 20
+114 |  3 | 17 |  0 | 20
+115 |  3 | 17 |  0 | 20
+116 |  3 | 17 |  0 | 20
+117 |  3 | 17 |  0 | 20
+118 |  3 | 17 |  0 | 20
+119 |  3 | 17 |  0 | 20
+120 |  4 | 17 |  0 | 21
+121 |  4 | 17 |  0 | 21
+122 |  5 | 17 |  0 | 22
+123 |  5 | 17 |  0 | 22
+124 |  9 | 17 |  0 | 26
+125 |  9 | 17 |  0 | 26
+126 |  9 | 17 |  0 | 26
+127 |  9 | 17 |  0 | 26
+128 |  9 | 17 |  0 | 26
+129 |  9 | 17 |  0 | 26
+130 |  8 | 17 |  0 | 25
+131 |  8 | 17 |  0 | 25
+132 |  7 | 17 |  0 | 24
+133 |  7 | 17 |  0 | 24
+134 |  8 | 17 |  0 | 25
+135 |  8 | 17 |  0 | 25
+136 | 13 | 17 |  0 | 30
+137 | 13 | 17 |  0 | 30
+138 | 13 | 17 |  0 | 30
+139 | 13 | 17 |  0 | 30
+140 | 13 | 17 |  0 | 30
+141 | 13 | 17 |  0 | 30
+142 | 14 | 17 |  0 | 31
+143 | 14 | 17 |  0 | 31
+144 |  8 | 17 |  0 | 25
+145 |  8 | 17 |  0 | 25
+146 |  9 | 17 |  0 | 26
+147 | 11 | 17 |  0 | 28
+148 | 11 | 17 |  0 | 28
+149 | 11 | 17 |  0 | 28
+150 |  7 | 17 |  0 | 24
+151 | 13 | 17 |  0 | 30
+152 | 13 | 17 |  0 | 30
+153 | 14 | 17 |  0 | 31
+154 | 14 | 17 |  0 | 31
+155 | 15 | 17 |  0 | 32
+156 | 15 | 17 |  0 | 32
+157 | 16 | 17 |  0 | 33
+158 | 16 | 17 |  0 | 33
+159 | 16 | 17 |  0 | 33
+160 | 15 | 17 |  0 | 32
+161 | 15 | 17 |  0 | 32
+162 | 15 | 17 |  0 | 32
+163 | 16 | 17 |  0 | 33
+164 | 16 | 17 |  0 | 33
+165 | 15 | 17 |  0 | 32
+166 | 15 | 17 |  0 | 32
+167 | 16 | 17 |  0 | 33
+168 | 15 | 17 |  0 | 32
+169 | 15 | 17 |  0 | 32
+170 | 15 | 17 |  0 | 32
+171 | 15 | 17 |  0 | 32
+172 | 15 | 17 |  0 | 32
+173 | 15 | 17 |  0 | 32
+174 | 15 | 17 |  0 | 32
+175 | 15 | 17 |  0 | 32
+176 | 16 | 17 |  0 | 33
+177 | 15 | 17 |  0 | 32
+178 | 16 | 17 |  0 | 33
+179 | 15 | 17 |  0 | 32
+180 | 15 | 17 |  0 | 32
+181 | 15 | 17 |  0 | 32
+182 | 17 | 17 |  0 | 34
+183 | 15 | 17 |  0 | 32
+184 | 15 | 17 |  0 | 32
+185 | 15 | 17 |  0 | 32
+186 | 15 | 17 |  0 | 32
+187 | 15 | 17 |  0 | 32
+188 | 15 | 17 |  0 | 32
+189 | 15 | 17 |  0 | 32
+190 | 15 | 17 |  0 | 32
+191 | 15 | 17 |  0 | 32
+192 | 15 | 17 |  0 | 32
+193 | 15 | 17 |  0 | 32
+194 | 15 | 17 |  0 | 32
+195 | 15 | 17 |  0 | 32
+196 | 15 | 17 |  0 | 32
+197 | 15 | 17 |  0 | 32
+198 | 15 | 17 |  0 | 32
+199 | 15 | 17 |  0 | 32
+200 | 15 | 17 |  0 | 32
+201 | 15 | 17 |  0 | 32
+202 | 15 | 17 |  0 | 32
+203 | 15 | 17 |  0 | 32
+204 | 17 | 17 |  0 | 34
+205 | 17 | 17 |  0 | 34
+206 | 16 | 17 |  0 | 33
+207 | 16 | 17 |  0 | 33
+208 | 15 | 17 |  0 | 32
+209 | 15 | 17 |  0 | 32
+210 | 15 | 17 |  0 | 32
+211 | 15 | 17 |  0 | 32
+212 | 15 | 17 |  0 | 32
+213 | 15 | 17 |  0 | 32
+214 | 15 | 17 |  0 | 32
+215 | 15 | 17 |  0 | 32
+216 | 16 | 17 |  0 | 33
+217 | 18 | 17 |  0 | 35
+218 | 17 | 17 |  0 | 34
+219 | 18 | 17 |  0 | 35
+220 | 18 | 17 |  0 | 35
+221 | 17 | 17 |  0 | 34
+222 | 17 | 17 |  1 | 33
+223 | 18 | 17 |  0 | 35
+224 | 18 | 17 |  1 | 34
+225 | 18 | 17 |  0 | 35
+226 | 18 | 17 |  0 | 35
+227 | 18 | 17 |  0 | 35
+228 | 18 | 17 |  0 | 35
+229 | 18 | 17 |  0 | 35
+230 | 18 | 17 |  0 | 35
+231 | 18 | 17 |  0 | 35
+232 | 19 | 17 |  0 | 36
+233 | 19 | 17 |  0 | 36
+234 | 19 | 17 |  0 | 36
+235 | 19 | 17 |  0 | 36
+236 | 19 | 17 |  0 | 36
+237 | 19 | 17 |  0 | 36
+238 | 19 | 17 |  0 | 36
+239 | 19 | 17 |  0 | 36
+240 | 17 | 17 |  0 | 34
+241 | 18 | 17 |  0 | 35
+242 | 17 | 17 |  0 | 34
+243 | 17 | 17 |  0 | 34
+244 | 15 | 17 |  0 | 32
+245 | 17 | 17 |  0 | 34
+246 | 19 | 17 |  0 | 36
+247 | 19 | 17 |  0 | 36
+248 | 19 | 17 |  0 | 36
+249 | 19 | 17 |  0 | 36
+250 | 19 | 17 |  0 | 36
+251 | 19 | 17 |  0 | 36
+252 | 17 | 17 |  0 | 34
+253 | 19 | 17 |  0 | 36
+254 | 19 | 17 |  0 | 36
+255 | 19 | 17 |  0 | 36
+
+=== GROUP MEAN CROSS-TABLE MATCHES ===
+000: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+001: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+002: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+003: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+004: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+005: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+006: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+007: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+008: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+009: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+010: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+011: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+012: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+013: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+014: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+015: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+016: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+017: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+018: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+019: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+020: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+021: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+022: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+023: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+024: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+025: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+026: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+027: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+028: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+029: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+030: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+031: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+032: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+033: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+034: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+035: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+036: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+037: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+038: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+039: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+040: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+041: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+042: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+043: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+044: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+045: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+046: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+047: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+048: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+049: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+050: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+051: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+052: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+053: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+054: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+055: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+056: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+057: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+058: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+059: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+060: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+061: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+062: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+063: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+064: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+065: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+066: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+067: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+068: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+069: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+070: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+071: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+072: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+073: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+074: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+075: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+076: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+077: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+078: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+079: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+080: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+081: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+082: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+083: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+084: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+085: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+086: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+087: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+088: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+089: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+090: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+091: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+092: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+093: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+094: A_mode=19/19 B_mode=1/17 A_values=1 B_values=17
+095: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+096: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+097: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+098: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+099: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+100: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+101: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+102: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+103: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+104: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+105: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+106: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+107: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+108: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+109: A_mode=16/19 B_mode=1/17 A_values=4 B_values=17
+110: A_mode=16/19 B_mode=1/17 A_values=4 B_values=17
+111: A_mode=16/19 B_mode=1/17 A_values=4 B_values=17
+112: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+113: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+114: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+115: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+116: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+117: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+118: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+119: A_mode=17/19 B_mode=1/17 A_values=3 B_values=17
+120: A_mode=16/19 B_mode=1/17 A_values=4 B_values=17
+121: A_mode=16/19 B_mode=1/17 A_values=4 B_values=17
+122: A_mode=14/19 B_mode=1/17 A_values=5 B_values=17
+123: A_mode=14/19 B_mode=1/17 A_values=5 B_values=17
+
+=== GROUP B3 TEMPLATE ===
+000: 00 02 04 06 08 0B 0D 11 29 2C 2F 32 36 39 3D 41
+016: 13 16 18 1A 1D 20 23 26 44 47 4A 4E 51 55 59 5D
+032: 60 64 67 6A 6D 6F 72 74 04 07 0A 0C 10 18 1A 1D
+048: 00 77 79 7C 80 00 01 03 1F 21 24 29 2C 2E 35 38
+064: 3C 3F 4D 4F 52 54 57 5E 79 7C 80 12 16 27 31 43
+080: 61 64 67 6A 70 72 74 77 46 5B 6D 4A 59 80 3A 61
+096: 74 7B 7E 04 80 78 00 80 20 51 5C 25 4D 78 80 7D
+112: 36 56 66 08 2C 3E 6A 70 19 00 72 10 48 6E 76 7A
+128: 80 38 67 62 32 56 00 7D 7D 80 20 4B 7A 65 76 80
+144: 80 42 5C 6B 00 80 80 72 3D 50 2A 00 5E 7D 80 58
+160: 6A 6F 80 7D 80 73 80 00 02 05 09 0D 10 13 15 17
+176: 79 80 80 00 80 64 80 00 19 1B 1E 22 25 28 2B 2F
+192: 32 35 38 3B 3E 40 43 46 72 75 78 80 7B 54 80 80
+208: 4B 4F 5A 60 68 6B 6E 70 80 80 80 00 7C 80 75 6E
+224: 80 00 80 7B 62 80 77 00 80 75 00 80 80 00 80 76
+240: 80 6E 80 00 7B 80 00 80 80 00 80 00 80 80 80 80
+

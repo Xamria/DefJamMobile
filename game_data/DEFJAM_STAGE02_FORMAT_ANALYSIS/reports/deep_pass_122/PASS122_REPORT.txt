@@ -1,0 +1,253 @@
+PASS122 — BYTE PERMUTATION TEST
+
+=== PAIRWISE LANE EQUALITY ===
+pl22/pl31: common=116 exact=0 lane_equal=[77, 0, 0] best_perm=(1, 2, 0) perm_match=116/116 (1.000)
+pl14/pl17: common=132 exact=114 lane_equal=[132, 114, 132] best_perm=(0, 1, 2) perm_match=114/132 (0.864)
+pl12/pl32: common=161 exact=0 lane_equal=[0, 135, 0] best_perm=(2, 0, 1) perm_match=135/161 (0.839)
+pl13/pl16: common=134 exact=89 lane_equal=[134, 89, 134] best_perm=(0, 1, 2) perm_match=89/134 (0.664)
+pl22/pl25: common=116 exact=77 lane_equal=[77, 116, 93] best_perm=(0, 1, 2) perm_match=77/116 (0.664)
+pl25/pl31: common=116 exact=0 lane_equal=[116, 0, 0] best_perm=(0, 2, 1) perm_match=77/116 (0.664)
+pl04/pl07: common=94 exact=41 lane_equal=[41, 61, 89] best_perm=(0, 1, 2) perm_match=41/94 (0.436)
+pl02/pl04: common=105 exact=7 lane_equal=[10, 16, 20] best_perm=(0, 1, 2) perm_match=7/105 (0.067)
+pl13/pl14: common=132 exact=8 lane_equal=[8, 130, 130] best_perm=(0, 1, 2) perm_match=8/132 (0.061)
+pl16/pl17: common=132 exact=7 lane_equal=[8, 87, 130] best_perm=(0, 1, 2) perm_match=7/132 (0.053)
+pl14/pl16: common=132 exact=7 lane_equal=[8, 87, 130] best_perm=(0, 1, 2) perm_match=7/132 (0.053)
+pl13/pl17: common=132 exact=7 lane_equal=[8, 114, 130] best_perm=(0, 1, 2) perm_match=7/132 (0.053)
+pl34/pl35: common=132 exact=6 lane_equal=[6, 130, 6] best_perm=(0, 1, 2) perm_match=6/132 (0.045)
+pl07/pl13: common=94 exact=3 lane_equal=[3, 80, 92] best_perm=(0, 1, 2) perm_match=3/94 (0.032)
+pl09/pl16: common=105 exact=3 lane_equal=[3, 60, 103] best_perm=(0, 1, 2) perm_match=3/105 (0.029)
+pl09/pl13: common=105 exact=3 lane_equal=[3, 96, 103] best_perm=(0, 1, 2) perm_match=3/105 (0.029)
+pl01/pl11: common=116 exact=3 lane_equal=[3, 3, 3] best_perm=(0, 1, 2) perm_match=3/116 (0.026)
+pl07/pl25: common=94 exact=0 lane_equal=[0, 0, 71] best_perm=(1, 0, 2) perm_match=2/94 (0.021)
+pl03/pl04: common=99 exact=2 lane_equal=[2, 62, 94] best_perm=(0, 1, 2) perm_match=2/99 (0.020)
+pl09/pl17: common=105 exact=2 lane_equal=[2, 87, 105] best_perm=(0, 1, 2) perm_match=2/105 (0.019)
+pl09/pl14: common=105 exact=2 lane_equal=[2, 96, 105] best_perm=(0, 1, 2) perm_match=2/105 (0.019)
+pl09/pl12: common=105 exact=2 lane_equal=[2, 96, 105] best_perm=(0, 1, 2) perm_match=2/105 (0.019)
+pl05/pl09: common=105 exact=2 lane_equal=[2, 87, 105] best_perm=(0, 1, 2) perm_match=2/105 (0.019)
+pl09/pl31: common=105 exact=0 lane_equal=[0, 66, 0] best_perm=(2, 0, 1) perm_match=2/105 (0.019)
+pl09/pl25: common=105 exact=0 lane_equal=[0, 0, 82] best_perm=(1, 0, 2) perm_match=2/105 (0.019)
+pl09/pl22: common=105 exact=0 lane_equal=[0, 0, 104] best_perm=(1, 0, 2) perm_match=2/105 (0.019)
+pl02/pl03: common=99 exact=1 lane_equal=[2, 13, 14] best_perm=(0, 1, 2) perm_match=1/99 (0.010)
+pl05/pl12: common=139 exact=1 lane_equal=[4, 120, 139] best_perm=(0, 1, 2) perm_match=1/139 (0.007)
+pl05/pl32: common=139 exact=0 lane_equal=[0, 113, 0] best_perm=(0, 1, 2) perm_match=0/139 (0.000)
+pl16/pl32: common=134 exact=0 lane_equal=[0, 89, 0] best_perm=(0, 1, 2) perm_match=0/134 (0.000)
+
+=== PERMUTATION TEST FOR SELECTED PAIRS ===
+pl14/pl17:
+  (0, 1, 2): 114/132
+  (0, 2, 1): 114/132
+  (1, 0, 2): 0/132
+  (1, 2, 0): 0/132
+  (2, 0, 1): 0/132
+  (2, 1, 0): 0/132
+pl13/pl16:
+  (0, 1, 2): 89/134
+  (0, 2, 1): 89/134
+  (1, 0, 2): 0/134
+  (1, 2, 0): 0/134
+  (2, 0, 1): 0/134
+  (2, 1, 0): 0/134
+pl22/pl25:
+  (0, 1, 2): 77/116
+  (0, 2, 1): 0/116
+  (1, 0, 2): 0/116
+  (1, 2, 0): 0/116
+  (2, 0, 1): 0/116
+  (2, 1, 0): 77/116
+pl01/pl35:
+  (0, 1, 2): 0/132
+  (0, 2, 1): 0/132
+  (1, 0, 2): 0/132
+  (1, 2, 0): 0/132
+  (2, 0, 1): 0/132
+  (2, 1, 0): 0/132
+pl14/pl35:
+  (0, 1, 2): 0/132
+  (0, 2, 1): 0/132
+  (1, 0, 2): 0/132
+  (1, 2, 0): 0/132
+  (2, 0, 1): 0/132
+  (2, 1, 0): 0/132
+pl17/pl35:
+  (0, 1, 2): 0/132
+  (0, 2, 1): 0/132
+  (1, 0, 2): 0/132
+  (1, 2, 0): 0/132
+  (2, 0, 1): 0/132
+  (2, 1, 0): 0/132
+pl12/pl32:
+  (0, 1, 2): 0/161
+  (0, 2, 1): 0/161
+  (1, 0, 2): 0/161
+  (1, 2, 0): 0/161
+  (2, 0, 1): 135/161
+  (2, 1, 0): 135/161
+
+=== POSITIONAL VALUE DIVERSITY ===
+REGION 95-123
+095: active=02 unique=02 values=[('020000', 1), ('000002', 1)]
+096: active=02 unique=02 values=[('020000', 1), ('000002', 1)]
+097: active=02 unique=02 values=[('020000', 1), ('000002', 1)]
+098: active=02 unique=02 values=[('020000', 1), ('000002', 1)]
+099: active=02 unique=02 values=[('010000', 1), ('000001', 1)]
+100: active=02 unique=02 values=[('010000', 1), ('000001', 1)]
+101: active=02 unique=02 values=[('020000', 1), ('000002', 1)]
+102: active=02 unique=02 values=[('030000', 1), ('000003', 1)]
+103: active=02 unique=02 values=[('040000', 1), ('000004', 1)]
+104: active=02 unique=02 values=[('040000', 1), ('000004', 1)]
+105: active=02 unique=02 values=[('040000', 1), ('000004', 1)]
+106: active=02 unique=02 values=[('070000', 1), ('000007', 1)]
+107: active=02 unique=02 values=[('070000', 1), ('000007', 1)]
+108: active=02 unique=02 values=[('070000', 1), ('000007', 1)]
+109: active=03 unique=03 values=[('010000', 1), ('080000', 1), ('000008', 1)]
+110: active=03 unique=03 values=[('010000', 1), ('080000', 1), ('000008', 1)]
+111: active=03 unique=03 values=[('010000', 1), ('080000', 1), ('000008', 1)]
+112: active=02 unique=02 values=[('030000', 1), ('000003', 1)]
+113: active=02 unique=02 values=[('030000', 1), ('000003', 1)]
+114: active=02 unique=02 values=[('030000', 1), ('000003', 1)]
+115: active=02 unique=02 values=[('040000', 1), ('000004', 1)]
+116: active=02 unique=02 values=[('040000', 1), ('000004', 1)]
+117: active=02 unique=02 values=[('040000', 1), ('000004', 1)]
+118: active=02 unique=02 values=[('040000', 1), ('000004', 1)]
+119: active=02 unique=02 values=[('040000', 1), ('000004', 1)]
+120: active=03 unique=03 values=[('010000', 1), ('080000', 1), ('000008', 1)]
+121: active=03 unique=03 values=[('020000', 1), ('090000', 1), ('000009', 1)]
+122: active=05 unique=04 values=[('020000', 2), ('040000', 1), ('0A0000', 1)]
+123: active=05 unique=04 values=[('020000', 2), ('040000', 1), ('0A0000', 1)]
+REGION 124-135
+124: active=10 unique=08 values=[('020000', 2), ('010000', 2), ('010101', 1)]
+125: active=10 unique=08 values=[('020000', 2), ('010000', 2), ('010101', 1)]
+126: active=10 unique=08 values=[('020000', 2), ('010000', 2), ('010101', 1)]
+127: active=10 unique=08 values=[('020000', 2), ('010000', 2), ('010101', 1)]
+128: active=10 unique=08 values=[('020000', 2), ('010000', 2), ('010101', 1)]
+129: active=10 unique=08 values=[('020000', 2), ('010000', 2), ('010101', 1)]
+130: active=10 unique=07 values=[('030000', 2), ('020000', 2), ('020002', 2)]
+131: active=10 unique=07 values=[('030000', 2), ('020000', 2), ('020002', 2)]
+132: active=10 unique=06 values=[('030000', 4), ('030003', 2), ('010101', 1)]
+133: active=10 unique=06 values=[('030000', 4), ('030003', 2), ('010101', 1)]
+134: active=10 unique=07 values=[('040000', 4), ('010101', 1), ('080000', 1)]
+135: active=10 unique=07 values=[('040000', 4), ('010101', 1), ('080000', 1)]
+REGION 136-143
+136: active=15 unique=12 values=[('080000', 2), ('0A0000', 2), ('000300', 2)]
+137: active=15 unique=12 values=[('080000', 2), ('0A0000', 2), ('000300', 2)]
+138: active=15 unique=12 values=[('080000', 2), ('0A0000', 2), ('000300', 2)]
+139: active=15 unique=12 values=[('080000', 2), ('0A0000', 2), ('000300', 2)]
+140: active=15 unique=12 values=[('0A0000', 2), ('0C0000', 2), ('000500', 2)]
+141: active=15 unique=12 values=[('0A0000', 2), ('0C0000', 2), ('000500', 2)]
+142: active=17 unique=13 values=[('020000', 2), ('0C0000', 2), ('0D0000', 2)]
+143: active=17 unique=13 values=[('020000', 2), ('0C0000', 2), ('0D0000', 2)]
+REGION 144-150
+144: active=10 unique=07 values=[('040000', 4), ('010101', 1), ('080000', 1)]
+145: active=10 unique=07 values=[('040000', 4), ('010101', 1), ('080000', 1)]
+146: active=10 unique=08 values=[('050000', 2), ('060000', 2), ('010101', 1)]
+147: active=14 unique=10 values=[('010101', 2), ('070000', 2), ('080000', 2)]
+148: active=14 unique=10 values=[('010101', 2), ('070000', 2), ('080000', 2)]
+149: active=14 unique=10 values=[('010101', 2), ('070000', 2), ('080000', 2)]
+150: active=10 unique=06 values=[('030000', 4), ('030003', 2), ('010101', 1)]
+REGION 151-161
+151: active=15 unique=12 values=[('080000', 2), ('0A0000', 2), ('000300', 2)]
+152: active=15 unique=12 values=[('0A0000', 2), ('0C0000', 2), ('000500', 2)]
+153: active=17 unique=13 values=[('020000', 2), ('0C0000', 2), ('0D0000', 2)]
+154: active=17 unique=13 values=[('020000', 2), ('0C0000', 2), ('0D0000', 2)]
+155: active=17 unique=14 values=[('0E0000', 2), ('100000', 2), ('000900', 2)]
+156: active=17 unique=14 values=[('0E0000', 2), ('100000', 2), ('000900', 2)]
+157: active=18 unique=15 values=[('0E0000', 2), ('110000', 2), ('000900', 2)]
+158: active=18 unique=15 values=[('0E0000', 2), ('110000', 2), ('000900', 2)]
+159: active=18 unique=15 values=[('0E0000', 2), ('110000', 2), ('000900', 2)]
+160: active=18 unique=14 values=[('060000', 2), ('0F0000', 2), ('130000', 2)]
+161: active=18 unique=14 values=[('060000', 2), ('0F0000', 2), ('130000', 2)]
+REGION 162-255
+162: active=19 unique=15 values=[('070000', 2), ('120000', 2), ('160000', 2)]
+163: active=19 unique=16 values=[('130000', 2), ('160000', 2), ('000E00', 2)]
+164: active=19 unique=16 values=[('130000', 2), ('160000', 2), ('000E00', 2)]
+165: active=19 unique=15 values=[('090000', 2), ('140000', 2), ('170000', 2)]
+166: active=19 unique=15 values=[('0B0000', 2), ('150000', 2), ('180000', 2)]
+167: active=19 unique=16 values=[('150000', 2), ('180000', 2), ('001000', 2)]
+168: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+169: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+170: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+171: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+172: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+173: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+174: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+175: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+176: active=19 unique=16 values=[('150000', 2), ('180000', 2), ('001000', 2)]
+177: active=19 unique=15 values=[('0C0000', 2), ('150000', 2), ('1A0000', 2)]
+178: active=19 unique=16 values=[('170000', 2), ('1B0000', 2), ('001300', 2)]
+179: active=19 unique=15 values=[('1B0000', 3), ('200000', 2), ('001600', 2)]
+180: active=19 unique=15 values=[('1B0000', 3), ('200000', 2), ('001600', 2)]
+181: active=19 unique=15 values=[('1B0000', 3), ('200000', 2), ('001600', 2)]
+182: active=19 unique=17 values=[('230000', 2), ('001900', 2), ('060606', 1)]
+183: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+184: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+185: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+186: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+187: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+188: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+189: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+190: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+191: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+192: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+193: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+194: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+195: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+196: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+197: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+198: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+199: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+200: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+201: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+202: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+203: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+204: active=19 unique=17 values=[('230000', 2), ('001900', 2), ('060606', 1)]
+205: active=19 unique=17 values=[('230000', 2), ('001900', 2), ('060606', 1)]
+206: active=19 unique=16 values=[('150000', 2), ('250000', 2), ('001B00', 2)]
+207: active=19 unique=16 values=[('150000', 2), ('250000', 2), ('001B00', 2)]
+208: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+209: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+210: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+211: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+212: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+213: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+214: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+215: active=19 unique=15 values=[('120000', 2), ('1B0000', 2), ('210000', 2)]
+216: active=19 unique=16 values=[('190000', 2), ('280000', 2), ('001D00', 2)]
+217: active=19 unique=18 values=[('2A0000', 2), ('080808', 1), ('160907', 1)]
+218: active=19 unique=17 values=[('1C0000', 2), ('2B0000', 2), ('090909', 1)]
+219: active=19 unique=18 values=[('2E0000', 2), ('090909', 1), ('170C09', 1)]
+220: active=19 unique=18 values=[('2E0000', 2), ('090909', 1), ('170C09', 1)]
+221: active=19 unique=17 values=[('2F0000', 3), ('090909', 1), ('180C09', 1)]
+222: active=19 unique=17 values=[('300000', 3), ('090909', 1), ('1A0D0B', 1)]
+223: active=19 unique=18 values=[('310000', 2), ('0A0A0A', 1), ('1A0E0C', 1)]
+224: active=19 unique=18 values=[('320000', 2), ('0A0A0A', 1), ('1B0E0C', 1)]
+225: active=19 unique=18 values=[('370000', 2), ('0C0C0C', 1), ('1D110E', 1)]
+226: active=19 unique=18 values=[('370000', 2), ('0C0C0C', 1), ('1D110E', 1)]
+227: active=19 unique=18 values=[('380000', 2), ('0C0C0C', 1), ('1F1210', 1)]
+228: active=19 unique=18 values=[('390000', 2), ('0D0D0D', 1), ('201210', 1)]
+229: active=19 unique=18 values=[('3B0000', 2), ('0D0D0D', 1), ('211311', 1)]
+230: active=19 unique=18 values=[('3F0000', 2), ('0F0F0F', 1), ('221613', 1)]
+231: active=19 unique=18 values=[('3F0000', 2), ('0F0F0F', 1), ('221613', 1)]
+232: active=19 unique=19 values=[('1A1A1A', 1), ('332421', 1), ('562A00', 1)]
+233: active=19 unique=19 values=[('1A1A1A', 1), ('342521', 1), ('572B00', 1)]
+234: active=19 unique=19 values=[('1C1C1C', 1), ('362724', 1), ('5B2E00', 1)]
+235: active=19 unique=19 values=[('1C1C1C', 1), ('362724', 1), ('5B2E00', 1)]
+236: active=19 unique=19 values=[('202020', 1), ('3D2C2A', 1), ('683A00', 1)]
+237: active=19 unique=19 values=[('232323', 1), ('3F2F2C', 1), ('6B3D00', 1)]
+238: active=19 unique=19 values=[('252525', 1), ('42312F', 1), ('704000', 1)]
+239: active=19 unique=19 values=[('262626', 1), ('433330', 1), ('724200', 1)]
+240: active=19 unique=17 values=[('460000', 2), ('400000', 2), ('0F0F0F', 1)]
+241: active=19 unique=18 values=[('430000', 2), ('101010', 1), ('261816', 1)]
+242: active=19 unique=17 values=[('3E0000', 2), ('450000', 2), ('121212', 1)]
+243: active=19 unique=17 values=[('400000', 2), ('460000', 2), ('131313', 1)]
+244: active=19 unique=15 values=[('500000', 3), ('420000', 2), ('480000', 2)]
+245: active=19 unique=17 values=[('540000', 2), ('4B0000', 2), ('141414', 1)]
+246: active=19 unique=19 values=[('161616', 1), ('2F201D', 1), ('4E2300', 1)]
+247: active=19 unique=19 values=[('171717', 1), ('30211F', 1), ('522800', 1)]
+248: active=19 unique=19 values=[('2B2B2B', 1), ('483835', 1), ('784900', 1)]
+249: active=19 unique=19 values=[('2C2C2C', 1), ('493935', 1), ('7A4C00', 1)]
+250: active=19 unique=19 values=[('323232', 1), ('513F3B', 1), ('875600', 1)]
+251: active=19 unique=19 values=[('3A3A3A', 1), ('584743', 1), ('926000', 1)]
+252: active=19 unique=17 values=[('850000', 2), ('850085', 2), ('3C3C3C', 1)]
+253: active=19 unique=19 values=[('474747', 1), ('63514D', 1), ('A47200', 1)]
+254: active=19 unique=19 values=[('545454', 1), ('6F5C58', 1), ('B68000', 1)]
+255: active=19 unique=19 values=[('707070', 1), ('836F6B', 1), ('D49C00', 1)]

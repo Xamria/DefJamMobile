@@ -1,0 +1,28 @@
+PASS125 — ALL 551 TABLE PAIR TRANSFORMATION SCAN
+Tables loaded: 36
+Pairs tested: 630
+Permutations per pair: 6
+Exact full-table transformations: 7
+
+EXACT PAIRS:
+pl19/pl28: perm=(2, 0, 1), matches=256/256
+pl19/pl28: perm=(2, 1, 0), matches=256/256
+pl20/pl29: perm=(2, 0, 1), matches=256/256
+pl21/pl30: perm=(2, 0, 1), matches=256/256
+pl21/pl36: perm=(1, 2, 0), matches=256/256
+pl22/pl31: perm=(2, 0, 1), matches=256/256
+pl30/pl36: perm=(2, 0, 1), matches=256/256
+
+HIGH-SCORING PAIRS (>=200/256):
+pl19/pl28: 256/256, perm=(2, 0, 1)
+pl20/pl29: 256/256, perm=(2, 0, 1)
+pl21/pl30: 256/256, perm=(2, 0, 1)
+pl21/pl36: 256/256, perm=(1, 2, 0)
+pl22/pl31: 256/256, perm=(2, 0, 1)
+pl30/pl36: 256/256, perm=(2, 0, 1)
+pl24/pl33: 249/256, perm=(2, 0, 1)
+pl14/pl17: 238/256, perm=(0, 1, 2)
+pl12/pl32: 230/256, perm=(1, 2, 0)
+pl22/pl25: 217/256, perm=(0, 1, 2)
+pl25/pl31: 217/256, perm=(0, 2, 1)
+pl13/pl16: 211/256, perm=(0, 1, 2)
