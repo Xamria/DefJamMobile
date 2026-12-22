@@ -16,9 +16,12 @@ var match_over := false
 var status_label: Label
 var p1_bar: ProgressBar
 var p2_bar: ProgressBar
+var native_core: Object = null
 
 func _ready() -> void:
     _setup_input()
+    if ClassDB.class_exists("DefJamCore"):
+        native_core = ClassDB.instantiate("DefJamCore")
     _build_arena()
     p1 = _make_fighter("PLAYER", Color(0.12, 0.42, 0.95), Vector3(-3.0, 0.0, 0.0))
     p2 = _make_fighter("CPU", Color(0.85, 0.16, 0.12), Vector3(3.0, 0.0, 0.0))
@@ -210,17 +213,34 @@ func _attack(attacker: Dictionary, defender: Dictionary, heavy: bool) -> void:
     _animate_attack(attacker, heavy)
 
     var distance: float = attacker["root"].position.distance_to(defender["root"].position)
-    var in_range := distance <= (HEAVY_RANGE if heavy else ATTACK_RANGE)
-    if in_range and defender == p1 and Input.is_action_pressed("block"):
+    var reach := HEAVY_RANGE if heavy else ATTACK_RANGE
+    var damage := 18.0 if heavy else 9.0
+    var defender_health := p1_health if defender == p1 else p2_health
+    var blocking := defender == p1 and Input.is_action_pressed("block")
+    var resolution: Dictionary
+    if native_core != null:
+        resolution = native_core.call("resolve_attack", distance, reach, damage, defender_health, blocking)
+    else:
+        var in_range := distance <= reach
+        var was_blocked := in_range and blocking
+        var hit := in_range and not was_blocked
+        resolution = {
+            "in_range": in_range,
+            "blocked": was_blocked,
+            "hit": hit,
+            "damage_taken": damage if hit else 0.0,
+            "remaining_health": maxf(0.0, defender_health - (damage if hit else 0.0))
+        }
+
+    if bool(resolution["blocked"]):
         status_label.text = "BLOCKED"
         return
-    if in_range:
-        var damage := 18.0 if heavy else 9.0
+    if bool(resolution["hit"]):
         if defender == p1:
-            p1_health = maxf(0.0, p1_health - damage)
+            p1_health = float(resolution["remaining_health"])
             p1_flash = 0.16
         else:
-            p2_health = maxf(0.0, p2_health - damage)
+            p2_health = float(resolution["remaining_health"])
             p2_flash = 0.16
         var knockback: Vector3 = (defender["root"].position - attacker["root"].position).normalized()
         defender["root"].position += knockback * (0.55 if heavy else 0.25)
