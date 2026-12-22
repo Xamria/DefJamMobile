@@ -1,0 +1,64 @@
+Menu graphics and video design
+Pete Johnson
+
+Menu music and sound effects
+Pete Johnson
+Jason Page
+
+Demo SDK design and programming
+Mike Dean
+
+Menu and font system programming
+Phil Rogers
+
+Menu graphics programming
+James Burns
+
+Translations testers
+Gaëlle Leysour
+Nadège Josa
+Domenico Visone
+Susana Paredes
+Miguel Ataz
+Soledad Marco
+
+Translation management
+Britta Kuhnen
+
+Quality Assurance testers
+Terri Harrison
+Dean Houghton
+Dave Jenions
+Nick Jones
+Russ Redmond
+Matt Routledge
+
+
+Technical Co-ordinator
+Miranda Latham
+
+Technical Assistant
+Mark Magill
+
+QA team leaders
+John Conway
+Miles Rotherham
+
+Product Managers
+Gareth Davies
+NIcky Shields
+
+Internal Development Demo Co-ordinator
+Jenni Rees
+
+Assistant Producer
+Paula Jones
+
+Producer
+Richard Milner
+
+
+Copyright 2001
+Sony Computer Entertainment Europe
+
+A 'Special' Production

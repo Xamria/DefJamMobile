@@ -1,0 +1,2120 @@
+Archive member included       because of file (symbol)
+
+/usr/local/sce/ee/lib/libgraph.a(graph001.o)
+                              graphics.o (sceGsResetGraph)
+/usr/local/sce/ee/lib/libgraph.a(graph002.o)
+                              graphics.o (sceGsResetPath)
+/usr/local/sce/ee/lib/libgraph.a(graph003.o)
+                              graphics.o (sceGsSetDefDispEnv)
+/usr/local/sce/ee/lib/libgraph.a(graph006.o)
+                              graphics.o (sceGsSetDefDrawEnv)
+/usr/local/sce/ee/lib/libgraph.a(graph008.o)
+                              graphics.o (sceGsPutDrawEnv)
+/usr/local/sce/ee/lib/libgraph.a(graph011.o)
+                              graphics.o (sceGsSyncV)
+/usr/local/sce/ee/lib/libgraph.a(graph012.o)
+                              font.o (sceGsSyncPath)
+/usr/local/sce/ee/lib/libgraph.a(graph015.o)
+                              font.o (sceGsSetDefLoadImage)
+/usr/local/sce/ee/lib/libgraph.a(graph017.o)
+                              font.o (sceGsExecLoadImage)
+/usr/local/sce/ee/lib/libgraph.a(graph005.o)
+                              /usr/local/sce/ee/lib/libgraph.a(graph006.o) (sceGszbufaddr)
+/usr/local/sce/ee/lib/libdma.a(libdma.o)
+                              font.o (sceDmaGetChan)
+/usr/local/sce/ee/lib/libkernl.a(klib.o)
+                              /usr/local/sce/ee/lib/libgraph.a(graph001.o) (SetGsCrt)
+/usr/local/sce/ee/lib/libkernl.a(glue.o)
+                              /usr/local/sce/ee/lib/libgraph.a(graph011.o) (VSync)
+/usr/local/sce/ee/lib/libkernl.a(intr.o)
+                              main.o (DisableIntc)
+/usr/local/sce/ee/lib/libkernl.a(tty.o)
+                              /usr/local/sce/ee/lib/libkernl.a(glue.o) (sceTtyWrite)
+/usr/local/sce/ee/lib/libkernl.a(kprintf.o)
+                              /usr/local/sce/ee/lib/libkernl.a(tty.o) (kprintf)
+/usr/local/sce/ee/lib/libkernl.a(sifcmd.o)
+                              demo.o (sceSifExitCmd)
+/usr/local/sce/ee/lib/libkernl.a(sifrpc.o)
+                              main.o (sceSifInitRpc)
+/usr/local/sce/ee/lib/libkernl.a(filestub.o)
+                              main.o (sceFsReset)
+/usr/local/sce/ee/lib/libkernl.a(iopheap.o)
+                              main.o (sceSifInitIopHeap)
+/usr/local/sce/ee/lib/libkernl.a(eeloadfile.o)
+                              main.o (sceSifLoadModule)
+/usr/local/sce/ee/lib/libkernl.a(iopreset.o)
+                              main.o (sceSifSyncIop)
+/usr/local/sce/ee/lib/libkernl.a(diei.o)
+                              /usr/local/sce/ee/lib/libkernl.a(intr.o) (DIntr)
+/usr/local/sce/ee/lib/libkernl.a(initsys.o)
+                              crt0.o (_InitSys)
+/usr/local/sce/ee/lib/libkernl.a(libosd.o)
+                              /usr/local/sce/ee/lib/libkernl.a(initsys.o) (InitExecPS2)
+/usr/local/sce/ee/lib/libkernl.a(exit.o)
+                              demo.o (LoadExecPS2)
+/usr/local/sce/ee/lib/libkernl.a(thread.o)
+                              /usr/local/sce/ee/lib/libkernl.a(initsys.o) (InitThread)
+/usr/local/sce/ee/lib/libkernl.a(deci2.o)
+                              /usr/local/sce/ee/lib/libkernl.a(tty.o) (sceDeci2Open)
+/usr/local/sce/ee/lib/libkernl.a(tlbfunc.o)
+                              /usr/local/sce/ee/lib/libkernl.a(initsys.o) (InitTLBFunctions)
+/usr/local/sce/ee/lib/libkernl.a(tlbtrap.o)
+                              /usr/local/sce/ee/lib/libkernl.a(tlbfunc.o) (_kTLBException)
+/usr/local/sce/ee/lib/libpad.a(libpad.o)
+                              support.o (scePadInit)
+/usr/local/sce/ee/lib/libcdvd.a(cdvd000.o)
+                              font.o (sceCdSync)
+/usr/local/sce/ee/lib/libcdvd.a(cdvd005.o)
+                              font.o (sceCdRead)
+/usr/local/sce/ee/lib/libcdvd.a(cdvd017.o)
+                              graphics.o (sceCdStatus)
+/usr/local/sce/ee/lib/libcdvd.a(cdvd047.o)
+                              mikeipu.o (sceCdStInit)
+/usr/local/sce/ee/lib/libsdr.a(sdr_main.o)
+                              sound.o (sceSdRemoteInit)
+/usr/local/sce/ee/lib/libsdr.a(sdr_cb.o)
+                              /usr/local/sce/ee/lib/libsdr.a(sdr_main.o) (_sce_sdr_transIntr0Hdr)
+/usr/local/sce/ee/lib/libipu.a(libipu.o)
+                              mikeipu.o (sceIpuStopDMA)
+/usr/local/sce/ee/lib/libipu.a(ipuinit.o)
+                              mikeipu.o (sceIpuInit)
+libmovplay.a(main.o)          main.o (movplayInit)
+libmovplay.a(read.o)          libmovplay.a(main.o) (videoCallback)
+libmovplay.a(readbuf.o)       libmovplay.a(main.o) (readBufCreate)
+libmovplay.a(audiodec.o)      libmovplay.a(main.o) (audioDecCreate)
+libmovplay.a(videodec.o)      libmovplay.a(main.o) (videoDecCreate)
+libmovplay.a(vobuf.o)         libmovplay.a(main.o) (voBufCreate)
+libmovplay.a(disp.o)          libmovplay.a(main.o) (dispCreate)
+libmovplay.a(strfile.o)       libmovplay.a(main.o) (strFileOpen)
+libmovplay.a(vibuf.o)         libmovplay.a(videodec.o) (viBufCreate)
+/usr/local/sce/ee/lib/libmpeg.a(pack.o)
+                              libmovplay.a(main.o) (sceMpegDemuxPssRing)
+/usr/local/sce/ee/lib/libmpeg.a(mpeg.o)
+                              libmovplay.a(main.o) (sceMpegInit)
+/usr/local/sce/ee/lib/libmpeg.a(init.o)
+                              /usr/local/sce/ee/lib/libmpeg.a(mpeg.o) (_initSeqAgain)
+/usr/local/sce/ee/lib/libmpeg.a(defhandler.o)
+                              /usr/local/sce/ee/lib/libmpeg.a(mpeg.o) (_defStopDMA)
+/usr/local/sce/ee/lib/libmpeg.a(var.o)
+                              /usr/local/sce/ee/lib/libmpeg.a(init.o) (_defIQM)
+/usr/local/sce/ee/lib/libmpeg.a(mpc.o)
+                              /usr/local/sce/ee/lib/libmpeg.a(init.o) (_ipuSetMPEG1)
+/usr/local/sce/ee/lib/libmpeg.a(csc.o)
+                              /usr/local/sce/ee/lib/libmpeg.a(mpc.o) (_csc_storeRefImage)
+/usr/local/sce/ee/lib/libmpeg.a(bit.o)
+                              /usr/local/sce/ee/lib/libmpeg.a(pack.o) (_sysbitInit)
+/usr/local/sce/ee/lib/libgraph.a(graph004.o)
+                              libmovplay.a(disp.o) (sceGsPutDispEnv)
+/usr/local/sce/ee/lib/libscf.a(libscf.o)
+                              main.o (sceScfGetLanguage)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_muldi3.o)
+                              /usr/local/sce/ee/lib/libmpeg.a(mpc.o) (__muldi3)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_divdi3.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (__divdi3)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_moddi3.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (__moddi3)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_udivdi3.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (__udivdi3)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_umoddi3.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (__umoddi3)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fixunsdfdi.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (__fixunsdfdi)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(__main.o)
+                              main.o (__main)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_sf_to_df.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (fptodp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_addsub_df.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fixunsdfdi.o) (dpadd)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_mul_df.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (dpmul)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_div_df.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (dpdiv)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_compare_df.o)
+                              /usr/local/sce/ee/lib/libkernl.a(kprintf.o) (dpcmp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_make_df.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_sf_to_df.o) (__make_dp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_sf.o)
+                              libmovplay.a(videodec.o) (dptofp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_thenan_df.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_addsub_df.o) (__thenan_df)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_usi.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fixunsdfdi.o) (dptoul)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(__main.o) (__register_frame_info)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_floatdidf.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fixunsdfdi.o) (__floatdidf)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_unpack_sf.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_sf_to_df.o) (__unpack_f)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_make_sf.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_sf.o) (__make_fp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_pack_df.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_addsub_df.o) (__pack_d)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_unpack_df.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_addsub_df.o) (__unpack_d)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fpcmp_parts_df.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_compare_df.o) (__fpcmp_parts_d)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_si_to_df.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_floatdidf.o) (litodp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_pack_sf.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_make_sf.o) (__pack_f)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(abort.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o) (abort)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(atexit.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(__main.o) (atexit)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(atoi.o)
+                              main.o (atoi)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(ctype_.o)
+                              libmovplay.a(strfile.o) (_ctype_)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(errno.o)
+                              /usr/local/sce/ee/lib/libkernl.a(glue.o) (__errno)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(exit.o)
+                              main.o (exit)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(impure.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(atexit.o) (_impure_ptr)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(index.o)
+                              libmovplay.a(strfile.o) (index)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malign.o)
+                              main.o (memalign)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malignr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malign.o) (_memalign_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malloc.o)
+                              config.o (malloc)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mallocr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malignr.o) (_malloc_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memcmp.o)
+                              /usr/local/sce/ee/lib/libkernl.a(filestub.o) (memcmp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memcpy.o)
+                              font.o (memcpy)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memmove.o)
+                              sound.o (memmove)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memset.o)
+                              /usr/local/sce/ee/lib/libkernl.a(filestub.o) (memset)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mlock.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malign.o) (__malloc_lock)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(printf.o)
+                              config.o (printf)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(sbrkr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mallocr.o) (_sbrk_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(signal.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(abort.o) (raise)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(signalr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(signal.o) (_kill_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(sprintf.o)
+                              main.o (sprintf)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcat.o)
+                              font.o (strcat)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strchr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(index.o) (strchr)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcmp.o)
+                              main.o (strcmp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcpy.o)
+                              main.o (strcpy)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strlen.o)
+                              font.o (strlen)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strncmp.o)
+                              font.o (strncmp)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strncpy.o)
+                              config.o (strncpy)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strtol.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(atoi.o) (strtol)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(printf.o) (vfprintf)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(wsetup.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (__swsetup)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(dtoa.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (_dtoa_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fflush.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (fflush)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(findfp.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (__sinit)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(freer.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malignr.o) (_free_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fvwrite.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (__sfvwrite)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fwalk.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fflush.o) (_fwalk)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(locale.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (__mb_cur_max)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(makebuf.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(wsetup.o) (__smakebuf)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mbtowc_r.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (_mbtowc_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memchr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (memchr)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mprec.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(dtoa.o) (_Balloc)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(s_isinf.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (isinf)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(s_isnan.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o) (isnan)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(stdio.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(findfp.o) (__sread)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(writer.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(stdio.o) (_write_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(callocr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mprec.o) (_calloc_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(closer.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(stdio.o) (_close_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fstatr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(makebuf.o) (_fstat_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(lseekr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(stdio.o) (_lseek_r)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(readr.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(stdio.o) (_read_r)
+/usr/local/sce/ee/lib/libkernl.a(cache.o)
+                              /usr/local/sce/ee/lib/libpad.a(libpad.o) (SyncDCache)
+/usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_si.o)
+                              /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(dtoa.o) (dptoli)
+
+Allocating common symbols
+Common symbol       size              file
+
+dstPal              0x4               libmovplay.a(main.o)
+errno               0x4               /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(sbrkr.o)
+key_value           0x400             /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o)
+voBuf               0x14              libmovplay.a(main.o)
+display             0x38              libmovplay.a(main.o)
+audioDec            0x5c              libmovplay.a(main.o)
+defaultTh           0x4               libmovplay.a(main.o)
+videoDec            0xb8              libmovplay.a(main.o)
+videoDecTh          0x4               libmovplay.a(main.o)
+infile              0x34              libmovplay.a(main.o)
+frd                 0x4               libmovplay.a(main.o)
+srcAsp              0x4               libmovplay.a(main.o)
+dstAsp              0x4               libmovplay.a(main.o)
+controller_val      0x4               libmovplay.a(main.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtbegin.o
+LOAD crt0.o
+LOAD main.o
+LOAD font.o
+LOAD graphics.o
+LOAD demo.o
+LOAD support.o
+LOAD config.o
+LOAD mikeipu.o
+LOAD sound.o
+LOAD movie.o
+LOAD credits.o
+LOAD demofont.o
+LOAD demofont2.o
+LOAD /usr/local/sce/ee/lib/libdev.a
+LOAD /usr/local/sce/ee/lib/libpkt.a
+LOAD /usr/local/sce/ee/lib/libgraph.a
+LOAD /usr/local/sce/ee/lib/libdma.a
+LOAD /usr/local/sce/ee/lib/libkernl.a
+LOAD /usr/local/sce/ee/lib/libpad.a
+LOAD /usr/local/sce/ee/lib/libcdvd.a
+LOAD /usr/local/sce/ee/lib/libsdr.a
+LOAD /usr/local/sce/ee/lib/libmpeg.a
+LOAD /usr/local/sce/ee/lib/libipu.a
+LOAD libmovplay.a
+LOAD DMAdebug.a
+LOAD /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libm.a
+LOAD /usr/local/sce/ee/lib/libpad.a
+LOAD /usr/local/sce/ee/lib/libipu.a
+LOAD /usr/local/sce/ee/lib/libmpeg.a
+LOAD /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libm.a
+LOAD /usr/local/sce/ee/lib/libsdr.a
+LOAD /usr/local/sce/ee/lib/libgraph.a
+LOAD /usr/local/sce/ee/lib/libscf.a
+LOAD /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a
+LOAD /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a
+LOAD /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtend.o
+                0x0000000000100000                _stack_size=0x100000
+                0x0000000001f00000                _stack=0x1f00000
+                0xffffffffffffffff                _heap_size=0xffffffffffffffff
+START GROUP
+LOAD /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a
+LOAD /usr/local/sce/ee/lib/libkernl.a
+LOAD /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a
+END GROUP
+
+.text           0x0000000000100000    0x487cc
+ crt0.o(.text)
+ .text          0x0000000000100000       0xc8 crt0.o
+                0x0000000000100008                _start
+                0x0000000000100008                ENTRYPOINT
+                0x00000000001000b8                _exit
+ *(.text)
+ .text          0x00000000001000c8     0x1ea4 main.o
+                0x0000000000100128                vSyncIntC
+                0x0000000000101364                preLoadData
+                0x0000000000100170                nextState
+                0x000000000010133c                postMovieLoadData
+                0x00000000001014dc                main
+                0x0000000000101458                loadData
+ .text          0x0000000000101f6c     0xbb38 font.o
+                0x00000000001025a8                sceeFontLoadFile
+                0x0000000000103980                sceeFontTransTex
+                0x000000000010926c                sceeFontTextDraw
+                0x00000000001040cc                HTML_stripquotes
+                0x000000000010c270                sceeFontMarqueeRebuild
+                0x000000000010c124                sceeFontMarqueeInit
+                0x000000000010cf10                sceeFontMenuChangeOpt
+                0x000000000010cabc                sceeFontMenuDraw
+                0x0000000000103ca4                sceeFontTextBlockInit
+                0x00000000001020d4                HTML_init
+                0x000000000010c8e8                sceeFontMarqueeChangeScroll
+                0x0000000000102bf4                FONT_init
+                0x0000000000102a0c                fontLoadFonts
+                0x00000000001028c8                FONT_getwh
+                0x0000000000103ecc                HTML_gettag
+                0x000000000010d804                FONT_generatestring3
+                0x000000000010d968                FONT_image_init
+                0x000000000010c2e0                sceeFontMarqueeDraw
+                0x0000000000103ddc                sceeFontTextClear
+                0x000000000010d8b8                FONT_generatestring4
+                0x00000000001063c8                sceeFontTextBuild
+                0x000000000010271c                sceeFontLoadFileHOST
+                0x000000000010cf94                sceeFontMenuGetOpt
+                0x0000000000104744                sceeFontTextAppend
+                0x0000000000103a08                sceeFontClose
+                0x0000000000103d40                sceeFontTextBlockInit2
+                0x0000000000104480                HTML_getcmdset
+                0x0000000000101fcc                HTML_addspec
+                0x000000000010c938                sceeFontMarqueeAddScroll
+                0x00000000001042e4                HTML_getcmd
+                0x000000000010ca04                sceeFontMenuAddOption
+                0x0000000000103638                sceeFontCloneFamily
+                0x0000000000104180                HTML_splithref
+                0x000000000010cbe8                sceeFontMenuBuild
+                0x000000000010da5c                FONT_addimage
+                0x000000000010d6d0                FONT_generatestring2
+                0x0000000000103fcc                HTML_gettag2
+                0x0000000000103e8c                sceeFontTextClose
+                0x0000000000103aa0                sceeFontTextInit
+                0x000000000010cfbc                FONT_generatestring_generic
+                0x000000000010c9b0                sceeFontSetAnamorphic
+                0x0000000000102d80                sceeFontLoadFont
+                0x00000000001026e0                sceeFontWaitLoad
+                0x000000000010d620                FONT_generatestring
+                0x000000000010c2a8                sceeFontMarqueeClose
+ .text          0x000000000010daa4     0xd6d4 graphics.o
+                0x00000000001181bc                displayHelp
+                0x000000000010f844                loadImage32bit
+                0x000000000011363c                drawIpuStream
+                0x000000000011648c                updateMenus1
+                0x000000000011a42c                loadPackage
+                0x00000000001117b4                drawFSImage24bit
+                0x000000000010f784                DRAW_setDrawBuffer
+                0x0000000000116e10                initHelp
+                0x00000000001121c4                setAlpha
+                0x000000000011359c                optionSelect
+                0x0000000000115460                drawTitleTextPre
+                0x00000000001109d0                drawImage32bit2
+                0x0000000000112134                setScale
+                0x00000000001170ac                initHelpInstance
+                0x0000000000119ab0                initSplash
+                0x000000000010dd10                vClear
+                0x0000000000119418                helpLaunchGame
+                0x0000000000119e44                quitcheck
+                0x00000000001135d8                initMenu
+                0x0000000000112220                initGraphics
+                0x0000000000119478                doFade
+                0x0000000000110250                power2
+                0x000000000011a13c                getCurrOpt
+                0x00000000001134b0                optionChange
+                0x0000000000115d7c                displayMenu
+                0x000000000011a220                packageGetNextParamStr
+                0x0000000000111e90                setImage
+                0x0000000000115a20                drawTitleText
+                0x000000000010e938                initDispDraw
+                0x000000000011a338                packageGetNextParamInt
+                0x00000000001199ec                initSplashSystem
+                0x000000000011a15c                setCurrOpt
+                0x0000000000116cd0                updateMenus2
+                0x00000000001162b4                updateTitles
+                0x000000000010f1f8                DRAW_flipScreen
+                0x000000000010dbac                sceNextFBaddr
+                0x000000000010e9b4                drawTrayOpen
+                0x00000000001193e8                helpGoBack
+                0x000000000010f7e0                DRAW_setDisplayBuffer
+                0x00000000001102ec                drawImage32bit
+                0x0000000000112a24                animate
+                0x000000000010dcf0                getQwordbuf
+                0x0000000000119448                helpTimeout
+                0x00000000001110bc                drawImage24bit
+                0x000000000010e0a0                reInitDispDraw
+                0x0000000000119e64                displaySplash
+                0x0000000000113fd0                drawMenuText
+                0x000000000010fd38                loadImage24bit
+                0x000000000010f4ac                DRAW_clearScreen
+ .text          0x000000000011b178      0x64c demo.o
+                0x000000000011b1d8                bootDemo
+                0x000000000011b660                showVideo
+                0x000000000011b6e4                getOptNumberFromFilename
+                0x000000000011b6c0                getLastFilename
+ .text          0x000000000011b7c4      0x62c support.o
+                0x000000000011b8a8                mypad_read
+                0x000000000011b824                mypad_init
+ .text          0x000000000011bdf0     0x16ec config.o
+                0x000000000011cd4c                setLanguage
+                0x000000000011d134                getGlobalValue
+                0x000000000011d484                getTotalAttracts
+                0x000000000011bef0                readGroup
+                0x000000000011cf4c                getOptGlobalValue
+                0x000000000011cd94                getTotalOptions
+                0x000000000011cd74                getLanguage
+                0x000000000011d358                dumpConfig
+                0x000000000011d4a4                getAttractOpt
+                0x000000000011cdb4                getOptValue
+                0x000000000011c1dc                readIdValue
+                0x000000000011d264                getGlobalUnivValue
+                0x000000000011be50                readLine
+                0x000000000011d460                fatalError
+                0x000000000011c360                initConfig
+ .text          0x000000000011d4dc     0x12d8 mikeipu.o
+                0x000000000011dd10                ipuMemInit
+                0x000000000011d53c                setLoadImageTags
+                0x000000000011e064                ipuInit
+                0x000000000011e128                ipuInitInstance
+                0x000000000011e478                mike_ipu_frame
+                0x000000000011d598                setLoadImageTagsTile
+                0x000000000011e714                ipuCloseInstance
+                0x000000000011dcb8                scTag
+ .text          0x000000000011e7b4     0x295c sound.o
+                0x000000000012002c                initSound
+                0x000000000011ff6c                setVolume
+                0x000000000011f004                EETransVAG
+                0x0000000000120568                InitSoundBatchAsync
+                0x000000000011e8a4                SoundCallBackFunction
+                0x000000000011fcc8                StopSound
+                0x00000000001207bc                InitSoundBatchPoll
+                0x000000000011fde8                PlaySound
+                0x0000000000120a08                StartSoundCallback
+                0x000000000011f918                SetAllVoices
+                0x000000000011f6c0                convertEnd
+                0x0000000000120a38                EELoadVAGAsync
+                0x000000000011fb28                SetReverb
+                0x0000000000120348                fadeMusic
+                0x000000000011f310                PrintVAGDetails
+                0x00000000001202e8                startMusic
+                0x000000000011f728                SetVoice
+                0x0000000000120510                GetVoiceStatus
+                0x000000000011e814                soundMemInit
+                0x0000000000120190                quickInitSound
+                0x000000000011ecf0                EEQuickLoadVAG
+                0x0000000000120db0                SetVoiceAsync
+                0x000000000012031c                stopMusic
+                0x00000000001203a0                InitSoundBatch
+                0x000000000011e8cc                EELoadVAG
+                0x000000000011fd5c                StopAllSounds
+                0x000000000011f254                GetPitchValue
+ .text          0x0000000000121110      0x204 movie.o
+                0x00000000001211c0                movieKeys
+                0x0000000000121290                moviePlay
+                0x0000000000121170                memTest
+ .text          0x0000000000121314      0xfb0 credits.o
+                0x0000000000121374                creditInit
+                0x00000000001216dc                showCredits
+ *fill*         0x00000000001222c4 0x80d815800000004
+ .text          0x00000000001222c8      0x19c /usr/local/sce/ee/lib/libgraph.a(graph001.o)
+                0x0000000000122458                sceGsGetGParam
+                0x00000000001222c8                sceGsResetGraph
+ *fill*         0x0000000000122464 0x80d815800000004
+ .text          0x0000000000122468       0x68 /usr/local/sce/ee/lib/libgraph.a(graph002.o)
+                0x0000000000122468                sceGsResetPath
+ .text          0x00000000001224d0      0x270 /usr/local/sce/ee/lib/libgraph.a(graph003.o)
+                0x00000000001224d0                sceGsSetDefDispEnv
+ .text          0x0000000000122740      0x1e4 /usr/local/sce/ee/lib/libgraph.a(graph006.o)
+                0x0000000000122740                sceGsSetDefDrawEnv
+ *fill*         0x0000000000122924 0x80d815800000004
+ .text          0x0000000000122928       0xe8 /usr/local/sce/ee/lib/libgraph.a(graph008.o)
+                0x0000000000122928                sceGsPutDrawEnv
+ .text          0x0000000000122a10       0x94 /usr/local/sce/ee/lib/libgraph.a(graph011.o)
+                0x0000000000122a10                sceGsSyncV
+ *fill*         0x0000000000122aa4 0x80d815800000004
+ .text          0x0000000000122aa8      0x314 /usr/local/sce/ee/lib/libgraph.a(graph012.o)
+                0x0000000000122aa8                sceGsSyncPath
+ *fill*         0x0000000000122dbc 0x80d815800000004
+ .text          0x0000000000122dc0      0x1e4 /usr/local/sce/ee/lib/libgraph.a(graph015.o)
+                0x0000000000122dc0                sceGsSetDefLoadImage
+ *fill*         0x0000000000122fa4 0x80d815800000004
+ .text          0x0000000000122fa8      0x17c /usr/local/sce/ee/lib/libgraph.a(graph017.o)
+                0x0000000000122fa8                sceGsExecLoadImage
+ *fill*         0x0000000000123124 0x80d815800000004
+ .text          0x0000000000123128       0xc8 /usr/local/sce/ee/lib/libgraph.a(graph005.o)
+                0x0000000000123128                sceGszbufaddr
+ .text          0x00000000001231f0      0xacc /usr/local/sce/ee/lib/libdma.a(libdma.o)
+                0x0000000000123ac8                sceDmaSync
+                0x00000000001239d8                sceDmaRecvI
+                0x0000000000123b90                sceDmaWatch
+                0x0000000000123820                sceDmaRecv
+                0x0000000000123650                sceDmaSendN
+                0x00000000001238e8                sceDmaRecvN
+                0x0000000000123ca8                sceDmaRestart
+                0x0000000000123250                sceDmaReset
+                0x0000000000123c60                sceDmaPause
+                0x0000000000123340                sceDmaPutEnv
+                0x0000000000123330                sceDmaDebug
+                0x0000000000123228                sceDmaGetChan
+                0x0000000000123738                sceDmaSendI
+                0x0000000000123578                sceDmaSend
+                0x0000000000123550                sceDmaPutStallAddr
+                0x0000000000123518                sceDmaGetEnv
+ *fill*         0x0000000000123cbc 0x80d815800000004
+ .text          0x0000000000123cc0      0x8a0 /usr/local/sce/ee/lib/libkernl.a(klib.o)
+                0x0000000000123e20                _EnableIntc
+                0x0000000000123de0                RemoveIntcHandler
+                0x0000000000124410                iGsGetIMR
+                0x0000000000124210                RFU083_iSetEventFlag
+                0x0000000000123d50                RFU009
+                0x0000000000124280                RFU090_iReferEventFlagStatus
+                0x0000000000123ec0                iSetAlarm
+                0x0000000000124150                ReferSemaStatus
+                0x0000000000123ff0                iReferThreadStatus
+                0x0000000000124200                RFU082_SetEventFlag
+                0x0000000000124380                iGetCop0
+                0x00000000001244f0                sceSifGetReg
+                0x00000000001241b0                GetGsVParam
+                0x0000000000124290                RFU091
+                0x0000000000123d30                _ExecPS2
+                0x00000000001241f0                RFU081_DeleteEventFlag
+                0x0000000000123df0                AddDmacHandler
+                0x0000000000123f40                iTerminateThread
+                0x00000000001242e0                EnableDmacHandler
+                0x00000000001240e0                CreateSema
+                0x0000000000124160                iReferSemaStatus
+                0x0000000000123da0                SetVCommonHandler
+                0x0000000000124300                DisableDmacHandler
+                0x0000000000123f60                EnableDispatchThread
+                0x00000000001243d0                SetCPUTimer
+                0x0000000000123cc0                RFU000_FullReset
+                0x00000000001243c0                SetCPUTimerHandler
+                0x0000000000123f50                DisableDispatchThread
+                0x0000000000123d60                AddSbusIntcHandler
+                0x00000000001244e0                sceSifSetReg
+                0x0000000000124510                Deci2Call
+                0x0000000000123e70                ReleaseAlarm
+                0x00000000001243e0                SetOsdConfigParam2
+                0x0000000000123eb0                _iDisableDmac
+                0x00000000001244b0                isceSifSetDma
+                0x0000000000123d00                _Exit
+                0x0000000000124020                _iWakeupThread
+                0x0000000000124170                RFU073
+                0x0000000000124190                GetOsdConfigParam
+                0x0000000000124550                _InitTLB
+                0x0000000000123e60                SetAlarm
+                0x00000000001243b0                sceSifStopDma
+                0x0000000000124180                SetOsdConfigParam
+                0x0000000000124340                DisableCache
+                0x00000000001241a0                GetGsHParam
+                0x00000000001241e0                RFU080_CreateEventFlag
+                0x0000000000124040                iCancelWakeupThread
+                0x0000000000123f10                ExitThread
+                0x00000000001242b0                iEnableIntcHandler
+                0x0000000000124220                RFU084_ClearEventFlag
+                0x00000000001244a0                sceSifSetDma
+                0x0000000000123fb0                ReleaseWaitThread
+                0x00000000001242c0                DisableIntcHandler
+                0x0000000000123f80                iChangeThreadPriority
+                0x00000000001241c0                SetGsHParam
+                0x0000000000124320                KSeg0
+                0x0000000000123e30                _DisableIntc
+                0x0000000000124450                SetVSyncFlag
+                0x0000000000124270                RFU089_ReferEventFlagStatus
+                0x0000000000124420                GsPutIMR
+                0x0000000000124480                sceSifDmaStat
+                0x0000000000124350                GetCop0
+                0x00000000001244c0                sceSifSetDChain
+                0x0000000000124400                GsGetIMR
+                0x0000000000123fc0                iReleaseWaitThread
+                0x0000000000123fd0                GetThreadId
+                0x0000000000123db0                SetVInterruptHandler
+                0x0000000000123e40                _EnableDmac
+                0x0000000000124250                RFU087_PollEvnetFlag
+                0x00000000001240d0                RFU063
+                0x0000000000124360                FlushCache
+                0x0000000000124520                PSMode
+                0x0000000000124500                _ExecOSD
+                0x0000000000123d10                RFU005
+                0x0000000000123e50                _DisableDmac
+                0x0000000000123e00                AddDmacHandler2
+                0x0000000000124530                MachineType
+                0x00000000001240b0                RFU061
+                0x0000000000124070                ResumeThread
+                0x0000000000123d20                _LoadExecPS2
+                0x0000000000123d90                SetVTLBRefillHandler
+                0x00000000001241d0                SetGsVParam
+                0x0000000000124110                iSignalSema
+                0x00000000001240c0                EndOfHeap
+                0x0000000000123ea0                _iEnableDmac
+                0x00000000001243f0                GetOsdConfigParam2
+                0x0000000000124460                RFU116
+                0x0000000000123dc0                AddIntcHandler
+                0x0000000000124080                iResumeThread
+                0x0000000000124140                iPollSema
+                0x00000000001242a0                EnableIntcHandler
+                0x0000000000123d40                RFU008
+                0x0000000000123fa0                _iRotateThreadReadyQueue
+                0x0000000000123fe0                ReferThreadStatus
+                0x0000000000124030                CancelWakeupThread
+                0x0000000000123f70                ChangeThreadPriority
+                0x0000000000123ce0                SetGsCrt
+                0x0000000000123d80                Interrupt2Iop
+                0x0000000000124430                iGsPutIMR
+                0x0000000000123e10                RemoveDmacHandler
+                0x0000000000123cd0                ResetEE
+                0x0000000000124490                isceSifDmaStat
+                0x0000000000124100                SignalSema
+                0x0000000000124230                RFU085_iClearEventFlag
+                0x00000000001243a0                iCpuConfig
+                0x0000000000123e80                _iEnableIntc
+                0x0000000000124130                PollSema
+                0x00000000001240a0                RFU060
+                0x00000000001244d0                isceSifSetDChain
+                0x00000000001242f0                iEnableDmacHandler
+                0x0000000000124010                WakeupThread
+                0x0000000000123f30                TerminateThread
+                0x0000000000124060                _iSuspendThread
+                0x0000000000124330                EnableCache
+                0x0000000000123ef0                DeleteThread
+                0x0000000000124540                GetMemorySize
+                0x0000000000124120                WaitSema
+                0x0000000000123dd0                AddIntcHandler2
+                0x0000000000124470                _print
+                0x0000000000124260                RFU088_iPollEvnetFlag
+                0x0000000000123f90                RotateThreadReadyQueue
+                0x0000000000124000                SleepThread
+                0x0000000000124390                iFlushCache
+                0x0000000000123cf0                RFU003
+                0x00000000001240f0                DeleteSema
+                0x0000000000123ee0                CreateThread
+                0x0000000000124240                RFU086_WaitEvnetFlag
+                0x0000000000123e90                _iDisableIntc
+                0x00000000001242d0                iDisableIntcHandler
+                0x0000000000123d70                RemoveSbusIntcHandler
+                0x0000000000124050                SuspendThread
+                0x0000000000124090                JoinThread
+                0x0000000000124440                SetPgifHandler
+                0x0000000000124370                CpuConfig
+                0x0000000000123f20                ExitDeleteThread
+                0x0000000000123ed0                iReleaseAlarm
+                0x0000000000124310                iDisableDmacHandler
+                0x0000000000123f00                StartThread
+ .text          0x0000000000124560      0x338 /usr/local/sce/ee/lib/libkernl.a(glue.o)
+                0x0000000000124738                ioctl
+                0x0000000000124560                sceResetttyinit
+                0x0000000000124818                getpid
+                0x00000000001247f8                isatty
+                0x0000000000124740                lseek
+                0x0000000000124610                write
+                0x0000000000124800                fstat
+                0x0000000000124820                kill
+                0x0000000000124690                read
+                0x0000000000124870                unlink
+                0x00000000001245b0                VSync2
+                0x0000000000124748                sbrk
+                0x0000000000124570                VSync
+                0x0000000000124848                stat
+                0x0000000000124708                open
+                0x0000000000124730                close
+ .text          0x0000000000124898      0x35c /usr/local/sce/ee/lib/libkernl.a(intr.o)
+                0x0000000000124968                DisableDmac
+                0x0000000000124898                DisableIntc
+                0x0000000000124a38                iEnableIntc
+                0x0000000000124a58                iDisableIntc
+                0x0000000000124a98                iDisableDmac
+                0x0000000000124900                EnableIntc
+                0x0000000000124b20                InitAlarm
+                0x0000000000124a78                iEnableDmac
+                0x00000000001249d0                EnableDmac
+ *fill*         0x0000000000124bf4 0x80d815800000004
+ .text          0x0000000000124bf8      0x51c /usr/local/sce/ee/lib/libkernl.a(tty.o)
+                0x0000000000125058                sceTtyInit
+                0x0000000000124e38                sceTtyWrite
+                0x0000000000124f88                sceTtyRead
+ *fill*         0x0000000000125114 0x80d815800000004
+ .text          0x0000000000125118      0x978 /usr/local/sce/ee/lib/libkernl.a(kprintf.o)
+                0x0000000000125a30                scePrintf
+                0x00000000001259f8                kprintf
+                0x0000000000125430                _printf
+ .text          0x0000000000125a90      0x748 /usr/local/sce/ee/lib/libkernl.a(sifcmd.o)
+                0x0000000000125df0                sceSifAddCmdHandler
+                0x0000000000125dc0                sceSifSetCmdBuffer
+                0x0000000000125fc0                isceSifSendCmd
+                0x0000000000125ac0                sceSifGetSreg
+                0x0000000000125d88                sceSifExitCmd
+                0x0000000000125f80                sceSifSendCmd
+                0x0000000000125dd8                sceSifSetSysCmdBuffer
+                0x0000000000125af8                sceSifGetDataTable
+                0x0000000000126128                sceSifWriteBackDCache
+                0x0000000000125b08                sceSifInitCmd
+                0x0000000000125e20                sceSifRemoveCmdHandler
+                0x0000000000125ad8                sceSifSetSreg
+ .text          0x00000000001261d8      0xf60 /usr/local/sce/ee/lib/libkernl.a(sifrpc.o)
+                0x0000000000126c08                sceSifCheckStatRpc
+                0x0000000000126db0                sceSifRemoveRpc
+                0x0000000000126ed8                sceSifGetNextRequest
+                0x0000000000126848                sceSifBindRpc
+                0x00000000001261d8                sceSifInitRpc
+                0x0000000000126a18                sceSifCallRpc
+                0x0000000000126ce0                sceSifRegisterRpc
+                0x0000000000126c48                sceSifSetRpcQueue
+                0x0000000000126378                sceSifExitRpc
+                0x0000000000126f30                sceSifExecRequest
+                0x00000000001265f0                sceSifGetOtherData
+                0x0000000000126e48                sceSifRemoveRpcQueue
+                0x00000000001270f8                sceSifRpcLoop
+ .text          0x0000000000127138     0x3698 /usr/local/sce/ee/lib/libkernl.a(filestub.o)
+                0x0000000000129448                sceDread
+                0x0000000000128c78                sceRemove
+                0x0000000000127a30                sceOpen
+                0x0000000000127cb8                sceClose
+                0x0000000000129f98                sceUmount
+                0x00000000001276e0                scePowerOffHandler
+                0x0000000000127e38                sceLseek
+                0x00000000001285a0                sceIoctl
+                0x000000000012a1f0                sceDevctl
+                0x0000000000129fb8                sceLseek64
+                0x000000000012a428                sceSymlink
+                0x00000000001279f8                sceFsReset
+                0x0000000000129980                sceRename
+                0x0000000000129b90                sceSync
+                0x0000000000128e48                sceRmdir
+                0x000000000012a608                sceReadlink
+                0x0000000000129218                sceDopen
+                0x00000000001292e0                sceDclose
+                0x00000000001288f0                sceIoctl2
+                0x00000000001277a0                sceFsInit
+                0x00000000001291f8                sceDelDrv
+                0x00000000001282e0                sceWrite
+                0x00000000001295a0                sceGetstat
+                0x0000000000128070                sceRead
+                0x0000000000129740                sceChstat
+                0x0000000000128e68                sceFormat
+                0x0000000000129b70                sceChdir
+                0x0000000000129d28                sceMount
+                0x0000000000128c98                sceMkdir
+                0x00000000001290d8                sceAddDrv
+ .text          0x000000000012a7d0      0x300 /usr/local/sce/ee/lib/libkernl.a(iopheap.o)
+                0x000000000012a948                sceSifFreeSysMemory
+                0x000000000012a9c0                sceSifFreeIopHeap
+                0x000000000012a7d0                sceSifInitIopHeap
+                0x000000000012a8c8                sceSifAllocSysMemory
+                0x000000000012a9e0                sceSifLoadIopHeap
+                0x000000000012a858                sceSifAllocIopHeap
+ .text          0x000000000012aad0      0xd5c /usr/local/sce/ee/lib/libkernl.a(eeloadfile.o)
+                0x000000000012b1d8                sceSifSearchModuleByAddress
+                0x000000000012b0a8                sceSifUnloadModule
+                0x000000000012b750                sceSifSetIopAddr
+                0x000000000012aea0                sceSifStopModule
+                0x000000000012b660                sceSifGetIopAddr
+                0x000000000012b138                sceSifSearchModuleByName
+                0x000000000012b638                sceSifLoadElf
+                0x000000000012b288                sceSifLoadStartModuleBuffer
+                0x000000000012b4f0                sceSifLoadStartModule
+                0x000000000012b4d0                sceSifLoadModule
+                0x000000000012b268                sceSifLoadModuleBuffer
+                0x000000000012b618                sceSifLoadElfPart
+                0x000000000012ac60                sceSifLoadFileReset
+ *fill*         0x000000000012b82c 0x80d815800000004
+ .text          0x000000000012b830      0x2b0 /usr/local/sce/ee/lib/libkernl.a(iopreset.o)
+                0x000000000012b998                sceSifSyncIop
+                0x000000000012b9d0                sceSifRebootIop
+                0x000000000012b970                sceSifIsAliveIop
+                0x000000000012b830                sceSifResetIop
+ .text          0x000000000012bae0       0x60 /usr/local/sce/ee/lib/libkernl.a(diei.o)
+                0x000000000012bae0                DIntr
+                0x000000000012bb28                EIntr
+ .text          0x000000000012bb40      0x13c /usr/local/sce/ee/lib/libkernl.a(initsys.o)
+                0x000000000012bc40                _InitSys
+                0x000000000012bc20                _setup
+ *fill*         0x000000000012bc7c 0x80d815800000004
+ .text          0x000000000012bc80      0x17c /usr/local/sce/ee/lib/libkernl.a(libosd.o)
+                0x000000000012bd50                InitExecPS2
+ *fill*         0x000000000012bdfc 0x80d815800000004
+ .text          0x000000000012be00      0x110 /usr/local/sce/ee/lib/libkernl.a(exit.o)
+                0x000000000012beb0                Exit
+                0x000000000012be68                LoadExecPS2
+                0x000000000012bed8                ExecOSD
+                0x000000000012be08                ExecPS2
+ .text          0x000000000012bf10      0x360 /usr/local/sce/ee/lib/libkernl.a(thread.o)
+                0x000000000012c158                iRotateThreadReadyQueue
+                0x000000000012c0c0                iWakeupThread
+                0x000000000012c1d8                iSuspendThread
+                0x000000000012bfe8                InitThread
+ .text          0x000000000012c270      0x1dc /usr/local/sce/ee/lib/libkernl.a(deci2.o)
+                0x000000000012c310                sceDeci2Poll
+                0x000000000012c270                sceDeci2Open
+                0x000000000012c2e0                sceDeci2ReqSend
+                0x000000000012c3a8                sceDeci2ExReqSend
+                0x000000000012c2b8                sceDeci2Close
+                0x000000000012c3d8                sceDeci2ExLock
+                0x000000000012c428                kputs
+                0x000000000012c370                sceDeci2ExSend
+                0x000000000012c400                sceDeci2ExUnLock
+                0x000000000012c338                sceDeci2ExRecv
+ *fill*         0x000000000012c44c 0x80d815800000004
+ .text          0x000000000012c450      0x4fc /usr/local/sce/ee/lib/libkernl.a(tlbfunc.o)
+                0x000000000012c718                InitTLB
+                0x000000000012c668                iPutTLBEntry
+                0x000000000012c6d8                iGetTLBEntry
+                0x000000000012c5a0                InitTLBFunctions
+                0x000000000012c6e8                ProbeTLBEntry
+                0x000000000012c4b0                SetDebugHandler
+                0x000000000012c6f8                iProbeTLBEntry
+                0x000000000012c6c8                GetTLBEntry
+                0x000000000012c6b8                iSetTLBEntry
+                0x000000000012c688                SetTLBEntry
+                0x000000000012c658                PutTLBEntry
+                0x000000000012c450                SetTLBHandler
+                0x000000000012c708                ExpandScratchPad
+ *fill*         0x000000000012c94c 0x80d815800000034
+ .text          0x000000000012c980      0x35c /usr/local/sce/ee/lib/libkernl.a(tlbtrap.o)
+                0x000000000012ca80                _xlaunch
+                0x000000000012c980                _kTLBException
+                0x000000000012cac0                _kExitTLBHandler
+                0x000000000012cbc0                _kDebugException
+ *fill*         0x000000000012ccdc 0x80d815800000004
+ .text          0x000000000012cce0     0x13a8 /usr/local/sce/ee/lib/libpad.a(libpad.o)
+                0x000000000012dd08                scePadInfoPressMode
+                0x000000000012d958                scePadSetMainMode
+                0x000000000012d070                scePadPortOpen
+                0x000000000012d558                scePadGetReqState
+                0x000000000012da10                scePadSetActDirect
+                0x000000000012d370                scePadGetFrameCount
+                0x000000000012d5e0                scePadInfoAct
+                0x000000000012d440                scePadGetState
+                0x000000000012d820                scePadInfoMode
+                0x000000000012ce10                scePadInit
+                0x000000000012dd68                scePadEnterPressMode
+                0x000000000012cff0                scePadEnd
+                0x000000000012d5a8                scePadReqIntToStr
+                0x000000000012df50                scePadGetSlotMax
+                0x000000000012d258                scePadPortClose
+                0x000000000012d3c0                scePadRead
+                0x000000000012dac8                scePadSetActAlign
+                0x000000000012d4b8                scePadStateIntToStr
+                0x000000000012ddc0                scePadExitPressMode
+                0x000000000012d700                scePadInfoComb
+                0x000000000012e020                scePadSetWarningLevel
+ .text          0x000000000012e088     0x1314 /usr/local/sce/ee/lib/libcdvd.a(cdvd000.o)
+                0x000000000012e978                _sceCd_ncmd_prechk
+                0x000000000012ee00                sceCdInit
+                0x000000000012e118                sceCdCallback
+                0x000000000012e0b0                sceCdDelayThread
+                0x000000000012eae8                sceCdNcmdDiskReady
+                0x000000000012e2d0                sceCdInitEeCB
+                0x000000000012e560                sceCdPOffCallback
+                0x000000000012e3a8                _sceCd_cd_read_intr
+                0x000000000012ec20                sceCdSyncS
+                0x000000000012eb80                sceCdSync
+                0x000000000012ec90                _sceCd_scmd_prechk
+                0x000000000012f0e0                sceCdDiskReady
+                0x000000000012f2d8                sceCdMmode
+                0x000000000012e170                _sceCd_cd_callback
+                0x000000000012e210                _Cdvd_cbLoop
+                0x000000000012e678                sceCdSearchFile
+ *fill*         0x000000000012f39c 0x80d815800000004
+ .text          0x000000000012f3a0      0x1e0 /usr/local/sce/ee/lib/libcdvd.a(cdvd005.o)
+                0x000000000012f3a0                sceCdRead
+ .text          0x000000000012f580       0xb8 /usr/local/sce/ee/lib/libcdvd.a(cdvd017.o)
+                0x000000000012f580                sceCdStatus
+ .text          0x000000000012f638      0x4e0 /usr/local/sce/ee/lib/libcdvd.a(cdvd047.o)
+                0x000000000012f9b0                sceCdStream
+                0x000000000012f910                sceCdStResume
+                0x000000000012f738                sceCdStRead
+                0x000000000012f8c0                sceCdStPause
+                0x000000000012f968                sceCdStStat
+                0x000000000012f6a0                sceCdStSeekF
+                0x000000000012f6d0                sceCdStSeek
+                0x000000000012f638                sceCdStInit
+                0x000000000012f700                sceCdStStop
+                0x000000000012f668                sceCdStStart
+ .text          0x000000000012fb18      0x330 /usr/local/sce/ee/lib/libsdr.a(sdr_main.o)
+                0x000000000012fb18                sceSdRemoteInit
+                0x000000000012fc58                sceSdRemote
+                0x000000000012fc48                sceSdCallBack
+                0x000000000012fbc0                sceSdTransToIOP
+ .text          0x000000000012fe48      0x220 /usr/local/sce/ee/lib/libsdr.a(sdr_cb.o)
+                0x000000000012fe48                sceSdRemoteCallbackInit
+ .text          0x0000000000130068      0x370 /usr/local/sce/ee/lib/libipu.a(libipu.o)
+                0x0000000000130220                sceIpuRestartDMA
+                0x0000000000130138                sceIpuStopDMA
+                0x0000000000130370                sceIpuSync
+ .text          0x00000000001303d8      0x2a0 /usr/local/sce/ee/lib/libipu.a(ipuinit.o)
+                0x0000000000130440                sceIpuInit
+ .text          0x0000000000130678      0x734 libmovplay.a(main.o)
+                0x0000000000130d78                ErrMessage
+                0x00000000001309c0                switchThread
+                0x00000000001306a8                movplayInit
+                0x0000000000130d88                proceedAudio
+                0x00000000001306f0                playmovie
+ *fill*         0x0000000000130dac 0x80d815800000004
+ .text          0x0000000000130db0      0x330 libmovplay.a(read.o)
+                0x0000000000130ed0                pcmCallback
+                0x0000000000130db0                videoCallback
+ .text          0x00000000001310e0      0x10c libmovplay.a(readbuf.o)
+                0x00000000001311c8                readBufEndGet
+                0x00000000001310e0                readBufCreate
+                0x0000000000131108                readBufBeginPut
+                0x0000000000131138                readBufEndPut
+                0x0000000000131180                readBufBeginGet
+                0x0000000000131100                readBufDelete
+ *fill*         0x00000000001311ec 0x80d815800000004
+ .text          0x00000000001311f0      0x97c libmovplay.a(audiodec.o)
+                0x00000000001311f0                audioDecCreate
+                0x0000000000131640                audioDecIsPreset
+                0x0000000000131418                audioDecStart
+                0x00000000001312e0                audioDecDelete
+                0x00000000001313a8                audioDecResume
+                0x0000000000131658                audioDecSendToIOP
+                0x0000000000131520                audioDecEndPut
+                0x0000000000131480                audioDecBeginPut
+                0x0000000000131438                audioDecReset
+                0x0000000000131320                audioDecPause
+ *fill*         0x0000000000131b6c 0x80d815800000004
+ .text          0x0000000000131b70      0x920 libmovplay.a(videodec.o)
+                0x0000000000132310                mpegTS
+                0x00000000001322e8                mpegRestartDMA
+                0x0000000000131ca8                videoDecReset
+                0x0000000000132290                mpegNodata
+                0x0000000000131c78                videoDecSetStream
+                0x0000000000131b70                videoDecCreate
+                0x0000000000132268                mpegError
+                0x0000000000131cb8                videoDecDelete
+                0x0000000000131ca0                videoDecEndPut
+                0x0000000000131d58                videoDecInputCount
+                0x0000000000131cf0                videoDecAbort
+                0x0000000000131d08                videoDecSetState
+                0x0000000000131db0                videoDecFlush
+                0x0000000000131ec8                videoDecMain
+                0x0000000000131d78                videoDecInputSpaceCount
+                0x0000000000131e80                videoDecIsFlushed
+                0x00000000001322c0                mpegStopDMA
+                0x0000000000131c98                videoDecBeginPut
+                0x0000000000131c70                videoDecSetDecodeMode
+                0x0000000000131d18                videoDecPutTs
+                0x0000000000131d00                videoDecGetState
+                0x0000000000131f38                decBs0
+ .text          0x0000000000132490      0x1c8 libmovplay.a(vobuf.o)
+                0x0000000000132508                voBufIncCount
+                0x00000000001325c0                voBufIsEmpty
+                0x0000000000132490                voBufCreate
+                0x0000000000132638                voBufDecCount
+                0x0000000000132578                voBufGetData
+                0x00000000001324e0                voBufReset
+                0x00000000001325d0                voBufGetTag
+                0x00000000001324f0                voBufIsFull
+                0x00000000001324d8                voBufDelete
+ .text          0x0000000000132658     0x11b4 libmovplay.a(disp.o)
+                0x0000000000133660                vblankHandler
+                0x00000000001335a0                setTRXPOS
+                0x0000000000133200                setPRIM
+                0x0000000000133800                endDisplay
+                0x0000000000133308                setXYZ2
+                0x00000000001330d8                setTEXFLUSH
+                0x00000000001332b8                setRGBAQ
+                0x0000000000133470                setPRMODECONT
+                0x00000000001335d0                setTRXREG
+                0x0000000000133340                setFRAME_1
+                0x0000000000133388                setTEST_1
+                0x0000000000132ff8                setDMAscTag
+                0x0000000000133400                setSCISSOR_1
+                0x00000000001337c0                startDisplay
+                0x00000000001328d0                dispSetTags
+                0x0000000000133600                setTRXDIR
+                0x0000000000133288                setUV
+                0x0000000000133498                setPRMODE
+                0x0000000000133788                handler_endimage
+                0x0000000000132d58                dispSwitch
+                0x00000000001330f8                setTEX1_1
+                0x00000000001330a8                setGIFad
+                0x0000000000133570                setBITBLTBUF
+                0x0000000000133050                setGIFtag
+                0x0000000000133510                setCLAMP_1
+                0x0000000000132658                dispCreate
+                0x0000000000133628                loadImage
+                0x0000000000132f48                setFlatRect
+                0x0000000000133160                setTEX0_1
+                0x0000000000133440                setXYOFFSET_1
+                0x0000000000132e88                setTexRect
+                0x00000000001328c8                dispDelete
+                0x0000000000132d90                dispClear
+ *fill*         0x000000000013380c 0x80d815800000004
+ .text          0x0000000000133810      0x374 libmovplay.a(strfile.o)
+                0x0000000000133b48                strFileRead
+                0x0000000000133af8                strFileClose
+                0x0000000000133810                strFileOpen
+ *fill*         0x0000000000133b84 0x80d815800000004
+ .text          0x0000000000133b88      0xf64 libmovplay.a(vibuf.o)
+                0x0000000000134660                viBufCount
+                0x00000000001342a8                viBufRestartDMA
+                0x0000000000133fb8                viBufAddDMA
+                0x0000000000133f68                viBufEndPut
+                0x0000000000134700                viBufModifyPts
+                0x0000000000133cc0                viBufCreate
+                0x0000000000134620                viBufIsActive
+                0x0000000000133bc8                setD3_CHCR
+                0x0000000000134870                viBufPutTs
+                0x0000000000133d38                viBufReset
+                0x0000000000133c98                scTag2
+                0x00000000001346b0                viBufFlush
+                0x0000000000133e80                viBufBeginPut
+                0x00000000001345c8                viBufDelete
+                0x0000000000134960                viBufGetTs
+                0x0000000000133c30                setD4_CHCR
+                0x0000000000133b88                getFIFOindex
+                0x00000000001341a8                viBufStopDMA
+ *fill*         0x0000000000134aec 0x80d815800000004
+ .text          0x0000000000134af0      0xe08 /usr/local/sce/ee/lib/libmpeg.a(pack.o)
+                0x0000000000135188                _pack_header
+                0x0000000000135090                sceMpegAddStrCallback
+                0x0000000000135070                sceMpegDemuxPss
+                0x0000000000134b78                _id2type
+                0x0000000000134af0                _type2id
+                0x0000000000134d78                sceMpegDemuxPssRing
+                0x0000000000135348                _PES_packet
+                0x00000000001352d8                _system_header
+ .text          0x00000000001358f8      0xb40 /usr/local/sce/ee/lib/libmpeg.a(mpeg.o)
+                0x0000000000135da0                sceMpegAddCallback
+                0x0000000000135ee0                _alalcInit
+                0x0000000000135f88                _alalcRest
+                0x0000000000135b90                sceMpegDelete
+                0x0000000000135e98                sceMpegDispCenterOffX
+                0x0000000000135cd8                sceMpegIsEnd
+                0x0000000000135e18                _dispatchMpegCbNodata
+                0x0000000000135bc0                sceMpegGetPicture
+                0x0000000000135ca0                sceMpegSetDecodeMode
+                0x0000000000135dc8                _dispatchMpegCallback
+                0x00000000001358f8                sceMpegInit
+                0x0000000000135e78                sceMpegDispWidth
+                0x0000000000135e40                sceMpegSetDefaultPtsGap
+                0x0000000000135c50                sceMpegGetPictureRAW8xy
+                0x0000000000135c08                sceMpegGetPictureRAW8
+                0x00000000001363d0                _sceMpegFlush
+                0x0000000000135ef8                _alalcSetDynamic
+                0x0000000000135ea8                sceMpegDispCenterOffY
+                0x0000000000135ec8                sceSetPtm
+                0x0000000000135f18                _alalcAlloc
+                0x0000000000135cb8                sceMpegGetDecodeMode
+                0x0000000000135eb8                sceSetBrokenLink
+                0x0000000000135b98                sceMpegAddBs
+                0x0000000000135d48                sceMpegClearRefBuff
+                0x0000000000135e88                sceMpegDispHeight
+                0x0000000000135ce8                sceMpegIsRefBuffEmpty
+                0x0000000000135cf8                sceMpegReset
+                0x0000000000135e58                sceMpegResetDefaultPtsGap
+                0x0000000000135998                sceMpegCreate
+                0x0000000000135f08                _alalcFree
+                0x0000000000135e68                sceMpegSetImageBuff
+ .text          0x0000000000136438      0xadc /usr/local/sce/ee/lib/libmpeg.a(init.o)
+                0x0000000000136ed8                _sequenceScalableExtension
+                0x0000000000136d20                _sequenceExtension
+                0x00000000001365f8                _Error1
+                0x0000000000136798                _sequenceHeader
+                0x0000000000136ef8                _pictureSpatialScalableExtension
+                0x0000000000136630                _Error
+                0x0000000000136528                _clearEach
+                0x0000000000136ee8                _unknown_extension
+                0x00000000001365e8                _ErrMessage
+                0x00000000001364c8                _clearOnce
+                0x0000000000136f08                _pictureTemporalScalableExtension
+                0x0000000000136448                _lastFrame
+                0x00000000001368c0                _initSeq
+                0x0000000000136e48                _sequenceDisplayExtension
+                0x0000000000136688                _sendDataToIPU
+                0x0000000000136438                _initSeqAgain
+ *fill*         0x0000000000136f14 0x80d815800000004
+ .text          0x0000000000136f18       0x1c /usr/local/sce/ee/lib/libmpeg.a(defhandler.o)
+                0x0000000000136f18                _defStopDMA
+                0x0000000000136f28                _defRestartDMA
+ *fill*         0x0000000000136f34 0x80d81580000000c
+ .text          0x0000000000136f40     0x4c18 /usr/local/sce/ee/lib/libmpeg.a(mpc.o)
+                0x0000000000138dc0                _waitBdecOut
+                0x000000000013a6a0                _nextHeader
+                0x000000000013af40                _decPicture
+                0x0000000000138738                _rix_101
+                0x00000000001372a8                _getAllRefs
+                0x000000000013b3f8                _cpr8
+                0x00000000001381b8                _ri0_001
+                0x000000000013b010                _outputFrame
+                0x000000000013ac50                _groupOfPicturesHeader
+                0x0000000000138900                _rix_110
+                0x000000000013b820                _dispRefImage
+                0x0000000000138ce0                _copyAddRefImage
+                0x0000000000139c80                _motionVectors
+                0x00000000001389d8                _ri0_110
+                0x000000000013a638                _sliceB
+                0x0000000000139268                _pictureData0
+                0x0000000000139e20                _motionVector
+                0x000000000013aeb0                _copyrightExtension
+                0x000000000013a9a0                _pictureCodingExtension
+                0x0000000000138338                _ri0_010
+                0x000000000013b0a0                _updateRefImage
+                0x000000000013a7b0                _pictureHeader
+                0x00000000001385e8                _rix_100
+                0x000000000013ab90                _extrainfo
+                0x0000000000139158                _mbAddressIncrement
+                0x00000000001379b0                _getRef0
+                0x0000000000139f70                _sendIpuCommand
+                0x0000000000138068                _ri0_000
+                0x0000000000138100                _rix_001
+                0x000000000013a878                _extensionAndUserData
+                0x0000000000138818                _ri0_101
+                0x000000000013a0f8                _ipuVdec
+                0x000000000013acf0                _quantMatrixExtension
+                0x0000000000138bc8                _ri0_111
+                0x000000000013b930                _dispRefImageField
+                0x0000000000139fa0                _waitIpuIdle
+                0x000000000013a468                _nextBit
+                0x0000000000138fd0                _dualPrimeVector
+                0x000000000013a5b8                _nextStartCode
+                0x0000000000138aa8                _rix_111
+                0x000000000013a048                _waitIpuIdle64
+                0x0000000000138d98                _ipuSetMPEG1
+                0x000000000013adb8                _pictureDisplayExtension
+                0x00000000001383f0                _rix_011
+                0x0000000000137ff0                _rix_000
+                0x0000000000138288                _rix_010
+                0x00000000001384e8                _ri0_011
+                0x0000000000138fb0                _dmVector
+                0x000000000013a378                _flushBuf
+                0x0000000000138d40                _copyRefImage
+                0x000000000013a270                _peepBit
+                0x0000000000138688                _ri0_100
+ .text          0x000000000013bb58      0x7bc /usr/local/sce/ee/lib/libmpeg.a(csc.o)
+                0x000000000013c0a0                _csc_storeRefImage
+ *fill*         0x000000000013c314 0x80d815800000004
+ .text          0x000000000013c318      0x20c /usr/local/sce/ee/lib/libmpeg.a(bit.o)
+                0x000000000013c350                _sysbitNext
+                0x000000000013c408                _sysbitGet
+                0x000000000013c4a0                _sysbitJump
+                0x000000000013c458                _sysbitMarker
+                0x000000000013c318                _sysbitInit
+                0x000000000013c4f8                _sysbitPtr
+ *fill*         0x000000000013c524 0x80d815800000004
+ .text          0x000000000013c528       0xbc /usr/local/sce/ee/lib/libgraph.a(graph004.o)
+                0x000000000013c528                sceGsPutDispEnv
+ *fill*         0x000000000013c5e4 0x80d815800000004
+ .text          0x000000000013c5e8      0x720 /usr/local/sce/ee/lib/libscf.a(libscf.o)
+                0x000000000013c788                sceScfGetSpdif
+                0x000000000013c8e8                sceScfGetTimeNotation
+                0x000000000013ccc0                sceScfGetLocalTimefromRTC
+                0x000000000013c748                sceScfGetAspect
+                0x000000000013c880                sceScfGetSummerTime
+                0x000000000013c6c8                sceScfGetLanguage
+                0x000000000013c7c8                sceScfGetTimeZone
+                0x000000000013c818                sceScfGetDateNotation
+                0x000000000013ccb8                sceScfGetGMTfromRTC
+                0x000000000013c728                sceScfSetT10kConfig
+ .text          0x000000000013cd08       0x74 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_muldi3.o)
+                0x000000000013cd08                __muldi3
+ *fill*         0x000000000013cd7c 0x80d815800000004
+ .text          0x000000000013cd80      0x694 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_divdi3.o)
+                0x000000000013cd80                __divdi3
+ *fill*         0x000000000013d414 0x80d815800000004
+ .text          0x000000000013d418      0x690 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_moddi3.o)
+                0x000000000013d418                __moddi3
+ .text          0x000000000013daa8      0x57c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_udivdi3.o)
+                0x000000000013daa8                __udivdi3
+ *fill*         0x000000000013e024 0x80d815800000004
+ .text          0x000000000013e028      0x568 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_umoddi3.o)
+                0x000000000013e028                __umoddi3
+ .text          0x000000000013e590      0x118 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fixunsdfdi.o)
+                0x000000000013e590                __fixunsdfdi
+ .text          0x000000000013e6a8      0x188 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(__main.o)
+                0x000000000013e7f8                __main
+                0x000000000013e6a8                __do_global_dtors
+                0x000000000013e738                __do_global_ctors
+ .text          0x000000000013e830       0x3c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_sf_to_df.o)
+                0x000000000013e830                fptodp
+ *fill*         0x000000000013e86c 0x80d815800000004
+ .text          0x000000000013e870      0x31c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_addsub_df.o)
+                0x000000000013eb28                dpsub
+                0x000000000013ead0                dpadd
+ *fill*         0x000000000013eb8c 0x80d815800000004
+ .text          0x000000000013eb90      0x2ac /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_mul_df.o)
+                0x000000000013eb90                dpmul
+ *fill*         0x000000000013ee3c 0x80d815800000004
+ .text          0x000000000013ee40      0x174 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_div_df.o)
+                0x000000000013ee40                dpdiv
+ *fill*         0x000000000013efb4 0x80d815800000004
+ .text          0x000000000013efb8       0x4c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_compare_df.o)
+                0x000000000013efb8                dpcmp
+ *fill*         0x000000000013f004 0x80d815800000004
+ .text          0x000000000013f008       0x2c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_make_df.o)
+                0x000000000013f008                __make_dp
+ *fill*         0x000000000013f034 0x80d815800000004
+ .text          0x000000000013f038       0x54 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_sf.o)
+                0x000000000013f038                dptofp
+ *fill*         0x000000000013f08c 0x80d815800000004
+ .text          0x000000000013f090       0xa0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_usi.o)
+                0x000000000013f090                dptoul
+ .text          0x000000000013f130     0x1570 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o)
+                0x000000000013f8a8                __register_frame
+                0x00000000001404e8                __frame_state_for
+                0x000000000013f940                __register_frame_table
+                0x000000000013f970                __deregister_frame_info
+                0x000000000013fa30                __deregister_frame
+                0x000000000013f8d8                __register_frame_info_table
+                0x000000000013f840                __register_frame_info
+ .text          0x00000000001406a0       0xa8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_floatdidf.o)
+                0x00000000001406a0                __floatdidf
+ .text          0x0000000000140748       0x5c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_unpack_sf.o)
+                0x0000000000140748                __unpack_f
+ *fill*         0x00000000001407a4 0x80d815800000004
+ .text          0x00000000001407a8       0x2c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_make_sf.o)
+                0x00000000001407a8                __make_fp
+ *fill*         0x00000000001407d4 0x80d815800000004
+ .text          0x00000000001407d8      0x118 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_pack_df.o)
+                0x00000000001407d8                __pack_d
+ .text          0x00000000001408f0       0xac /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_unpack_df.o)
+                0x00000000001408f0                __unpack_d
+ *fill*         0x000000000014099c 0x80d815800000004
+ .text          0x00000000001409a0      0x120 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fpcmp_parts_df.o)
+                0x00000000001409a0                __fpcmp_parts_d
+ .text          0x0000000000140ac0       0xb8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_si_to_df.o)
+                0x0000000000140ac0                litodp
+ .text          0x0000000000140b78       0xd0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_pack_sf.o)
+                0x0000000000140b78                __pack_f
+ .text          0x0000000000140c48       0x18 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(abort.o)
+                0x0000000000140c48                abort
+ .text          0x0000000000140c60       0xa0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(atexit.o)
+                0x0000000000140c60                atexit
+ .text          0x0000000000140d00       0x28 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(atoi.o)
+                0x0000000000140d00                atoi
+ .text          0x0000000000140d28        0xc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(errno.o)
+                0x0000000000140d28                __errno
+ *fill*         0x0000000000140d34 0x80d815800000004
+ .text          0x0000000000140d38       0xac /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(exit.o)
+                0x0000000000140d38                exit
+ *fill*         0x0000000000140de4 0x80d815800000004
+ .text          0x0000000000140de8       0x14 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(index.o)
+                0x0000000000140de8                index
+ *fill*         0x0000000000140dfc 0x80d815800000004
+ .text          0x0000000000140e00       0x64 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malign.o)
+                0x0000000000140e00                memalign
+ *fill*         0x0000000000140e64 0x80d815800000004
+ .text          0x0000000000140e68      0x1c8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malignr.o)
+                0x0000000000140e68                _memalign_r
+ .text          0x0000000000141030       0xa0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malloc.o)
+                0x0000000000141030                malloc
+                0x0000000000141088                free
+ .text          0x00000000001410d0      0x980 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mallocr.o)
+                0x0000000000141328                _malloc_r
+ .text          0x0000000000141a50       0x94 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memcmp.o)
+                0x0000000000141a50                memcmp
+ .text          0x0000000000141ae4       0xb0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memcpy.o)
+                0x0000000000141ae4                memcpy
+ .text          0x0000000000141b94      0x104 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memmove.o)
+                0x0000000000141b94                memmove
+ .text          0x0000000000141c98       0xc0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memset.o)
+                0x0000000000141c98                memset
+ .text          0x0000000000141d58       0xcc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mlock.o)
+                0x0000000000141dd8                __malloc_unlock
+                0x0000000000141d58                __malloc_lock
+ *fill*         0x0000000000141e24 0x80d815800000004
+ .text          0x0000000000141e28       0xd0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(printf.o)
+                0x0000000000141e88                printf
+                0x0000000000141e28                _printf_r
+ .text          0x0000000000141ef8       0x58 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(sbrkr.o)
+                0x0000000000141ef8                _sbrk_r
+ .text          0x0000000000141f50      0x2e8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(signal.o)
+                0x0000000000141fc0                _signal_r
+                0x0000000000142040                _raise_r
+                0x0000000000142118                __sigtramp_r
+                0x00000000001421d0                signal
+                0x00000000001421f8                _init_signal
+                0x0000000000141f50                _init_signal_r
+                0x0000000000142218                __sigtramp
+                0x00000000001421b0                raise
+ .text          0x0000000000142238       0x74 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(signalr.o)
+                0x0000000000142238                _kill_r
+                0x0000000000142298                _getpid_r
+ *fill*         0x00000000001422ac 0x80d815800000004
+ .text          0x00000000001422b0      0x118 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(sprintf.o)
+                0x00000000001422b0                _sprintf_r
+                0x0000000000142338                sprintf
+ .text          0x00000000001423c8      0x12c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcat.o)
+                0x00000000001423c8                strcat
+ .text          0x00000000001424f4      0x190 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strchr.o)
+                0x00000000001424f4                strchr
+ .text          0x0000000000142684      0x144 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcmp.o)
+                0x0000000000142684                strcmp
+ .text          0x00000000001427c8      0x114 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcpy.o)
+                0x00000000001427c8                strcpy
+ .text          0x00000000001428dc      0x138 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strlen.o)
+                0x00000000001428dc                strlen
+ *fill*         0x0000000000142a14 0x80d815800000004
+ .text          0x0000000000142a18      0x1b8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strncmp.o)
+                0x0000000000142a18                strncmp
+ .text          0x0000000000142bd0      0x1bc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strncpy.o)
+                0x0000000000142bd0                strncpy
+ *fill*         0x0000000000142d8c 0x80d815800000004
+ .text          0x0000000000142d90      0x264 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strtol.o)
+                0x0000000000142fc8                strtol
+                0x0000000000142d90                _strtol_r
+ *fill*         0x0000000000142ff4 0x80d815800000004
+ .text          0x0000000000142ff8     0x1a74 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o)
+                0x0000000000143170                _vfprintf_r
+                0x00000000001430f8                vfprintf
+ *fill*         0x0000000000144a6c 0x80d815800000004
+ .text          0x0000000000144a70      0x10c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(wsetup.o)
+                0x0000000000144a70                __swsetup
+ *fill*         0x0000000000144b7c 0x80d815800000004
+ .text          0x0000000000144b80     0x1494 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(dtoa.o)
+                0x0000000000144db0                _dtoa_r
+ *fill*         0x0000000000146014 0x80d815800000004
+ .text          0x0000000000146018      0x114 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fflush.o)
+                0x0000000000146018                fflush
+ *fill*         0x000000000014612c 0x80d815800000004
+ .text          0x0000000000146130      0x29c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(findfp.o)
+                0x0000000000146340                __sinit
+                0x0000000000146190                __sfmoreglue
+                0x0000000000146320                _cleanup
+                0x0000000000146300                _cleanup_r
+                0x0000000000146208                __sfp
+ *fill*         0x00000000001463cc 0x80d815800000004
+ .text          0x00000000001463d0      0x464 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(freer.o)
+                0x00000000001463d0                _free_r
+                0x00000000001466c8                _malloc_trim_r
+ *fill*         0x0000000000146834 0x80d815800000004
+ .text          0x0000000000146838      0x3e0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fvwrite.o)
+                0x0000000000146838                __sfvwrite
+ .text          0x0000000000146c18       0x94 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fwalk.o)
+                0x0000000000146c18                _fwalk
+ *fill*         0x0000000000146cac 0x80d815800000004
+ .text          0x0000000000146cb0       0xe4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(locale.o)
+                0x0000000000146cb0                _setlocale_r
+                0x0000000000146d40                _localeconv_r
+                0x0000000000146d50                setlocale
+                0x0000000000146d78                localeconv
+ *fill*         0x0000000000146d94 0x80d815800000004
+ .text          0x0000000000146d98      0x154 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(makebuf.o)
+                0x0000000000146d98                __smakebuf
+ *fill*         0x0000000000146eec 0x80d815800000004
+ .text          0x0000000000146ef0       0x34 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mbtowc_r.o)
+                0x0000000000146ef0                _mbtowc_r
+ .text          0x0000000000146f24       0xe0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memchr.o)
+                0x0000000000146f24                memchr
+ *fill*         0x0000000000147004 0x80d815800000004
+ .text          0x0000000000147008     0x1018 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mprec.o)
+                0x0000000000147fb0                _mprec_log10
+                0x0000000000147318                _hi0bits
+                0x0000000000147008                _Balloc
+                0x0000000000147d58                _d2b
+                0x0000000000147490                _multiply
+                0x0000000000147ee0                _ratio
+                0x00000000001471e8                _s2b
+                0x0000000000147458                _i2b
+                0x0000000000147398                _lo0bits
+                0x00000000001478f8                __mcmp
+                0x00000000001476a0                _pow5mult
+                0x0000000000147af0                _ulp
+                0x0000000000147bc0                _b2d
+                0x00000000001470e0                _multadd
+                0x0000000000147960                __mdiff
+                0x00000000001477a0                _lshift
+                0x00000000001470b0                _Bfree
+ .text          0x0000000000148020       0x48 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(s_isinf.o)
+                0x0000000000148020                isinf
+ .text          0x0000000000148068       0x3c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(s_isnan.o)
+                0x0000000000148068                isnan
+ *fill*         0x00000000001480a4 0x80d815800000004
+ .text          0x00000000001480a8      0x16c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(stdio.o)
+                0x0000000000148190                __sseek
+                0x00000000001480a8                __sread
+                0x00000000001481f8                __sclose
+                0x0000000000148110                __swrite
+ *fill*         0x0000000000148214 0x80d815800000004
+ .text          0x0000000000148218       0x60 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(writer.o)
+                0x0000000000148218                _write_r
+ .text          0x0000000000148278       0xb4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(callocr.o)
+                0x0000000000148278                _calloc_r
+ *fill*         0x000000000014832c 0x80d815800000004
+ .text          0x0000000000148330       0x58 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(closer.o)
+                0x0000000000148330                _close_r
+ .text          0x0000000000148388       0x5c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fstatr.o)
+                0x0000000000148388                _fstat_r
+ *fill*         0x00000000001483e4 0x80d815800000004
+ .text          0x00000000001483e8       0x60 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(lseekr.o)
+                0x00000000001483e8                _lseek_r
+ .text          0x0000000000148448       0x60 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(readr.o)
+                0x0000000000148448                _read_r
+ .text          0x00000000001484a8      0x27c /usr/local/sce/ee/lib/libkernl.a(cache.o)
+                0x0000000000148550                SyncDCache
+                0x0000000000148690                InvalidDCache
+                0x00000000001484a8                _sceSDC
+                0x0000000000148710                iInvalidDCache
+                0x00000000001485d0                iSyncDCache
+                0x00000000001485e8                _sceIDC
+ *fill*         0x0000000000148724 0x80d815800000004
+ .text          0x0000000000148728       0x9c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_si.o)
+                0x0000000000148728                dptoli
+                0x00000000001487c4        0x8 QUAD 0x0
+
+.reginfo        0x00000000001487cc       0x18
+ *(.reginfo)
+ .reginfo       0x00000000001487cc       0x18 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtbegin.o
+
+.data           0x0000000000148800   0x157ebc
+ *(.data)
+ .data          0x0000000000148800      0x100 main.o
+                0x0000000000148800                present_segfilename
+ .data          0x0000000000148900     0xbe28 font.o
+                0x0000000000148ab0                temp_tb
+                0x0000000000148900                new_offset
+                0x0000000000153128                HTML_spec
+                0x0000000000152848                sceefont
+ .data          0x0000000000154728   0x106548 graphics.o
+                0x0000000000160a38                fpack
+                0x000000000016dbb0                t_y
+                0x0000000000154778                trayopenblock
+                0x000000000015ebf0                names
+                0x000000000016dbd8                helpEntry
+                0x0000000000160838                package_temp1
+                0x0000000000160938                package_temp2
+                0x000000000016db60                image_tbp0
+                0x0000000000154728                buttonimg
+                0x000000000015e510                img
+                0x000000000025ab70                splash_filename
+                0x0000000000163dc8                type_tb
+                0x0000000000233518                helpTitle
+                0x000000000016db88                t_x
+                0x000000000015f410                menuText
+                0x0000000000250dd8                splash_text
+ .data          0x000000000025ac70      0x100 demo.o
+                0x000000000025ac70                lastFilename
+ *fill*         0x000000000025ad70 0x80d82f400000010
+ .data          0x000000000025ad80      0x200 support.o
+                0x000000000025ae80                pad_dma_buf2
+                0x000000000025ad80                pad_dma_buf1
+ .data          0x000000000025af80     0xb3b0 config.o
+                0x000000000025af80                menu
+                0x000000000025ba70                text
+                0x000000000025b200                global
+                0x000000000025b0c0                attract
+ *fill*         0x0000000000266330 0x80d82f400000010
+ .data          0x0000000000266340       0xc0 sound.o
+                0x0000000000266380                BatchCommonInitPoll
+                0x00000000002663c0                writeComplete
+                0x0000000000266340                BatchCommonInit
+ .data          0x0000000000266400     0x9dbc credits.o
+                0x0000000000266400                credits_marquee
+ *fill*         0x00000000002701bc 0x80d82f400000004
+ .data          0x00000000002701c0    0x16414 demofont.o
+                0x00000000002701c0                start_demofont
+                0x00000000002865d4                end_demofont
+ *fill*         0x00000000002865d4 0x80d82f40000002c
+ .data          0x0000000000286600    0x16414 demofont2.o
+                0x0000000000286600                start_demofont2
+                0x000000000029ca14                end_demofont2
+ *fill*         0x000000000029ca14 0x80d82f40000000c
+ .data          0x000000000029ca20       0x20 /usr/local/sce/ee/lib/libgraph.a(graph001.o)
+ .data          0x000000000029ca40       0x20 /usr/local/sce/ee/lib/libgraph.a(graph002.o)
+ .data          0x000000000029ca60       0xac /usr/local/sce/ee/lib/libdma.a(libdma.o)
+                0x000000000029caf8                sceDmaCurrentEnv
+                0x000000000029ca60                dch
+                0x000000000029ca88                sceDmaDebugMode
+ .data          0x000000000029cb0c       0x10 /usr/local/sce/ee/lib/libkernl.a(klib.o)
+                0x000000000029cb0c                __ps2_klibinfo__
+ .data          0x000000000029cb1c        0x8 /usr/local/sce/ee/lib/libkernl.a(glue.o)
+ *fill*         0x000000000029cb24 0x80d82f400000004
+ .data          0x000000000029cb28      0x7a8 /usr/local/sce/ee/lib/libkernl.a(intr.o)
+ .data          0x000000000029d2d0        0x8 /usr/local/sce/ee/lib/libkernl.a(kprintf.o)
+ .data          0x000000000029d2d8        0x4 /usr/local/sce/ee/lib/libkernl.a(sifcmd.o)
+ .data          0x000000000029d2dc        0x4 /usr/local/sce/ee/lib/libkernl.a(sifrpc.o)
+ .data          0x000000000029d2e0       0x94 /usr/local/sce/ee/lib/libkernl.a(filestub.o)
+                0x000000000029d2e0                _sceFs_q
+ .data          0x000000000029d374        0x4 /usr/local/sce/ee/lib/libkernl.a(iopheap.o)
+ .data          0x000000000029d378        0x8 /usr/local/sce/ee/lib/libkernl.a(eeloadfile.o)
+ .data          0x000000000029d380       0x18 /usr/local/sce/ee/lib/libkernl.a(initsys.o)
+                0x000000000029d394                _SyscallEntry
+                0x000000000029d38c                __sce_sema_id
+                0x000000000029d390                __sce_eh_sema_id
+ .data          0x000000000029d398      0x7c0 /usr/local/sce/ee/lib/libkernl.a(libosd.o)
+                0x000000000029db40                SysExecPS2Entry
+ .data          0x000000000029db58        0x4 /usr/local/sce/ee/lib/libkernl.a(thread.o)
+ *fill*         0x000000000029db5c 0x80d82f400000004
+ .data          0x000000000029db60      0x63c /usr/local/sce/ee/lib/libkernl.a(tlbfunc.o)
+                0x000000000029e180                TLBInfo
+                0x000000000029de90                _kDebugHandler
+                0x000000000029de88                _kTLBRefillHandler
+ *fill*         0x000000000029e19c 0x80d82f400000004
+ .data          0x000000000029e1a0       0x44 /usr/local/sce/ee/lib/libpad.a(libpad.o)
+ *fill*         0x000000000029e1e4 0x80d82f40000001c
+ .data          0x000000000029e200     0x1a70 /usr/local/sce/ee/lib/libcdvd.a(cdvd000.o)
+                0x000000000029f840                _sceCd_scmdsdata
+                0x000000000029fc48                _sceCd_cd_scmd
+                0x000000000029e228                _sceCd_ncmd_semid
+                0x000000000029e280                _sceCd_ncmdrdata
+                0x000000000029e258                sceCdCbfunc_number
+                0x000000000029e210                SCE_CD_debug
+                0x000000000029f3d0                _sceCd_cd_ncmd
+                0x000000000029e230                _sceCd_c_cb_sem
+                0x000000000029f300                _sceCd_rd_intr_data
+                0x000000000029f3c0                _sceCd_Read_cur_pos
+                0x000000000029e22c                _sceCd_scmd_semid
+                0x000000000029e300                _sceCd_ncmdsdata
+                0x000000000029e234                _sceCd_ee_read_mode
+                0x000000000029e254                sceCdCbfunc_num
+                0x000000000029f400                _sceCd_scmdrdata
+ .data          0x000000000029fc70        0x4 /usr/local/sce/ee/lib/libcdvd.a(cdvd047.o)
+ *fill*         0x000000000029fc74 0x80d82f400000004
+ .data          0x000000000029fc78       0x14 /usr/local/sce/ee/lib/libsdr.a(sdr_main.o)
+ .data          0x000000000029fc8c       0x24 /usr/local/sce/ee/lib/libsdr.a(sdr_cb.o)
+                0x000000000029fc98                _sce_sdr_transIntr0Hdr
+                0x000000000029fca0                _sce_sdr_spu2IntrHdr
+                0x000000000029fca4                _sce_sdr_transIntr0Arg
+                0x000000000029fca8                _sce_sdr_transIntr1Arg
+                0x000000000029fc94                _sce_sdr_gIRQCB
+                0x000000000029fc90                _sce_sdr_gDMA1CB
+                0x000000000029fc9c                _sce_sdr_transIntr1Hdr
+                0x000000000029fcac                _sce_sdr_spu2IntrArg
+                0x000000000029fc8c                _sce_sdr_gDMA0CB
+ .data          0x000000000029fcb0       0x80 /usr/local/sce/ee/lib/libipu.a(ipuinit.o)
+ .data          0x000000000029fd30       0xa0 /usr/local/sce/ee/lib/libmpeg.a(pack.o)
+                0x000000000029fd30                _strmap
+ .data          0x000000000029fdd0       0x10 /usr/local/sce/ee/lib/libmpeg.a(mpeg.o)
+ *fill*         0x000000000029fde0 0x80d82f400000020
+ .data          0x000000000029fe00       0x80 /usr/local/sce/ee/lib/libmpeg.a(var.o)
+                0x000000000029fe40                _defNIQM
+                0x000000000029fe00                _defIQM
+ .data          0x000000000029fe80       0xa8 /usr/local/sce/ee/lib/libmpeg.a(mpc.o)
+                0x000000000029fee8                _showCount
+                0x000000000029fec0                _isDirty
+ .data          0x000000000029ff28       0x27 /usr/local/sce/ee/lib/libscf.a(libscf.o)
+ *fill*         0x000000000029ff4f 0x80d82f400000001
+ .data          0x000000000029ff50        0x8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(__main.o)
+ .data          0x000000000029ff58        0x4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o)
+ *fill*         0x000000000029ff5c 0x80d82f400000004
+ .data          0x000000000029ff60      0x2f4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(impure.o)
+                0x00000000002a0250                _impure_ptr
+ *fill*         0x00000000002a0254 0x80d82f400000004
+ .data          0x00000000002a0258      0x458 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mallocr.o)
+                0x00000000002a0668                __malloc_top_pad
+                0x00000000002a0678                __malloc_max_sbrked_mem
+                0x00000000002a0670                __malloc_sbrk_base
+                0x00000000002a0688                __malloc_current_mallinfo
+                0x00000000002a0258                __malloc_av_
+                0x00000000002a0680                __malloc_max_total_mem
+                0x00000000002a0660                __malloc_trim_threshold
+ .data          0x00000000002a06b0        0x8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mlock.o)
+ .data          0x00000000002a06b8        0x4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(locale.o)
+                0x00000000002a06b8                __mb_cur_max
+
+.ctors          0x00000000002a06bc        0x8
+ .ctors         0x00000000002a06bc        0x4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtbegin.o
+                0x00000000002a06bc                __CTOR_LIST__
+ .ctors         0x00000000002a06c0        0x4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtend.o
+                0x00000000002a06c0                __CTOR_END__
+
+.dtors          0x00000000002a06c4        0x8
+ .dtors         0x00000000002a06c4        0x4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtbegin.o
+                0x00000000002a06c4                __DTOR_LIST__
+ .dtors         0x00000000002a06c8        0x4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtend.o
+                0x00000000002a06c8                __DTOR_END__
+
+.eh_frame       0x00000000002a06d0        0x4
+ .eh_frame      0x00000000002a06d0        0x4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtend.o
+
+.rodata         0x00000000002a0700     0x3fb8
+ *(.rodata)
+ .rodata        0x00000000002a0700      0x8ec main.o
+ *fill*         0x00000000002a0fec 0x80d84e000000004
+ .rodata        0x00000000002a0ff0      0x313 font.o
+ *fill*         0x00000000002a1303 0x80d84e000000005
+ .rodata        0x00000000002a1308      0x495 graphics.o
+ *fill*         0x00000000002a179d 0x80d84e000000003
+ .rodata        0x00000000002a17a0      0x27a demo.o
+ *fill*         0x00000000002a1a1a 0x80d84e000000006
+ .rodata        0x00000000002a1a20      0x425 config.o
+ *fill*         0x00000000002a1e45 0x80d84e000000003
+ .rodata        0x00000000002a1e48      0x282 mikeipu.o
+ *fill*         0x00000000002a20ca 0x80d84e000000006
+ .rodata        0x00000000002a20d0      0x69f sound.o
+ *fill*         0x00000000002a276f 0x80d84e000000001
+ .rodata        0x00000000002a2770       0x26 movie.o
+ *fill*         0x00000000002a2796 0x80d84e000000002
+ .rodata        0x00000000002a2798       0xf1 credits.o
+ *fill*         0x00000000002a2889 0x80d84e000000007
+ .rodata        0x00000000002a2890       0x32 /usr/local/sce/ee/lib/libgraph.a(graph003.o)
+ *fill*         0x00000000002a28c2 0x80d84e000000006
+ .rodata        0x00000000002a28c8       0x2f /usr/local/sce/ee/lib/libgraph.a(graph008.o)
+ *fill*         0x00000000002a28f7 0x80d84e000000001
+ .rodata        0x00000000002a28f8      0x190 /usr/local/sce/ee/lib/libgraph.a(graph012.o)
+ *fill*         0x00000000002a2a88 0x80d84e000000008
+ .rodata        0x00000000002a2a90      0x11c /usr/local/sce/ee/lib/libgraph.a(graph015.o)
+ *fill*         0x00000000002a2bac 0x80d84e000000004
+ .rodata        0x00000000002a2bb0       0x32 /usr/local/sce/ee/lib/libgraph.a(graph017.o)
+ *fill*         0x00000000002a2be2 0x80d84e000000006
+ .rodata        0x00000000002a2be8       0x16 /usr/local/sce/ee/lib/libdma.a(libdma.o)
+ *fill*         0x00000000002a2bfe 0x80d84e000000002
+ .rodata        0x00000000002a2c00       0x70 /usr/local/sce/ee/lib/libkernl.a(tty.o)
+ .rodata        0x00000000002a2c70      0x154 /usr/local/sce/ee/lib/libkernl.a(kprintf.o)
+ *fill*         0x00000000002a2dc4 0x80d84e00000000c
+ .rodata        0x00000000002a2dd0       0x6d /usr/local/sce/ee/lib/libkernl.a(filestub.o)
+ *fill*         0x00000000002a2e3d 0x80d84e000000003
+ .rodata        0x00000000002a2e40        0xc /usr/local/sce/ee/lib/libkernl.a(eeloadfile.o)
+ *fill*         0x00000000002a2e4c 0x80d84e000000004
+ .rodata        0x00000000002a2e50       0x29 /usr/local/sce/ee/lib/libkernl.a(iopreset.o)
+ *fill*         0x00000000002a2e79 0x80d84e000000007
+ .rodata        0x00000000002a2e80       0x22 /usr/local/sce/ee/lib/libkernl.a(thread.o)
+ *fill*         0x00000000002a2ea2 0x80d84e000000006
+ .rodata        0x00000000002a2ea8       0x7c /usr/local/sce/ee/lib/libkernl.a(tlbfunc.o)
+ *fill*         0x00000000002a2f24 0x80d84e000000004
+ .rodata        0x00000000002a2f28      0x151 /usr/local/sce/ee/lib/libpad.a(libpad.o)
+ *fill*         0x00000000002a3079 0x80d84e000000007
+ .rodata        0x00000000002a3080      0x1a9 /usr/local/sce/ee/lib/libcdvd.a(cdvd000.o)
+ *fill*         0x00000000002a3229 0x80d84e000000007
+ .rodata        0x00000000002a3230       0x24 /usr/local/sce/ee/lib/libcdvd.a(cdvd005.o)
+ *fill*         0x00000000002a3254 0x80d84e000000004
+ .rodata        0x00000000002a3258        0xf /usr/local/sce/ee/lib/libcdvd.a(cdvd017.o)
+ *fill*         0x00000000002a3267 0x80d84e000000001
+ .rodata        0x00000000002a3268      0x11c /usr/local/sce/ee/lib/libcdvd.a(cdvd047.o)
+ *fill*         0x00000000002a3384 0x80d84e000000004
+ .rodata        0x00000000002a3388       0x23 /usr/local/sce/ee/lib/libsdr.a(sdr_main.o)
+ *fill*         0x00000000002a33ab 0x80d84e000000005
+ .rodata        0x00000000002a33b0       0x64 /usr/local/sce/ee/lib/libsdr.a(sdr_cb.o)
+ *fill*         0x00000000002a3414 0x80d84e000000004
+ .rodata        0x00000000002a3418       0x5e libmovplay.a(main.o)
+ *fill*         0x00000000002a3476 0x80d84e000000002
+ .rodata        0x00000000002a3478       0x15 libmovplay.a(read.o)
+ *fill*         0x00000000002a348d 0x80d84e000000003
+ .rodata        0x00000000002a3490      0x1ff libmovplay.a(audiodec.o)
+ *fill*         0x00000000002a368f 0x80d84e000000001
+ .rodata        0x00000000002a3690       0x39 libmovplay.a(videodec.o)
+ *fill*         0x00000000002a36c9 0x80d84e000000007
+ .rodata        0x00000000002a36d0       0x8f libmovplay.a(strfile.o)
+ *fill*         0x00000000002a375f 0x80d84e000000001
+ .rodata        0x00000000002a3760       0x14 libmovplay.a(vibuf.o)
+ *fill*         0x00000000002a3774 0x80d84e000000004
+ .rodata        0x00000000002a3778       0x3e /usr/local/sce/ee/lib/libmpeg.a(pack.o)
+ *fill*         0x00000000002a37b6 0x80d84e00000000a
+ .rodata        0x00000000002a37c0       0xa4 /usr/local/sce/ee/lib/libmpeg.a(mpeg.o)
+ *fill*         0x00000000002a3864 0x80d84e000000004
+ .rodata        0x00000000002a3868      0x143 /usr/local/sce/ee/lib/libmpeg.a(init.o)
+ *fill*         0x00000000002a39ab 0x80d84e000000005
+ .rodata        0x00000000002a39b0      0x2c1 /usr/local/sce/ee/lib/libmpeg.a(mpc.o)
+ *fill*         0x00000000002a3c71 0x80d84e000000007
+ .rodata        0x00000000002a3c78       0x13 /usr/local/sce/ee/lib/libmpeg.a(csc.o)
+ *fill*         0x00000000002a3c8b 0x80d84e000000005
+ .rodata        0x00000000002a3c90       0x4c /usr/local/sce/ee/lib/libscf.a(libscf.o)
+ *fill*         0x00000000002a3cdc 0x80d84e000000004
+ .rodata        0x00000000002a3ce0      0x100 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_divdi3.o)
+ .rodata        0x00000000002a3de0      0x100 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_moddi3.o)
+ .rodata        0x00000000002a3ee0      0x100 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_udivdi3.o)
+ .rodata        0x00000000002a3fe0      0x100 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_umoddi3.o)
+ .rodata        0x00000000002a40e0       0x18 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_thenan_df.o)
+                0x00000000002a40e0                __thenan_df
+ *fill*         0x00000000002a40f8 0x80d84e000000008
+ .rodata        0x00000000002a4100       0xd0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o)
+ .rodata        0x00000000002a41d0      0x101 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(ctype_.o)
+                0x00000000002a41d0                _ctype_
+ *fill*         0x00000000002a42d1 0x80d84e000000007
+ .rodata        0x00000000002a42d8        0x2 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(impure.o)
+ *fill*         0x00000000002a42da 0x80d84e000000006
+ .rodata        0x00000000002a42e0      0x204 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o)
+ *fill*         0x00000000002a44e4 0x80d84e00000000c
+ .rodata        0x00000000002a44f0       0x58 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(dtoa.o)
+ .rodata        0x00000000002a4548       0x42 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(locale.o)
+ *fill*         0x00000000002a458a 0x80d84e000000006
+ .rodata        0x00000000002a4590      0x128 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mprec.o)
+                0x00000000002a4690                __mprec_tinytens
+                0x00000000002a45a0                __mprec_tens
+                0x00000000002a4668                __mprec_bigtens
+
+.rel.dyn        0x00000000002a46c0        0x0
+
+.rdata
+ *(.rdata)
+
+.gcc_except_table
+ *(.gcc_except_table)
+                0x00000000002ac6f0                _gp=(ALIGN(0x80)+0x7ff0)
+
+.lit8
+ *(.lit8)
+
+.lit4           0x00000000002a4700       0x9c
+ *(.lit4)
+ .lit4          0x00000000002a4700        0x4 font.o
+ .lit4          0x00000000002a4704       0x98 graphics.o
+
+.sdata          0x00000000002a4800      0x8a6
+ *(.sdata)
+ .sdata         0x00000000002a4800       0x94 main.o
+                0x00000000002a486c                former_segfilename
+                0x00000000002a4890                vSyncCounter
+                0x00000000002a4874                former_playmode
+                0x00000000002a4834                reload_opt
+                0x00000000002a4830                sound_loaded
+                0x00000000002a4824                data_loaded
+                0x00000000002a4884                present_playmode
+                0x00000000002a4872                former_aspect
+                0x00000000002a488c                present_attract_id
+                0x00000000002a4828                postmovie_loaded
+                0x00000000002a481c                attract_fade
+                0x00000000002a487c                former_attract_id
+                0x00000000002a4800                debounce
+                0x00000000002a4818                called_mike
+                0x00000000002a480c                state
+                0x00000000002a4860                system_initialised
+                0x00000000002a482c                sound_valid
+                0x00000000002a4810                last_attract_id
+                0x00000000002a4864                counter
+                0x00000000002a4886                present_to_inactive
+                0x00000000002a4870                former_language
+                0x00000000002a4804                splash_id
+                0x00000000002a4878                former_to_gameplay
+                0x00000000002a4808                idle_timer
+                0x00000000002a4838                bigmem
+                0x00000000002a4888                present_to_gameplay
+                0x00000000002a4876                former_to_inactive
+                0x00000000002a4880                present_language
+                0x00000000002a4882                present_aspect
+                0x00000000002a4820                first_load
+                0x00000000002a4868                from_cold
+                0x00000000002a4814                attract_opt
+ *fill*         0x00000000002a4894 0x80d881c00000004
+ .sdata         0x00000000002a4898      0x48c font.o
+                0x00000000002a4bd0                textdata
+                0x00000000002a4d14                buffer_tbp0
+                0x00000000002a4d10                fixed_tbp0max
+                0x00000000002a4898                ana_x
+                0x00000000002a4d18                buffer_tbp0max
+                0x00000000002a4d0c                fixed_tbp0
+                0x00000000002a4d1c                font_maximages
+                0x00000000002a4d20                font_texaddr
+                0x00000000002a4d08                sceeFontScrHeight
+                0x00000000002a4d00                sceeFontClut
+                0x00000000002a489c                HTML_spectotal
+                0x00000000002a4d04                sceeFontScrWidth
+ *fill*         0x00000000002a4d24 0x80d881c00000004
+ .sdata         0x00000000002a4d28      0x21c graphics.o
+                0x00000000002a4ebc                start_flash
+                0x00000000002a4ec0                start_arrow1
+                0x00000000002a4f10                start_triangle
+                0x00000000002a4d9c                helpTotal
+                0x00000000002a4d44                last_active
+                0x00000000002a4f40                splash_type
+                0x00000000002a4f20                gFontAddr
+                0x00000000002a4ecc                start_helpbar
+                0x00000000002a4d30                last_tex
+                0x00000000002a4d94                help_endseqactive
+                0x00000000002a4ee4                start_lstick
+                0x00000000002a4d34                cur_opt
+                0x00000000002a4d54                package_data
+                0x00000000002a4f0c                start_startsel
+                0x00000000002a4f30                select_frame
+                0x00000000002a4f28                curr_frame
+                0x00000000002a4d38                next_opt
+                0x00000000002a4f08                start_start
+                0x00000000002a4f04                start_square
+                0x00000000002a4eec                start_r2
+                0x00000000002a4ef8                start_select
+                0x00000000002a4f3c                splash_frame
+                0x00000000002a4f18                active
+                0x00000000002a4efc                start_smcross
+                0x00000000002a4ed8                start_l1
+                0x00000000002a4d48                init_display
+                0x00000000002a4f34                help_endframe
+                0x00000000002a4d50                namespace
+                0x00000000002a4ec8                start_bcross
+                0x00000000002a4d5c                selected
+                0x00000000002a4ed4                start_cross
+                0x00000000002a4de4                splash_image
+                0x00000000002a4d58                text_total
+                0x00000000002a4eb8                start_lines
+                0x00000000002a4ee0                start_l3
+                0x00000000002a4ef4                start_rstick
+                0x00000000002a4d28                trayopen
+                0x00000000002a4f00                start_smtriangle
+                0x00000000002a4f14                qwordbuf
+                0x00000000002a4ef0                start_r3
+                0x00000000002a4edc                start_l2
+                0x00000000002a4d98                help_exittype
+                0x00000000002a4d70                tscl
+                0x00000000002a4ed0                start_circle
+                0x00000000002a4d2c                tray_cnt
+                0x00000000002a4d3c                menu_opt1
+                0x00000000002a4d4c                titles
+                0x00000000002a4de0                splash_time
+                0x00000000002a4f38                splash_ystart
+                0x00000000002a4ee8                start_r1
+                0x00000000002a4ec4                start_arrow2
+                0x00000000002a4f22                gGuiTextureAddr
+                0x00000000002a4d40                menu_opt2
+ *fill*         0x00000000002a4f44 0x80d881c00000004
+ .sdata         0x00000000002a4f48        0xd demo.o
+                0x00000000002a4f4c                test
+ *fill*         0x00000000002a4f55 0x80d881c00000003
+ .sdata         0x00000000002a4f58       0x2b config.o
+                0x00000000002a4f60                total_attract
+                0x00000000002a4f5c                total_vismenu
+                0x00000000002a4f58                total_menu
+                0x00000000002a4f64                lang
+ *fill*         0x00000000002a4f83 0x80d881c00000001
+ .sdata         0x00000000002a4f84       0x24 mikeipu.o
+                0x00000000002a4f84                done_malloc
+                0x00000000002a4f9c                _ipuState
+                0x00000000002a4fa0                _ipuInstanceState
+                0x00000000002a4fa4                memreq
+                0x00000000002a4f90                CopyRight
+ .sdata         0x00000000002a4fa8       0x80 sound.o
+                0x00000000002a5024                coreUsed
+                0x00000000002a4fbc                _vagfilesize
+                0x00000000002a4fac                IOPbuffer
+                0x00000000002a5020                buffer
+                0x00000000002a4fa8                SpuRAMUsed
+                0x00000000002a5018                sample
+ .sdata         0x00000000002a5028        0x8 movie.o
+                0x00000000002a502c                movie_lock
+                0x00000000002a5028                frame_count
+ .sdata         0x00000000002a5030       0x1c libmovplay.a(main.o)
+                0x00000000002a5030                isWithAudio
+                0x00000000002a503c                VERSION
+                0x00000000002a5034                commandname
+ *fill*         0x00000000002a504c 0x80d881c00000004
+ .sdata         0x00000000002a5050        0xc libmovplay.a(videodec.o)
+ .sdata         0x00000000002a505c       0x14 libmovplay.a(disp.o)
+                0x00000000002a506c                handler_error
+                0x00000000002a5060                vblankCount
+                0x00000000002a5068                isUp
+                0x00000000002a5064                isFrameEnd
+                0x00000000002a505c                isCountVblank
+ .sdata         0x00000000002a5070       0x36 libmovplay.a(strfile.o)
+                0x00000000002a5070                isStrFileInit
+
+.sbss           0x00000000002a5100       0x74
+                0x00000000002a5100                _fbss=.
+ *(.sbss)
+ .sbss          0x00000000002a5100        0x4 main.o
+ .sbss          0x00000000002a5104        0x4 font.o
+ .sbss          0x00000000002a5108        0xc graphics.o
+ .sbss          0x00000000002a5114       0x3c mikeipu.o
+ .sbss          0x00000000002a5150        0x4 libmovplay.a(main.o)
+ *(.scommon)
+ .scommon       0x00000000002a5154       0x1c libmovplay.a(main.o)
+                                          0x0 (size before relaxing)
+                0x00000000002a5154                dstPal
+                0x00000000002a5158                defaultTh
+                0x00000000002a515c                videoDecTh
+                0x00000000002a5160                frd
+                0x00000000002a5164                srcAsp
+                0x00000000002a5168                dstAsp
+                0x00000000002a516c                controller_val
+ .scommon       0x00000000002a5170        0x4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(sbrkr.o)
+                                          0x0 (size before relaxing)
+                0x00000000002a5170                errno
+
+.bss            0x00000000002a5180   0x7555c8
+ *(.bss)
+ .bss           0x00000000002a5180      0x144 crt0.o
+ *fill*         0x00000000002a52c4 0x80d8a940000000c
+ .bss           0x00000000002a52d0      0x190 graphics.o
+ *fill*         0x00000000002a5460 0x80d8a9400000020
+ .bss           0x00000000002a5480   0x17ca80 mikeipu.o
+ .bss           0x0000000000421f00      0x3c0 /usr/local/sce/ee/lib/libkernl.a(tty.o)
+ .bss           0x00000000004222c0       0x80 /usr/local/sce/ee/lib/libkernl.a(kprintf.o)
+ .bss           0x0000000000422340      0x280 /usr/local/sce/ee/lib/libkernl.a(sifcmd.o)
+ .bss           0x00000000004225c0     0x182c /usr/local/sce/ee/lib/libkernl.a(sifrpc.o)
+ *fill*         0x0000000000423dec 0x80d8a9400000014
+ .bss           0x0000000000423e00     0x13c0 /usr/local/sce/ee/lib/libkernl.a(filestub.o)
+ .bss           0x00000000004251c0      0x1c0 /usr/local/sce/ee/lib/libkernl.a(iopheap.o)
+ .bss           0x0000000000425380      0x22c /usr/local/sce/ee/lib/libkernl.a(eeloadfile.o)
+ *fill*         0x00000000004255ac 0x80d8a9400000014
+ .bss           0x00000000004255c0       0x68 /usr/local/sce/ee/lib/libkernl.a(iopreset.o)
+ *fill*         0x0000000000425628 0x80d8a9400000008
+ .bss           0x0000000000425630      0x810 /usr/local/sce/ee/lib/libkernl.a(thread.o)
+ .bss           0x0000000000425e40       0x24 /usr/local/sce/ee/lib/libkernl.a(deci2.o)
+ *fill*         0x0000000000425e64 0x80d8a940000001c
+ .bss           0x0000000000425e80     0x122c /usr/local/sce/ee/lib/libkernl.a(tlbtrap.o)
+ *fill*         0x00000000004270ac 0x80d8a9400000014
+ .bss           0x00000000004270c0      0x3c0 /usr/local/sce/ee/lib/libpad.a(libpad.o)
+ .bss           0x0000000000427480      0x294 /usr/local/sce/ee/lib/libcdvd.a(cdvd000.o)
+ *fill*         0x0000000000427714 0x80d8a9400000004
+ .bss           0x0000000000427718        0x4 /usr/local/sce/ee/lib/libcdvd.a(cdvd047.o)
+ *fill*         0x000000000042771c 0x80d8a9400000024
+ .bss           0x0000000000427740      0x1a8 /usr/local/sce/ee/lib/libsdr.a(sdr_main.o)
+ *fill*         0x00000000004278e8 0x80d8a9400000018
+ .bss           0x0000000000427900     0x1140 /usr/local/sce/ee/lib/libsdr.a(sdr_cb.o)
+ .bss           0x0000000000428a40   0x5d0cc0 libmovplay.a(main.o)
+                0x00000000009166c0                readBuf
+ .bss           0x00000000009f9700      0x800 libmovplay.a(audiodec.o)
+ .bss           0x00000000009f9f00      0x280 libmovplay.a(disp.o)
+ .bss           0x00000000009fa180       0x1c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(__main.o)
+ .bss           0x00000000009fa19c        0x8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o)
+ *fill*         0x00000000009fa1a4 0x80d8a9400000004
+ COMMON         0x00000000009fa1a8      0x19c libmovplay.a(main.o)
+                                          0x0 (size before relaxing)
+                0x00000000009fa1a8                voBuf
+                0x00000000009fa1c0                display
+                0x00000000009fa1f8                audioDec
+                0x00000000009fa258                videoDec
+                0x00000000009fa310                infile
+ *fill*         0x00000000009fa344 0x80d8a9400000004
+ COMMON         0x00000000009fa348      0x400 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o)
+                                          0x0 (size before relaxing)
+                0x00000000009fa348                key_value
+                0x00000000009fa748                end=.
+                0x00000000009fa748                _end=.
+
+.spad
+ crt0.o(.spad)
+ *(.spad)
+OUTPUT(main.elf elf32-littlemips)
+
+.mdebug         0x0000000000000000    0x48424
+ .mdebug        0x0000000000000000      0x1f0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtbegin.o
+ .mdebug        0x00000000000001f0      0x3fc crt0.o
+ .mdebug        0x00000000000005ec     0x1144 main.o
+ .mdebug        0x0000000000001730     0x1fa4 font.o
+ .mdebug        0x00000000000036d4     0x27b8 graphics.o
+ .mdebug        0x0000000000005e8c      0x5d8 demo.o
+ .mdebug        0x0000000000006464      0x3dc support.o
+ .mdebug        0x0000000000006840      0xb70 config.o
+ .mdebug        0x00000000000073b0     0x13c8 mikeipu.o
+ .mdebug        0x0000000000008778     0x1324 sound.o
+ .mdebug        0x0000000000009a9c      0x46c movie.o
+ .mdebug        0x0000000000009f08      0x594 credits.o
+ .mdebug        0x000000000000a49c      0x320 /usr/local/sce/ee/lib/libgraph.a(graph001.o)
+ .mdebug        0x000000000000a7bc      0x208 /usr/local/sce/ee/lib/libgraph.a(graph002.o)
+ .mdebug        0x000000000000a9c4      0x20c /usr/local/sce/ee/lib/libgraph.a(graph003.o)
+ .mdebug        0x000000000000abd0      0x1f4 /usr/local/sce/ee/lib/libgraph.a(graph006.o)
+ .mdebug        0x000000000000adc4      0x1e4 /usr/local/sce/ee/lib/libgraph.a(graph008.o)
+ .mdebug        0x000000000000afa8      0x210 /usr/local/sce/ee/lib/libgraph.a(graph011.o)
+ .mdebug        0x000000000000b1b8      0x1e4 /usr/local/sce/ee/lib/libgraph.a(graph012.o)
+ .mdebug        0x000000000000b39c      0x1f0 /usr/local/sce/ee/lib/libgraph.a(graph015.o)
+ .mdebug        0x000000000000b58c      0x1ec /usr/local/sce/ee/lib/libgraph.a(graph017.o)
+ .mdebug        0x000000000000b778      0x1ec /usr/local/sce/ee/lib/libgraph.a(graph005.o)
+ .mdebug        0x000000000000b964      0xadc /usr/local/sce/ee/lib/libdma.a(libdma.o)
+ .mdebug        0x000000000000c440     0x4a1c /usr/local/sce/ee/lib/libkernl.a(klib.o)
+ .mdebug        0x0000000000010e5c      0x984 /usr/local/sce/ee/lib/libkernl.a(glue.o)
+ .mdebug        0x00000000000117e0      0x924 /usr/local/sce/ee/lib/libkernl.a(intr.o)
+ .mdebug        0x0000000000012104      0x650 /usr/local/sce/ee/lib/libkernl.a(tty.o)
+ .mdebug        0x0000000000012754      0x690 /usr/local/sce/ee/lib/libkernl.a(kprintf.o)
+ .mdebug        0x0000000000012de4      0xd54 /usr/local/sce/ee/lib/libkernl.a(sifcmd.o)
+ .mdebug        0x0000000000013b38      0xfd8 /usr/local/sce/ee/lib/libkernl.a(sifrpc.o)
+ .mdebug        0x0000000000014b10     0x1910 /usr/local/sce/ee/lib/libkernl.a(filestub.o)
+ .mdebug        0x0000000000016420      0x58c /usr/local/sce/ee/lib/libkernl.a(iopheap.o)
+ .mdebug        0x00000000000169ac      0xcb4 /usr/local/sce/ee/lib/libkernl.a(eeloadfile.o)
+ .mdebug        0x0000000000017660      0x48c /usr/local/sce/ee/lib/libkernl.a(iopreset.o)
+ .mdebug        0x0000000000017aec      0x224 /usr/local/sce/ee/lib/libkernl.a(diei.o)
+ .mdebug        0x0000000000017d10      0x5cc /usr/local/sce/ee/lib/libkernl.a(initsys.o)
+ .mdebug        0x00000000000182dc      0x4c0 /usr/local/sce/ee/lib/libkernl.a(libosd.o)
+ .mdebug        0x000000000001879c      0x41c /usr/local/sce/ee/lib/libkernl.a(exit.o)
+ .mdebug        0x0000000000018bb8      0x630 /usr/local/sce/ee/lib/libkernl.a(thread.o)
+ .mdebug        0x00000000000191e8      0x694 /usr/local/sce/ee/lib/libkernl.a(deci2.o)
+ .mdebug        0x000000000001987c      0xcf4 /usr/local/sce/ee/lib/libkernl.a(tlbfunc.o)
+ .mdebug        0x000000000001a570      0xa84 /usr/local/sce/ee/lib/libkernl.a(tlbtrap.o)
+ .mdebug        0x000000000001aff4     0x139c /usr/local/sce/ee/lib/libpad.a(libpad.o)
+ .mdebug        0x000000000001c390     0x15d4 /usr/local/sce/ee/lib/libcdvd.a(cdvd000.o)
+ .mdebug        0x000000000001d964      0x3d0 /usr/local/sce/ee/lib/libcdvd.a(cdvd005.o)
+ .mdebug        0x000000000001dd34      0x2c0 /usr/local/sce/ee/lib/libcdvd.a(cdvd017.o)
+ .mdebug        0x000000000001dff4      0x7ec /usr/local/sce/ee/lib/libcdvd.a(cdvd047.o)
+ .mdebug        0x000000000001e7e0      0x628 /usr/local/sce/ee/lib/libsdr.a(sdr_main.o)
+ .mdebug        0x000000000001ee08      0x5b4 /usr/local/sce/ee/lib/libsdr.a(sdr_cb.o)
+ .mdebug        0x000000000001f3bc      0x3e8 /usr/local/sce/ee/lib/libipu.a(libipu.o)
+ .mdebug        0x000000000001f7a4      0x2f8 /usr/local/sce/ee/lib/libipu.a(ipuinit.o)
+ .mdebug        0x000000000001fa9c     0x1174 libmovplay.a(main.o)
+ .mdebug        0x0000000000020c10      0x3bc libmovplay.a(read.o)
+ .mdebug        0x0000000000020fcc      0x450 libmovplay.a(readbuf.o)
+ .mdebug        0x000000000002141c      0x9fc libmovplay.a(audiodec.o)
+ .mdebug        0x0000000000021e18     0x1110 libmovplay.a(videodec.o)
+ .mdebug        0x0000000000022f28      0x5dc libmovplay.a(vobuf.o)
+ .mdebug        0x0000000000023504     0x134c libmovplay.a(disp.o)
+ .mdebug        0x0000000000024850      0x4d8 libmovplay.a(strfile.o)
+ .mdebug        0x0000000000024d28      0xab4 libmovplay.a(vibuf.o)
+ .mdebug        0x00000000000257dc      0x624 /usr/local/sce/ee/lib/libmpeg.a(pack.o)
+ .mdebug        0x0000000000025e00     0x1598 /usr/local/sce/ee/lib/libmpeg.a(mpeg.o)
+ .mdebug        0x0000000000027398      0xd20 /usr/local/sce/ee/lib/libmpeg.a(init.o)
+ .mdebug        0x00000000000280b8      0x28c /usr/local/sce/ee/lib/libmpeg.a(defhandler.o)
+ .mdebug        0x0000000000028344      0x178 /usr/local/sce/ee/lib/libmpeg.a(var.o)
+ .mdebug        0x00000000000284bc     0x249c /usr/local/sce/ee/lib/libmpeg.a(mpc.o)
+ .mdebug        0x000000000002a958      0x4a4 /usr/local/sce/ee/lib/libmpeg.a(csc.o)
+ .mdebug        0x000000000002adfc      0x4ac /usr/local/sce/ee/lib/libmpeg.a(bit.o)
+ .mdebug        0x000000000002b2a8      0x1ec /usr/local/sce/ee/lib/libgraph.a(graph004.o)
+ .mdebug        0x000000000002b494      0xd10 /usr/local/sce/ee/lib/libscf.a(libscf.o)
+ .mdebug        0x000000000002c1a4     0x1d04 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_muldi3.o)
+ .mdebug        0x000000000002dea8     0x1d58 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_divdi3.o)
+ .mdebug        0x000000000002fc00     0x1d58 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_moddi3.o)
+ .mdebug        0x0000000000031958     0x1d58 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_udivdi3.o)
+ .mdebug        0x00000000000336b0     0x1d58 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_umoddi3.o)
+ .mdebug        0x0000000000035408     0x1d84 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fixunsdfdi.o)
+ .mdebug        0x000000000003718c     0x21b8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(__main.o)
+ .mdebug        0x0000000000039344      0x984 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_sf_to_df.o)
+ .mdebug        0x0000000000039cc8      0xb68 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_addsub_df.o)
+ .mdebug        0x000000000003a830      0x9dc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_mul_df.o)
+ .mdebug        0x000000000003b20c      0x9c4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_div_df.o)
+ .mdebug        0x000000000003bbd0      0x9b0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_compare_df.o)
+ .mdebug        0x000000000003c580      0x9bc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_make_df.o)
+ .mdebug        0x000000000003cf3c      0x994 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_sf.o)
+ .mdebug        0x000000000003d8d0      0x8e0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_thenan_df.o)
+ .mdebug        0x000000000003e1b0      0x97c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_usi.o)
+ .mdebug        0x000000000003eb2c     0x5928 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(frame-dwarf2.o)
+ .mdebug        0x0000000000044454     0x1d3c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_floatdidf.o)
+ .mdebug        0x0000000000046190      0x974 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_unpack_sf.o)
+ .mdebug        0x0000000000046b04      0x9ac /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_make_sf.o)
+ .mdebug        0x00000000000474b0      0x968 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_pack_df.o)
+ .mdebug        0x0000000000047e18      0x984 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_unpack_df.o)
+ .mdebug        0x000000000004879c      0x988 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_fpcmp_parts_df.o)
+ .mdebug        0x0000000000049124      0x978 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_si_to_df.o)
+ .mdebug        0x0000000000049a9c      0x958 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_pack_sf.o)
+ .mdebug        0x000000000004a3f4      0x204 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/crtend.o
+ .mdebug        0x000000000004a5f8     0x1224 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(abort.o)
+ .mdebug        0x000000000004b81c     0x106c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(atexit.o)
+ .mdebug        0x000000000004c888      0xefc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(atoi.o)
+ .mdebug        0x000000000004d784      0x67c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(ctype_.o)
+ .mdebug        0x000000000004de00      0xe88 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(errno.o)
+ .mdebug        0x000000000004ec88     0x1278 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(exit.o)
+ .mdebug        0x000000000004ff00      0xe2c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(impure.o)
+ .mdebug        0x0000000000050d2c      0xe70 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(index.o)
+ .mdebug        0x0000000000051b9c     0x10d0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malign.o)
+ .mdebug        0x0000000000052c6c     0x1728 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malignr.o)
+ .mdebug        0x0000000000054394     0x11e4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(malloc.o)
+ .mdebug        0x0000000000055578     0x28f8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mallocr.o)
+ .mdebug        0x0000000000057e70      0x2a8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memcmp.o)
+ .mdebug        0x0000000000058118      0x2d4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memcpy.o)
+ .mdebug        0x00000000000583ec      0x338 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memmove.o)
+ .mdebug        0x0000000000058724      0x2dc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memset.o)
+ .mdebug        0x0000000000058a00     0x1330 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mlock.o)
+ .mdebug        0x0000000000059d30     0x10fc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(printf.o)
+ .mdebug        0x000000000005ae2c     0x11bc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(sbrkr.o)
+ .mdebug        0x000000000005bfe8     0x1af8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(signal.o)
+ .mdebug        0x000000000005dae0     0x1390 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(signalr.o)
+ .mdebug        0x000000000005ee70     0x14e8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(sprintf.o)
+ .mdebug        0x0000000000060358      0x2e0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcat.o)
+ .mdebug        0x0000000000060638      0x328 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strchr.o)
+ .mdebug        0x0000000000060960      0x368 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcmp.o)
+ .mdebug        0x0000000000060cc8      0x2bc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strcpy.o)
+ .mdebug        0x0000000000060f84      0x2c4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strlen.o)
+ .mdebug        0x0000000000061248      0x3cc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strncmp.o)
+ .mdebug        0x0000000000061614      0x30c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strncpy.o)
+ .mdebug        0x0000000000061920     0x1498 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(strtol.o)
+ .mdebug        0x0000000000062db8     0x3d14 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(vfprintf.o)
+ .mdebug        0x0000000000066acc     0x13c8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(wsetup.o)
+ .mdebug        0x0000000000067e94     0x3cf8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(dtoa.o)
+ .mdebug        0x000000000006bb8c     0x1340 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fflush.o)
+ .mdebug        0x000000000006cecc     0x1fa8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(findfp.o)
+ .mdebug        0x000000000006ee74     0x1c28 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(freer.o)
+ .mdebug        0x0000000000070a9c     0x1a10 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fvwrite.o)
+ .mdebug        0x00000000000724ac     0x12e8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fwalk.o)
+ .mdebug        0x0000000000073794     0x149c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(locale.o)
+ .mdebug        0x0000000000074c30     0x16b0 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(makebuf.o)
+ .mdebug        0x00000000000762e0     0x1154 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mbtowc_r.o)
+ .mdebug        0x0000000000077434      0x2b8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(memchr.o)
+ .mdebug        0x00000000000776ec     0x494c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(mprec.o)
+ .mdebug        0x000000000007c038     0x10dc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(s_isinf.o)
+ .mdebug        0x000000000007d114     0x10b8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(s_isnan.o)
+ .mdebug        0x000000000007e1cc     0x18f4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(stdio.o)
+ .mdebug        0x000000000007fac0     0x11e8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(writer.o)
+ .mdebug        0x0000000000080ca8     0x13c8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(callocr.o)
+ .mdebug        0x0000000000082070     0x11a8 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(closer.o)
+ .mdebug        0x0000000000083218     0x1320 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(fstatr.o)
+ .mdebug        0x0000000000084538     0x11d4 /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(lseekr.o)
+ .mdebug        0x000000000008570c     0x11dc /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/../../../../ee/lib/libc.a(readr.o)
+ .mdebug        0x00000000000868e8      0x454 /usr/local/sce/ee/lib/libkernl.a(cache.o)
+ .mdebug        0x0000000000086d3c      0x97c /usr/local/sce/ee/gcc/lib/gcc-lib/ee/2.96-ee-001003/libgcc.a(_df_to_si.o)
+
+.mdebug.eabi64  0x0000000000000000        0x0
