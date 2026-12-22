@@ -104,7 +104,7 @@ def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
             f"G359 declared size {declared_size} does not match {len(data)}"
         )
     if count > MAX_DIRECTORY_ENTRIES:
-        raise ShpsFormatError(f"Implausible SHPS directory count: {count}")
+        raise ShpsFormatError(f"Implausible G359 directory count: {count}")
     directory_end = 24 + count * 8
     if directory_end > len(data):
         raise ShpsFormatError("G359 directory extends beyond decoded data")
@@ -200,7 +200,7 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
         records.append(record)
 
     manifest = {
-        "schema": 1,
+        "schema": 2,
         "source": str(input_path),
         "source_size": len(raw),
         "source_sha256": hashlib.sha256(raw).hexdigest(),
