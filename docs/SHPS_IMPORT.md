@@ -41,7 +41,8 @@ RefPack-specific tool.
 
 ## Scope boundary
 
-PL data is extracted raw. It is **not** labelled PNG/TGA or treated as decoded
-pixels. The next graphics stage must identify the EAGL/PS2 texture payload,
-pixel format, dimensions, palette/swizzle rules and validate a real rendered
-sample before producing Godot textures.
+PL data and its EAGL attachment trailer are extracted raw. The `EAGL240`
+attachment identifies itself as runtime texture-management data; it is **not**
+a decoded image and is not labelled PNG/TGA. The next graphics stage must
+identify the PS2 texture payload, pixel format, dimensions, palette/swizzle
+rules and validate a real rendered sample before producing Godot textures.
