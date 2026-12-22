@@ -1,0 +1,216 @@
+#!/usr/bin/env python3
+"""Decode Def Jam RefPack-wrapped SHPS files and safely extract PL blocks.
+
+This implements the validated SHPS directory layout from Stage 02 PASS73/74/76.
+It does not pretend that PL payloads are PNGs: blocks are preserved byte-for-byte
+for the later PS2 texture decoder. Input files are never modified.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import struct
+from pathlib import Path
+from typing import Any
+
+MAX_OUTPUT = 64 * 1024 * 1024
+MAX_DIRECTORY_ENTRIES = 10_000
+
+
+class ShpsFormatError(ValueError):
+    """Malformed RefPack or SHPS input."""
+
+
+def decode_refpack(data: bytes, max_output: int = MAX_OUTPUT) -> tuple[bytes, int, int]:
+    if len(data) < 6 or data[:2] != b"\x10\xfb":
+        raise ShpsFormatError("Not a 10FB RefPack stream")
+    expected = int.from_bytes(data[2:5], "big")
+    if expected <= 0 or expected > max_output:
+        raise ShpsFormatError(f"Invalid or excessive decoded size: {expected}")
+
+    src = 5
+    out = bytearray()
+    ended = False
+
+    def take_literals(count: int) -> None:
+        nonlocal src
+        if src + count > len(data):
+            raise ShpsFormatError("Literal run exceeds input")
+        if len(out) + count > expected:
+            raise ShpsFormatError("Output exceeds declared size")
+        out.extend(data[src:src + count])
+        src += count
+
+    while src < len(data):
+        cmd = data[src]
+        src += 1
+        if cmd < 0x80:
+            if src >= len(data):
+                raise ShpsFormatError("Truncated short-copy command")
+            b1 = data[src]
+            src += 1
+            literals = cmd & 3
+            length = ((cmd & 0x1c) >> 2) + 3
+            distance = (((cmd & 0x60) << 3) | b1) + 1
+        elif cmd < 0xc0:
+            if src + 2 > len(data):
+                raise ShpsFormatError("Truncated medium-copy command")
+            b1, b2 = data[src], data[src + 1]
+            src += 2
+            literals = (b1 >> 6) & 3
+            length = (cmd & 0x3f) + 4
+            distance = (((b1 & 0x3f) << 8) | b2) + 1
+        elif cmd < 0xe0:
+            if src + 3 > len(data):
+                raise ShpsFormatError("Truncated long-copy command")
+            b1, b2, b3 = data[src], data[src + 1], data[src + 2]
+            src += 3
+            literals = cmd & 3
+            length = (((cmd & 0x0c) << 6) | b3) + 5
+            distance = (((cmd & 0x10) << 12) | (b1 << 8) | b2) + 1
+        elif cmd < 0xfc:
+            take_literals(((cmd & 0x1f) * 4) + 4)
+            continue
+        else:
+            take_literals(cmd & 3)
+            ended = True
+            break
+
+        take_literals(literals)
+        if distance > len(out):
+            raise ShpsFormatError("Back-reference before output start")
+        if len(out) + length > expected:
+            raise ShpsFormatError("Back-reference exceeds declared output size")
+        for _ in range(length):
+            out.append(out[-distance])
+
+    if not ended:
+        raise ShpsFormatError("RefPack end marker not found")
+    if len(out) != expected:
+        raise ShpsFormatError(f"Decoded size mismatch: {len(out)} != {expected}")
+    return bytes(out), src, len(data) - src
+
+
+def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
+    if len(data) < 24 or data[:4] != b"SHPS":
+        raise ShpsFormatError("Decoded data does not have a SHPS header")
+
+    declared_size, count = struct.unpack_from("<II", data, 4)
+    if declared_size != len(data):
+        raise ShpsFormatError(
+            f"SHPS declared size {declared_size} does not match {len(data)}"
+        )
+    if count > MAX_DIRECTORY_ENTRIES:
+        raise ShpsFormatError(f"Implausible SHPS directory count: {count}")
+    directory_end = 24 + count * 8
+    if directory_end > len(data):
+        raise ShpsFormatError("SHPS directory extends beyond decoded data")
+
+    entries: list[dict[str, Any]] = []
+    for index in range(count):
+        pos = 24 + index * 8
+        raw_name = data[pos:pos + 4]
+        try:
+            name = raw_name.decode("ascii")
+        except UnicodeDecodeError as exc:
+            raise ShpsFormatError(f"Non-ASCII directory name at entry {index}") from exc
+        offset = struct.unpack_from("<I", data, pos + 4)[0]
+        entries.append({"index": index, "name": name, "offset": offset})
+
+    pl_entries = [
+        item for item in entries
+        if len(item["name"]) == 4
+        and item["name"].startswith("pl")
+        and item["name"][2:].isdigit()
+    ]
+    pl_entries.sort(key=lambda item: item["offset"])
+
+    seen_names: set[str] = set()
+    previous_offset = -1
+    for index, entry in enumerate(pl_entries):
+        start = entry["offset"]
+        end = pl_entries[index + 1]["offset"] if index + 1 < len(pl_entries) else len(data)
+        if entry["name"] in seen_names:
+            raise ShpsFormatError(f"Duplicate PL directory name: {entry['name']}")
+        if start < directory_end or start <= previous_offset or start >= end or end > len(data):
+            raise ShpsFormatError(
+                f"Invalid {entry['name']} block bounds: {start}..{end}"
+            )
+        entry["end"] = end
+        entry["size"] = end - start
+        seen_names.add(entry["name"])
+        previous_offset = start
+
+    return pl_entries
+
+
+def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
+    if not input_path.is_file():
+        raise FileNotFoundError(input_path)
+    raw = input_path.read_bytes()
+    decoded, consumed, trailing = decode_refpack(raw)
+    if decoded[:4] != b"SHPS":
+        raise ShpsFormatError("RefPack stream decoded successfully but is not SHPS")
+    blocks = parse_shps_directory(decoded)
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+    decoded_path = output_dir / (input_path.stem + ".shps")
+    if decoded_path.exists():
+        raise FileExistsError(f"Refusing to overwrite {decoded_path}")
+    decoded_path.write_bytes(decoded)
+
+    block_dir = output_dir / (input_path.stem + "_pl")
+    block_dir.mkdir(exist_ok=False)
+    records = []
+    for block in blocks:
+        payload = decoded[block["offset"]:block["end"]]
+        target = block_dir / f'{block["name"]}.bin'
+        with target.open("xb") as stream:
+            stream.write(payload)
+        records.append({
+            **block,
+            "file": target.relative_to(output_dir).as_posix(),
+            "sha256": hashlib.sha256(payload).hexdigest(),
+        })
+
+    manifest = {
+        "schema": 1,
+        "source": str(input_path),
+        "source_size": len(raw),
+        "source_sha256": hashlib.sha256(raw).hexdigest(),
+        "refpack": {
+            "declared_decoded_size": int.from_bytes(raw[2:5], "big"),
+            "decoded_size": len(decoded),
+            "consumed": consumed,
+            "trailing": trailing,
+        },
+        "shps": {
+            "declared_size": len(decoded),
+            "directory_entry_count": struct.unpack_from("<I", decoded, 8)[0],
+            "pl_block_count": len(records),
+            "decoded_file": decoded_path.name,
+        },
+        "pl_blocks": records,
+        "note": "PL blocks are preserved raw; texture pixel decoding is a separate stage.",
+    }
+    manifest_path = output_dir / "shps_extract_manifest.json"
+    with manifest_path.open("x", encoding="utf-8") as stream:
+        json.dump(manifest, stream, indent=2, ensure_ascii=False)
+        stream.write("\n")
+    return manifest
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("input", type=Path, help="RefPack-compressed .ssh file")
+    parser.add_argument("output", type=Path, help="New or existing output directory")
+    args = parser.parse_args()
+    result = extract_shps(args.input, args.output)
+    print(json.dumps(result["shps"], ensure_ascii=False, indent=2))
+    print(f"Manifest: {args.output / 'shps_extract_manifest.json'}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
