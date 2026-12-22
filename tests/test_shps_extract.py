@@ -1,0 +1,97 @@
+import struct
+import tempfile
+import unittest
+from pathlib import Path
+
+from tools.shps_extract import (
+    ShpsFormatError,
+    decode_refpack,
+    extract_shps,
+    parse_shps_directory,
+)
+
+
+def make_shps() -> bytes:
+    # Two 4-byte PL blocks after a two-entry SHPS directory.
+    data = bytearray(48)
+    data[:4] = b"SHPS"
+    struct.pack_into("<II", data, 4, len(data), 2)
+    data[24:28] = b"pl01"
+    struct.pack_into("<I", data, 28, 40)
+    data[32:36] = b"pl02"
+    struct.pack_into("<I", data, 36, 44)
+    data[40:48] = b"ABCDWXYZ"
+    return bytes(data)
+
+
+def literal_refpack(data: bytes) -> bytes:
+    if len(data) % 4:
+        raise ValueError("test helper expects a multiple of four bytes")
+    commands = bytearray()
+    for offset in range(0, len(data), 4):
+        commands.extend(b"\xe0")
+        commands.extend(data[offset:offset + 4])
+    commands.append(0xfc)  # terminal command with zero trailing literals
+    return b"\x10\xfb" + len(data).to_bytes(3, "big") + bytes(commands)
+
+
+class ShpsDecoderTests(unittest.TestCase):
+    def test_decodes_literal_refpack(self):
+        raw = literal_refpack(b"SHPS")
+        decoded, consumed, trailing = decode_refpack(raw)
+        self.assertEqual(decoded, b"SHPS")
+        self.assertEqual(consumed, len(raw))
+        self.assertEqual(trailing, 0)
+
+    def test_parses_pl_directory_and_offsets(self):
+        data = make_shps()
+        blocks = parse_shps_directory(data)
+        self.assertEqual(
+            [(b["name"], b["offset"], b["end"], b["size"]) for b in blocks],
+            [("pl01", 40, 44, 4), ("pl02", 44, 48, 4)],
+        )
+
+    def test_rejects_directory_out_of_bounds(self):
+        data = bytearray(make_shps())
+        struct.pack_into("<I", data, 8, 100)
+        with self.assertRaises(ShpsFormatError):
+            parse_shps_directory(bytes(data))
+
+    def test_rejects_block_pointing_into_directory(self):
+        data = bytearray(make_shps())
+        struct.pack_into("<I", data, 28, 32)
+        with self.assertRaises(ShpsFormatError):
+            parse_shps_directory(bytes(data))
+
+    def test_extracts_raw_blocks_and_manifest_without_changing_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "sample.ssh"
+            original = literal_refpack(make_shps())
+            source.write_bytes(original)
+            output = root / "out"
+
+            manifest = extract_shps(source, output)
+
+            self.assertEqual(source.read_bytes(), original)
+            self.assertEqual((output / "sample.shps").read_bytes(), make_shps())
+            self.assertEqual((output / "sample_pl" / "pl01.bin").read_bytes(), b"ABCD")
+            self.assertEqual((output / "sample_pl" / "pl02.bin").read_bytes(), b"WXYZ")
+            self.assertEqual(manifest["shps"]["pl_block_count"], 2)
+            self.assertTrue((output / "shps_extract_manifest.json").is_file())
+
+    def test_refuses_to_overwrite_decoded_output(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "sample.ssh"
+            source.write_bytes(literal_refpack(make_shps()))
+            output = root / "out"
+            output.mkdir()
+            (output / "sample.shps").write_bytes(b"keep")
+            with self.assertRaises(FileExistsError):
+                extract_shps(source, output)
+            self.assertEqual((output / "sample.shps").read_bytes(), b"keep")
+
+
+if __name__ == "__main__":
+    unittest.main()
