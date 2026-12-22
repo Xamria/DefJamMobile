@@ -1,0 +1,27 @@
+name: Resource importer tests
+
+on:
+  pull_request:
+    paths:
+      - "tools/resource_import.py"
+      - "tests/**"
+      - ".github/workflows/resource-import-tests.yml"
+  push:
+    branches:
+      - main
+      - feature/resource-import-pipeline
+    paths:
+      - "tools/resource_import.py"
+      - "tests/**"
+      - ".github/workflows/resource-import-tests.yml"
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run importer tests
+        run: python -m unittest tests.test_resource_import -v
