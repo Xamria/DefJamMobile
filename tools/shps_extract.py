@@ -16,7 +16,8 @@ from typing import Any
 
 MAX_OUTPUT = 64 * 1024 * 1024
 MAX_DIRECTORY_ENTRIES = 10_000
-SHPS_MAGIC = b"G359"
+SHPS_MAGIC = b"SHPS"
+SHPS_DIRECTORY_ID = b"G359"
 EAGL_OFFSET_IN_PL = 1056
 
 
@@ -95,19 +96,20 @@ def decode_refpack(data: bytes, max_output: int = MAX_OUTPUT) -> tuple[bytes, in
 
 
 def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
-    if len(data) < 24 or data[:4] != SHPS_MAGIC:
-        raise ShpsFormatError("Decoded data does not have the validated G359 container header")
+    if (len(data) < 24 or data[:4] != SHPS_MAGIC
+            or data[12:16] != SHPS_DIRECTORY_ID):
+        raise ShpsFormatError("Decoded data does not have a valid SHPS/G359 header")
 
     declared_size, count = struct.unpack_from("<II", data, 4)
     if declared_size != len(data):
         raise ShpsFormatError(
-            f"G359 declared size {declared_size} does not match {len(data)}"
+            f"SHPS declared size {declared_size} does not match {len(data)}"
         )
     if count > MAX_DIRECTORY_ENTRIES:
-        raise ShpsFormatError(f"Implausible G359 directory count: {count}")
+        raise ShpsFormatError(f"Implausible SHPS directory count: {count}")
     directory_end = 24 + count * 8
     if directory_end > len(data):
-        raise ShpsFormatError("G359 directory extends beyond decoded data")
+        raise ShpsFormatError("SHPS directory extends beyond decoded data")
 
     entries: list[dict[str, Any]] = []
     for index in range(count):
@@ -152,8 +154,8 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
         raise FileNotFoundError(input_path)
     raw = input_path.read_bytes()
     decoded, consumed, trailing = decode_refpack(raw)
-    if decoded[:4] != SHPS_MAGIC:
-        raise ShpsFormatError("RefPack stream decoded successfully but is not a G359 container")
+    if (decoded[:4] != SHPS_MAGIC or decoded[12:16] != SHPS_DIRECTORY_ID):
+        raise ShpsFormatError("RefPack stream decoded successfully but is not a valid SHPS/G359 container")
     blocks = parse_shps_directory(decoded)
 
     decoded_path = output_dir / (input_path.stem + ".shps")
