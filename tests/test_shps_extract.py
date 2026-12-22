@@ -78,6 +78,9 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(source.read_bytes(), original)
             self.assertEqual((output / "sample.shps").read_bytes(), make_shps())
             self.assertEqual((output / "sample_pl" / "pl01.bin").read_bytes(), make_shps()[40:1448])
+            payload = output / "sample_pl" / "pl01.payload.bin"
+            self.assertEqual(payload.read_bytes(), make_shps()[40:40 + 1056])
+            self.assertEqual(manifest["pl_blocks"][0]["payload"]["size"], 1056)
             eagl = output / "sample_pl" / "pl01.eagl.bin"
             self.assertEqual(eagl.read_bytes(), b"EAGL" + bytes(1408 - 1060))
             self.assertEqual(manifest["pl_blocks"][0]["eagl"]["offset_in_pl"], 1056)
@@ -100,6 +103,8 @@ class ShpsDecoderTests(unittest.TestCase):
             source.write_bytes(original)
             manifest = extract_shps(source, root / "out")
             eagl = root / "out" / "short_pl" / "pl01.eagl.bin"
+            payload = root / "out" / "short_pl" / "pl01.payload.bin"
+            self.assertEqual(payload.stat().st_size, 1056)
             self.assertEqual(eagl.stat().st_size, 256)
             self.assertEqual(manifest["pl_blocks"][0]["eagl"]["size"], 256)
 
