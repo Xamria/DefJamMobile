@@ -16,6 +16,13 @@ public:
     ~DefJamCore() override = default;
 
     Dictionary get_runtime_info() const;
+    Dictionary resolve_attack(
+        double distance,
+        double reach,
+        double base_damage,
+        double defender_health,
+        bool blocking
+    ) const;
 };
 
 } // namespace godot
