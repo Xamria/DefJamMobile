@@ -287,13 +287,13 @@ def extract_texture_tree(input_root: Path, output_root: Path) -> dict[str, Any]:
     output_root.mkdir(parents=True, exist_ok=True)
     with summary_path.open("x", encoding="utf-8") as stream:
         json.dump(summary, stream, indent=2, ensure_ascii=False)
-        stream.write("\\n")
+        stream.write("\n")
     return summary
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", type=Path, help="RefPack .ssh file or decoded .shps container")
+    parser.add_argument("input", type=Path, help="RefPack .ssh file, decoded .shps container, or directory tree")
     parser.add_argument("output", type=Path, help="New output directory; existing files are not overwritten")
     args = parser.parse_args()
     if args.input.is_dir():
