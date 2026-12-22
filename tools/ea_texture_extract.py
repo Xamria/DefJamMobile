@@ -49,6 +49,16 @@ def unswizzle_ps2_palette_rgba8888(data: bytes) -> bytes:
     return bytes(output)
 
 
+def scale_ps2_alpha_rgba8888(data: bytes) -> bytes:
+    """Expand PS2 GS alpha (0..128, with 128 opaque) to PNG alpha (0..255)."""
+    if len(data) % 4:
+        raise ShpsFormatError("RGBA8888 palette size is not divisible by four")
+    output = bytearray(data)
+    for offset in range(3, len(output), 4):
+        output[offset] = min(255, (output[offset] * 255) // 128)
+    return bytes(output)
+
+
 def unswizzle_ps2_8bpp(data: bytes, width: int, height: int) -> bytes:
     """Unswizzle standard PS2 8-bit indexed pixels using the GS block layout."""
     if len(data) != width * height:
@@ -113,6 +123,7 @@ def _read_attached_rgba_palette(block: bytes, image_chunk_size: int) -> tuple[by
             was_swizzled = bool(flags & 0x2000)
             if was_swizzled:
                 palette = unswizzle_ps2_palette_rgba8888(palette)
+            palette = scale_ps2_alpha_rgba8888(palette)
             return palette, {
                 "entry_type": entry_type,
                 "entry_type_hex": f"0x{entry_type:02X}",
@@ -120,6 +131,7 @@ def _read_attached_rgba_palette(block: bytes, image_chunk_size: int) -> tuple[by
                 "height": attachment["height"],
                 "size": len(palette),
                 "swizzled": was_swizzled,
+                "alpha_conversion": "PS2 0..128 to PNG 0..255",
                 "sha256": hashlib.sha256(palette).hexdigest(),
             }
         cursor += size
