@@ -1,0 +1,104 @@
+{
+  "scene_files": 11,
+  "errors": 80,
+  "createplayer_root": "partslist",
+  "createplayer_element_counts": {
+    "partslist": 1,
+    "head": 38,
+    "parts": 38,
+    "contents": 38,
+    "count": 2048,
+    "model": 879,
+    "name": 6691,
+    "texture": 1834,
+    "colour": 3978
+  },
+  "top_scene_files": [
+    {
+      "file": "ASSETS/ICROWD.VIV.contents/icrowd01.xml",
+      "counts": {
+        "model": 1
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_0.VIV.contents/cp_def0.xml",
+      "counts": {
+        "model": 36,
+        "parts": 36,
+        "head": 36
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_0.VIV.contents/cp_def1.xml",
+      "counts": {
+        "model": 36,
+        "parts": 36,
+        "head": 36
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_0.VIV.contents/cp_def2.xml",
+      "counts": {
+        "model": 36,
+        "parts": 36,
+        "head": 36
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_0.VIV.contents/cp_def3.xml",
+      "counts": {
+        "model": 36,
+        "parts": 36,
+        "head": 36
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml",
+      "counts": {
+        "model": 879,
+        "parts": 38,
+        "head": 38
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_3.VIV.contents/cp_def0.xml",
+      "counts": {
+        "model": 36,
+        "parts": 36,
+        "head": 36
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_3.VIV.contents/cp_def1.xml",
+      "counts": {
+        "model": 36,
+        "parts": 36,
+        "head": 36
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_3.VIV.contents/cp_def2.xml",
+      "counts": {
+        "model": 36,
+        "parts": 36,
+        "head": 36
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_3.VIV.contents/cp_def3.xml",
+      "counts": {
+        "model": 36,
+        "parts": 36,
+        "head": 36
+      }
+    },
+    {
+      "file": "ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml",
+      "counts": {
+        "model": 879,
+        "parts": 38,
+        "head": 38
+      }
+    }
+  ]
+}

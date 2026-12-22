@@ -1,0 +1,30 @@
+[
+  {
+    "root": "extracted_refpack_xml",
+    "path": "ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml",
+    "size": 516384,
+    "sha256": "a9dca16541d8a06e2343757e50a30a9b5cbdbe426fc51bc786121202f517728a",
+    "header": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<partslist>\r\n\t<?TypeTemplate = \"Template\"?>\r\n\t<head>5.3.X</h"
+  },
+  {
+    "root": "extracted_refpack_xml",
+    "path": "ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml",
+    "size": 516384,
+    "sha256": "a9dca16541d8a06e2343757e50a30a9b5cbdbe426fc51bc786121202f517728a",
+    "header": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<partslist>\r\n\t<?TypeTemplate = \"Template\"?>\r\n\t<head>5.3.X</h"
+  },
+  {
+    "root": "extracted_big_containers",
+    "path": "ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml",
+    "size": 31765,
+    "sha256": "a968169506436897ab773bf73daa257ed71aef4706e43558bf8ec4797530c505",
+    "header": "\u0010�\u0007� �<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<partsli\u0002\fst�\t<?TypeTemplate \u0017\u000b= \"\b,�\t<head>5.3.X\n\u000b</\u0004"
+  },
+  {
+    "root": "extracted_big_containers",
+    "path": "ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml",
+    "size": 31765,
+    "sha256": "a968169506436897ab773bf73daa257ed71aef4706e43558bf8ec4797530c505",
+    "header": "\u0010�\u0007� �<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<partsli\u0002\fst�\t<?TypeTemplate \u0017\u000b= \"\b,�\t<head>5.3.X\n\u000b</\u0004"
+  }
+]

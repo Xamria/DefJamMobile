@@ -1,0 +1,322 @@
+[
+  {
+    "root": "extracted_refpack_xml",
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/combs.xml",
+    "size": 31712,
+    "keywords": {
+      "player": 3
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF1A.VIV.contents/gf1a.xml",
+    "size": 31209,
+    "keywords": {
+      "character": 12
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF1B1.VIV.contents/gf1b1.xml",
+    "size": 14462,
+    "keywords": {
+      "character": 6
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF1B2.VIV.contents/gf1b2.xml",
+    "size": 14686,
+    "keywords": {
+      "character": 6
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF1B3.VIV.contents/gf1b3.xml",
+    "size": 11493,
+    "keywords": {
+      "character": 6
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF1B4.VIV.contents/gf1b4.xml",
+    "size": 13432,
+    "keywords": {
+      "character": 6
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF1C.VIV.contents/gf1c.xml",
+    "size": 22143,
+    "keywords": {
+      "character": 6
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF1D.VIV.contents/gf1d.xml",
+    "size": 10324,
+    "keywords": {
+      "character": 2
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF2A.VIV.contents/gf2a.xml",
+    "size": 11980,
+    "keywords": {
+      "character": 12
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF2B.VIV.contents/gf2b.xml",
+    "size": 8888,
+    "keywords": {
+      "character": 10
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF2C.VIV.contents/gf2c.xml",
+    "size": 10593,
+    "keywords": {
+      "character": 10
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF2D.VIV.contents/gf2d.xml",
+    "size": 5332,
+    "keywords": {
+      "character": 2
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF2E.VIV.contents/gf2e.xml",
+    "size": 8607,
+    "keywords": {
+      "character": 4
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF3A.VIV.contents/gf3a.xml",
+    "size": 8320,
+    "keywords": {
+      "character": 6
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF3B.VIV.contents/gf3b.xml",
+    "size": 1933,
+    "keywords": {
+      "character": 2
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/GF3C.VIV.contents/gf3c.xml",
+    "size": 1208,
+    "keywords": {
+      "character": 2
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC00.VIV.contents/sc00.xml",
+    "size": 91971,
+    "keywords": {
+      "character": 54
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC01.VIV.contents/sc01.xml",
+    "size": 25992,
+    "keywords": {
+      "character": 42
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC02.VIV.contents/sc02.xml",
+    "size": 9684,
+    "keywords": {
+      "character": 16
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC03.VIV.contents/sc03.xml",
+    "size": 64055,
+    "keywords": {
+      "character": 36
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC04.VIV.contents/sc04.xml",
+    "size": 21022,
+    "keywords": {
+      "character": 34
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC05.VIV.contents/sc05.xml",
+    "size": 55992,
+    "keywords": {
+      "character": 38
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC06.VIV.contents/sc06.xml",
+    "size": 49673,
+    "keywords": {
+      "character": 14
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC07A.VIV.contents/sc07a.xml",
+    "size": 69163,
+    "keywords": {
+      "character": 14
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC07B.VIV.contents/sc07b.xml",
+    "size": 47179,
+    "keywords": {
+      "character": 46
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC08.VIV.contents/sc08.xml",
+    "size": 19606,
+    "keywords": {
+      "character": 34
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC09.VIV.contents/sc09.xml",
+    "size": 54846,
+    "keywords": {
+      "character": 24
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC10.VIV.contents/sc10.xml",
+    "size": 36558,
+    "keywords": {
+      "character": 18
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC11.VIV.contents/sc11.xml",
+    "size": 25764,
+    "keywords": {
+      "character": 22
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC12.VIV.contents/sc12.xml",
+    "size": 1168,
+    "keywords": {
+      "character": 2
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC13.VIV.contents/sc13.xml",
+    "size": 57803,
+    "keywords": {
+      "character": 24
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC14.VIV.contents/sc14.xml",
+    "size": 19078,
+    "keywords": {
+      "character": 34
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC15.VIV.contents/sc15.xml",
+    "size": 16853,
+    "keywords": {
+      "character": 6
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC16.VIV.contents/sc16.xml",
+    "size": 42696,
+    "keywords": {
+      "character": 10
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC17.VIV.contents/sc17.xml",
+    "size": 53275,
+    "keywords": {
+      "character": 46
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC18.VIV.contents/sc18.xml",
+    "size": 23674,
+    "keywords": {
+      "character": 44
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC19.VIV.contents/sc19.xml",
+    "size": 27107,
+    "keywords": {
+      "character": 52
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC20.VIV.contents/sc20.xml",
+    "size": 29548,
+    "keywords": {
+      "character": 52
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/CINEMA/SC21.VIV.contents/sc21.xml",
+    "size": 7773,
+    "keywords": {
+      "character": 14
+    }
+  },
+  {
+    "root": "extracted_big_containers",
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/combs.xml",
+    "size": 1984,
+    "keywords": {
+      "player": 1
+    }
+  }
+]

@@ -1,0 +1,421 @@
+===== DEEP PASS 20 SUMMARY =====
+{
+  "path_candidates": 1668,
+  "keyword_files": 40,
+  "xml_root_counts": {
+    "tendencies": 392,
+    "artficial_intelligence": 194,
+    "trigger_list": 140,
+    "scene": 38,
+    "fly_in": 25,
+    "list": 18,
+    "wrapper": 15,
+    "debuglist": 8,
+    "blazin_ko": 4,
+    "partslist": 2,
+    "icrowd": 1,
+    "blazin": 1,
+    "tauntslist": 1,
+    "crowd": 1
+  },
+  "top_xml_tags": {
+    "name": 19131,
+    "colour": 10714,
+    "texture": 7045,
+    "count": 6715,
+    "geom": 3702,
+    "model": 2047,
+    "Upper_Power": 1845,
+    "Lower_Power": 1845,
+    "Speed": 1845,
+    "Toughness": 1845,
+    "Health": 1845,
+    "Charisma": 1845,
+    "tendency": 1734,
+    "test": 1732,
+    "behavior": 1732,
+    "param": 1731,
+    "variety": 1731,
+    "Attribute": 1731,
+    "trigger": 1727,
+    "easy": 615,
+    "tendency0": 615,
+    "tendency1": 615,
+    "tendency2": 615,
+    "normal": 615,
+    "hard": 615,
+    "attribute0": 615,
+    "attribute1": 615,
+    "attribute2": 615,
+    "member": 572,
+    "ubody": 572,
+    "lbody": 572,
+    "lhand": 572,
+    "rhand": 572,
+    "acce": 572,
+    "shoes": 572,
+    "skin": 572,
+    "tendency3": 564,
+    "shot": 522,
+    "test2": 482,
+    "param2": 482,
+    "filter": 418,
+    "id": 418,
+    "start": 418,
+    "end": 418,
+    "cameralist": 396,
+    "venuelist": 396,
+    "filterlist": 395,
+    "tendencies": 392,
+    "Preferred_Fighting_Distance": 392,
+    "Attack_versus_Defend": 392,
+    "Strike_versus_Grapple": 392,
+    "Punch_versus_Kick": 392,
+    "Strong_Punch_versus_Normal_Punch": 392,
+    "Strong_Kick_versus_Normal_Kick": 392,
+    "Strong_Grapple_versus_Normal_Grapple": 392,
+    "Shove_versus_Grapple_Move": 392,
+    "Counter_Attempt_versus_Block": 392,
+    "Sticky_Grapple_versus_Strike": 392,
+    "Env_Grapple_versus_Grapple_Move": 392,
+    "Env_Attack_Frequency": 392,
+    "Weapon_Frequency": 392,
+    "Climb_Object_Frequency": 392,
+    "Running_Attack_Frequency": 392,
+    "Combo_Attack_Frequency": 392,
+    "Grapple_Defense_Proficiency": 392,
+    "Strike_Defense_Proficiency": 392,
+    "Distance_Use_Proficiency": 392,
+    "Appeal_Frequency": 392,
+    "Blazin_Frequency": 392,
+    "Submit_use_Proficiency": 392,
+    "Specification_environment": 392,
+    "Counter_Use_Frequency": 392,
+    "characterlist": 384,
+    "lighting": 368,
+    "parts": 364,
+    "head": 364,
+    "trigger_list": 348,
+    "facialhair": 317,
+    "particlelist": 298,
+    "glass": 270,
+    "proxy": 258,
+    "test3": 231,
+    "param3": 231,
+    "artficial_intelligence": 205,
+    "tendency_list": 205,
+    "stage00": 205,
+    "stage01": 205,
+    "stage02": 205,
+    "stage03": 205,
+    "stage04": 205,
+    "stage05": 205,
+    "stage06": 205,
+    "stage07": 205,
+    "stage08": 205,
+    "stage09": 205,
+    "stage10": 205,
+    "stage11": 205,
+    "stage12": 205,
+    "stage13": 205,
+    "stage14": 205,
+    "stage15": 205,
+    "stage16": 205,
+    "stage17": 205,
+    "stage18": 205,
+    "stage19": 205,
+    "stage20": 205,
+    "stage21": 205,
+    "stage22": 205,
+    "stage23": 205,
+    "stage24": 205,
+    "stage25": 205,
+    "stage26": 205,
+    "stage27": 205,
+    "Attribute_list": 205,
+    "AI_difficulty": 205,
+    "proplist": 163,
+    "crowd": 143,
+    "particleadvance": 118,
+    "frames": 118,
+    "step": 118,
+    "animation": 108,
+    "fadeout": 104,
+    "znear": 94,
+    "contents": 76,
+    "taunt": 71,
+    "intro": 71,
+    "extro": 71,
+    "shadowdisable": 69,
+    "blackout": 47,
+    "texanim": 42,
+    "camera": 40,
+    "scene": 38,
+    "postfx": 38,
+    "texanimscalelist": 36,
+    "guardband": 34,
+    "venue": 32,
+    "fadein": 28,
+    "fly_in": 25,
+    "reflection": 23,
+    "list": 18,
+    "speech": 18,
+    "wrapper": 15,
+    "disablewindows": 15,
+    "comment": 14,
+    "debuglist": 8,
+    "build_type": 8,
+    "skin_colour": 8,
+    "type": 4,
+    "blazin_ko": 4,
+    "blackin": 3
+  },
+  "xml_errors": 947
+}
+
+===== PATH CANDIDATES =====
+extracted_refpack_xml ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml 516384
+extracted_refpack_xml ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml 516384
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0001.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0002.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0003.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0004.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0005.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0006.xml 3117
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0007.xml 3117
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0008.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0009.xml 3117
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0010.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0011.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0012.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0013.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0014.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0015.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0016.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0017.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0018.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0019.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0020.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0021.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0022.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0023.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0024.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0025.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0026.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0027.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0028.xml 3212
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0029.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0030.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0031.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0032.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0033.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0034.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0035.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0036.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0037.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0038.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0039.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0040.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0041.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0042.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0043.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0044.xml 3216
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0045.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0046.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0047.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0048.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0049.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0050.xml 3115
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0051.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0052.xml 3116
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0053.xml 3116
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0054.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0055.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0056.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0057.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0058.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0059.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0060.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0061.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0062.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0063.xml 3213
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0064.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0065.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0066.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0067.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0068.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0069.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0070.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0071.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0072.xml 3216
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0073.xml 3214
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0074.xml 3216
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0075.xml 3215
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0076.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0077.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0078.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0079.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0080.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0081.xml 3216
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0082.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0083.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0084.xml 3216
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0085.xml 3344
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0086.xml 3344
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/battle/unlockchar.big 1023360
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/story/charDec.big 340895
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/venuethumbs/venueselected.big 70252
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/_art/chooseCharacter_largePortraits_2player.big 9511
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/_art/chooseCharacter_stats.big 76089
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/_art/chooseCharacter_thumbnails.big 165549
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/_art/selectionHighlightAnims.big 23004
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_0_2p.big 9674
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_0_3p.big 8756
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_0_4p.big 8942
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_10_2p.big 7285
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_10_3p.big 6566
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_10_4p.big 6394
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_11_2p.big 9613
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_11_3p.big 7756
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_11_4p.big 9318
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_12_2p.big 5921
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_12_3p.big 5651
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_12_4p.big 6152
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_13_2p.big 11613
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_13_3p.big 9648
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_13_4p.big 8862
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_14_2p.big 10184
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_14_3p.big 7478
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_14_4p.big 8919
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_16_2p.big 10130
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_16_3p.big 8177
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_16_4p.big 7213
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_17_2p.big 10456
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_17_3p.big 8327
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_17_4p.big 8639
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_18_2p.big 8053
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_18_3p.big 6724
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_18_4p.big 7105
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_19_2p.big 9291
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_19_3p.big 7904
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_19_4p.big 7851
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_1_2p.big 9126
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_1_3p.big 7676
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_1_4p.big 7557
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_20_2p.big 8966
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_20_3p.big 7219
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_20_4p.big 7389
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_21_2p.big 11513
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_21_3p.big 8673
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_21_4p.big 7248
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_22_2p.big 11304
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_22_3p.big 9128
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_22_4p.big 9522
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_23_2p.big 10527
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_23_3p.big 8763
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_23_4p.big 8628
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_24_2p.big 7411
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_24_3p.big 5907
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_24_4p.big 6970
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_25_2p.big 9068
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_25_3p.big 7637
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_25_4p.big 8357
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_26_2p.big 8204
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_26_3p.big 7218
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_26_4p.big 7087
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_27_2p.big 8681
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_27_3p.big 7308
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_27_4p.big 8701
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_28_2p.big 9600
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_28_3p.big 8502
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_28_4p.big 8100
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_2_2p.big 9343
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_2_3p.big 7724
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_2_4p.big 6520
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_30_2p.big 9316
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_30_3p.big 7394
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_30_4p.big 8051
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_31_2p.big 8666
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_31_3p.big 7069
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_31_4p.big 7371
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_32_2p.big 9973
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_32_3p.big 7959
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_32_4p.big 6775
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_33_2p.big 6620
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_33_3p.big 5956
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_33_4p.big 6033
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_34_2p.big 8357
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_34_3p.big 6952
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_34_4p.big 7294
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_35_2p.big 5131
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_35_3p.big 4986
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_35_4p.big 4801
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_36_2p.big 7880
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_36_3p.big 6774
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_36_4p.big 6828
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_38_2p.big 7953
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_38_3p.big 6727
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_38_4p.big 6944
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_3_2p.big 7889
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_3_3p.big 6383
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_3_4p.big 6769
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_43_2p.big 10167
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_43_3p.big 9271
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_43_4p.big 7730
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_44_2p.big 6754
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_44_3p.big 5705
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_44_4p.big 6818
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_45_2p.big 6896
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_45_3p.big 5188
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_45_4p.big 5285
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_46_2p.big 7534
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_46_3p.big 6262
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_46_4p.big 6688
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_47_2p.big 7391
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_47_3p.big 5983
+extracted_big_containers SCREENS/SCREENS.VIV.contents/screens/match/3_fighters/l_ML_47_4p.big 7143
+
+===== KEYWORD FILES =====
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/combs.xml {'player': 3}
+extracted_big_containers ASSETS/CINEMA/GF1A.VIV.contents/gf1a.xml {'character': 12}
+extracted_big_containers ASSETS/CINEMA/GF1B1.VIV.contents/gf1b1.xml {'character': 6}
+extracted_big_containers ASSETS/CINEMA/GF1B2.VIV.contents/gf1b2.xml {'character': 6}
+extracted_big_containers ASSETS/CINEMA/GF1B3.VIV.contents/gf1b3.xml {'character': 6}
+extracted_big_containers ASSETS/CINEMA/GF1B4.VIV.contents/gf1b4.xml {'character': 6}
+extracted_big_containers ASSETS/CINEMA/GF1C.VIV.contents/gf1c.xml {'character': 6}
+extracted_big_containers ASSETS/CINEMA/GF1D.VIV.contents/gf1d.xml {'character': 2}
+extracted_big_containers ASSETS/CINEMA/GF2A.VIV.contents/gf2a.xml {'character': 12}
+extracted_big_containers ASSETS/CINEMA/GF2B.VIV.contents/gf2b.xml {'character': 10}
+extracted_big_containers ASSETS/CINEMA/GF2C.VIV.contents/gf2c.xml {'character': 10}
+extracted_big_containers ASSETS/CINEMA/GF2D.VIV.contents/gf2d.xml {'character': 2}
+extracted_big_containers ASSETS/CINEMA/GF2E.VIV.contents/gf2e.xml {'character': 4}
+extracted_big_containers ASSETS/CINEMA/GF3A.VIV.contents/gf3a.xml {'character': 6}
+extracted_big_containers ASSETS/CINEMA/GF3B.VIV.contents/gf3b.xml {'character': 2}
+extracted_big_containers ASSETS/CINEMA/GF3C.VIV.contents/gf3c.xml {'character': 2}
+extracted_big_containers ASSETS/CINEMA/SC00.VIV.contents/sc00.xml {'character': 54}
+extracted_big_containers ASSETS/CINEMA/SC01.VIV.contents/sc01.xml {'character': 42}
+extracted_big_containers ASSETS/CINEMA/SC02.VIV.contents/sc02.xml {'character': 16}
+extracted_big_containers ASSETS/CINEMA/SC03.VIV.contents/sc03.xml {'character': 36}
+extracted_big_containers ASSETS/CINEMA/SC04.VIV.contents/sc04.xml {'character': 34}
+extracted_big_containers ASSETS/CINEMA/SC05.VIV.contents/sc05.xml {'character': 38}
+extracted_big_containers ASSETS/CINEMA/SC06.VIV.contents/sc06.xml {'character': 14}
+extracted_big_containers ASSETS/CINEMA/SC07A.VIV.contents/sc07a.xml {'character': 14}
+extracted_big_containers ASSETS/CINEMA/SC07B.VIV.contents/sc07b.xml {'character': 46}
+extracted_big_containers ASSETS/CINEMA/SC08.VIV.contents/sc08.xml {'character': 34}
+extracted_big_containers ASSETS/CINEMA/SC09.VIV.contents/sc09.xml {'character': 24}
+extracted_big_containers ASSETS/CINEMA/SC10.VIV.contents/sc10.xml {'character': 18}
+extracted_big_containers ASSETS/CINEMA/SC11.VIV.contents/sc11.xml {'character': 22}
+extracted_big_containers ASSETS/CINEMA/SC12.VIV.contents/sc12.xml {'character': 2}
+extracted_big_containers ASSETS/CINEMA/SC13.VIV.contents/sc13.xml {'character': 24}
+extracted_big_containers ASSETS/CINEMA/SC14.VIV.contents/sc14.xml {'character': 34}
+extracted_big_containers ASSETS/CINEMA/SC15.VIV.contents/sc15.xml {'character': 6}
+extracted_big_containers ASSETS/CINEMA/SC16.VIV.contents/sc16.xml {'character': 10}
+extracted_big_containers ASSETS/CINEMA/SC17.VIV.contents/sc17.xml {'character': 46}
+extracted_big_containers ASSETS/CINEMA/SC18.VIV.contents/sc18.xml {'character': 44}
+extracted_big_containers ASSETS/CINEMA/SC19.VIV.contents/sc19.xml {'character': 52}
+extracted_big_containers ASSETS/CINEMA/SC20.VIV.contents/sc20.xml {'character': 52}
+extracted_big_containers ASSETS/CINEMA/SC21.VIV.contents/sc21.xml {'character': 14}
+extracted_big_containers ASSETS/AI/AI.VIV.contents/assets/ai/combs.xml {'player': 1}
+
+===== OUTPUT =====
+/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_20

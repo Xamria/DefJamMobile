@@ -1,0 +1,387 @@
+===== CHARACTER CATALOG =====
+Root: partslist
+Unique head IDs in cp_def: 31
+Catalog elements: 15545
+
+===== ROOT STRUCTURE =====
+<head> text='5.3.X' children=0
+<parts> text='' children=1
+<head> text='5.3.X' children=0
+<parts> text='' children=1
+<head> text='5.3.X' children=0
+<parts> text='' children=1
+<head> text='5.3.X' children=0
+<parts> text='' children=1
+<head> text='5.3.X' children=0
+<parts> text='' children=1
+<head> text='5.3.X' children=0
+<parts> text='' children=1
+<head> text='5.4.1' children=0
+<parts> text='' children=1
+<head> text='5.4.2' children=0
+<parts> text='' children=1
+<head> text='5.5.1' children=0
+<parts> text='' children=1
+<head> text='5.6.X' children=0
+<parts> text='' children=1
+<head> text='5.7.X' children=0
+<parts> text='' children=1
+<head> text='5.8.X' children=0
+<parts> text='' children=1
+<head> text='1.1.X' children=0
+<parts> text='' children=1
+<head> text='1.2.X' children=0
+<parts> text='' children=1
+<head> text='1.3.X' children=0
+<parts> text='' children=1
+<head> text='1.4.1' children=0
+<parts> text='' children=1
+<head> text='1.4.2' children=0
+<parts> text='' children=1
+<head> text='1.4.2' children=0
+<parts> text='' children=1
+<head> text='1.4.3' children=0
+<parts> text='' children=1
+<head> text='1.4.4' children=0
+<parts> text='' children=1
+<head> text='2.1.X' children=0
+<parts> text='' children=1
+<head> text='2.2.X' children=0
+<parts> text='' children=1
+<head> text='3.1.1' children=0
+<parts> text='' children=1
+<head> text='3.2.1' children=0
+<parts> text='' children=1
+<head> text='3.3.1' children=0
+<parts> text='' children=1
+<head> text='3.4.X' children=0
+<parts> text='' children=1
+<head> text='3.4.X' children=0
+<parts> text='' children=1
+<head> text='3.5.X' children=0
+<parts> text='' children=1
+<head> text='3.6.1' children=0
+<parts> text='' children=1
+<head> text='4.1.X' children=0
+<parts> text='' children=1
+<head> text='4.2.X' children=0
+<parts> text='' children=1
+<head> text='4.3.X' children=0
+<parts> text='' children=1
+<head> text='4.4.X' children=0
+<parts> text='' children=1
+<head> text='4.5.X' children=0
+<parts> text='' children=1
+<head> text='4.6.X' children=0
+<parts> text='' children=1
+<head> text='4.7.X' children=0
+<parts> text='' children=1
+<head> text='4.8.X' children=0
+<parts> text='' children=1
+<head> text='4.9.X' children=0
+<parts> text='' children=1
+
+===== CATALOG TAG COUNTS =====
+name: 6691
+colour: 3978
+count: 2048
+texture: 1834
+model: 879
+head: 38
+parts: 38
+contents: 38
+partslist: 1
+
+===== MATCHED HEAD IDENTIFIERS =====
+
+--- 1.1.X | occurrences=1 ---
+PATH: partslist/head[24]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 1.2.X | occurrences=1 ---
+PATH: partslist/head[26]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 1.3.X | occurrences=1 ---
+PATH: partslist/head[28]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 1.4.1 | occurrences=1 ---
+PATH: partslist/head[30]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 1.4.2 | occurrences=2 ---
+PATH: partslist/head[32]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+PATH: partslist/head[34]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 1.4.3 | occurrences=1 ---
+PATH: partslist/head[36]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 1.4.4 | occurrences=1 ---
+PATH: partslist/head[38]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 2.1.X | occurrences=1 ---
+PATH: partslist/head[40]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 2.2.X | occurrences=1 ---
+PATH: partslist/head[42]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 3.1.1 | occurrences=1 ---
+PATH: partslist/head[44]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 3.2.1 | occurrences=1 ---
+PATH: partslist/head[46]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 3.3.1 | occurrences=1 ---
+PATH: partslist/head[48]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 3.4.X | occurrences=2 ---
+PATH: partslist/head[50]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+PATH: partslist/head[52]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 3.5.X | occurrences=1 ---
+PATH: partslist/head[54]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 3.6.1 | occurrences=1 ---
+PATH: partslist/head[56]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.1.X | occurrences=1 ---
+PATH: partslist/head[58]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.2.X | occurrences=1 ---
+PATH: partslist/head[60]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.3.X | occurrences=1 ---
+PATH: partslist/head[62]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.4.X | occurrences=1 ---
+PATH: partslist/head[64]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.5.X | occurrences=1 ---
+PATH: partslist/head[66]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.6.X | occurrences=1 ---
+PATH: partslist/head[68]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.7.X | occurrences=1 ---
+PATH: partslist/head[70]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.8.X | occurrences=1 ---
+PATH: partslist/head[72]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 4.9.X | occurrences=1 ---
+PATH: partslist/head[74]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 5.3.X | occurrences=6 ---
+PATH: partslist/head[0]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+PATH: partslist/head[2]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+PATH: partslist/head[4]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+PATH: partslist/head[6]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+PATH: partslist/head[8]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 5.4.1 | occurrences=1 ---
+PATH: partslist/head[12]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 5.4.2 | occurrences=1 ---
+PATH: partslist/head[14]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 5.5.1 | occurrences=1 ---
+PATH: partslist/head[16]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 5.6.X | occurrences=1 ---
+PATH: partslist/head[18]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 5.7.X | occurrences=1 ---
+PATH: partslist/head[20]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+--- 5.8.X | occurrences=1 ---
+PATH: partslist/head[22]
+TAG: head ATTRS: {}
+CHILDREN: 
+PARENT CONTEXT:
+  parent-tag=partslist
+
+===== TOP-LEVEL SAMPLE TREE =====
+<partslist> text='' children=76
+  <head> text='5.3.X' children=0
+  <parts> text='' children=1
+    <contents> text='' children=3
+      <count> text='2' children=0
+      <model> text='' children=2
+      <model> text='' children=2
+  <head> text='5.3.X' children=0
+  <parts> text='' children=1
+    <contents> text='' children=3
+      <count> text='2' children=0
+      <model> text='' children=2
+      <model> text='' children=2
+  <head> text='5.3.X' children=0
+  <parts> text='' children=1
+    <contents> text='' children=2
+      <count> text='1' children=0
+      <model> text='' children=2
+  <head> text='5.3.X' children=0
+  <parts> text='' children=1
+    <contents> text='' children=2
+      <count> text='1' children=0
+      <model> text='' children=2
+  <head> text='5.3.X' children=0
+  <parts> text='' children=1
+    <contents> text='' children=12
+      <count> text='11' children=0
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+      <model> text='' children=2
+  <head> text='5.3.X' children=0
+  <parts> text='' children=1
+    <contents> text='' children=2
+      <count> text='1' children=0
+      <model> text='' children=2

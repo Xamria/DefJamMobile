@@ -1,0 +1,25 @@
+{
+  "files_found": 5291,
+  "stats": {
+    "decoded": 5291,
+    "compressed_bytes": 175697318,
+    "decompressed_bytes": 234420672,
+    "consumed_bytes": 175697318,
+    "trailing_bytes": 0,
+    "starts_SHPS": 5291
+  },
+  "decoded_header_groups": [
+    [
+      "53485053",
+      5291
+    ]
+  ],
+  "unique_decoded_hashes": 4814,
+  "duplicate_groups": 418,
+  "duplicate_files": 895,
+  "decoded_size_distribution": {
+    "minimum": 2208,
+    "maximum": 97424,
+    "distinct_sizes": 136
+  }
+}

@@ -1,0 +1,583 @@
+[
+  {
+    "file": "SCREENS/SCREENS.VIV.contents/screens/feflow.xml",
+    "root": "extracted_refpack_xml",
+    "size": 26988,
+    "error": "not well-formed (invalid token): line 2, column 6",
+    "header_hex": "3c6665666c6f773e0d0a202020203c3f20546869732069732074686520736372"
+  },
+  {
+    "file": "SCREENS/ECREENS.VIV.contents/screens/feflow.xml",
+    "root": "extracted_refpack_xml",
+    "size": 26988,
+    "error": "not well-formed (invalid token): line 2, column 6",
+    "header_hex": "3c6665666c6f773e0d0a202020203c3f20546869732069732074686520736372"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_00A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 473,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f303042203f3e0d0a0d0a0d0a3c7374616765656e7669726f"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 2868,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f303141204a554e4b5941524420524547554c4152203f3e0d"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5466,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01B.xml",
+    "root": "extracted_refpack_xml",
+    "size": 2798,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f303142204a554e4b59415244204146544552484f55525320"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01B_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1677,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_02A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 8581,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f30324120464947485420434c554220424153454d454e5420"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_02A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 7885,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_03A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 3099,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f30334120504f574552504c414e54203f3e0d0a0d0a0d0a0d"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_03A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5574,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_04A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5135,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f30344120535542574159203f3e0d0a0d0a3c737461676565"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_04A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 4175,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_05A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 19376,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f30354120445241474f4e20484f5553452052454d4958203f"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_05A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 8595,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_06A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1875,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f303641204c454652414b2052454d49583f3e0d0a0d0a3c73"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_06A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5507,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_07A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5049,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f30374120494e4645524e4f2057415245484f555345203f3e"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_07A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 2311,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5993,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09B_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 6012,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1311,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f313041204741554e544c45542043524f57203f3e0d0a0d0a"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 6197,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10B.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1288,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f313042204741554e544c455420442d4d4f42203f3e0d0a0d"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10B_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5905,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_11A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1893,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f31314120424c415a4527532047594d203f3e0d0a0d0a0d0a"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_11A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 3316,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1591,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f3132412043484f5053484f50203f3e0d0a0d0a0d0a0d0a09"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5356,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12B_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5126,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_13A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 17274,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f31334120434f4e535452554354494f4e2053495445203f3e"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_13A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 7899,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_14A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1083,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f3134412043524f5727532043414745203f3e0d0a0d0a0d0a"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_14A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5557,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_15A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 3953,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f3135412043524f572753204f4646494345203f3e0d0a0d0a"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_15A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 5004,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_16A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 302,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_17A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 33373,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f313741205041524b414445203f3e0d0a0d0a3c7374616765"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_17A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 17728,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_19A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1395,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f313941204f4c44205343484f4f4c20434c5542203f3e0d0a"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_19A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 6224,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 3942,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f32304120544845204c494d495420434c5542203f3e0d0a0d"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 10744,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_21A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 7420,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f3231412043415249424245414e20434c5542203f3e0d0a0d"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_21A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 6464,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 3299,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f32324120434c554220445450203f3e0d0a0d0a3c73746167"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 8587,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22B.xml",
+    "root": "extracted_refpack_xml",
+    "size": 3309,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f32324220434c55422044545020494e54454e43453f3e0d0a"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22B_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 8584,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_23A.xml",
+    "root": "extracted_refpack_xml",
+    "size": 1727,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f20563242475f3233412043524f57275320434c5542203f3e0d0a0d0a0d0a"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_23A_O.xml",
+    "root": "extracted_refpack_xml",
+    "size": 7414,
+    "error": "not well-formed (invalid token): line 1, column 12",
+    "header_hex": "3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578"
+  },
+  {
+    "file": "ASSETS/AI/AI.VIV.contents/assets/ai/combs.xml",
+    "root": "extracted_refpack_xml",
+    "size": 31712,
+    "error": "not well-formed (invalid token): line 3, column 10",
+    "header_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574"
+  },
+  {
+    "file": "SCREENS/SCREENS.VIV.contents/screens/feflow.xml",
+    "root": "extracted_big_containers",
+    "size": 2222,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb00696ce13c6665666c6f773e03000d0a20e13c3f2054686973200002e274"
+  },
+  {
+    "file": "SCREENS/ECREENS.VIV.contents/screens/feflow.xml",
+    "root": "extracted_big_containers",
+    "size": 2222,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb00696ce13c6665666c6f773e03000d0a20e13c3f2054686973200002e274"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_00A.xml",
+    "root": "extracted_big_containers",
+    "size": 278,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0001d9e33c3f20563242475f303042203f3e0d0a0401e33c737461676565"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 129,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_01B_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 141,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb000103ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_03A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 129,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_04A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 131,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_06A.xml",
+    "root": "extracted_big_containers",
+    "size": 826,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb000753ea3c3f20563242475f303641204c454652414b2052454d49583f3e"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_07A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 131,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 129,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_10B_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 131,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_14A.xml",
+    "root": "extracted_big_containers",
+    "size": 610,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb00043be63c3f20563242475f3134412043524f5727532043414745203f3e"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 129,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_09B_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 131,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_11A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 129,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_12A.xml",
+    "root": "extracted_big_containers",
+    "size": 778,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb000637e33c3f20563242475f3132412043484f50010353e0203f3e0d0d01"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_15A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 131,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_17A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 245,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0003b0ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_19A.xml",
+    "root": "extracted_big_containers",
+    "size": 676,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb000573e73c3f20563242475f313941204f4c44205343484f4f4c20434c55"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_20A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 141,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb000103ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_23A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 141,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb000103ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_22B.xml",
+    "root": "extracted_big_containers",
+    "size": 895,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb000cedeb3c3f20563242475f32324220434c55422044545020494e54454e"
+  },
+  {
+    "file": "ASSETS/V2BG.VIV.contents/V2BG_21A_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 131,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000b4ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml",
+    "root": "extracted_big_containers",
+    "size": 31765,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb07e120eb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml",
+    "root": "extracted_big_containers",
+    "size": 31765,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb07e120eb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2GA.VIV.contents/V2GA_001_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 140,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0000c5ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2GA.VIV.contents/V2GA_010_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 179,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb00027fea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/V2WP.VIV.contents/V2WA_animation.xml",
+    "root": "extracted_big_containers",
+    "size": 336,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb0005b5ea3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/NIS.VIV.contents/assets/Blazin.xml",
+    "root": "extracted_big_containers",
+    "size": 183,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb00018deb3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/NIS.VIV.contents/assets/IntroExtro.xml",
+    "root": "extracted_big_containers",
+    "size": 1188,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb001e72ec3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  },
+  {
+    "file": "ASSETS/NIS.VIV.contents/assets/Team.xml",
+    "root": "extracted_big_containers",
+    "size": 293,
+    "error": "not well-formed (invalid token): line 1, column 10",
+    "header_hex": "10fb000719ed3c3f786d6c2076657273696f6e3d22312e302220656e636f6469"
+  }
+]

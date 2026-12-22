@@ -1,0 +1,1302 @@
+[
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0002_A01_01.ssh",
+    "compressed_size": 38793,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "905e20d0c3f6d3819b33c6c3dce7bb8de424d10f23fe28a29191c849dafd4ebf",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 38793,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0003_A01_01.ssh",
+    "compressed_size": 40031,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "ed2468abb63d5ce65ea721a23a8c0d3b8a26d9032b9d34ede22c285331c76da1",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 40031,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0004_A01_01.ssh",
+    "compressed_size": 41167,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "2c12e6cffe2aa6525eb375389985635317b8e50d12218d3167bdf42391de8b20",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 41167,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0005_A01_01.ssh",
+    "compressed_size": 40930,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "6427678bcf6bceb7f22d7c6b88bf90c50f567518e02aff9fb86bb83aaab02cbe",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 40930,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0006_A01_01.ssh",
+    "compressed_size": 40999,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "3b35e9e89d11d7c3ada8dd04b026de4590cdc30891aaf9ed8bf11479f401959e",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 40999,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0007_A01_01.ssh",
+    "compressed_size": 40999,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "3b35e9e89d11d7c3ada8dd04b026de4590cdc30891aaf9ed8bf11479f401959e",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 40999,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0008_A01_01.ssh",
+    "compressed_size": 46932,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "b4ee6d06da4100ca2aadd9983591a9fb228d4022c1c168eb543ce21fc1d11ef6",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 46932,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0009_A01_01.ssh",
+    "compressed_size": 47024,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "c0462209e3fe5708e168dd3cf27bc960ab9b33a436477285ffd6a3af3bb01c4c",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 47024,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0010_A01_01.ssh",
+    "compressed_size": 47936,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "bea880460f00fc55fc8e62757607ca7207a64fb80c5ad751ef31bf3ebde892e4",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 47936,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0011_A01_01.ssh",
+    "compressed_size": 46423,
+    "expected_size": 92432,
+    "actual_size": 92432,
+    "decoded_sha256": "b1412c11db2b0f0c688c839970d6d878d3821c7d0e5746e304490c95b2de7b1b",
+    "first_64_bytes": "534850531069010026000000473335393030303070010000616c3031f08f0000706c303170a30000706c3032f0a80000706c303370ae0000706c3034f0b30000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 46423,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0012_A01_01.ssh",
+    "compressed_size": 44721,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "697dd065fb289373ed105d960fb4cd6b6bce945b09174eb56a5dcf9692360af6",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 44721,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0013_A01_01.ssh",
+    "compressed_size": 46876,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "39ab197c2112b7863ac159afc5bf7adb97bb1362b7a0a47d56559805f0820983",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 46876,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0014_A01_01.ssh",
+    "compressed_size": 48386,
+    "expected_size": 90896,
+    "actual_size": 90896,
+    "decoded_sha256": "9482d615410d1f1cdba8a755147c7528d0858e5edf5b76678590b93fdd6b79ba",
+    "first_64_bytes": "534850531063010026000000473335393030303070010000616c3031f08f0000706c3031709d0000706c3032f0a20000706c303370a80000706c3034f0ad0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 48386,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0015_A01_01.ssh",
+    "compressed_size": 49647,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "a811fb91c8af32bb4ac3596a867d2c535e2aec132c5784c54176230a2036a40e",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 49647,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0016_A01_01.ssh",
+    "compressed_size": 49404,
+    "expected_size": 92304,
+    "actual_size": 92304,
+    "decoded_sha256": "7db111ea7fd00ce6ed309051d87f7da26c1b1458dcdab0751183aaa26f01155d",
+    "first_64_bytes": "534850539068010026000000473335393030303070010000616c3031f08f0000706c3031f0a20000706c303270a80000706c3033f0ad0000706c303470b30000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 49404,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0017_A01_01.ssh",
+    "compressed_size": 45170,
+    "expected_size": 92048,
+    "actual_size": 92048,
+    "decoded_sha256": "b6111613b562722426c339306dc230362ac816e3e80477631af738fe52058e82",
+    "first_64_bytes": "534850539067010026000000473335393030303070010000616c3031f08f0000706c3031f0a10000706c303270a70000706c3033f0ac0000706c303470b20000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 45170,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0018_A01_01.ssh",
+    "compressed_size": 46866,
+    "expected_size": 97168,
+    "actual_size": 97168,
+    "decoded_sha256": "7efc9df13548151072599a932296468d926bf48fbfc9562f1b11c80d5e180fd2",
+    "first_64_bytes": "53485053907b010026000000473335393030303070010000616c3031f08f0000706c3031f0b50000706c303270bb0000706c3033f0c00000706c303470c60000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 46866,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0019_A01_01.ssh",
+    "compressed_size": 43242,
+    "expected_size": 97424,
+    "actual_size": 97424,
+    "decoded_sha256": "7e603ece7b9e8033eca19d3a31e5f3f6d20a1865f586121b6c66056e5addb9db",
+    "first_64_bytes": "53485053907c010026000000473335393030303070010000616c3031f08f0000706c3031f0b60000706c303270bc0000706c3033f0c10000706c303470c70000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 43242,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0020_A01_01.ssh",
+    "compressed_size": 48709,
+    "expected_size": 91024,
+    "actual_size": 91024,
+    "decoded_sha256": "325f6a959107d95f3a477983f24e196a9b522d4ae8f0d9b4484b84a7575bf1fe",
+    "first_64_bytes": "534850539063010026000000473335393030303070010000616c3031f08f0000706c3031f09d0000706c303270a30000706c3033f0a80000706c303470ae0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 48709,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0021_A01_01.ssh",
+    "compressed_size": 46084,
+    "expected_size": 92048,
+    "actual_size": 92048,
+    "decoded_sha256": "bf26d4c7ba0a63297747b3a7f2e5b757eb2972288bdf37d7801c084cbad0fff4",
+    "first_64_bytes": "534850539067010026000000473335393030303070010000616c3031f08f0000706c3031f0a10000706c303270a70000706c3033f0ac0000706c303470b20000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 46084,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0022_A01_01.ssh",
+    "compressed_size": 48770,
+    "expected_size": 95376,
+    "actual_size": 95376,
+    "decoded_sha256": "53e6bb3d545c1fbb3c11f6b2715a7095ea27932e136e906d1fa1af3244942ed2",
+    "first_64_bytes": "534850539074010026000000473335393030303070010000616c3031f08f0000706c3031f0ae0000706c303270b40000706c3033f0b90000706c303470bf0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 48770,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0023_A01_01.ssh",
+    "compressed_size": 47686,
+    "expected_size": 90128,
+    "actual_size": 90128,
+    "decoded_sha256": "29001868097d01f4a697f81b1b71e58d25b21cac51489dd7bd464cb852e7dd40",
+    "first_64_bytes": "534850531060010026000000473335393030303070010000616c3031f08f0000706c3031709a0000706c3032f09f0000706c303370a50000706c3034f0aa0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 47686,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0024_A01_01.ssh",
+    "compressed_size": 40056,
+    "expected_size": 91664,
+    "actual_size": 91664,
+    "decoded_sha256": "1aa776dd530ff1981ee6e7ef1c91f984c030dd5dd2d81f05ea6a672da5f73db1",
+    "first_64_bytes": "534850531066010026000000473335393030303070010000616c3031f08f0000706c303170a00000706c3032f0a50000706c303370ab0000706c3034f0b00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 40056,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0025_A01_01.ssh",
+    "compressed_size": 46442,
+    "expected_size": 95120,
+    "actual_size": 95120,
+    "decoded_sha256": "68970d209335e60332d6e8347eb77181eeaa6a2fe4620e4460ea1da75bdd2030",
+    "first_64_bytes": "534850539073010026000000473335393030303070010000616c3031f08f0000706c3031f0ad0000706c303270b30000706c3033f0b80000706c303470be0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 46442,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0026_A01_01.ssh",
+    "compressed_size": 35962,
+    "expected_size": 92304,
+    "actual_size": 92304,
+    "decoded_sha256": "2f1a77a94b7bbaa0c24603c4627c7d4a9da754e8ac1474371f37c05e58013200",
+    "first_64_bytes": "534850539068010026000000473335393030303070010000616c3031f08f0000706c3031f0a20000706c303270a80000706c3033f0ad0000706c303470b30000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 35962,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0027_A01_01.ssh",
+    "compressed_size": 43978,
+    "expected_size": 96528,
+    "actual_size": 96528,
+    "decoded_sha256": "258de1356286821e028a7034f0413fc219877165fd6b19e79bc703a99ce8cadb",
+    "first_64_bytes": "534850531079010026000000473335393030303070010000616c3031f08f0000706c303170b30000706c3032f0b80000706c303370be0000706c3034f0c30000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 43978,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0029_A01_01.ssh",
+    "compressed_size": 46391,
+    "expected_size": 91152,
+    "actual_size": 91152,
+    "decoded_sha256": "8493768e327eb1ebb065d8e95dd734cc5d03033e0baa048c6cff6a689f808e33",
+    "first_64_bytes": "534850531064010026000000473335393030303070010000616c3031f08f0000706c3031709e0000706c3032f0a30000706c303370a90000706c3034f0ae0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 46391,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0030_A01_01.ssh",
+    "compressed_size": 45050,
+    "expected_size": 96016,
+    "actual_size": 96016,
+    "decoded_sha256": "dffe2e1486e8c52e7b7abf73090c677cc59ad0c6e451b31862d6dde48e8bee60",
+    "first_64_bytes": "534850531077010026000000473335393030303070010000616c3031f08f0000706c303170b10000706c3032f0b60000706c303370bc0000706c3034f0c10000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 45050,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0031_A01_01.ssh",
+    "compressed_size": 47227,
+    "expected_size": 95632,
+    "actual_size": 95632,
+    "decoded_sha256": "8bd049c1fd3c212b33b5ca9d1f18dbb8885b3ac9f25f67890d7ffc0b87c671f2",
+    "first_64_bytes": "534850539075010026000000473335393030303070010000616c3031f08f0000706c3031f0af0000706c303270b50000706c3033f0ba0000706c303470c00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 47227,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0032_A01_01.ssh",
+    "compressed_size": 45712,
+    "expected_size": 89616,
+    "actual_size": 89616,
+    "decoded_sha256": "1a3192749d221e9a89ac80bce80f7eedeb49abf83b73a413a55ee5b4b3e875a2",
+    "first_64_bytes": "53485053105e010026000000473335393030303070010000616c3031f08f0000706c303170980000706c3032f09d0000706c303370a30000706c3034f0a80000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 45712,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0033_A01_01.ssh",
+    "compressed_size": 47173,
+    "expected_size": 90384,
+    "actual_size": 90384,
+    "decoded_sha256": "c5db13aa1a32dfd8e3b5f3cf082295af8bbe9e3a62bfda58e72e95e3bd7208cf",
+    "first_64_bytes": "534850531061010026000000473335393030303070010000616c3031f08f0000706c3031709b0000706c3032f0a00000706c303370a60000706c3034f0ab0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 47173,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0034_A01_01.ssh",
+    "compressed_size": 42982,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "571c7ac3dba3a5c730c4f75516096f154b94941764deeb1156f14a50cd77bf3c",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 42982,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0035_A01_01.ssh",
+    "compressed_size": 49662,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "ff01a00f42ec6040050cd60f9cbb0bdc12d18b967e53c753258d85b99ec409c9",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 49662,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0036_A01_01.ssh",
+    "compressed_size": 42032,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "61221d805eec6ada5050dd65ae0b5d853c4a7db56c80644a2c84b87da9a9fb36",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 42032,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0038_A01_01.ssh",
+    "compressed_size": 42155,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "629b44de167346f58b05ca3ddd3d1dd8dbb69a4b24e62784f70ac447e005f69a",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 42155,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0042_A01_01.ssh",
+    "compressed_size": 45052,
+    "expected_size": 90384,
+    "actual_size": 90384,
+    "decoded_sha256": "2b4785b532b37bb26554dd9b14e806c4d64fad006fdc151e9223c8ee681c04b2",
+    "first_64_bytes": "534850531061010026000000473335393030303070010000616c3031f08f0000706c3031709b0000706c3032f0a00000706c303370a60000706c3034f0ab0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 45052,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0043_A01_01.ssh",
+    "compressed_size": 44717,
+    "expected_size": 90512,
+    "actual_size": 90512,
+    "decoded_sha256": "a59e81cedc8cb4ba3884fc5091137bb5f5b2557ce636a65817b0da152f930570",
+    "first_64_bytes": "534850539061010026000000473335393030303070010000616c3031f08f0000706c3031f09b0000706c303270a10000706c3033f0a60000706c303470ac0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 44717,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0044_A01_01.ssh",
+    "compressed_size": 44980,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "3ed3cc709e7622c244621788999fd8d38b4688adef9fcae58255d62ce38b8ef8",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 44980,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0045_A01_01.ssh",
+    "compressed_size": 47130,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "efecd5561890c7aae84d9aa4ee150701df89d923347b41ccbae269e50354f102",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 47130,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0046_A01_01.ssh",
+    "compressed_size": 43498,
+    "expected_size": 90512,
+    "actual_size": 90512,
+    "decoded_sha256": "c700e693c8acdbd15c0fc6ec5094c3bc44eb680e76643cd1a7982a83db4d2453",
+    "first_64_bytes": "534850539061010026000000473335393030303070010000616c3031f08f0000706c3031f09b0000706c303270a10000706c3033f0a60000706c303470ac0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 43498,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0047_A01_01.ssh",
+    "compressed_size": 49172,
+    "expected_size": 94992,
+    "actual_size": 94992,
+    "decoded_sha256": "04c323773fac821209fe4500f19cfee8a48018174a1c20f9e937a4b16b4daa04",
+    "first_64_bytes": "534850531073010026000000473335393030303070010000616c3031f08f0000706c303170ad0000706c3032f0b20000706c303370b80000706c3034f0bd0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 49172,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_0048_A01_01.ssh",
+    "compressed_size": 45292,
+    "expected_size": 87440,
+    "actual_size": 87440,
+    "decoded_sha256": "a7262a3fd71186a3de7625de3786abe9148ca837e0837a0f505c51f2b00fedff",
+    "first_64_bytes": "534850539055010025000000473335393030303070010000706c3031f08f0000706c303270950000706c3033f09a0000706c303470a00000706c3035f0a50000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 45292,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_210_9999_A01_01.ssh",
+    "compressed_size": 421,
+    "expected_size": 35264,
+    "actual_size": 35264,
+    "decoded_sha256": "60f92927bb36399f118de5d0685ce5e928d161dd364d2d728e39b4f675987209",
+    "first_64_bytes": "53485053c08900000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 421,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0002_A01_01.ssh",
+    "compressed_size": 30587,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "d8c28a57cab09e7cccdcfea5f4d2c4d2ff41e7b31a7f855c31fdc307a3a07ee7",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 30587,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0003_A01_01.ssh",
+    "compressed_size": 31076,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "38c5010337995330aced0945f40deef24006055d231c6223fe5e2588280bf352",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 31076,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0004_A01_01.ssh",
+    "compressed_size": 26173,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "d26addbb058db4d534a4e58b81c1655bc0b600f754f85a66d4c4fe9ead783cce",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 26173,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0005_A01_01.ssh",
+    "compressed_size": 26662,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "4ee4cb1a85ee267c0cfe9ef0f7241b6a07f200ead99937f0a97841352f2843b4",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 26662,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0006_A01_01.ssh",
+    "compressed_size": 26313,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "2761015cca49819165c3b64420f01e3e2947bcf48f2ffe920da719b0f28d5ed8",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 26313,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0007_A01_01.ssh",
+    "compressed_size": 26961,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "8856f6eb113061006b6f3028bf8457b23eaf7af726d802cdf9fb28c6bb1823de",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 26961,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0008_A01_01.ssh",
+    "compressed_size": 27443,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "c9ab74d5b57d8ea771ce7811e55c0a18e2f7e27642a6d2c6335bfb3be529ae3e",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 27443,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0010_A01_01.ssh",
+    "compressed_size": 31097,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "872d76add2a087ae50df36d5a0755a49a9935929ced764e297db2e1ce0e005ed",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 31097,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0011_A01_01.ssh",
+    "compressed_size": 27865,
+    "expected_size": 91152,
+    "actual_size": 91152,
+    "decoded_sha256": "0c3dcfd4d372243fa18b87b3061e467b852b23572edd08d4fa70c11ab6b0d176",
+    "first_64_bytes": "534850531064010026000000473335393030303070010000616c3031f08a0000706c3031709e0000706c3032f0a30000706c303370a90000706c3034f0ae0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 27865,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0016_A01_01.ssh",
+    "compressed_size": 26207,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "b468a787340eacb801d3ab4564653e7d05551d0edad3b4430b6f9f16383a6f78",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 26207,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0017_A01_01.ssh",
+    "compressed_size": 25908,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "12fd274d7df1c6732327d2bf11053db4b1c597d2c51d3c2d39ef5d58fff39cda",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 25908,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0018_A01_01.ssh",
+    "compressed_size": 27350,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "6ee2ec4e67598e32134dbb6bd632ffc7c9cf35158fe0eaf4a03ea914f8fc16c8",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 27350,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0019_A01_01.ssh",
+    "compressed_size": 27458,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "20bb37646afef27231612db70c2f09fc12d765a69e874392f0448307858bf687",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 27458,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0020_A01_01.ssh",
+    "compressed_size": 28718,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "c20cfabdfe10c333cd15842c81a62063cf9f1d0b2a1f1f51f55e59d90071ed16",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 28718,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0021_A01_01.ssh",
+    "compressed_size": 28067,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "ba9e036ab4173640bee22a704c37a599014abb3923d2ef0832152be6195a7dcc",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 28067,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0023_A01_01.ssh",
+    "compressed_size": 27694,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "f72b274825601382bd0549ddafaec9f33cf1f2ef36a6cf291e763bae767bd01e",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 27694,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0025_A01_01.ssh",
+    "compressed_size": 27204,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "a8ac80ad99a96b0788ea509fa84045a7b2da94ccc0cf1f5617c2cf74a3fba247",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 27204,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0026_A01_01.ssh",
+    "compressed_size": 27752,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "09c611dbcd37fb49f1b93ddb0b38ab936044b9428181d6010bf3787c371980af",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 27752,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0031_A01_01.ssh",
+    "compressed_size": 25600,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "1ec4d3e1124b4d3eb93b47304d69099a15d33dd1b972fcf9a5866fdeb339520e",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 25600,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0033_A01_01.ssh",
+    "compressed_size": 30474,
+    "expected_size": 91152,
+    "actual_size": 91152,
+    "decoded_sha256": "70ef34829799e36c598424b74e217d00a20dda7f6420333bdbc1340e41d3f097",
+    "first_64_bytes": "534850531064010026000000473335393030303070010000616c3031f08a0000706c3031709e0000706c3032f0a30000706c303370a90000706c3034f0ae0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 30474,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0035_A01_01.ssh",
+    "compressed_size": 34621,
+    "expected_size": 91152,
+    "actual_size": 91152,
+    "decoded_sha256": "3fb075e1fc86aab7349e3f112c80736afa4cfb849c527a27c6e4be4671c55c5e",
+    "first_64_bytes": "534850531064010026000000473335393030303070010000616c3031f08a0000706c3031709e0000706c3032f0a30000706c303370a90000706c3034f0ae0000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 34621,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0038_A01_01.ssh",
+    "compressed_size": 31930,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "fa1e9f7db476a5b32de0464e008a3cea9a961cefebd638b10819c71ced356c2c",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 31930,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0040_A01_01.ssh",
+    "compressed_size": 29419,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "0c5e5227bf5a80bb01347abd61ec14d5bd40c373fd8f04e069853d50593a6f43",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 29419,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0041_A01_01.ssh",
+    "compressed_size": 28592,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "696f262eae3fa7dc9db72ccb3b211d9f36522491b5253f868802939a907fb7fd",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 28592,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0042_A01_01.ssh",
+    "compressed_size": 28087,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "e09b6288ceca4fa68dfd9f0c26f447729ef535169953ced82edc28df57997cf3",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 28087,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0043_A01_01.ssh",
+    "compressed_size": 28323,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "9629cbd52ff7192c8227b4157884603c0ca9ce7d12fba0a16034d36519eb40bf",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 28323,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_0048_A01_01.ssh",
+    "compressed_size": 28484,
+    "expected_size": 86160,
+    "actual_size": 86160,
+    "decoded_sha256": "e2877747ccde3edbabb5f9471cfc29f5479937b582460c026efd832c050f3392",
+    "first_64_bytes": "534850539050010025000000473335393030303070010000706c3031f08a0000706c303270900000706c3033f0950000706c3034709b0000706c3035f0a00000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 28484,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_220_9999_A01_01.ssh",
+    "compressed_size": 419,
+    "expected_size": 34224,
+    "actual_size": 34224,
+    "decoded_sha256": "32f89a8376d2862d5ab98cd4b9e6a26d63403910a82aae8f4f62e70fac781bdb",
+    "first_64_bytes": "53485053b08500000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 419,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_541_0002_A01_01.ssh",
+    "compressed_size": 9775,
+    "expected_size": 15248,
+    "actual_size": 15248,
+    "decoded_sha256": "e6465fee2164689ad7b229c58ec4ae76278902dc44eb3ddf86398f92adf95929",
+    "first_64_bytes": "53485053903b000009000000473335393030303070000000706c3031f00f0000706c303270150000706c3033f01a0000706c303470200000706c3035f0250000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9775,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_541_0003_A01_01.ssh",
+    "compressed_size": 9806,
+    "expected_size": 15248,
+    "actual_size": 15248,
+    "decoded_sha256": "df8ebb020f33ce37e095037bd868eea4509cc1396426132367c518ee4fe0ffa3",
+    "first_64_bytes": "53485053903b000009000000473335393030303070000000706c3031f00f0000706c303270150000706c3033f01a0000706c303470200000706c3035f0250000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9806,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_541_0004_A01_01.ssh",
+    "compressed_size": 9797,
+    "expected_size": 15248,
+    "actual_size": 15248,
+    "decoded_sha256": "cadf537652d035c15772f545a1983dfbf75068d4bff6c761281fbecf2ea3774d",
+    "first_64_bytes": "53485053903b000009000000473335393030303070000000706c3031f00f0000706c303270150000706c3033f01a0000706c303470200000706c3035f0250000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9797,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_541_0005_A01_01.ssh",
+    "compressed_size": 9858,
+    "expected_size": 15248,
+    "actual_size": 15248,
+    "decoded_sha256": "105ea98ae2b033b9ba0e2af5120ed1b9e9593998adc2d85c3f0913fa4f97c7f7",
+    "first_64_bytes": "53485053903b000009000000473335393030303070000000706c3031f00f0000706c303270150000706c3033f01a0000706c303470200000706c3035f0250000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9858,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_541_0006_A01_01.ssh",
+    "compressed_size": 9833,
+    "expected_size": 15248,
+    "actual_size": 15248,
+    "decoded_sha256": "8d0ebc417f428c5092a6c6e8112a4cd3d6231b95db7fa5e76f70410df45c9601",
+    "first_64_bytes": "53485053903b000009000000473335393030303070000000706c3031f00f0000706c303270150000706c3033f01a0000706c303470200000706c3035f0250000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9833,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_541_0007_A01_01.ssh",
+    "compressed_size": 9870,
+    "expected_size": 15248,
+    "actual_size": 15248,
+    "decoded_sha256": "4ca9e130a8d3896096845ecc03f5a1d52eca73ef15a04551dc888b431117d3b4",
+    "first_64_bytes": "53485053903b000009000000473335393030303070000000706c3031f00f0000706c303270150000706c3033f01a0000706c303470200000706c3035f0250000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9870,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_541_0008_A01_01.ssh",
+    "compressed_size": 9821,
+    "expected_size": 15248,
+    "actual_size": 15248,
+    "decoded_sha256": "dcb2e41d9bd0cce27d0e78e8d968b7622c0fdfc7559e620be61bef52fc592e01",
+    "first_64_bytes": "53485053903b000009000000473335393030303070000000706c3031f00f0000706c303270150000706c3033f01a0000706c303470200000706c3035f0250000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9821,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_0001_A01_01.ssh",
+    "compressed_size": 2260,
+    "expected_size": 3488,
+    "actual_size": 3488,
+    "decoded_sha256": "a09c49f1fc651b040adc20e724ea419f21b3e9360b0bb208268f5bd0f83d4e1b",
+    "first_64_bytes": "53485053a00d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 2260,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_0002_A01_01.ssh",
+    "compressed_size": 2271,
+    "expected_size": 3488,
+    "actual_size": 3488,
+    "decoded_sha256": "23a1b69a23392da6f06369b4cda73bc2add7a551d908e2dfbc9113bf769f5af3",
+    "first_64_bytes": "53485053a00d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 2271,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_0003_A01_01.ssh",
+    "compressed_size": 2199,
+    "expected_size": 3488,
+    "actual_size": 3488,
+    "decoded_sha256": "036dbf32792f3664535ddd6bb44dcaa5b0e9db45e38490b442099d827c4e6aa2",
+    "first_64_bytes": "53485053a00d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 2199,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_0004_A01_01.ssh",
+    "compressed_size": 2268,
+    "expected_size": 3488,
+    "actual_size": 3488,
+    "decoded_sha256": "5153bdb4e12f55adec8069d133901935b288710a3b3c30cd18056e7ea2f0afb3",
+    "first_64_bytes": "53485053a00d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 2268,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_0005_A01_01.ssh",
+    "compressed_size": 2267,
+    "expected_size": 3488,
+    "actual_size": 3488,
+    "decoded_sha256": "d1aa7cbf00a4bb2738606fe728557fb86dbb5698e48da8dbc319c488c2e1cb62",
+    "first_64_bytes": "53485053a00d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 2267,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_0006_A01_01.ssh",
+    "compressed_size": 2267,
+    "expected_size": 3488,
+    "actual_size": 3488,
+    "decoded_sha256": "0df9ec2ce2a94f08895401e214cbadffaf49c8c70854500ecb6a1a5d923bf02f",
+    "first_64_bytes": "53485053a00d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 2267,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_0007_A01_01.ssh",
+    "compressed_size": 2265,
+    "expected_size": 3488,
+    "actual_size": 3488,
+    "decoded_sha256": "4e8d4724373c63da6aa7269940528363c473bd3ae728ffc327401273c2226c46",
+    "first_64_bytes": "53485053a00d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 2265,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_0008_A01_01.ssh",
+    "compressed_size": 2251,
+    "expected_size": 3488,
+    "actual_size": 3488,
+    "decoded_sha256": "005ba6e561e44020cf2ef375ec6e3382a4eba4ae873430a1cf8122c3acb42768",
+    "first_64_bytes": "53485053a00d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 2251,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_542_9999_A01_01.ssh",
+    "compressed_size": 281,
+    "expected_size": 2208,
+    "actual_size": 2208,
+    "decoded_sha256": "2f077eaa04d10ee22c894cb844e0deec73b2005d47c5aa1c83d3c7c2cb7da5d3",
+    "first_64_bytes": "53485053a00800000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 281,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_0001_A01_01.ssh",
+    "compressed_size": 23573,
+    "expected_size": 55440,
+    "actual_size": 55440,
+    "decoded_sha256": "7297c18d165ece2ff546838a60ad17d7f3bbdb6e6740f23d66db59b5f44ac660",
+    "first_64_bytes": "5348505390d8000025000000473335393030303070010000706c3031f0120000706c303270180000706c3033f01d0000706c303470230000706c3035f0280000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 23573,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_0002_A01_01.ssh",
+    "compressed_size": 23628,
+    "expected_size": 55440,
+    "actual_size": 55440,
+    "decoded_sha256": "6a92f00435f921356b0f44bd1c8b6cd2614581cb237b843609bb72d9690c6a0b",
+    "first_64_bytes": "5348505390d8000025000000473335393030303070010000706c3031f0120000706c303270180000706c3033f01d0000706c303470230000706c3035f0280000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 23628,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_0003_A01_01.ssh",
+    "compressed_size": 23858,
+    "expected_size": 55440,
+    "actual_size": 55440,
+    "decoded_sha256": "7dae4b524c5b1e243cab46d377eba1dd94674c706e9e7271d9a84cfa2fe28401",
+    "first_64_bytes": "5348505390d8000025000000473335393030303070010000706c3031f0120000706c303270180000706c3033f01d0000706c303470230000706c3035f0280000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 23858,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_0004_A01_01.ssh",
+    "compressed_size": 24067,
+    "expected_size": 55440,
+    "actual_size": 55440,
+    "decoded_sha256": "2a1837316d7a93d43400de8aebac9d1ebd6c58c78a74ef90e44e3406ee4aa3a4",
+    "first_64_bytes": "5348505390d8000025000000473335393030303070010000706c3031f0120000706c303270180000706c3033f01d0000706c303470230000706c3035f0280000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 24067,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_0005_A01_01.ssh",
+    "compressed_size": 23420,
+    "expected_size": 55440,
+    "actual_size": 55440,
+    "decoded_sha256": "496358de51a3c7b5f44014bf515b4656c5ec0f174c4a01b1f4a5b0cb09a1c4d7",
+    "first_64_bytes": "5348505390d8000025000000473335393030303070010000706c3031f0120000706c303270180000706c3033f01d0000706c303470230000706c3035f0280000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 23420,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_0006_A01_01.ssh",
+    "compressed_size": 23522,
+    "expected_size": 55440,
+    "actual_size": 55440,
+    "decoded_sha256": "0588f00143615c1ed22a49a9811469fecc5d462fdc510f460cf0c5fde7a582be",
+    "first_64_bytes": "5348505390d8000025000000473335393030303070010000706c3031f0120000706c303270180000706c3033f01d0000706c303470230000706c3035f0280000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 23522,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_0007_A01_01.ssh",
+    "compressed_size": 23854,
+    "expected_size": 55440,
+    "actual_size": 55440,
+    "decoded_sha256": "369e8d775257130fa77ac2cd30e9c5429a54b91132c7e9e176b54df6557332b1",
+    "first_64_bytes": "5348505390d8000025000000473335393030303070010000706c3031f0120000706c303270180000706c3033f01d0000706c303470230000706c3035f0280000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 23854,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_0008_A01_01.ssh",
+    "compressed_size": 23557,
+    "expected_size": 55440,
+    "actual_size": 55440,
+    "decoded_sha256": "91aa0d029a4ae54fc8ea65355fc1e83f928f1779017c47aaffe1f30779d882ee",
+    "first_64_bytes": "5348505390d8000025000000473335393030303070010000706c3031f0120000706c303270180000706c3033f01d0000706c303470230000706c3035f0280000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 23557,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_551_9999_A01_01.ssh",
+    "compressed_size": 343,
+    "expected_size": 3408,
+    "actual_size": 3408,
+    "decoded_sha256": "101d372ce4468c2c684746f2eeaab74bc4be0aea3031f795fd717d8be91ff913",
+    "first_64_bytes": "53485053500d00000100000047333539303030307000000042757920455254530000000000000000000000000000000000000000000000000000000000000000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 343,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_561_0002_A01_01.ssh",
+    "compressed_size": 9677,
+    "expected_size": 14864,
+    "actual_size": 14864,
+    "decoded_sha256": "e43eb1474190ce5c620c16f68cc40deb4f88a616acef5d5dc73c998a7721eda9",
+    "first_64_bytes": "53485053103a000009000000473335393030303070000000706c3031700e0000706c3032f0130000706c303370190000706c3034f01e0000706c303570240000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9677,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_561_0003_A01_01.ssh",
+    "compressed_size": 9664,
+    "expected_size": 14864,
+    "actual_size": 14864,
+    "decoded_sha256": "116380f320191e7c8a8ba589ea53ac3131d3e4c8a06ef73bd1fe64e5d022a7b6",
+    "first_64_bytes": "53485053103a000009000000473335393030303070000000706c3031700e0000706c3032f0130000706c303370190000706c3034f01e0000706c303570240000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9664,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_561_0004_A01_01.ssh",
+    "compressed_size": 9590,
+    "expected_size": 14864,
+    "actual_size": 14864,
+    "decoded_sha256": "ff88e3ee930475bab76464c172825f9af27fb1c40e6746c6f2e40c2a4e5071ce",
+    "first_64_bytes": "53485053103a000009000000473335393030303070000000706c3031700e0000706c3032f0130000706c303370190000706c3034f01e0000706c303570240000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9590,
+    "trailing": 0
+  },
+  {
+    "file": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/ASSETS/V2CP_0.VIV.contents/V2CP_561_0005_A01_01.ssh",
+    "compressed_size": 9641,
+    "expected_size": 14864,
+    "actual_size": 14864,
+    "decoded_sha256": "f2261591013e2f1ce03f81881c366c007ad837e878294021aff0018c3576d6db",
+    "first_64_bytes": "53485053103a000009000000473335393030303070000000706c3031700e0000706c3032f0130000706c303370190000706c3034f01e0000706c303570240000",
+    "shps_offsets": [
+      0
+    ],
+    "consumed": 9641,
+    "trailing": 0
+  }
+]

@@ -1,0 +1,414 @@
+===== DEEP PASS 21 SUMMARY =====
+{
+  "xml_files_examined": 1787,
+  "files_with_target_tags": 388,
+  "files_with_parse_errors": 83,
+  "global_target_tag_counts": {
+    "acce": 1144,
+    "characterlist": 768,
+    "charisma": 3690,
+    "geom": 7404,
+    "head": 730,
+    "health": 3690,
+    "lbody": 1144,
+    "lhand": 1144,
+    "lower_power": 3690,
+    "member": 1144,
+    "model": 4202,
+    "name": 41763,
+    "parts": 728,
+    "rhand": 1144,
+    "shoes": 1144,
+    "skin": 1144,
+    "speed": 3690,
+    "toughness": 3690,
+    "ubody": 1144,
+    "upper_power": 3690
+  },
+  "files_per_target_tag": {
+    "model": 11,
+    "name": 91,
+    "head": 10,
+    "parts": 10,
+    "upper_power": 205,
+    "health": 205,
+    "toughness": 205,
+    "speed": 205,
+    "lower_power": 205,
+    "charisma": 205,
+    "shoes": 26,
+    "lhand": 26,
+    "rhand": 26,
+    "member": 26,
+    "lbody": 26,
+    "ubody": 26,
+    "skin": 26,
+    "acce": 26,
+    "geom": 26,
+    "characterlist": 38
+  },
+  "createplayer_parts_files": [
+    {
+      "root": "extracted_refpack_xml",
+      "path": "ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml",
+      "size": 516384,
+      "sha256": "a9dca16541d8a06e2343757e50a30a9b5cbdbe426fc51bc786121202f517728a",
+      "header": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<partslist>\r\n\t<?TypeTemplate = \"Template\"?>\r\n\t<head>5.3.X</h"
+    },
+    {
+      "root": "extracted_refpack_xml",
+      "path": "ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml",
+      "size": 516384,
+      "sha256": "a9dca16541d8a06e2343757e50a30a9b5cbdbe426fc51bc786121202f517728a",
+      "header": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<partslist>\r\n\t<?TypeTemplate = \"Template\"?>\r\n\t<head>5.3.X</h"
+    },
+    {
+      "root": "extracted_big_containers",
+      "path": "ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml",
+      "size": 31765,
+      "sha256": "a968169506436897ab773bf73daa257ed71aef4706e43558bf8ec4797530c505",
+      "header": "\u0010�\u0007� �<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<partsli\u0002\fst�\t<?TypeTemplate \u0017\u000b= \"\b,�\t<head>5.3.X\n\u000b</\u0004"
+    },
+    {
+      "root": "extracted_big_containers",
+      "path": "ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml",
+      "size": 31765,
+      "sha256": "a968169506436897ab773bf73daa257ed71aef4706e43558bf8ec4797530c505",
+      "header": "\u0010�\u0007� �<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<partsli\u0002\fst�\t<?TypeTemplate \u0017\u000b= \"\b,�\t<head>5.3.X\n\u000b</\u0004"
+    }
+  ]
+}
+
+===== FILES WITH CHARACTER STRUCTURES =====
+extracted_refpack_xml ASSETS/ICROWD.VIV.contents/icrowd01.xml icrowd {'model': 1}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_01A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_01B_animation.xml list {'name': 3}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_03A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_04A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_07A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_09A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_09B_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_10A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_10B_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_11A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_15A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_17A_animation.xml list {'name': 24}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_20A_animation.xml list {'name': 3}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_21A_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2BG.VIV.contents/V2BG_23A_animation.xml list {'name': 3}
+extracted_refpack_xml ASSETS/V2CP_0.VIV.contents/cp_def0.xml debuglist {'head': 36, 'model': 36, 'parts': 36}
+extracted_refpack_xml ASSETS/V2CP_0.VIV.contents/cp_def1.xml debuglist {'head': 36, 'model': 36, 'parts': 36}
+extracted_refpack_xml ASSETS/V2CP_0.VIV.contents/cp_def2.xml debuglist {'head': 36, 'model': 36, 'parts': 36}
+extracted_refpack_xml ASSETS/V2CP_0.VIV.contents/cp_def3.xml debuglist {'head': 36, 'model': 36, 'parts': 36}
+extracted_refpack_xml ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml partslist {'head': 38, 'model': 879, 'parts': 38, 'name': 6691}
+extracted_refpack_xml ASSETS/V2CP_3.VIV.contents/cp_def0.xml debuglist {'head': 36, 'model': 36, 'parts': 36}
+extracted_refpack_xml ASSETS/V2CP_3.VIV.contents/cp_def1.xml debuglist {'head': 36, 'model': 36, 'parts': 36}
+extracted_refpack_xml ASSETS/V2CP_3.VIV.contents/cp_def2.xml debuglist {'head': 36, 'model': 36, 'parts': 36}
+extracted_refpack_xml ASSETS/V2CP_3.VIV.contents/cp_def3.xml debuglist {'head': 36, 'model': 36, 'parts': 36}
+extracted_refpack_xml ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml partslist {'head': 38, 'model': 879, 'parts': 38, 'name': 6691}
+extracted_refpack_xml ASSETS/V2GA.VIV.contents/V2GA_001_animation.xml list {'name': 2}
+extracted_refpack_xml ASSETS/V2GA.VIV.contents/V2GA_010_animation.xml list {'name': 14}
+extracted_refpack_xml ASSETS/V2WP.VIV.contents/V2WA_animation.xml list {'name': 46}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/Blazin.xml blazin {'name': 10}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/BlazinKO_04A.xml blazin_ko {'name': 43}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/BlazinKO_05A.xml blazin_ko {'name': 1}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/BlazinKO_07A.xml blazin_ko {'name': 25}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/BlazinKO_15A.xml blazin_ko {'name': 35}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_01A.xml fly_in {'name': 1}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_01B.xml fly_in {'name': 2}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_02A.xml fly_in {'name': 12}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_03A.xml fly_in {'name': 1}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_04A.xml fly_in {'name': 1}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_05A.xml fly_in {'name': 1}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_06A.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_07A.xml fly_in {'name': 1}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_09A.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_09B.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_10A.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_10B.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_11A.xml fly_in {'name': 1}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_12A.xml fly_in {'name': 15}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_12B.xml fly_in {'name': 15}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_13A.xml fly_in {'name': 2}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_14A.xml fly_in {'name': 6}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_15A.xml fly_in {'name': 2}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_17A.xml fly_in {'name': 1}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_19A.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_20A.xml fly_in {'name': 6}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_21A.xml fly_in {'name': 6}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_22A.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_22B.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/FlyIn_23A.xml fly_in {'name': 4}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/IntroExtro.xml tauntslist {'name': 89}
+extracted_refpack_xml ASSETS/NIS.VIV.contents/assets/Team.xml _wrapper {'name': 30}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha10063.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha11056.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha12055.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha13074.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha14012.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha15071.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha16055.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha17060.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha18023.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha19015.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha20075.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21044.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21045.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21046.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21047.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21048.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21049.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha22062.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha23038.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha24071.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha25020.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26033.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26056.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26062.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26074.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26075.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha27073.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha28067.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha29066.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha30024.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha31017.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha32023.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha33058.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha34057.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha35035.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha36032.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha36033.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha37024.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha37030.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha38020.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha38038.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha39016.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha39018.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha40011.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha40012.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha40015.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41025.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41031.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41036.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41037.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41039.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41040.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha42061.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha43039.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha44033.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha45029.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46014.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46016.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46018.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46028.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46032.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46042.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46059.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46065.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha47034.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha48040.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha49037.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha50018.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha51024.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha52041.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha53030.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha54013.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha55060.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha56062.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha57028.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha58016.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59019.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59034.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59041.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59054.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59064.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha60056.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha61057.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha62038.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha63032.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha64055.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha64071.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha65066.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha65067.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha65073.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha66017.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha67012.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha67015.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha68072.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha69063.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha70036.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha71027.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha72021.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha73014.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha74066.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha75074.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha76025.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha77019.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha78042.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha79064.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha80031.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha81022.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha82004.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha83026.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha84070.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha85010.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha86005.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha86011.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha86017.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha87008.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha88001.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha89011.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha90012.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha90015.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0001.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0002.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0003.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0004.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0005.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0006.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0007.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0008.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0009.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0010.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0011.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0012.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0013.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0014.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0015.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0016.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0017.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0018.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0019.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0020.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0021.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0022.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0023.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0024.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0025.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0026.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0027.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0028.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0029.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0030.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0031.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0032.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0033.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0034.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0035.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0036.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0037.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0038.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0039.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0040.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0041.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0042.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0043.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0044.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0045.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0046.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0047.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0048.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0049.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0050.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0051.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0052.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0053.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0054.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0055.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0056.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0057.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0058.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0059.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0060.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0061.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0062.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0063.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0064.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0065.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0066.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0067.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0068.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0069.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0070.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0071.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0072.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0073.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0074.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0075.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0076.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0077.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0078.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0079.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0080.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0081.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0082.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0083.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0084.xml artficial_intelligence {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0085.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/char0086.xml _wrapper {'upper_power': 9, 'health': 9, 'toughness': 9, 'speed': 9, 'lower_power': 9, 'charisma': 9}
+extracted_big_containers ASSETS/CINCROWD.VIV.contents/cincrowd.xml crowd {'shoes': 30, 'lhand': 30, 'rhand': 30, 'member': 30, 'lbody': 30, 'ubody': 30, 'skin': 30, 'acce': 30, 'name': 30, 'geom': 210}
+extracted_big_containers ASSETS/CINEMA/GF1A.VIV.contents/gf1a.xml scene {'shoes': 25, 'characterlist': 6, 'lhand': 25, 'rhand': 25, 'member': 25, 'lbody': 25, 'ubody': 25, 'skin': 25, 'acce': 25, 'name': 72, 'geom': 163}
+extracted_big_containers ASSETS/CINEMA/GF1B1.VIV.contents/gf1b1.xml scene {'shoes': 11, 'characterlist': 3, 'lhand': 11, 'rhand': 11, 'member': 11, 'lbody': 11, 'ubody': 11, 'skin': 11, 'acce': 11, 'name': 45, 'geom': 72}
+extracted_big_containers ASSETS/CINEMA/GF1B2.VIV.contents/gf1b2.xml scene {'shoes': 11, 'characterlist': 3, 'lhand': 11, 'rhand': 11, 'member': 11, 'lbody': 11, 'ubody': 11, 'skin': 11, 'acce': 11, 'name': 43, 'geom': 73}
+extracted_big_containers ASSETS/CINEMA/GF1B3.VIV.contents/gf1b3.xml scene {'shoes': 8, 'characterlist': 3, 'lhand': 8, 'rhand': 8, 'member': 8, 'lbody': 8, 'ubody': 8, 'skin': 8, 'acce': 8, 'name': 41, 'geom': 51}
+extracted_big_containers ASSETS/CINEMA/GF1B4.VIV.contents/gf1b4.xml scene {'shoes': 10, 'characterlist': 3, 'lhand': 10, 'rhand': 10, 'member': 10, 'lbody': 10, 'ubody': 10, 'skin': 10, 'acce': 10, 'name': 42, 'geom': 65}
+extracted_big_containers ASSETS/CINEMA/GF1C.VIV.contents/gf1c.xml scene {'shoes': 18, 'characterlist': 3, 'lhand': 18, 'rhand': 18, 'member': 18, 'lbody': 18, 'ubody': 18, 'skin': 18, 'acce': 18, 'name': 50, 'geom': 116}
+extracted_big_containers ASSETS/CINEMA/GF1D.VIV.contents/gf1d.xml scene {'shoes': 9, 'characterlist': 1, 'lhand': 9, 'rhand': 9, 'member': 9, 'lbody': 9, 'ubody': 9, 'skin': 9, 'acce': 9, 'name': 19, 'geom': 59}
+extracted_big_containers ASSETS/CINEMA/GF2A.VIV.contents/gf2a.xml scene {'shoes': 6, 'characterlist': 6, 'lhand': 6, 'rhand': 6, 'member': 6, 'lbody': 6, 'ubody': 6, 'skin': 6, 'acce': 6, 'name': 53, 'geom': 41}
+extracted_big_containers ASSETS/CINEMA/GF2B.VIV.contents/gf2b.xml scene {'shoes': 3, 'characterlist': 5, 'lhand': 3, 'rhand': 3, 'member': 3, 'lbody': 3, 'ubody': 3, 'skin': 3, 'acce': 3, 'name': 49, 'geom': 21}
+extracted_big_containers ASSETS/CINEMA/GF2C.VIV.contents/gf2c.xml scene {'shoes': 5, 'characterlist': 5, 'lhand': 5, 'rhand': 5, 'member': 5, 'lbody': 5, 'ubody': 5, 'skin': 5, 'acce': 5, 'name': 52, 'geom': 34}
+extracted_big_containers ASSETS/CINEMA/GF2D.VIV.contents/gf2d.xml scene {'shoes': 4, 'characterlist': 1, 'lhand': 4, 'rhand': 4, 'member': 4, 'lbody': 4, 'ubody': 4, 'skin': 4, 'acce': 4, 'name': 15, 'geom': 27}
+extracted_big_containers ASSETS/CINEMA/GF2E.VIV.contents/gf2e.xml scene {'shoes': 6, 'characterlist': 2, 'lhand': 6, 'rhand': 6, 'member': 6, 'lbody': 6, 'ubody': 6, 'skin': 6, 'acce': 6, 'name': 31, 'geom': 41}
+extracted_big_containers ASSETS/CINEMA/GF3A.VIV.contents/gf3a.xml scene {'shoes': 5, 'characterlist': 3, 'lhand': 5, 'rhand': 5, 'member': 5, 'lbody': 5, 'ubody': 5, 'skin': 5, 'acce': 5, 'name': 36, 'geom': 32}
+extracted_big_containers ASSETS/CINEMA/GF3B.VIV.contents/gf3b.xml scene {'characterlist': 1, 'name': 11}
+extracted_big_containers ASSETS/CINEMA/GF3C.VIV.contents/gf3c.xml scene {'characterlist': 1, 'name': 11}
+extracted_big_containers ASSETS/CINEMA/SC00.VIV.contents/sc00.xml scene {'shoes': 52, 'characterlist': 27, 'lhand': 52, 'rhand': 52, 'member': 52, 'lbody': 52, 'ubody': 52, 'skin': 52, 'acce': 52, 'name': 482, 'geom': 343}
+extracted_big_containers ASSETS/CINEMA/SC01.VIV.contents/sc01.xml scene {'characterlist': 21, 'name': 248}
+extracted_big_containers ASSETS/CINEMA/SC02.VIV.contents/sc02.xml scene {'characterlist': 8, 'name': 89}
+extracted_big_containers ASSETS/CINEMA/SC03.VIV.contents/sc03.xml scene {'shoes': 43, 'characterlist': 18, 'lhand': 43, 'rhand': 43, 'member': 43, 'lbody': 43, 'ubody': 43, 'skin': 43, 'acce': 43, 'name': 246, 'geom': 269}
+extracted_big_containers ASSETS/CINEMA/SC04.VIV.contents/sc04.xml scene {'characterlist': 17, 'name': 190}
+extracted_big_containers ASSETS/CINEMA/SC05.VIV.contents/sc05.xml scene {'shoes': 35, 'characterlist': 19, 'lhand': 35, 'rhand': 35, 'member': 35, 'lbody': 35, 'ubody': 35, 'skin': 35, 'acce': 35, 'name': 226, 'geom': 224}
+extracted_big_containers ASSETS/CINEMA/SC06.VIV.contents/sc06.xml scene {'shoes': 39, 'characterlist': 7, 'lhand': 39, 'rhand': 39, 'member': 39, 'lbody': 39, 'ubody': 39, 'skin': 39, 'acce': 39, 'name': 137, 'geom': 257}
+extracted_big_containers ASSETS/CINEMA/SC07A.VIV.contents/sc07a.xml scene {'shoes': 59, 'characterlist': 7, 'lhand': 59, 'rhand': 59, 'member': 59, 'lbody': 59, 'ubody': 59, 'skin': 59, 'acce': 59, 'name': 200, 'geom': 376}
+extracted_big_containers ASSETS/CINEMA/SC07B.VIV.contents/sc07b.xml scene {'characterlist': 23, 'name': 529}
+extracted_big_containers ASSETS/CINEMA/SC08.VIV.contents/sc08.xml scene {'characterlist': 17, 'name': 183}
+extracted_big_containers ASSETS/CINEMA/SC09.VIV.contents/sc09.xml scene {'shoes': 36, 'characterlist': 12, 'lhand': 36, 'rhand': 36, 'member': 36, 'lbody': 36, 'ubody': 36, 'skin': 36, 'acce': 36, 'name': 201, 'geom': 237}
+extracted_big_containers ASSETS/CINEMA/SC10.VIV.contents/sc10.xml scene {'shoes': 23, 'characterlist': 9, 'lhand': 23, 'rhand': 23, 'member': 23, 'lbody': 23, 'ubody': 23, 'skin': 23, 'acce': 23, 'name': 154, 'geom': 150}
+extracted_big_containers ASSETS/CINEMA/SC11.VIV.contents/sc11.xml scene {'shoes': 12, 'characterlist': 11, 'lhand': 12, 'rhand': 12, 'member': 12, 'lbody': 12, 'ubody': 12, 'skin': 12, 'acce': 12, 'name': 150, 'geom': 73}
+extracted_big_containers ASSETS/CINEMA/SC12.VIV.contents/sc12.xml scene {'characterlist': 1, 'name': 9}
+extracted_big_containers ASSETS/CINEMA/SC13.VIV.contents/sc13.xml scene {'shoes': 42, 'characterlist': 12, 'lhand': 42, 'rhand': 42, 'member': 42, 'lbody': 42, 'ubody': 42, 'skin': 42, 'acce': 42, 'name': 184, 'geom': 268}
+extracted_big_containers ASSETS/CINEMA/SC14.VIV.contents/sc14.xml scene {'characterlist': 17, 'name': 194}
+extracted_big_containers ASSETS/CINEMA/SC15.VIV.contents/sc15.xml scene {'shoes': 12, 'characterlist': 3, 'lhand': 12, 'rhand': 12, 'member': 12, 'lbody': 12, 'ubody': 12, 'skin': 12, 'acce': 12, 'name': 63, 'geom': 78}
+extracted_big_containers ASSETS/CINEMA/SC16.VIV.contents/sc16.xml scene {'shoes': 38, 'characterlist': 5, 'lhand': 38, 'rhand': 38, 'member': 38, 'lbody': 38, 'ubody': 38, 'skin': 38, 'acce': 38, 'name': 96, 'geom': 236}
+extracted_big_containers ASSETS/CINEMA/SC17.VIV.contents/sc17.xml scene {'shoes': 30, 'characterlist': 23, 'lhand': 30, 'rhand': 30, 'member': 30, 'lbody': 30, 'ubody': 30, 'skin': 30, 'acce': 30, 'name': 264, 'geom': 186}
+extracted_big_containers ASSETS/CINEMA/SC18.VIV.contents/sc18.xml scene {'characterlist': 22, 'name': 226}
+extracted_big_containers ASSETS/CINEMA/SC19.VIV.contents/sc19.xml scene {'characterlist': 26, 'name': 284}
+extracted_big_containers ASSETS/CINEMA/SC20.VIV.contents/sc20.xml scene {'characterlist': 26, 'name': 267}
+extracted_big_containers ASSETS/CINEMA/SC21.VIV.contents/sc21.xml scene {'characterlist': 7, 'name': 68}
+
+===== CREATEPLAYER PARTS =====
+{'root': 'extracted_refpack_xml', 'path': 'ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml', 'size': 516384, 'sha256': 'a9dca16541d8a06e2343757e50a30a9b5cbdbe426fc51bc786121202f517728a', 'header': '<?xml version="1.0" encoding="utf-8"?>\r\n<partslist>\r\n\t<?TypeTemplate = "Template"?>\r\n\t<head>5.3.X</h'}
+{'root': 'extracted_refpack_xml', 'path': 'ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml', 'size': 516384, 'sha256': 'a9dca16541d8a06e2343757e50a30a9b5cbdbe426fc51bc786121202f517728a', 'header': '<?xml version="1.0" encoding="utf-8"?>\r\n<partslist>\r\n\t<?TypeTemplate = "Template"?>\r\n\t<head>5.3.X</h'}
+{'root': 'extracted_big_containers', 'path': 'ASSETS/V2CP_0.VIV.contents/createplayer_parts.xml', 'size': 31765, 'sha256': 'a968169506436897ab773bf73daa257ed71aef4706e43558bf8ec4797530c505', 'header': '\x10�\x07� �<?xml version="1.0" encoding="utf-8"?>\r\n<partsli\x02\x0cst�\t<?TypeTemplate \x17\x0b= "\x08,�\t<head>5.3.X\n\x0b</\x04'}
+{'root': 'extracted_big_containers', 'path': 'ASSETS/V2CP_3.VIV.contents/createplayer_parts.xml', 'size': 31765, 'sha256': 'a968169506436897ab773bf73daa257ed71aef4706e43558bf8ec4797530c505', 'header': '\x10�\x07� �<?xml version="1.0" encoding="utf-8"?>\r\n<partsli\x02\x0cst�\t<?TypeTemplate \x17\x0b= "\x08,�\t<head>5.3.X\n\x0b</\x04'}
+
+===== ERRORS =====
+Count: 83
+{'file': 'SCREENS/SCREENS.VIV.contents/screens/feflow.xml', 'root': 'extracted_refpack_xml', 'size': 26988, 'error': 'not well-formed (invalid token): line 2, column 6', 'header_hex': '3c6665666c6f773e0d0a202020203c3f20546869732069732074686520736372'}
+{'file': 'SCREENS/ECREENS.VIV.contents/screens/feflow.xml', 'root': 'extracted_refpack_xml', 'size': 26988, 'error': 'not well-formed (invalid token): line 2, column 6', 'header_hex': '3c6665666c6f773e0d0a202020203c3f20546869732069732074686520736372'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_00A.xml', 'root': 'extracted_refpack_xml', 'size': 473, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f20563242475f303042203f3e0d0a0d0a0d0a3c7374616765656e7669726f'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_01A.xml', 'root': 'extracted_refpack_xml', 'size': 2868, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f20563242475f303141204a554e4b5941524420524547554c4152203f3e0d'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_01A_O.xml', 'root': 'extracted_refpack_xml', 'size': 5466, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_01B.xml', 'root': 'extracted_refpack_xml', 'size': 2798, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f20563242475f303142204a554e4b59415244204146544552484f55525320'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_01B_O.xml', 'root': 'extracted_refpack_xml', 'size': 1677, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_02A.xml', 'root': 'extracted_refpack_xml', 'size': 8581, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f20563242475f30324120464947485420434c554220424153454d454e5420'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_02A_O.xml', 'root': 'extracted_refpack_xml', 'size': 7885, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_03A.xml', 'root': 'extracted_refpack_xml', 'size': 3099, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f20563242475f30334120504f574552504c414e54203f3e0d0a0d0a0d0a0d'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_03A_O.xml', 'root': 'extracted_refpack_xml', 'size': 5574, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_04A.xml', 'root': 'extracted_refpack_xml', 'size': 5135, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f20563242475f30344120535542574159203f3e0d0a0d0a3c737461676565'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_04A_O.xml', 'root': 'extracted_refpack_xml', 'size': 4175, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_05A.xml', 'root': 'extracted_refpack_xml', 'size': 19376, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f20563242475f30354120445241474f4e20484f5553452052454d4958203f'}
+{'file': 'ASSETS/V2BG.VIV.contents/V2BG_05A_O.xml', 'root': 'extracted_refpack_xml', 'size': 8595, 'error': 'not well-formed (invalid token): line 1, column 12', 'header_hex': '3c3f2022633a2f444a56322f6173736574732f537461676544617461732f6578'}
+
+===== OUTPUT =====
+/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_21

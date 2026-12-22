@@ -1,0 +1,24 @@
+{
+  "malformed_profiles_checked": 11,
+  "duplicate_pairs_checked": 2,
+  "duplicate_results": [
+    {
+      "file_a": "char0006.xml",
+      "file_b": "char0007.xml",
+      "size_a": 3117,
+      "size_b": 3117,
+      "sha256_a": "54b003f1bf7ed9588413304655c2e511c7c33e8f9f6c3d77fe54a0f51aac8bf8",
+      "sha256_b": "54b003f1bf7ed9588413304655c2e511c7c33e8f9f6c3d77fe54a0f51aac8bf8",
+      "byte_identical": true
+    },
+    {
+      "file_a": "char0052.xml",
+      "file_b": "char0053.xml",
+      "size_a": 3116,
+      "size_b": 3116,
+      "sha256_a": "d9e68b9917587bf14e93c47051fd56c7a819dc75b821404d4b6a46cab47b9dc3",
+      "sha256_b": "d9e68b9917587bf14e93c47051fd56c7a819dc75b821404d4b6a46cab47b9dc3",
+      "byte_identical": true
+    }
+  ]
+}

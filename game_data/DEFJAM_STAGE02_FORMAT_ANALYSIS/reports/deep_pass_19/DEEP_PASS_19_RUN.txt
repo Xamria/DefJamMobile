@@ -1,0 +1,638 @@
+===== DEEP PASS 19 SUMMARY =====
+{
+  "xml_files_found": 1787,
+  "xml_bytes_scanned": 4750659,
+  "xml_parse_errors": 947,
+  "files_with_relevant_keywords": 449,
+  "root_tag_counts": {
+    "tendencies": 392,
+    "artficial_intelligence": 194,
+    "trigger_list": 140,
+    "scene": 38,
+    "fly_in": 25,
+    "list": 18,
+    "_wrapper": 15,
+    "debuglist": 8,
+    "blazin_ko": 4,
+    "partslist": 2,
+    "icrowd": 1,
+    "blazin": 1,
+    "tauntslist": 1,
+    "crowd": 1
+  },
+  "top_element_tags": {
+    "name": 19131,
+    "colour": 10714,
+    "texture": 7045,
+    "count": 6715,
+    "geom": 3702,
+    "model": 2047,
+    "upper_power": 1845,
+    "lower_power": 1845,
+    "speed": 1845,
+    "toughness": 1845,
+    "health": 1845,
+    "charisma": 1845,
+    "tendency": 1734,
+    "test": 1732,
+    "behavior": 1732,
+    "param": 1731,
+    "variety": 1731,
+    "attribute": 1731,
+    "trigger": 1727,
+    "easy": 615,
+    "tendency0": 615,
+    "tendency1": 615,
+    "tendency2": 615,
+    "normal": 615,
+    "hard": 615,
+    "attribute0": 615,
+    "attribute1": 615,
+    "attribute2": 615,
+    "member": 572,
+    "ubody": 572,
+    "lbody": 572,
+    "lhand": 572,
+    "rhand": 572,
+    "acce": 572,
+    "shoes": 572,
+    "skin": 572,
+    "tendency3": 564,
+    "shot": 522,
+    "test2": 482,
+    "param2": 482,
+    "filter": 418,
+    "id": 418,
+    "start": 418,
+    "end": 418,
+    "cameralist": 396,
+    "venuelist": 396,
+    "filterlist": 395,
+    "tendencies": 392,
+    "preferred_fighting_distance": 392,
+    "attack_versus_defend": 392,
+    "strike_versus_grapple": 392,
+    "punch_versus_kick": 392,
+    "strong_punch_versus_normal_punch": 392,
+    "strong_kick_versus_normal_kick": 392,
+    "strong_grapple_versus_normal_grapple": 392,
+    "shove_versus_grapple_move": 392,
+    "counter_attempt_versus_block": 392,
+    "sticky_grapple_versus_strike": 392,
+    "env_grapple_versus_grapple_move": 392,
+    "env_attack_frequency": 392,
+    "weapon_frequency": 392,
+    "climb_object_frequency": 392,
+    "running_attack_frequency": 392,
+    "combo_attack_frequency": 392,
+    "grapple_defense_proficiency": 392,
+    "strike_defense_proficiency": 392,
+    "distance_use_proficiency": 392,
+    "appeal_frequency": 392,
+    "blazin_frequency": 392,
+    "submit_use_proficiency": 392,
+    "specification_environment": 392,
+    "counter_use_frequency": 392,
+    "characterlist": 384,
+    "lighting": 368,
+    "parts": 364,
+    "head": 364,
+    "trigger_list": 348,
+    "facialhair": 317,
+    "particlelist": 298,
+    "glass": 270,
+    "proxy": 258,
+    "test3": 231,
+    "param3": 231,
+    "artficial_intelligence": 205,
+    "tendency_list": 205,
+    "stage00": 205,
+    "stage01": 205,
+    "stage02": 205,
+    "stage03": 205,
+    "stage04": 205,
+    "stage05": 205,
+    "stage06": 205,
+    "stage07": 205,
+    "stage08": 205,
+    "stage09": 205,
+    "stage10": 205,
+    "stage11": 205,
+    "stage12": 205,
+    "stage13": 205,
+    "stage14": 205
+  },
+  "top_attribute_names": {},
+  "attribute_value_samples": {},
+  "keyword_file_counts": {
+    "ai": 411,
+    "character": 38
+  },
+  "errors_sample": [
+    {
+      "file": "SCREENS/SCREENS.VIV.contents/screens/feflow.xml",
+      "error": "not well-formed (invalid token): line 2, column 6"
+    },
+    {
+      "file": "SCREENS/ECREENS.VIV.contents/screens/feflow.xml",
+      "error": "not well-formed (invalid token): line 2, column 6"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_00A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_00A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01B.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01B_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_02A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_02A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_03A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_03A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_04A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_04A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_05A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_05A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_06A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_06A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_07A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_07A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_08A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_08A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_09A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_09A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_09B.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_09B_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_10A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_10A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_10B.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_10B_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_11A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_11A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_12A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_12A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_12B.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_12B_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_13A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_13A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_14A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_14A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_15A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_15A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_16A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_16A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_17A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_17A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_18A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_18A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_19A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_19A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_20A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_20A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_20B.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_20B_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_21A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_21A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_22A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_22A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_22B.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_22B_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_23A.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_23A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 12"
+    },
+    {
+      "file": "ASSETS/V2WP.VIV.contents/weapon.xml",
+      "error": "not well-formed (invalid token): line 2, column 3"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/combs.xml",
+      "error": "not well-formed (invalid token): line 3, column 10"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0020.xml",
+      "error": "mismatched tag: line 12, column 2"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0023.xml",
+      "error": "mismatched tag: line 12, column 2"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1000.xml",
+      "error": "not well-formed (invalid token): line 53, column 10"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1004.xml",
+      "error": "not well-formed (invalid token): line 77, column 10"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1005.xml",
+      "error": "not well-formed (invalid token): line 61, column 10"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig0018.xml",
+      "error": "mismatched tag: line 12, column 2"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1001.xml",
+      "error": "not well-formed (invalid token): line 53, column 10"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1002.xml",
+      "error": "not well-formed (invalid token): line 69, column 10"
+    },
+    {
+      "file": "ASSETS/AI/AI.VIV.contents/assets/ai/trig1003.xml",
+      "error": "not well-formed (invalid token): line 53, column 10"
+    },
+    {
+      "file": "SCREENS/SCREENS.VIV.contents/screens/feflow.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "SCREENS/ECREENS.VIV.contents/screens/feflow.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/ICROWD.VIV.contents/icrowd01.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_00A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_00A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01A_animation.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01B.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01B_animation.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_01B_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_02A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_02A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_03A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_03A_animation.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_03A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_04A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_04A_animation.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_04A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_05A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_05A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_06A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_06A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_07A_animation.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_08A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_08A_O.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    },
+    {
+      "file": "ASSETS/V2BG.VIV.contents/V2BG_09A.xml",
+      "error": "not well-formed (invalid token): line 1, column 10"
+    }
+  ]
+}
+
+===== KEYWORD CANDIDATES =====
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha10063.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha11056.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha12055.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha13074.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha14012.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha15071.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha16055.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha17060.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha18023.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha19015.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha20075.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21044.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21045.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21046.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21047.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21048.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha21049.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha22062.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha23038.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha24071.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha25020.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26033.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26056.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26062.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26074.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha26075.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha27073.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha28067.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha29066.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha30024.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha31017.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha32023.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha33058.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha34057.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha35035.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha36032.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha36033.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha37024.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha37030.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha38020.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha38038.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha39016.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha39018.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha40011.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha40012.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha40015.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41025.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41031.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41036.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41037.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41039.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha41040.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha42061.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha43039.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha44033.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha45029.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46014.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46016.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46018.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46028.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46032.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46042.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46059.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha46065.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha47034.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha48040.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha49037.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha50018.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha51024.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha52041.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha53030.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha54013.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha55060.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha56062.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha57028.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha58016.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59019.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59034.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59041.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59054.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha59064.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha60056.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha61057.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha62038.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha63032.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha64055.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha64071.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha65066.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha65067.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha65073.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha66017.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha67012.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha67015.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha68072.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha69063.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha70036.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha71027.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha72021.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha73014.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+extracted_refpack_xml ASSETS/AI/AI.VIV.contents/assets/ai/cha74066.xml {'ai': {'<ai_': 1, '/ai_': 1}}
+
+===== OUTPUT =====
+/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_19

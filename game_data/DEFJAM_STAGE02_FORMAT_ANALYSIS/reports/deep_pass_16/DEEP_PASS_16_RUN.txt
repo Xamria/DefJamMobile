@@ -1,0 +1,188 @@
+===== PASS 16: MALFORMED XML INSPECTION =====
+
+--- char0002.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0003.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0076.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0077.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0078.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0079.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0080.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0082.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0083.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0085.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+--- char0086.xml ---
+SIZE: 3344
+SHA256: 50f3c50a27c32ebc9ec8cdcc7da6686b8ec70d8860e990c72d8b03ac5ab4ba6e
+FIRST 1000 BYTES: b'<?xml version="1.0" encoding="utf-8"?>\r\n<comment>VER. 1.1 by EAC</comment>\r\n<artficial_intelligence>\r\n\t<tendency_list>\r\n\t\t<easy>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</easy>\r\n\t\t<normal>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</normal>\r\n\t\t<hard>\r\n\t\t\t<tendency0>tend9999</tendency0>\r\n\t\t\t<tendency1>tend9999</tendency1>\r\n\t\t\t<tendency2>tend9999</tendency2>\r\n\t\t</hard>\r\n\t</tendency_list>\r\n\r\n\t<trigger_list>\r\n\t\t<stage00>trig0000</stage00>\r\n\t\t<stage01>trig0001</stage01>\r\n\t\t<stage02>trig0002</stage02>\r\n\t\t<stage03>trig0003</stage03>\r\n\t\t<stage04>trig0004</stage04>\r\n\t\t<stage05>trig0005</stage05>\r\n\t\t<stage06>trig0006</stage06>\r\n\t\t<stage07>trig0007</stage07>\r\n\t\t<stage08>trig0008</stage08>\r\n\t\t<stage09>trig0009</stage09>\r\n\t\t<stage10>trig0010</stage10>\r\n\t\t<stage11>trig0011</stage11>\r\n\t\t<stage12>trig0012</stage12>\r\n\t\t<stage13>trig0013</stage13>\r\n\t\t<stage14>trig00'
+LINES:
+1 b'<?xml version="1.0" encoding="utf-8"?>'
+2 b'<comment>VER. 1.1 by EAC</comment>'
+3 b'<artficial_intelligence>'
+4 b'\t<tendency_list>'
+5 b'\t\t<easy>'
+6 b'\t\t\t<tendency0>tend9999</tendency0>'
+7 b'\t\t\t<tendency1>tend9999</tendency1>'
+8 b'\t\t\t<tendency2>tend9999</tendency2>'
+XML ERROR: junk after document element: line 3, column 0
+
+===== PASS 16: DUPLICATE VERIFICATION =====
+{
+  "file_a": "char0006.xml",
+  "file_b": "char0007.xml",
+  "size_a": 3117,
+  "size_b": 3117,
+  "sha256_a": "54b003f1bf7ed9588413304655c2e511c7c33e8f9f6c3d77fe54a0f51aac8bf8",
+  "sha256_b": "54b003f1bf7ed9588413304655c2e511c7c33e8f9f6c3d77fe54a0f51aac8bf8",
+  "byte_identical": true
+}
+{
+  "file_a": "char0052.xml",
+  "file_b": "char0053.xml",
+  "size_a": 3116,
+  "size_b": 3116,
+  "sha256_a": "d9e68b9917587bf14e93c47051fd56c7a819dc75b821404d4b6a46cab47b9dc3",
+  "sha256_b": "d9e68b9917587bf14e93c47051fd56c7a819dc75b821404d4b6a46cab47b9dc3",
+  "byte_identical": true
+}
+
+===== PASS 16 COMPLETE =====
