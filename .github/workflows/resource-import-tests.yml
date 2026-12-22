@@ -6,6 +6,7 @@ on:
       - "tools/resource_import.py"
       - "tools/shps_extract.py"
       - "tools/ea_texture_extract.py"
+      - "tools/ea_model_inspect.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
   push:
@@ -40,7 +41,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run importer tests
-        run: python -m unittest tests.test_resource_import tests.test_shps_extract -v
+        run: python -m unittest tests.test_resource_import tests.test_shps_extract tests.test_ea_model_inspect -v
       - name: Export audited Def Jam texture samples
         run: >-
           python tools/ea_texture_extract.py
