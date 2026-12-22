@@ -17,7 +17,7 @@ def make_shps() -> bytes:
     data = bytearray(48 + 1408 + 1408)
     data[:4] = b"SHPS"
     data[12:16] = b"G359"
-    struct.pack_into("<II", data, 4, len(data), 2)
+    struct.pack_into("<II", data, 4, len(data), 3)
     data[16:20] = b"0000"
     struct.pack_into("<I", data, 20, 40)
     data[24:28] = b"pl01"
