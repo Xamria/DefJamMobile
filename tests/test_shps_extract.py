@@ -12,15 +12,17 @@ from tools.shps_extract import (
 
 
 def make_shps() -> bytes:
-    # Two 4-byte PL blocks after a two-entry SHPS directory.
-    data = bytearray(48)
-    data[:4] = b"SHPS"
+    # Two PL records; the first models the validated EAGL trailer at +0x420.
+    data = bytearray(48 + 1408)
+    data[:4] = b"G359"
     struct.pack_into("<II", data, 4, len(data), 2)
     data[24:28] = b"pl01"
     struct.pack_into("<I", data, 28, 40)
     data[32:36] = b"pl02"
-    struct.pack_into("<I", data, 36, 44)
+    struct.pack_into("<I", data, 36, 1448)
     data[40:48] = b"ABCDWXYZ"
+    data[40 + 1056:40 + 1060] = b"EAGL"
+    data[1448:1448 + 4] = b"WXYZ"
     return bytes(data)
 
 
@@ -37,9 +39,9 @@ def literal_refpack(data: bytes) -> bytes:
 
 class ShpsDecoderTests(unittest.TestCase):
     def test_decodes_literal_refpack(self):
-        raw = literal_refpack(b"SHPS")
+        raw = literal_refpack(b"G359")
         decoded, consumed, trailing = decode_refpack(raw)
-        self.assertEqual(decoded, b"SHPS")
+        self.assertEqual(decoded, b"G359")
         self.assertEqual(consumed, len(raw))
         self.assertEqual(trailing, 0)
 
@@ -75,8 +77,11 @@ class ShpsDecoderTests(unittest.TestCase):
 
             self.assertEqual(source.read_bytes(), original)
             self.assertEqual((output / "sample.shps").read_bytes(), make_shps())
-            self.assertEqual((output / "sample_pl" / "pl01.bin").read_bytes(), b"ABCD")
-            self.assertEqual((output / "sample_pl" / "pl02.bin").read_bytes(), b"WXYZ")
+            self.assertEqual((output / "sample_pl" / "pl01.bin").read_bytes(), make_shps()[40:1448])
+            eagl = output / "sample_pl" / "pl01.eagl.bin"
+            self.assertEqual(eagl.read_bytes(), b"EAGL" + bytes(1408 - 1060))
+            self.assertEqual(manifest["pl_blocks"][0]["eagl"]["offset_in_pl"], 1056)
+            self.assertEqual((output / "sample_pl" / "pl02.bin").read_bytes(), b"WXYZ" + bytes(1404))
             self.assertEqual(manifest["shps"]["pl_block_count"], 2)
             self.assertTrue((output / "shps_extract_manifest.json").is_file())
 
