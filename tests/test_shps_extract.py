@@ -14,17 +14,20 @@ from tools.shps_extract import (
 
 def make_shps() -> bytes:
     # Two PL records; the first models the validated EAGL trailer at +0x420.
-    data = bytearray(40 + 1408 + 1408)
+    data = bytearray(48 + 1408 + 1408)
     data[:4] = b"SHPS"
     data[12:16] = b"G359"
     struct.pack_into("<II", data, 4, len(data), 2)
+    data[16:20] = b"0000"
+    struct.pack_into("<I", data, 20, 40)
     data[24:28] = b"pl01"
-    struct.pack_into("<I", data, 28, 40)
+    struct.pack_into("<I", data, 28, 48)
     data[32:36] = b"pl02"
-    struct.pack_into("<I", data, 36, 1448)
-    data[40:48] = b"ABCDWXYZ"
-    data[40 + 1056:40 + 1060] = b"EAGL"
-    data[1448:1448 + 4] = b"WXYZ"
+    struct.pack_into("<I", data, 36, 1456)
+    data[40:48] = b"META0000"
+    data[48:56] = b"ABCDWXYZ"
+    data[48 + 1056:48 + 1060] = b"EAGL"
+    data[1456:1456 + 4] = b"WXYZ"
     return bytes(data)
 
 
@@ -52,7 +55,7 @@ class ShpsDecoderTests(unittest.TestCase):
         blocks = parse_shps_directory(data)
         self.assertEqual(
             [(b["name"], b["offset"], b["end"], b["size"]) for b in blocks],
-            [("pl01", 40, 1448, 1408), ("pl02", 1448, 2856, 1408)],
+            [("pl01", 48, 1456, 1408), ("pl02", 1456, 2864, 1408)],
         )
 
     def test_rejects_directory_out_of_bounds(self):
@@ -85,9 +88,9 @@ class ShpsDecoderTests(unittest.TestCase):
 
             self.assertEqual(source.read_bytes(), original)
             self.assertEqual((output / "sample.shps").read_bytes(), make_shps())
-            self.assertEqual((output / "sample_pl" / "pl01.bin").read_bytes(), make_shps()[40:1448])
+            self.assertEqual((output / "sample_pl" / "pl01.bin").read_bytes(), make_shps()[48:1456])
             pre_eagl = output / "sample_pl" / "pl01.pre_eagl.bin"
-            self.assertEqual(pre_eagl.read_bytes(), make_shps()[40:40 + 1056])
+            self.assertEqual(pre_eagl.read_bytes(), make_shps()[48:48 + 1056])
             self.assertEqual(manifest["pl_blocks"][0]["pre_eagl_region"]["size"], 1056)
             eagl = output / "sample_pl" / "pl01.eagl.bin"
             self.assertEqual(eagl.read_bytes(), b"EAGL" + bytes(1408 - 1060))
@@ -124,8 +127,8 @@ class ShpsDecoderTests(unittest.TestCase):
         decoded[:4] = b"SHPS"
         decoded[12:16] = b"G359"
         struct.pack_into("<II", decoded, 4, len(decoded), 1)
-        decoded[24:28] = b"pl01"
-        struct.pack_into("<I", decoded, 28, 32)
+        decoded[16:20] = b"pl01"
+        struct.pack_into("<I", decoded, 20, 32)
         block = memoryview(decoded)[32:32 + 1408]
         block[0] = 0x21
         block[1:4] = (0x410).to_bytes(3, "little")
@@ -147,12 +150,12 @@ class ShpsDecoderTests(unittest.TestCase):
 
     def test_extracts_short_1312_byte_pl_trailer(self):
         # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
-        data = bytearray(24 + 8 + 1312)
+        data = bytearray(32 + 1312)
         data[:4] = b"SHPS"
         data[12:16] = b"G359"
         struct.pack_into("<II", data, 4, len(data), 1)
-        data[24:28] = b"pl01"
-        struct.pack_into("<I", data, 28, 32)
+        data[16:20] = b"pl01"
+        struct.pack_into("<I", data, 20, 32)
         data[32 + 1056:32 + 1060] = b"EAGL"
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
