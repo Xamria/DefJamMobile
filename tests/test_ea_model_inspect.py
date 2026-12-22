@@ -68,6 +68,7 @@ def _make_elf() -> bytes:
     while len(image) % 4:
         image.append(0)
     shoff = len(image)
+    image.extend(bytes(40))  # null section header
     for index, (key, payload, kind, flags, align, link, info) in enumerate(sections_data, start=1):
         record = section_records[index]
         name_key = {"data": "data", "shstr": "shstr", "strtab": "strtab",
