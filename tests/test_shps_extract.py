@@ -214,7 +214,7 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(
                 rows,
                 b"\x00" + bytes((255, 0, 0, 255, 0, 255, 0, 255))
-                + b"\\x00" + bytes((0, 0, 255, 255, 255, 255, 255, 255)),
+                + b"\x00" + bytes((0, 0, 255, 255, 255, 255, 255, 255)),
             )
             self.assertEqual(manifest["textures_extracted"], 1)
             self.assertEqual(manifest["textures"][0]["width"], 2)
