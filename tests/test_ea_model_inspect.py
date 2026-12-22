@@ -8,7 +8,7 @@ from tools.ea_model_inspect import ModelFormatError, inspect_model, parse_elf_ob
 
 
 def _literal_refpack(data: bytes) -> bytes:
-    output = bytearray(b"\\x10\\xfb" + len(data).to_bytes(3, "big"))
+    output = bytearray(b"\x10\xfb" + len(data).to_bytes(3, "big"))
     position = 0
     while len(data) - position >= 4:
         count = min(128, ((len(data) - position) // 4) * 4)
@@ -23,7 +23,7 @@ def _literal_refpack(data: bytes) -> bytes:
 
 def _make_elf() -> bytes:
     data = bytes(range(16))
-    shstr = b"\\0.data\\0.shstrtab\\0.strtab\\0.symtab\\0.rel.data\\0"
+    shstr = b"\0.data\0.shstrtab\0.strtab\0.symtab\0.rel.data\0"
     section_names = {"data": 1, "shstr": 7, "strtab": 17, "symtab": 25, "rel": 33}
     names = [
         "__Bone:::root.root",
@@ -33,11 +33,11 @@ def _make_elf() -> bytes:
         "__EAGL::TAR:::RUNTIME_ALLOC::SHAPENAME=sample",
         "__EAGL::GeoPrimState:::sample",
     ]
-    strtab = bytearray(b"\\0")
+    strtab = bytearray(b"\0")
     name_offsets = {}
     for name in names:
         name_offsets[name] = len(strtab)
-        strtab.extend(name.encode() + b"\\0")
+        strtab.extend(name.encode() + b"\0")
 
     symbols = bytearray(16)
     for index, name in enumerate(names, start=1):
@@ -47,7 +47,7 @@ def _make_elf() -> bytes:
     reloc = struct.pack("<II", 4, (1 << 8) | 2)
 
     image = bytearray(52)
-    image[:7] = b"\\x7fELF\\x01\\x01\\x01"
+    image[:7] = b"\x7fELF\x01\x01\x01"
     sections_data = [
         ("data", data, 1, 3, 4, 0, 0),
         ("shstr", shstr, 3, 0, 1, 0, 0),
