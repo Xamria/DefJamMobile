@@ -32,10 +32,10 @@ jobs:
           lfs: false
           fetch-depth: 1
           sparse-checkout: |
-            tools/
-            tests/
-            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/V2CP_551_0001_A01_01.SHPS.decoded
-          sparse-checkout-cone-mode: false
+            tools
+            tests
+            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded
+          sparse-checkout-cone-mode: true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
