@@ -3,10 +3,16 @@
 config_version=5
 
 [application]
-config/name="DefJam Mobile"\nrun/low_processor_mode=false
+config/name="DefJam Mobile"
 run/main_scene="res://scenes/main.tscn"
+run/low_processor_mode=false
 
-[display]\nwindow/size/viewport_width=1280\nwindow/size/viewport_height=720\nwindow/handheld/orientation=1\n\n[rendering]
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=1
+
+[rendering]
 renderer/rendering_method="mobile"
 renderer/rendering_method.mobile="mobile"
 textures/default_filters/use_nearest_mipmap_filter=false
