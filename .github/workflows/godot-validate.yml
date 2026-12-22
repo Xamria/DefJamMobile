@@ -30,7 +30,7 @@ jobs:
           python3 -m pip install --user scons
           git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp
           export PATH="$HOME/.local/bin:$PATH"
-          scons platform=linux target=template_debug arch=x86_64
+          scons -j2 platform=linux target=template_debug arch=x86_64
       - name: Install Godot 4.8
         shell: bash
         run: |
@@ -77,7 +77,7 @@ jobs:
           git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp
           export ANDROID_NDK_ROOT="$ANDROID_HOME/ndk/28.1.13356709"
           export PATH="$HOME/.local/bin:$PATH"
-          scons platform=android target=template_debug arch=arm64
+          scons -j2 platform=android target=template_debug arch=arm64
       - name: Install Godot 4.8 and Android export templates
         shell: bash
         run: |
