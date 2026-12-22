@@ -188,8 +188,8 @@ class ShpsDecoderTests(unittest.TestCase):
         block[0] = 2
         block[1:4] = (32).to_bytes(3, "little")
         struct.pack_into("<HH", block, 4, 2, 2)
-        block[16:20] = bytes((0, 1, 2, 3))
-        block[20:32] = bytes(12)  # row/block alignment padding
+        block[16:24] = bytes((0, 1, 0, 0, 2, 3, 0, 0))
+        block[24:32] = bytes(8)  # trailing 16-byte block alignment
         palette_header = 32
         block[palette_header] = 0x21
         block[palette_header + 1:palette_header + 4] = (0x410).to_bytes(3, "little")
