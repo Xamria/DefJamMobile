@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "tools/resource_import.py"
+      - "tools/shps_extract.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
   push:
@@ -24,4 +25,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run importer tests
-        run: python -m unittest tests.test_resource_import -v
+        run: python -m unittest tests.test_resource_import tests.test_shps_extract -v
