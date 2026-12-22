@@ -219,6 +219,27 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(manifest["textures_extracted"], 1)
             self.assertEqual(manifest["textures"][0]["width"], 2)
 
+    def test_extracts_real_repository_texture_sample(self):
+        repository_root = Path(__file__).resolve().parents[1]
+        sample = (
+            repository_root
+            / "game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded/"
+            / "V2CP_551_0001_A01_01.SHPS.decoded"
+        )
+        if not sample.is_file():
+            self.skipTest("Stage 02 decoded sample is not present in this checkout")
+        with tempfile.TemporaryDirectory() as tmp:
+            manifest = extract_type2_textures(sample, Path(tmp))
+            self.assertGreaterEqual(manifest["textures_extracted"], 1)
+            texture = next(
+                item for item in manifest["textures"]
+                if item["directory_name"] == "0000"
+            )
+            self.assertEqual((texture["width"], texture["height"]), (108, 28))
+            self.assertEqual(texture["image_data_size"], 3024)
+            self.assertEqual(texture["palette"]["size"], 1024)
+            self.assertTrue(texture["palette"]["swizzled"])
+
     def test_extracts_short_1312_byte_pl_trailer(self):
         # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
         data = bytearray(32 + 1312)
