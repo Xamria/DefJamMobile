@@ -12,6 +12,14 @@ From the repository root:
 
     git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp
 
+## Linux editor build
+
+For desktop Godot validation, build the host library:
+
+    scons platform=linux target=template_debug arch=x86_64
+
+The expected library path is `bin/linux/libdefjam.linux.template_debug.x86_64.so`.
+
 ## Android ARM64 build
 
 Install Python, SCons, and the Android NDK. Set ANDROID_NDK_ROOT to the NDK directory, then from the repository root run:
