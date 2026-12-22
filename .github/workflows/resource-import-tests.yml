@@ -42,14 +42,10 @@ jobs:
       - name: Run importer tests
         run: python -m unittest tests.test_resource_import tests.test_shps_extract -v
       - name: Export audited Def Jam texture samples
-        run: |
-          set -euo pipefail
-          sample_dir="game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded"
-          mkdir -p build/sample-textures
-          for sample in "$sample_dir"/*.SHPS.decoded; do
-            sample_name="$(basename "$sample" .SHPS.decoded)"
-            python tools/ea_texture_extract.py "$sample" "build/sample-textures/$sample_name"
-          done
+        run: >-
+          python tools/ea_texture_extract.py
+          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded
+          build/sample-textures
       - uses: actions/upload-artifact@v4
         with:
           name: defjam-sample-textures
