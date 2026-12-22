@@ -241,11 +241,71 @@ def extract_type2_textures(input_path: Path, output_dir: Path) -> dict[str, Any]
     return manifest
 
 
+def extract_texture_tree(input_root: Path, output_root: Path) -> dict[str, Any]:
+    """Batch-export supported textures while preserving each source's relative path."""
+    if not input_root.is_dir():
+        raise NotADirectoryError(input_root)
+    summary_path = output_root / "ea_texture_batch_manifest.json"
+    if summary_path.exists():
+        raise FileExistsError(f"Refusing to overwrite {summary_path}")
+    sources = sorted(
+        set(input_root.rglob("*.ssh"))
+        | set(input_root.rglob("*.SSH"))
+        | set(input_root.rglob("*.shps"))
+        | set(input_root.rglob("*.SHPS"))
+        | set(input_root.rglob("*.decoded"))
+    )
+    summary: dict[str, Any] = {
+        "schema": 1,
+        "input_root": str(input_root),
+        "output_root": str(output_root),
+        "files_seen": len(sources),
+        "files_with_textures": 0,
+        "textures_extracted": 0,
+        "errors": [],
+        "results": [],
+    }
+    for source in sources:
+        relative = source.relative_to(input_root)
+        destination = output_root / relative.parent / source.stem
+        try:
+            result = extract_type2_textures(source, destination)
+            count = result["textures_extracted"]
+            summary["textures_extracted"] += count
+            if count:
+                summary["files_with_textures"] += 1
+            summary["results"].append({
+                "source": relative.as_posix(),
+                "output": destination.relative_to(output_root).as_posix(),
+                "textures_extracted": count,
+            })
+        except Exception as exc:
+            summary["errors"].append({
+                "source": relative.as_posix(),
+                "error": str(exc),
+            })
+    output_root.mkdir(parents=True, exist_ok=True)
+    with summary_path.open("x", encoding="utf-8") as stream:
+        json.dump(summary, stream, indent=2, ensure_ascii=False)
+        stream.write("\\n")
+    return summary
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path, help="RefPack .ssh file or decoded .shps container")
     parser.add_argument("output", type=Path, help="New output directory; existing files are not overwritten")
     args = parser.parse_args()
+    if args.input.is_dir():
+        result = extract_texture_tree(args.input, args.output)
+        print(json.dumps({
+            "files_seen": result["files_seen"],
+            "files_with_textures": result["files_with_textures"],
+            "textures_extracted": result["textures_extracted"],
+            "errors": len(result["errors"]),
+            "output": str(args.output),
+        }, indent=2))
+        return 1 if result["errors"] else 0
     result = extract_type2_textures(args.input, args.output)
     print(json.dumps({
         "textures_extracted": result["textures_extracted"],
