@@ -207,6 +207,9 @@ def extract_tree(input_root: Path, output_root: Path) -> dict[str, Any]:
     """Batch-extract every SSH file while preserving relative paths."""
     if not input_root.is_dir():
         raise NotADirectoryError(input_root)
+    summary_path = output_root / "shps_batch_manifest.json"
+    if summary_path.exists():
+        raise FileExistsError(f"Refusing to overwrite {summary_path}")
     sources = sorted(
         set(input_root.rglob("*.ssh")) | set(input_root.rglob("*.SSH"))
     )
@@ -236,9 +239,6 @@ def extract_tree(input_root: Path, output_root: Path) -> dict[str, Any]:
                 "error": str(exc),
             })
     output_root.mkdir(parents=True, exist_ok=True)
-    summary_path = output_root / "shps_batch_manifest.json"
-    if summary_path.exists():
-        raise FileExistsError(f"Refusing to overwrite {summary_path}")
     with summary_path.open("x", encoding="utf-8") as stream:
         json.dump(summary, stream, indent=2, ensure_ascii=False)
         stream.write("\n")
