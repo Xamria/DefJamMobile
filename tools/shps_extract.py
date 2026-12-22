@@ -16,6 +16,8 @@ from typing import Any
 
 MAX_OUTPUT = 64 * 1024 * 1024
 MAX_DIRECTORY_ENTRIES = 10_000
+SHPS_MAGIC = b"G359"
+EAGL_OFFSET_IN_PL = 1056
 
 
 class ShpsFormatError(ValueError):
@@ -93,19 +95,19 @@ def decode_refpack(data: bytes, max_output: int = MAX_OUTPUT) -> tuple[bytes, in
 
 
 def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
-    if len(data) < 24 or data[:4] != b"SHPS":
-        raise ShpsFormatError("Decoded data does not have a SHPS header")
+    if len(data) < 24 or data[:4] != SHPS_MAGIC:
+        raise ShpsFormatError("Decoded data does not have the validated G359 container header")
 
     declared_size, count = struct.unpack_from("<II", data, 4)
     if declared_size != len(data):
         raise ShpsFormatError(
-            f"SHPS declared size {declared_size} does not match {len(data)}"
+            f"G359 declared size {declared_size} does not match {len(data)}"
         )
     if count > MAX_DIRECTORY_ENTRIES:
         raise ShpsFormatError(f"Implausible SHPS directory count: {count}")
     directory_end = 24 + count * 8
     if directory_end > len(data):
-        raise ShpsFormatError("SHPS directory extends beyond decoded data")
+        raise ShpsFormatError("G359 directory extends beyond decoded data")
 
     entries: list[dict[str, Any]] = []
     for index in range(count):
@@ -150,8 +152,8 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
         raise FileNotFoundError(input_path)
     raw = input_path.read_bytes()
     decoded, consumed, trailing = decode_refpack(raw)
-    if decoded[:4] != b"SHPS":
-        raise ShpsFormatError("RefPack stream decoded successfully but is not SHPS")
+    if decoded[:4] != SHPS_MAGIC:
+        raise ShpsFormatError("RefPack stream decoded successfully but is not a G359 container")
     blocks = parse_shps_directory(decoded)
 
     decoded_path = output_dir / (input_path.stem + ".shps")
@@ -171,11 +173,31 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
         target = block_dir / f'{block["name"]}.bin'
         with target.open("xb") as stream:
             stream.write(payload)
-        records.append({
+        record = {
             **block,
             "file": target.relative_to(output_dir).as_posix(),
             "sha256": hashlib.sha256(payload).hexdigest(),
-        })
+        }
+        # PASS38/PASS76 consistently locate the EAGL runtime-texture
+        # attachment at +0x420 within each PL block (3,386/3,386 blocks).
+        # Preserve it separately; its contents are metadata/attachment data,
+        # not decoded pixel bytes.
+        if (len(payload) >= EAGL_OFFSET_IN_PL + 4
+                and payload[EAGL_OFFSET_IN_PL:EAGL_OFFSET_IN_PL + 4] == b"EAGL"):
+            attachment = payload[EAGL_OFFSET_IN_PL:]
+            attachment_path = block_dir / f'{block["name"]}.eagl.bin'
+            with attachment_path.open("xb") as stream:
+                stream.write(attachment)
+            record["eagl"] = {
+                "offset_in_pl": EAGL_OFFSET_IN_PL,
+                "size": len(attachment),
+                "signature": "EAGL",
+                "file": attachment_path.relative_to(output_dir).as_posix(),
+                "sha256": hashlib.sha256(attachment).hexdigest(),
+            }
+        else:
+            record["eagl"] = None
+        records.append(record)
 
     manifest = {
         "schema": 1,
@@ -195,7 +217,7 @@ def extract_shps(input_path: Path, output_dir: Path) -> dict[str, Any]:
             "decoded_file": decoded_path.name,
         },
         "pl_blocks": records,
-        "note": "PL blocks are preserved raw; texture pixel decoding is a separate stage.",
+        "note": "PL blocks and EAGL attachment trailers are preserved raw; texture pixel decoding is a separate stage.",
     }
     with manifest_path.open("x", encoding="utf-8") as stream:
         json.dump(manifest, stream, indent=2, ensure_ascii=False)
