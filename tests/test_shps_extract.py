@@ -6,6 +6,7 @@ from pathlib import Path
 
 from tools.ea_texture_extract import (
     extract_type2_textures,
+    extract_texture_tree,
     unswizzle_ps2_palette_rgba8888,
     scale_ps2_alpha_rgba8888,
 )
@@ -262,24 +263,20 @@ class ShpsDecoderTests(unittest.TestCase):
             repository_root
             / "game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded"
         )
-        samples = sorted(sample_dir.glob("*.SHPS.decoded"))
-        if not samples:
+        if not list(sample_dir.glob("*.SHPS.decoded")):
             self.skipTest("Stage 02 decoded samples are not present in this checkout")
         with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            exported = 0
-            for sample in samples:
-                manifest = extract_type2_textures(sample, root / sample.stem)
-                exported += manifest["textures_extracted"]
-                self.assertEqual(manifest["textures_extracted"], 1, sample.name)
-                texture = manifest["textures"][0]
-                self.assertEqual(
-                    texture["image_data_size"],
-                    (texture["row_stride"] * texture["height"] + 15) & ~15,
-                    sample.name,
-                )
-            self.assertEqual(len(samples), 23)
-            self.assertEqual(exported, 23)
+            output = Path(tmp) / "textures"
+            summary = extract_texture_tree(sample_dir, output)
+            self.assertEqual(summary["files_seen"], 23)
+            self.assertEqual(summary["files_with_textures"], 23)
+            self.assertEqual(summary["textures_extracted"], 23)
+            self.assertEqual(summary["errors"], [])
+            self.assertTrue((output / "ea_texture_batch_manifest.json").is_file())
+            self.assertEqual(
+                len(list(output.rglob("0000_00.png"))),
+                23,
+            )
 
     def test_extracts_short_1312_byte_pl_trailer(self):
         # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
