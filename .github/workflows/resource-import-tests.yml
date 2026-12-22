@@ -36,6 +36,7 @@ jobs:
             tools
             tests
             game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded
+            game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
           sparse-checkout-cone-mode: true
       - uses: actions/setup-python@v5
         with:
