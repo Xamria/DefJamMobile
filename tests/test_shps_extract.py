@@ -7,6 +7,7 @@ from pathlib import Path
 from tools.ea_texture_extract import (
     extract_type2_textures,
     unswizzle_ps2_palette_rgba8888,
+    scale_ps2_alpha_rgba8888,
 )
 
 from tools.shps_extract import (
@@ -168,6 +169,14 @@ class ShpsDecoderTests(unittest.TestCase):
         self.assertEqual(converted[8 * 4:9 * 4], bytes(palette[16 * 4:17 * 4]))
         self.assertEqual(converted[16 * 4:17 * 4], bytes(palette[8 * 4:9 * 4]))
 
+    def test_scales_ps2_alpha_to_png_range(self):
+        rgba = bytes((1, 2, 3, 0, 4, 5, 6, 64, 7, 8, 9, 128, 10, 11, 12, 200))
+        converted = scale_ps2_alpha_rgba8888(rgba)
+        self.assertEqual(
+            [converted[index] for index in (3, 7, 11, 15)],
+            [0, 127, 255, 255],
+        )
+
     def test_extracts_type2_indexed_image_to_png(self):
         decoded = bytearray(32 + 20 + 1040)
         decoded[:4] = b"SHPS"
@@ -239,6 +248,10 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(texture["image_data_size"], 3024)
             self.assertEqual(texture["palette"]["size"], 1024)
             self.assertTrue(texture["palette"]["swizzled"])
+            self.assertEqual(
+                texture["palette"]["alpha_conversion"],
+                "PS2 0..128 to PNG 0..255",
+            )
 
     def test_extracts_short_1312_byte_pl_trailer(self):
         # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
