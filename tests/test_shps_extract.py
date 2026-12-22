@@ -96,6 +96,55 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(manifest["shps"]["pl_block_count"], 2)
             self.assertTrue((output / "shps_extract_manifest.json").is_file())
 
+    def test_parses_ea_palette_entry_header(self):
+        entry = bytearray(1056)
+        entry[0] = 0x21  # EA old-shape palette entry type 33
+        entry[1:4] = (0x410).to_bytes(3, "little")
+        struct.pack_into("<HH", entry, 4, 256, 1)
+        entry[16:1040] = bytes(range(256)) * 4
+        entry[1040:1056] = b"TRAILING-16-BYTES"
+
+        parsed = parse_ea_old_shape_entry(bytes(entry))
+
+        self.assertEqual(parsed["entry_type"], 0x21)
+        self.assertEqual(parsed["declared_block_size"], 0x410)
+        self.assertEqual((parsed["width"], parsed["height"]), (256, 1))
+        self.assertEqual(parsed["data_size"], 1024)
+        self.assertEqual(parsed["trailing_size"], 16)
+        self.assertTrue(parsed["is_palette_entry"])
+
+    def test_rejects_unbounded_ea_entry_header(self):
+        entry = bytearray(32)
+        entry[0] = 0x21
+        entry[1:4] = (0x1000).to_bytes(3, "little")
+        self.assertIsNone(parse_ea_old_shape_entry(bytes(entry)))
+
+    def test_extracts_palette_data_from_pre_eagl_ea_entry(self):
+        decoded = bytearray(24 + 8 + 1408)
+        decoded[:4] = b"SHPS"
+        decoded[12:16] = b"G359"
+        struct.pack_into("<II", decoded, 4, len(decoded), 1)
+        decoded[24:28] = b"pl01"
+        struct.pack_into("<I", decoded, 28, 32)
+        block = memoryview(decoded)[32:32 + 1408]
+        block[0] = 0x21
+        block[1:4] = (0x410).to_bytes(3, "little")
+        struct.pack_into("<HH", block, 4, 256, 1)
+        block[16:1040] = bytes(range(256)) * 4
+        block[1056:1060] = b"EAGL"
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "palette.ssh"
+            source.write_bytes(literal_refpack(bytes(decoded)))
+            manifest = extract_shps(source, root / "out")
+            palette = root / "out" / "palette_pl" / "pl01.palette.bin"
+            self.assertEqual(palette.stat().st_size, 1024)
+            record = manifest["pl_blocks"][0]
+            self.assertEqual(record["ea_entry"]["entry_type"], 0x21)
+            self.assertEqual(record["palette_data"]["size"], 1024)
+            self.assertEqual(record["ea_entry"]["trailing_size"], 16)
+
     def test_extracts_short_1312_byte_pl_trailer(self):
         # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
         data = bytearray(24 + 8 + 1312)
