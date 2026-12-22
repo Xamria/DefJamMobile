@@ -1,7 +1,13 @@
 import struct
 import tempfile
+import zlib
 import unittest
 from pathlib import Path
+
+from tools.ea_texture_extract import (
+    extract_type2_textures,
+    unswizzle_ps2_palette_rgba8888,
+)
 
 from tools.shps_extract import (
     ShpsFormatError,
@@ -9,6 +15,7 @@ from tools.shps_extract import (
     extract_shps,
     parse_shps_directory,
     parse_ea_old_shape_entry,
+    parse_shps_entries,
 )
 
 
@@ -147,6 +154,70 @@ class ShpsDecoderTests(unittest.TestCase):
             self.assertEqual(record["ea_entry"]["entry_type"], 0x21)
             self.assertEqual(record["palette_data"]["size"], 1024)
             self.assertEqual(record["ea_entry"]["trailing_size"], 16)
+
+    def test_parses_full_directory_including_non_pl_entry(self):
+        entries = parse_shps_entries(make_shps())
+        self.assertEqual([entry["name"] for entry in entries], ["0000", "pl01", "pl02"])
+        self.assertEqual(entries[0]["offset"], 40)
+
+    def test_unswizzles_256_color_ps2_rgba_palette(self):
+        palette = bytearray()
+        for index in range(256):
+            palette.extend((index, index, index, 255))
+        converted = unswizzle_ps2_palette_rgba8888(bytes(palette))
+        self.assertEqual(converted[8 * 4:9 * 4], bytes(palette[16 * 4:17 * 4]))
+        self.assertEqual(converted[16 * 4:17 * 4], bytes(palette[8 * 4:9 * 4]))
+
+    def test_extracts_type2_indexed_image_to_png(self):
+        decoded = bytearray(32 + 20 + 1040)
+        decoded[:4] = b"SHPS"
+        decoded[12:16] = b"G359"
+        struct.pack_into("<II", decoded, 4, len(decoded), 1)
+        decoded[16:20] = b"0000"
+        struct.pack_into("<I", decoded, 20, 32)
+        block = memoryview(decoded)[32:]
+        block[0] = 2
+        block[1:4] = (20).to_bytes(3, "little")
+        struct.pack_into("<HH", block, 4, 2, 2)
+        block[16:20] = bytes((0, 1, 2, 3))
+        palette_header = 20
+        block[palette_header] = 0x21
+        block[palette_header + 1:palette_header + 4] = (0x410).to_bytes(3, "little")
+        struct.pack_into("<HH", block, palette_header + 4, 256, 1)
+        palette = bytearray(1024)
+        palette[0:4] = bytes((255, 0, 0, 255))
+        palette[4:8] = bytes((0, 255, 0, 255))
+        palette[8:12] = bytes((0, 0, 255, 255))
+        palette[12:16] = bytes((255, 255, 255, 255))
+        block[palette_header + 16:palette_header + 1040] = palette
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "sample.shps"
+            source.write_bytes(bytes(decoded))
+            output = root / "textures"
+            manifest = extract_type2_textures(source, output)
+            png = output / "0000_00.png"
+            content = png.read_bytes()
+            self.assertEqual(content[:8], b"\\x89PNG\\r\\n\\x1a\\n")
+            self.assertEqual(struct.unpack(">II", content[16:24]), (2, 2))
+            cursor = 8
+            compressed = bytearray()
+            while cursor < len(content):
+                size = struct.unpack_from(">I", content, cursor)[0]
+                kind = content[cursor + 4:cursor + 8]
+                chunk = content[cursor + 8:cursor + 8 + size]
+                if kind == b"IDAT":
+                    compressed.extend(chunk)
+                cursor += size + 12
+            rows = zlib.decompress(bytes(compressed))
+            self.assertEqual(
+                rows,
+                b"\\x00" + bytes((255, 0, 0, 255, 0, 255, 0, 255))
+                + b"\\x00" + bytes((0, 0, 255, 255, 255, 255, 255, 255)),
+            )
+            self.assertEqual(manifest["textures_extracted"], 1)
+            self.assertEqual(manifest["textures"][0]["width"], 2)
 
     def test_extracts_short_1312_byte_pl_trailer(self):
         # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
