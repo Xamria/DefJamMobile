@@ -12,6 +12,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 1
+          sparse-checkout: |
+            project.godot
+            export_presets.cfg
+            SConstruct
+            assets
+            scenes
+            scripts
+            native
+          sparse-checkout-cone-mode: true
       - name: Install Godot 4.8
         shell: bash
         run: |
