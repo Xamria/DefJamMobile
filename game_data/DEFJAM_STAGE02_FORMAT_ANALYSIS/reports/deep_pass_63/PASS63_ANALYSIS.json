@@ -1,0 +1,2079 @@
+[
+  {
+    "name": "pl01",
+    "families": 7,
+    "unique_palette_hashes_across_families": 2,
+    "shared_hash_groups": [
+      {
+        "sha256": "914411770504062cd92f052fe83c4c4c564428b4201d5e52f48b550578e27a48",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      },
+      {
+        "sha256": "df80450fafa6e77d96463dcc6c922532d237b6f096a501e8e964abb7feb44c8f",
+        "families": [
+          "V2CP_541",
+          "V2CP_561",
+          "V2CP_571",
+          "V2CP_581"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "914411770504062cd92f052fe83c4c4c564428b4201d5e52f48b550578e27a48"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "914411770504062cd92f052fe83c4c4c564428b4201d5e52f48b550578e27a48"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_541": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "df80450fafa6e77d96463dcc6c922532d237b6f096a501e8e964abb7feb44c8f"
+        ],
+        "headers": [
+          "2c0b0f802c0b0f805f1913805e190d80"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "914411770504062cd92f052fe83c4c4c564428b4201d5e52f48b550578e27a48"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_561": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "df80450fafa6e77d96463dcc6c922532d237b6f096a501e8e964abb7feb44c8f"
+        ],
+        "headers": [
+          "2c0b0f802c0b0f805f1913805e190d80"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_571": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "df80450fafa6e77d96463dcc6c922532d237b6f096a501e8e964abb7feb44c8f"
+        ],
+        "headers": [
+          "2c0b0f802c0b0f805f1913805e190d80"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_581": {
+        "instances": 3,
+        "unique_hashes": 1,
+        "hashes": [
+          "df80450fafa6e77d96463dcc6c922532d237b6f096a501e8e964abb7feb44c8f"
+        ],
+        "headers": [
+          "2c0b0f802c0b0f805f1913805e190d80"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl02",
+    "families": 7,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [
+      {
+        "sha256": "6abe1ffbba7ff8f814f7baa9702ff1a101d2ecd2319acab1d32cbb2a7874de2b",
+        "families": [
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      },
+      {
+        "sha256": "db7943fe361f4b6500647bc75cd9af0f8eb26a2556b21175680345be38085211",
+        "families": [
+          "V2CP_541",
+          "V2CP_561",
+          "V2CP_571",
+          "V2CP_581"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "1fb4164386b0afc82ea728238a025da65cfadef0e1ef26c1297db3db25e56274"
+        ],
+        "headers": [
+          "1d1918001d1918021d1918041d191806"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "6abe1ffbba7ff8f814f7baa9702ff1a101d2ecd2319acab1d32cbb2a7874de2b"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_541": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "db7943fe361f4b6500647bc75cd9af0f8eb26a2556b21175680345be38085211"
+        ],
+        "headers": [
+          "0b0101800b0101803c0608803c060880"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "6abe1ffbba7ff8f814f7baa9702ff1a101d2ecd2319acab1d32cbb2a7874de2b"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_561": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "db7943fe361f4b6500647bc75cd9af0f8eb26a2556b21175680345be38085211"
+        ],
+        "headers": [
+          "0b0101800b0101803c0608803c060880"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_571": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "db7943fe361f4b6500647bc75cd9af0f8eb26a2556b21175680345be38085211"
+        ],
+        "headers": [
+          "0b0101800b0101803c0608803c060880"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_581": {
+        "instances": 3,
+        "unique_hashes": 1,
+        "hashes": [
+          "db7943fe361f4b6500647bc75cd9af0f8eb26a2556b21175680345be38085211"
+        ],
+        "headers": [
+          "0b0101800b0101803c0608803c060880"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl03",
+    "families": 7,
+    "unique_palette_hashes_across_families": 4,
+    "shared_hash_groups": [
+      {
+        "sha256": "206b11a72f92544d5ae5735bd401461264975c0fad1eda25202b8ec46fc3d592",
+        "families": [
+          "V2CP_541",
+          "V2CP_561",
+          "V2CP_571",
+          "V2CP_581"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "c431bf66aea4b39ebc50d52e4cc29c77c92191985ad662a54dcb530db6b024dd"
+        ],
+        "headers": [
+          "2d2408002d2408022d2408042d240806"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "37312256ba02acaff5bb26cee5493163f2418b95680810798c29eeaa4b02f356"
+        ],
+        "headers": [
+          "150b0000150b0002150b0004150b0006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_541": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "206b11a72f92544d5ae5735bd401461264975c0fad1eda25202b8ec46fc3d592"
+        ],
+        "headers": [
+          "01000080010000802c0304802c030480"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "eb770288f71e26525c75b41b44389051a4c51b1f9c0ad0bbe5fbfc7c47532bfe"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_561": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "206b11a72f92544d5ae5735bd401461264975c0fad1eda25202b8ec46fc3d592"
+        ],
+        "headers": [
+          "01000080010000802c0304802c030480"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_571": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "206b11a72f92544d5ae5735bd401461264975c0fad1eda25202b8ec46fc3d592"
+        ],
+        "headers": [
+          "01000080010000802c0304802c030480"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_581": {
+        "instances": 3,
+        "unique_hashes": 1,
+        "hashes": [
+          "206b11a72f92544d5ae5735bd401461264975c0fad1eda25202b8ec46fc3d592"
+        ],
+        "headers": [
+          "01000080010000802c0304802c030480"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl04",
+    "families": 7,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [
+      {
+        "sha256": "249d7b8bd6693712a0581f8ca8f95f81939cd7d3d83bf04365033e544bb3e16c",
+        "families": [
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      },
+      {
+        "sha256": "5e888079c5657130e3cc3aa6e0fb269e02b1ed56bcb2b902600bd9d699062070",
+        "families": [
+          "V2CP_541",
+          "V2CP_561",
+          "V2CP_571",
+          "V2CP_581"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "055786d87086752f5bbe314a09cae1f209c1f5897022ad6e782aaa81d4abf060"
+        ],
+        "headers": [
+          "160f0700160f0702160f0704160f0706"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "249d7b8bd6693712a0581f8ca8f95f81939cd7d3d83bf04365033e544bb3e16c"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_541": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "5e888079c5657130e3cc3aa6e0fb269e02b1ed56bcb2b902600bd9d699062070"
+        ],
+        "headers": [
+          "0a0a0a800a0a0a801c0909801c090980"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "249d7b8bd6693712a0581f8ca8f95f81939cd7d3d83bf04365033e544bb3e16c"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_561": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "5e888079c5657130e3cc3aa6e0fb269e02b1ed56bcb2b902600bd9d699062070"
+        ],
+        "headers": [
+          "0a0a0a800a0a0a801c0909801c090980"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_571": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "5e888079c5657130e3cc3aa6e0fb269e02b1ed56bcb2b902600bd9d699062070"
+        ],
+        "headers": [
+          "0a0a0a800a0a0a801c0909801c090980"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_581": {
+        "instances": 3,
+        "unique_hashes": 1,
+        "hashes": [
+          "5e888079c5657130e3cc3aa6e0fb269e02b1ed56bcb2b902600bd9d699062070"
+        ],
+        "headers": [
+          "0a0a0a800a0a0a801c0909801c090980"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl05",
+    "families": 7,
+    "unique_palette_hashes_across_families": 4,
+    "shared_hash_groups": [
+      {
+        "sha256": "4c8e11b27edff9c7b4c84a08d7fe0a8f3f8a8a0ddae26b50e19e1263c4d1bb0f",
+        "families": [
+          "V2CP_541",
+          "V2CP_561",
+          "V2CP_571",
+          "V2CP_581"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "ee57bb4160bc840f2f1f052b76997a0ea5eb25cb77c06ff884e6562e453a22dd"
+        ],
+        "headers": [
+          "1b0b03001b0b03021b0b03041b0b0306"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "70856f30a80182a2df8eede596f2d5cc272a2187b07d57be32ff504ea85836d9"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_541": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "4c8e11b27edff9c7b4c84a08d7fe0a8f3f8a8a0ddae26b50e19e1263c4d1bb0f"
+        ],
+        "headers": [
+          "0b0b0b800b0b0b800b0b0b800b0b0b80"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "7b90f53305704db2d4abdb4b7475c7769dcf50f9692320ed650abe37879c3642"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_561": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "4c8e11b27edff9c7b4c84a08d7fe0a8f3f8a8a0ddae26b50e19e1263c4d1bb0f"
+        ],
+        "headers": [
+          "0b0b0b800b0b0b800b0b0b800b0b0b80"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_571": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "4c8e11b27edff9c7b4c84a08d7fe0a8f3f8a8a0ddae26b50e19e1263c4d1bb0f"
+        ],
+        "headers": [
+          "0b0b0b800b0b0b800b0b0b800b0b0b80"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_581": {
+        "instances": 3,
+        "unique_hashes": 1,
+        "hashes": [
+          "4c8e11b27edff9c7b4c84a08d7fe0a8f3f8a8a0ddae26b50e19e1263c4d1bb0f"
+        ],
+        "headers": [
+          "0b0b0b800b0b0b800b0b0b800b0b0b80"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl06",
+    "families": 7,
+    "unique_palette_hashes_across_families": 4,
+    "shared_hash_groups": [
+      {
+        "sha256": "5a21f37a4eb03ae3286524fee7d67226490305b85737d5236e6e406fd01ea0db",
+        "families": [
+          "V2CP_541",
+          "V2CP_561",
+          "V2CP_571",
+          "V2CP_581"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "66a32f17bb5ea3d39c3b76ff0ab59e6b6ab65373d618477b389ac29da5657918"
+        ],
+        "headers": [
+          "746f5600746f5602746f5604746f5606"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "3b4457a047ddf2e25779b809da5ca077bc83e3b053e6c966f1c59b45f5345654"
+        ],
+        "headers": [
+          "4e4932004e4932024e4932044e493206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_541": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "5a21f37a4eb03ae3286524fee7d67226490305b85737d5236e6e406fd01ea0db"
+        ],
+        "headers": [
+          "00000080000000800400008004000080"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "e2adbcde58d807f52027cbbcf64a88a7914e67319fe08670e5f775d71273be9b"
+        ],
+        "headers": [
+          "221e0900221e0902221e0904221e0906"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_561": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "5a21f37a4eb03ae3286524fee7d67226490305b85737d5236e6e406fd01ea0db"
+        ],
+        "headers": [
+          "00000080000000800400008004000080"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_571": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "5a21f37a4eb03ae3286524fee7d67226490305b85737d5236e6e406fd01ea0db"
+        ],
+        "headers": [
+          "00000080000000800400008004000080"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_581": {
+        "instances": 3,
+        "unique_hashes": 1,
+        "hashes": [
+          "5a21f37a4eb03ae3286524fee7d67226490305b85737d5236e6e406fd01ea0db"
+        ],
+        "headers": [
+          "00000080000000800400008004000080"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl07",
+    "families": 7,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [
+      {
+        "sha256": "550165836c756f2855c6fb8b65ef4185f92fd4aee58d5a11ca73c9621a898ab1",
+        "families": [
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      },
+      {
+        "sha256": "af1389a995759ca32a9e37dc968419f8fd206842f00bdaf5d446d6b9543b7fd7",
+        "families": [
+          "V2CP_541",
+          "V2CP_561",
+          "V2CP_571",
+          "V2CP_581"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "5f2b55db2827a783f327e2034cd6901a8b40d32daa1648137ad081e59032d21b"
+        ],
+        "headers": [
+          "34200d0034200d0234200d0434200d06"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "550165836c756f2855c6fb8b65ef4185f92fd4aee58d5a11ca73c9621a898ab1"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_541": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "af1389a995759ca32a9e37dc968419f8fd206842f00bdaf5d446d6b9543b7fd7"
+        ],
+        "headers": [
+          "0c0a09800c0a0980100b0980100b0980"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "550165836c756f2855c6fb8b65ef4185f92fd4aee58d5a11ca73c9621a898ab1"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_561": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "af1389a995759ca32a9e37dc968419f8fd206842f00bdaf5d446d6b9543b7fd7"
+        ],
+        "headers": [
+          "0c0a09800c0a0980100b0980100b0980"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_571": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "af1389a995759ca32a9e37dc968419f8fd206842f00bdaf5d446d6b9543b7fd7"
+        ],
+        "headers": [
+          "0c0a09800c0a0980100b0980100b0980"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_581": {
+        "instances": 3,
+        "unique_hashes": 1,
+        "hashes": [
+          "af1389a995759ca32a9e37dc968419f8fd206842f00bdaf5d446d6b9543b7fd7"
+        ],
+        "headers": [
+          "0c0a09800c0a0980100b0980100b0980"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl08",
+    "families": 7,
+    "unique_palette_hashes_across_families": 4,
+    "shared_hash_groups": [
+      {
+        "sha256": "dd6eebb44fd2333a479315877c787db194c76ed1f170701fb8cc55ad759a3729",
+        "families": [
+          "V2CP_541",
+          "V2CP_561",
+          "V2CP_571",
+          "V2CP_581"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "7932288e90f73935679f3a1223db6c52f80c94ca0ad6d3056d455088ff408bfd"
+        ],
+        "headers": [
+          "7d6800007d6800027d6800047d680006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "bdc75c8807841c299b6273617ebbcc52d3a70af69371b107dfcce9936f98aba6"
+        ],
+        "headers": [
+          "4a3700004a3700024a3700044a370006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_541": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "dd6eebb44fd2333a479315877c787db194c76ed1f170701fb8cc55ad759a3729"
+        ],
+        "headers": [
+          "09050380090503800905038009050380"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "a517bff0c7ad0c5fb35d0a8f82283b76fa15e20213b8bb9b56514dc19706b1fe"
+        ],
+        "headers": [
+          "10000000100000021000000410000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_561": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "dd6eebb44fd2333a479315877c787db194c76ed1f170701fb8cc55ad759a3729"
+        ],
+        "headers": [
+          "09050380090503800905038009050380"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_571": {
+        "instances": 7,
+        "unique_hashes": 1,
+        "hashes": [
+          "dd6eebb44fd2333a479315877c787db194c76ed1f170701fb8cc55ad759a3729"
+        ],
+        "headers": [
+          "09050380090503800905038009050380"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_581": {
+        "instances": 3,
+        "unique_hashes": 1,
+        "hashes": [
+          "dd6eebb44fd2333a479315877c787db194c76ed1f170701fb8cc55ad759a3729"
+        ],
+        "headers": [
+          "09050380090503800905038009050380"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl09",
+    "families": 3,
+    "unique_palette_hashes_across_families": 2,
+    "shared_hash_groups": [
+      {
+        "sha256": "2a8d34273639d24549585199eea8d031e16cdbf6a344ad615cec9053a4cbbd07",
+        "families": [
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "85840a465861ba33cdfac23f9fff3f4a5b0010382ad9ffc6c1e351bc74a04c01"
+        ],
+        "headers": [
+          "30170500301705023017050430170506"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "2a8d34273639d24549585199eea8d031e16cdbf6a344ad615cec9053a4cbbd07"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "2a8d34273639d24549585199eea8d031e16cdbf6a344ad615cec9053a4cbbd07"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl10",
+    "families": 3,
+    "unique_palette_hashes_across_families": 2,
+    "shared_hash_groups": [
+      {
+        "sha256": "c3ddf1a78f15c6deda7552219c19c72cdeff4d2a54fe40937baa20f1551be3fc",
+        "families": [
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "1f144dda304afe239fe78c230ded90d9f9abbea2a97b4dd5b648f2acc09080bf"
+        ],
+        "headers": [
+          "58585800585858025858580458585806"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "c3ddf1a78f15c6deda7552219c19c72cdeff4d2a54fe40937baa20f1551be3fc"
+        ],
+        "headers": [
+          "28282800282828022828280428282806"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "c3ddf1a78f15c6deda7552219c19c72cdeff4d2a54fe40937baa20f1551be3fc"
+        ],
+        "headers": [
+          "28282800282828022828280428282806"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl11",
+    "families": 3,
+    "unique_palette_hashes_across_families": 2,
+    "shared_hash_groups": [
+      {
+        "sha256": "c1a8c41c3f6994e3c7389639698ba0193f8cbf0870304fe6d64beca7076eda54",
+        "families": [
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "a7801baf5e3b41baaf6499780aa5ca1fbed5f622f19c46af92d873d6d584170a"
+        ],
+        "headers": [
+          "2a2a2a002a2a2a022a2a2a042a2a2a06"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "c1a8c41c3f6994e3c7389639698ba0193f8cbf0870304fe6d64beca7076eda54"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "c1a8c41c3f6994e3c7389639698ba0193f8cbf0870304fe6d64beca7076eda54"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl12",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "c3a121b492a1c176833daba08c766090132821e1f6cc8d67db0d2ae7b407be3f"
+        ],
+        "headers": [
+          "330e0200330e0202330e0204330e0206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "881327f1b2751ca817fc7f7054ab93c9a36e1fa36d49bf3654bd3bec49581bb4"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "f762e0b62d986627586bb81be70e2006897e479ba5bf8bcc00f4b13897009d9d"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl13",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "c4c7e4f822e3201d155d6277411e1d1082619972ace32d7a56bc8cfa5fd5c944"
+        ],
+        "headers": [
+          "11020200110202021102020411020206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "5425ee1023a2d62fec757f8c7d994010d606313dc081dc85143627c4717c1ae3"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "46aa8370d27305e35cd3e4aae6660802f7d28a25ae5a894ddd96c743dc243b26"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl14",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "aecb17b664f91056ae3ae040e123ebf1bb363f54d6b05a180833a4800ef7ba14"
+        ],
+        "headers": [
+          "33020200330202023302020433020206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "afe90754ad0f23693e7bb89b87f92aac275c28eb6385f2b3133e1667db9c75a5"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "3707b54724d43050cc3108483c48a740144ad4d4fc584cd02cfb937a444098eb"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl15",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "094128b860cf55bd99991ba21044792651cd1b27b4fc92371d5dd96bd68472b6"
+        ],
+        "headers": [
+          "70252500702525027025250470252506"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "7ff5d091aa3569f8c43c242403ecc94aaf276b3010bb1f27840167e7823c582d"
+        ],
+        "headers": [
+          "44000000440000024400000444000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "d4706f7e97fc97002200024499f196fbdc003f5fd0cb6ef5cc251b93dda9c67a"
+        ],
+        "headers": [
+          "0c0000000c0000020c0000040c000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl16",
+    "families": 3,
+    "unique_palette_hashes_across_families": 2,
+    "shared_hash_groups": [
+      {
+        "sha256": "7c91b6dc4d2c26a1c8ab09d68f4b94d0da437b611349260477910d61c0326dfb",
+        "families": [
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "dd584484ae05c625ef91701bcbe33ad3defbd6e831974aee8e673f5401c1af56"
+        ],
+        "headers": [
+          "110a0200110a0202110a0204110a0206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "7c91b6dc4d2c26a1c8ab09d68f4b94d0da437b611349260477910d61c0326dfb"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "7c91b6dc4d2c26a1c8ab09d68f4b94d0da437b611349260477910d61c0326dfb"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl17",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "cbedd9ca5828523266fc6aed8cc06151d8463162ba368be1d7a10de3da905e09"
+        ],
+        "headers": [
+          "331b0200331b0202331b0204331b0206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "9449bb1bcba72b47dbceca20168071d88645c08cdf4a394f20dd1c3824864924"
+        ],
+        "headers": [
+          "1d0400001d0400021d0400041d040006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "c55634712b20398f657cfb29f73d9dd30a86a25e1375098589c67e54bafcd6bd"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl18",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "f236798947feace1b18a72a61b23589673f8a73864e0c53829648a5d84e929e6"
+        ],
+        "headers": [
+          "704b2500704b2502704b2504704b2506"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "1e79e64da4febb2ee7a650a40474740e16fa99943e996a5c9836f49acbb129cd"
+        ],
+        "headers": [
+          "3e1d00003e1d00023e1d00043e1d0006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "aed78b2c2b6194a704b6121709365a44d4e964266463d158aaac2320bc80cffc"
+        ],
+        "headers": [
+          "1f0000001f0000021f0000041f000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl19",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "ea71c531e2f3a28accd8d91a516d35ad3dc70bbf91148dbe169989d9ec30d76e",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "ea71c531e2f3a28accd8d91a516d35ad3dc70bbf91148dbe169989d9ec30d76e"
+        ],
+        "headers": [
+          "11110200111102021111020411110206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "ea71c531e2f3a28accd8d91a516d35ad3dc70bbf91148dbe169989d9ec30d76e"
+        ],
+        "headers": [
+          "11110200111102021111020411110206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "ea71c531e2f3a28accd8d91a516d35ad3dc70bbf91148dbe169989d9ec30d76e"
+        ],
+        "headers": [
+          "11110200111102021111020411110206"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl20",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "bf01ae043229fb7874d059e27402b2cc47f90217a05728b1285b4dd8a28b526d",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "bf01ae043229fb7874d059e27402b2cc47f90217a05728b1285b4dd8a28b526d"
+        ],
+        "headers": [
+          "33330200333302023333020433330206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "bf01ae043229fb7874d059e27402b2cc47f90217a05728b1285b4dd8a28b526d"
+        ],
+        "headers": [
+          "33330200333302023333020433330206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "bf01ae043229fb7874d059e27402b2cc47f90217a05728b1285b4dd8a28b526d"
+        ],
+        "headers": [
+          "33330200333302023333020433330206"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl21",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "91ecd8f6e4aa1ea1c2a5c432551188739344e9d65c96f6db43f96e895bba035f",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "91ecd8f6e4aa1ea1c2a5c432551188739344e9d65c96f6db43f96e895bba035f"
+        ],
+        "headers": [
+          "70702500707025027070250470702506"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "91ecd8f6e4aa1ea1c2a5c432551188739344e9d65c96f6db43f96e895bba035f"
+        ],
+        "headers": [
+          "70702500707025027070250470702506"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "91ecd8f6e4aa1ea1c2a5c432551188739344e9d65c96f6db43f96e895bba035f"
+        ],
+        "headers": [
+          "70702500707025027070250470702506"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl22",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "68cf290a5c8ae91637180568dcb50e62a34ebbfcf6a0acc7a4027f60082434fc"
+        ],
+        "headers": [
+          "0a1102000a1102020a1102040a110206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "0d725dd1ec66dc9463f74b4c9570d46e3af119b2d6f182bbee6c29aa873ff01a"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "c39c28d49bb91a2f35229090b05d0c26189762ea94cc4538cd7fa6918bea941a"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl23",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "03516fbbbedcdd69550f00c6f2e3984054c1ef22b5591e85320873ce1551a9e4",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "03516fbbbedcdd69550f00c6f2e3984054c1ef22b5591e85320873ce1551a9e4"
+        ],
+        "headers": [
+          "1b3302001b3302021b3302041b330206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "03516fbbbedcdd69550f00c6f2e3984054c1ef22b5591e85320873ce1551a9e4"
+        ],
+        "headers": [
+          "1b3302001b3302021b3302041b330206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "03516fbbbedcdd69550f00c6f2e3984054c1ef22b5591e85320873ce1551a9e4"
+        ],
+        "headers": [
+          "1b3302001b3302021b3302041b330206"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl24",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "206ed7929ce63e1fe20626c27194dd81214bf254108c4fd6af4f897e1292a2d3",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "206ed7929ce63e1fe20626c27194dd81214bf254108c4fd6af4f897e1292a2d3"
+        ],
+        "headers": [
+          "4b7025004b7025024b7025044b702506"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "206ed7929ce63e1fe20626c27194dd81214bf254108c4fd6af4f897e1292a2d3"
+        ],
+        "headers": [
+          "4b7025004b7025024b7025044b702506"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "206ed7929ce63e1fe20626c27194dd81214bf254108c4fd6af4f897e1292a2d3"
+        ],
+        "headers": [
+          "4b7025004b7025024b7025044b702506"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl25",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "0d637b36ab98d483878416a8a949b7fd178d1a43345735967be8b6e431f370c7"
+        ],
+        "headers": [
+          "02110700021107020211070402110706"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "78f841cc3ed173befa7fbf8e8660fb03a2b9b8955685ebed2b06d21a69977222"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "38e9b6fc9bf1c30356806775671d23a24d67608aa0544229c0b0869de29ab35d"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl26",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "f5b0363f893ec98768d6cbda801613c1aad17229490ad660f238032aac715d12",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "f5b0363f893ec98768d6cbda801613c1aad17229490ad660f238032aac715d12"
+        ],
+        "headers": [
+          "02331200023312020233120402331206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "f5b0363f893ec98768d6cbda801613c1aad17229490ad660f238032aac715d12"
+        ],
+        "headers": [
+          "02331200023312020233120402331206"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "f5b0363f893ec98768d6cbda801613c1aad17229490ad660f238032aac715d12"
+        ],
+        "headers": [
+          "02331200023312020233120402331206"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl27",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "231b7c413abef6047fb6918fe036d9c1093a6310d1dbbe211307cf1a55637afe",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "231b7c413abef6047fb6918fe036d9c1093a6310d1dbbe211307cf1a55637afe"
+        ],
+        "headers": [
+          "25703e0025703e0225703e0425703e06"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "231b7c413abef6047fb6918fe036d9c1093a6310d1dbbe211307cf1a55637afe"
+        ],
+        "headers": [
+          "25703e0025703e0225703e0425703e06"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "231b7c413abef6047fb6918fe036d9c1093a6310d1dbbe211307cf1a55637afe"
+        ],
+        "headers": [
+          "25703e0025703e0225703e0425703e06"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl28",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "ccf659bc27414b1872c4b273b7a53f5a46b67c13e0b226b6ccd3364ee2a8ac3c",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "ccf659bc27414b1872c4b273b7a53f5a46b67c13e0b226b6ccd3364ee2a8ac3c"
+        ],
+        "headers": [
+          "02111100021111020211110402111106"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "ccf659bc27414b1872c4b273b7a53f5a46b67c13e0b226b6ccd3364ee2a8ac3c"
+        ],
+        "headers": [
+          "02111100021111020211110402111106"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "ccf659bc27414b1872c4b273b7a53f5a46b67c13e0b226b6ccd3364ee2a8ac3c"
+        ],
+        "headers": [
+          "02111100021111020211110402111106"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl29",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "937b24a10685c5df0ea818830949a1fcf9b7f0b3202b9963bbfc02d5b8116213",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "937b24a10685c5df0ea818830949a1fcf9b7f0b3202b9963bbfc02d5b8116213"
+        ],
+        "headers": [
+          "02333300023333020233330402333306"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "937b24a10685c5df0ea818830949a1fcf9b7f0b3202b9963bbfc02d5b8116213"
+        ],
+        "headers": [
+          "02333300023333020233330402333306"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "937b24a10685c5df0ea818830949a1fcf9b7f0b3202b9963bbfc02d5b8116213"
+        ],
+        "headers": [
+          "02333300023333020233330402333306"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl30",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "83d0fcddc772849b658eca9da751b17c3547b4a3c63014a2d9ae1b04b511c607",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "83d0fcddc772849b658eca9da751b17c3547b4a3c63014a2d9ae1b04b511c607"
+        ],
+        "headers": [
+          "25707000257070022570700425707006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "83d0fcddc772849b658eca9da751b17c3547b4a3c63014a2d9ae1b04b511c607"
+        ],
+        "headers": [
+          "25707000257070022570700425707006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "83d0fcddc772849b658eca9da751b17c3547b4a3c63014a2d9ae1b04b511c607"
+        ],
+        "headers": [
+          "25707000257070022570700425707006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl31",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "4be41aabbc55bc0d19d215fadd18d8d49bc41c033c7558b944f717a45b84ceee"
+        ],
+        "headers": [
+          "020a1100020a1102020a1104020a1106"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "df0e0a476140d3c7a1a9841b7f9dc35fa0df976c09ea46c666b93efa61b48182"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "e73ecf5c5c0ab0d79cab2257f9fd6287e78abc793c0ce961a371800e6b94b9f8"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl32",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "fa0d3b86d0ebe7fe2d90c6547090c72bed59778eec1ed509a0c97c2b9c84e60d"
+        ],
+        "headers": [
+          "021b3300021b3302021b3304021b3306"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "84f14583c88b94a1f3c1461a634954a057f0bb017f68a2285f0728cbcf89f32e"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "1643c9b91ff8ac959ff3390122fb01f17fcfcbf21d36c6a10d093ff08eee2b80"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl33",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "4ddc3f8d496909f876673260ad7b33dd7279bee4aa3fda947ea02c21458cac0e",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "4ddc3f8d496909f876673260ad7b33dd7279bee4aa3fda947ea02c21458cac0e"
+        ],
+        "headers": [
+          "254b7000254b7002254b7004254b7006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "4ddc3f8d496909f876673260ad7b33dd7279bee4aa3fda947ea02c21458cac0e"
+        ],
+        "headers": [
+          "254b7000254b7002254b7004254b7006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "4ddc3f8d496909f876673260ad7b33dd7279bee4aa3fda947ea02c21458cac0e"
+        ],
+        "headers": [
+          "254b7000254b7002254b7004254b7006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl34",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "af875b34a26ff6e146e9237d83165e72e44ce4e727541a3fb27652ad0db0e93b"
+        ],
+        "headers": [
+          "10021000100210021002100410021006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "efed78c76e15bf921cca1f9e1eb4d631fc69f8e148cfd9df461c39ebaed56336"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "90b26490d675d1a8893c33edd0143d139bf780001a33b0f31f71339f23872004"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl35",
+    "families": 3,
+    "unique_palette_hashes_across_families": 3,
+    "shared_hash_groups": [],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "9199c58566170cd3383f39a0706d96c42210d5b9588e75e04bcd5a03a07fea40"
+        ],
+        "headers": [
+          "33023300330233023302330433023306"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "7f14751a8373fabca28a6f314f06e0317c06578f8f7565d5e66ebd328e66984a"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "960f12296aa996a9df3dae000a8c2f68e78f89fe978f74f48ef1cb4e8f121dd7"
+        ],
+        "headers": [
+          "00000000000000020000000400000006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  },
+  {
+    "name": "pl36",
+    "families": 3,
+    "unique_palette_hashes_across_families": 1,
+    "shared_hash_groups": [
+      {
+        "sha256": "b990caa1b12b9bc710fc209545ac0f39888b8b70a517c61b011c5bc67134d99f",
+        "families": [
+          "V2CP_210",
+          "V2CP_220",
+          "V2CP_551"
+        ]
+      }
+    ],
+    "family_data": {
+      "V2CP_210": {
+        "instances": 42,
+        "unique_hashes": 1,
+        "hashes": [
+          "b990caa1b12b9bc710fc209545ac0f39888b8b70a517c61b011c5bc67134d99f"
+        ],
+        "headers": [
+          "70257000702570027025700470257006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_220": {
+        "instances": 27,
+        "unique_hashes": 1,
+        "hashes": [
+          "b990caa1b12b9bc710fc209545ac0f39888b8b70a517c61b011c5bc67134d99f"
+        ],
+        "headers": [
+          "70257000702570027025700470257006"
+        ],
+        "alpha_patterns": 1
+      },
+      "V2CP_551": {
+        "instances": 8,
+        "unique_hashes": 1,
+        "hashes": [
+          "b990caa1b12b9bc710fc209545ac0f39888b8b70a517c61b011c5bc67134d99f"
+        ],
+        "headers": [
+          "70257000702570027025700470257006"
+        ],
+        "alpha_patterns": 1
+      }
+    }
+  }
+]

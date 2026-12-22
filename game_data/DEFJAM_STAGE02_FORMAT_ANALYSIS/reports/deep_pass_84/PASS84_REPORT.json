@@ -1,0 +1,6103 @@
+{
+  "resources": {
+    "br01": {
+      "size": 66944,
+      "sha256": "5e14959050c54c254e358827c28ea44e70af7ae99eb71f005d6f4184463d29d6",
+      "entropy": 1.2024,
+      "unique_bytes": 255,
+      "strings": [
+        {
+          "offset": 20074,
+          "text": "ooooo"
+        },
+        {
+          "offset": 20831,
+          "text": "e> ee"
+        },
+        {
+          "offset": 21088,
+          "text": "oeee"
+        },
+        {
+          "offset": 21608,
+          "text": ")7>  "
+        },
+        {
+          "offset": 22129,
+          "text": "ooeooooo"
+        },
+        {
+          "offset": 22365,
+          "text": "ee 7)"
+        },
+        {
+          "offset": 22642,
+          "text": "oeooooo"
+        },
+        {
+          "offset": 23127,
+          "text": "o>eeee_)7>"
+        },
+        {
+          "offset": 23150,
+          "text": "eoooo"
+        },
+        {
+          "offset": 23385,
+          "text": "ooe _"
+        },
+        {
+          "offset": 23639,
+          "text": "oooe"
+        },
+        {
+          "offset": 23897,
+          "text": "eeee 7"
+        },
+        {
+          "offset": 24152,
+          "text": "7oooooeoooe"
+        },
+        {
+          "offset": 24173,
+          "text": "| eo"
+        },
+        {
+          "offset": 24381,
+          "text": "oooooo"
+        },
+        {
+          "offset": 24411,
+          "text": "ooe>o"
+        },
+        {
+          "offset": 24427,
+          "text": ">ee "
+        },
+        {
+          "offset": 24638,
+          "text": "oooeeooo"
+        },
+        {
+          "offset": 24665,
+          "text": "e>eoo"
+        },
+        {
+          "offset": 24679,
+          "text": "_ oeo"
+        },
+        {
+          "offset": 24884,
+          "text": "oeeoe"
+        },
+        {
+          "offset": 24897,
+          "text": "oeeeoooooo"
+        },
+        {
+          "offset": 24925,
+          "text": "ooee"
+        },
+        {
+          "offset": 24930,
+          "text": "eeooeeeeeoo"
+        },
+        {
+          "offset": 24942,
+          "text": "oeeeo"
+        },
+        {
+          "offset": 25135,
+          "text": ">  >_"
+        },
+        {
+          "offset": 25156,
+          "text": "ooooooo"
+        },
+        {
+          "offset": 25176,
+          "text": "eeoe"
+        },
+        {
+          "offset": 25186,
+          "text": "ooeoeeeo"
+        },
+        {
+          "offset": 25196,
+          "text": "oeeeeo"
+        },
+        {
+          "offset": 25414,
+          "text": "oeoo"
+        },
+        {
+          "offset": 25431,
+          "text": "oeeee"
+        },
+        {
+          "offset": 25453,
+          "text": "eeeo"
+        },
+        {
+          "offset": 25649,
+          "text": "_7||"
+        },
+        {
+          "offset": 25663,
+          "text": "eeee"
+        },
+        {
+          "offset": 25697,
+          "text": "o>_ e"
+        },
+        {
+          "offset": 25708,
+          "text": "oeee"
+        },
+        {
+          "offset": 25904,
+          "text": "_7|)"
+        },
+        {
+          "offset": 25914,
+          "text": "|7777>"
+        },
+        {
+          "offset": 25954,
+          "text": "> eeeeeo"
+        },
+        {
+          "offset": 25981,
+          "text": "U{{{{"
+        },
+        {
+          "offset": 26205,
+          "text": "_f_ o"
+        },
+        {
+          "offset": 26404,
+          "text": "oe>7"
+        },
+        {
+          "offset": 26418,
+          "text": "U{{{"
+        },
+        {
+          "offset": 26749,
+          "text": "$hhh"
+        },
+        {
+          "offset": 26930,
+          "text": "GMMMMMGGGG"
+        },
+        {
+          "offset": 27169,
+          "text": "oe _77"
+        },
+        {
+          "offset": 27176,
+          "text": "U{{{"
+        },
+        {
+          "offset": 27186,
+          "text": "/t-t//"
+        },
+        {
+          "offset": 27425,
+          "text": "o >7"
+        },
+        {
+          "offset": 27444,
+          "text": "v@tt"
+        },
+        {
+          "offset": 27943,
+          "text": "G/t@"
+        },
+        {
+          "offset": 28198,
+          "text": "M/@<"
+        },
+        {
+          "offset": 28540,
+          "text": "j0?,"
+        },
+        {
+          "offset": 28710,
+          "text": "@$(:"
+        },
+        {
+          "offset": 28957,
+          "text": "oeo>"
+        },
+        {
+          "offset": 28963,
+          "text": "TGt<("
+        },
+        {
+          "offset": 28969,
+          "text": "JJ0jjjy"
+        },
+        {
+          "offset": 28979,
+          "text": "b00j"
+        },
+        {
+          "offset": 29008,
+          "text": ">> eo"
+        },
+        {
+          "offset": 29481,
+          "text": "0yy??"
+        },
+        {
+          "offset": 29487,
+          "text": "gggg"
+        },
+        {
+          "offset": 29735,
+          "text": ":J0y"
+        },
+        {
+          "offset": 30021,
+          "text": "TTBTTT"
+        },
+        {
+          "offset": 30070,
+          "text": ">_fA"
+        },
+        {
+          "offset": 30239,
+          "text": "f6TT"
+        },
+        {
+          "offset": 30327,
+          "text": ">_fA"
+        },
+        {
+          "offset": 30494,
+          "text": "ofk66"
+        },
+        {
+          "offset": 30543,
+          "text": "___7"
+        },
+        {
+          "offset": 30756,
+          "text": "t-<("
+        },
+        {
+          "offset": 30799,
+          "text": "_77)"
+        },
+        {
+          "offset": 31012,
+          "text": "t@<("
+        },
+        {
+          "offset": 31062,
+          "text": "eooeoe"
+        },
+        {
+          "offset": 31268,
+          "text": "/@<("
+        },
+        {
+          "offset": 31552,
+          "text": "GGGG"
+        },
+        {
+          "offset": 31609,
+          "text": "ooeo"
+        },
+        {
+          "offset": 31622,
+          "text": " >>>"
+        },
+        {
+          "offset": 31807,
+          "text": "MGGG"
+        },
+        {
+          "offset": 32062,
+          "text": "MGGGG"
+        },
+        {
+          "offset": 32317,
+          "text": "MGGGG"
+        },
+        {
+          "offset": 32354,
+          "text": "eeeee"
+        },
+        {
+          "offset": 32820,
+          "text": "(($$"
+        },
+        {
+          "offset": 33054,
+          "text": "oeeo"
+        },
+        {
+          "offset": 33066,
+          "text": "-@<<$"
+        },
+        {
+          "offset": 33080,
+          "text": "@t/MG"
+        },
+        {
+          "offset": 33312,
+          "text": "oee_"
+        },
+        {
+          "offset": 33322,
+          "text": "/t@@"
+        },
+        {
+          "offset": 33332,
+          "text": "@@@@"
+        },
+        {
+          "offset": 33349,
+          "text": "_>  "
+        },
+        {
+          "offset": 33408,
+          "text": "eoQQ"
+        },
+        {
+          "offset": 33568,
+          "text": "  >_"
+        },
+        {
+          "offset": 33580,
+          "text": "/-@@@@@-"
+        },
+        {
+          "offset": 33838,
+          "text": "//tt"
+        },
+        {
+          "offset": 34165,
+          "text": "oeee"
+        },
+        {
+          "offset": 34346,
+          "text": "TTTTB"
+        },
+        {
+          "offset": 34681,
+          "text": "7 7UQ"
+        },
+        {
+          "offset": 34929,
+          "text": "7Q+DDDQ7 "
+        },
+        {
+          "offset": 35123,
+          "text": "_7|)"
+        },
+        {
+          "offset": 35129,
+          "text": ")|_ e"
+        },
+        {
+          "offset": 35186,
+          "text": "NNND+"
+        },
+        {
+          "offset": 35193,
+          "text": " ){U)"
+        },
+        {
+          "offset": 35363,
+          "text": "2..L"
+        },
+        {
+          "offset": 35398,
+          "text": "o7)))"
+        },
+        {
+          "offset": 35660,
+          "text": "7__7"
+        },
+        {
+          "offset": 35696,
+          "text": "QQ{Q"
+        },
+        {
+          "offset": 35889,
+          "text": " >__"
+        },
+        {
+          "offset": 35894,
+          "text": "7)7> "
+        },
+        {
+          "offset": 35911,
+          "text": "eeee"
+        },
+        {
+          "offset": 36220,
+          "text": "eeooo"
+        },
+        {
+          "offset": 36226,
+          "text": "oe_o"
+        },
+        {
+          "offset": 36397,
+          "text": "__>|U"
+        },
+        {
+          "offset": 36463,
+          "text": "_)|7)"
+        },
+        {
+          "offset": 36477,
+          "text": ">ooeooe"
+        },
+        {
+          "offset": 36683,
+          "text": "eeeeeo"
+        },
+        {
+          "offset": 36696,
+          "text": "oooo"
+        },
+        {
+          "offset": 36725,
+          "text": "|ooo"
+        },
+        {
+          "offset": 36934,
+          "text": "ooe "
+        },
+        {
+          "offset": 36942,
+          "text": " e>e"
+        },
+        {
+          "offset": 36951,
+          "text": "eooo"
+        },
+        {
+          "offset": 36985,
+          "text": "ooee"
+        },
+        {
+          "offset": 36993,
+          "text": "eooee"
+        },
+        {
+          "offset": 37199,
+          "text": "|77ee"
+        },
+        {
+          "offset": 37206,
+          "text": "eeo_"
+        },
+        {
+          "offset": 37247,
+          "text": "ooee"
+        },
+        {
+          "offset": 37417,
+          "text": "oe_e__"
+        },
+        {
+          "offset": 37445,
+          "text": "ee |"
+        },
+        {
+          "offset": 37497,
+          "text": " _eoo"
+        },
+        {
+          "offset": 37715,
+          "text": "| ee"
+        },
+        {
+          "offset": 37759,
+          "text": "eooo"
+        },
+        {
+          "offset": 37933,
+          "text": "oeeeee"
+        },
+        {
+          "offset": 38002,
+          "text": "Q++Q)"
+        },
+        {
+          "offset": 38197,
+          "text": "ooee>"
+        },
+        {
+          "offset": 38261,
+          "text": "|_7))>o"
+        },
+        {
+          "offset": 38483,
+          "text": ")>_o"
+        },
+        {
+          "offset": 38528,
+          "text": "ooe_"
+        },
+        {
+          "offset": 38703,
+          "text": "ooeeoo"
+        },
+        {
+          "offset": 38724,
+          "text": "oe QI"
+        },
+        {
+          "offset": 38775,
+          "text": "|eee"
+        },
+        {
+          "offset": 38958,
+          "text": "oooe"
+        },
+        {
+          "offset": 39006,
+          "text": " oeo"
+        },
+        {
+          "offset": 39017,
+          "text": "e_|7"
+        },
+        {
+          "offset": 39031,
+          "text": "eooooe"
+        },
+        {
+          "offset": 39251,
+          "text": "77ee"
+        },
+        {
+          "offset": 39262,
+          "text": "ooee"
+        },
+        {
+          "offset": 39278,
+          "text": "e |)"
+        },
+        {
+          "offset": 39283,
+          "text": ")|>o"
+        },
+        {
+          "offset": 39289,
+          "text": "oe o"
+        },
+        {
+          "offset": 39531,
+          "text": "oooe_7|"
+        },
+        {
+          "offset": 39543,
+          "text": "ooeo"
+        },
+        {
+          "offset": 39554,
+          "text": "oeoo"
+        },
+        {
+          "offset": 39746,
+          "text": "oooe"
+        },
+        {
+          "offset": 39792,
+          "text": "eoeeeeoo"
+        },
+        {
+          "offset": 39810,
+          "text": "eooo"
+        },
+        {
+          "offset": 40010,
+          "text": "x4K;Pi"
+        },
+        {
+          "offset": 40051,
+          "text": "ee e"
+        },
+        {
+          "offset": 40266,
+          "text": "4wK;"
+        },
+        {
+          "offset": 40275,
+          "text": "ee>o"
+        },
+        {
+          "offset": 40296,
+          "text": "oeoo"
+        },
+        {
+          "offset": 40305,
+          "text": "ee  "
+        },
+        {
+          "offset": 40521,
+          "text": "xwwK"
+        },
+        {
+          "offset": 40776,
+          "text": "W4ww"
+        },
+        {
+          "offset": 41328,
+          "text": "eooo"
+        },
+        {
+          "offset": 41592,
+          "text": "oeeoeeo"
+        },
+        {
+          "offset": 42102,
+          "text": "oeeeeoo"
+        },
+        {
+          "offset": 43068,
+          "text": "o U="
+        },
+        {
+          "offset": 43611,
+          "text": "nAo>"
+        },
+        {
+          "offset": 44384,
+          "text": "YYYY"
+        },
+        {
+          "offset": 44858,
+          "text": "ee7I"
+        },
+        {
+          "offset": 45147,
+          "text": "nn#YOj"
+        },
+        {
+          "offset": 45420,
+          "text": "_>eo"
+        },
+        {
+          "offset": 46178,
+          "text": "*EKV"
+        },
+        {
+          "offset": 46936,
+          "text": "ee >"
+        },
+        {
+          "offset": 47196,
+          "text": "eeoe"
+        },
+        {
+          "offset": 48697,
+          "text": "o_oo"
+        },
+        {
+          "offset": 51299,
+          "text": "o>77"
+        },
+        {
+          "offset": 51526,
+          "text": "e>oe>e"
+        },
+        {
+          "offset": 65785,
+          "text": "$$4U"
+        },
+        {
+          "offset": 65803,
+          "text": "(x.0AP"
+        },
+        {
+          "offset": 65983,
+          "text": "@o()KE"
+        },
+        {
+          "offset": 66208,
+          "text": "p  FH"
+        },
+        {
+          "offset": 66608,
+          "text": "EAGL240 metal bin attachment for runtime texture management"
+        },
+        {
+          "offset": 66868,
+          "text": "br01"
+        },
+        {
+          "offset": 66896,
+          "text": "Buy ERTS"
+        }
+      ],
+      "zero_runs": [
+        {
+          "offset": 8,
+          "size": 18230
+        },
+        {
+          "offset": 18240,
+          "size": 255
+        },
+        {
+          "offset": 18496,
+          "size": 261
+        },
+        {
+          "offset": 18759,
+          "size": 254
+        },
+        {
+          "offset": 19014,
+          "size": 1060
+        },
+        {
+          "offset": 20079,
+          "size": 242
+        },
+        {
+          "offset": 20331,
+          "size": 245
+        },
+        {
+          "offset": 20591,
+          "size": 240
+        },
+        {
+          "offset": 20850,
+          "size": 181
+        },
+        {
+          "offset": 21032,
+          "size": 54
+        },
+        {
+          "offset": 21105,
+          "size": 236
+        },
+        {
+          "offset": 21362,
+          "size": 223
+        },
+        {
+          "offset": 21620,
+          "size": 220
+        },
+        {
+          "offset": 21876,
+          "size": 220
+        },
+        {
+          "offset": 22137,
+          "size": 228
+        },
+        {
+          "offset": 22386,
+          "size": 184
+        },
+        {
+          "offset": 22571,
+          "size": 49
+        },
+        {
+          "offset": 22649,
+          "size": 223
+        },
+        {
+          "offset": 22900,
+          "size": 227
+        },
+        {
+          "offset": 23163,
+          "size": 178
+        },
+        {
+          "offset": 23343,
+          "size": 40
+        },
+        {
+          "offset": 23412,
+          "size": 186
+        },
+        {
+          "offset": 23599,
+          "size": 40
+        },
+        {
+          "offset": 23668,
+          "size": 187
+        },
+        {
+          "offset": 23856,
+          "size": 38
+        },
+        {
+          "offset": 23929,
+          "size": 213
+        },
+        {
+          "offset": 24177,
+          "size": 204
+        },
+        {
+          "offset": 24435,
+          "size": 189
+        },
+        {
+          "offset": 24688,
+          "size": 190
+        },
+        {
+          "offset": 24947,
+          "size": 185
+        },
+        {
+          "offset": 25220,
+          "size": 166
+        },
+        {
+          "offset": 25478,
+          "size": 163
+        },
+        {
+          "offset": 25674,
+          "size": 23
+        },
+        {
+          "offset": 25736,
+          "size": 159
+        },
+        {
+          "offset": 25928,
+          "size": 20
+        },
+        {
+          "offset": 25994,
+          "size": 155
+        },
+        {
+          "offset": 26184,
+          "size": 19
+        },
+        {
+          "offset": 26252,
+          "size": 152
+        },
+        {
+          "offset": 26440,
+          "size": 17
+        },
+        {
+          "offset": 26509,
+          "size": 150
+        },
+        {
+          "offset": 26766,
+          "size": 148
+        },
+        {
+          "offset": 26957,
+          "size": 30
+        },
+        {
+          "offset": 27022,
+          "size": 147
+        },
+        {
+          "offset": 27213,
+          "size": 31
+        },
+        {
+          "offset": 27279,
+          "size": 146
+        },
+        {
+          "offset": 27468,
+          "size": 32
+        },
+        {
+          "offset": 27535,
+          "size": 145
+        },
+        {
+          "offset": 27726,
+          "size": 30
+        },
+        {
+          "offset": 27792,
+          "size": 144
+        },
+        {
+          "offset": 27988,
+          "size": 24
+        },
+        {
+          "offset": 28048,
+          "size": 143
+        },
+        {
+          "offset": 28304,
+          "size": 142
+        },
+        {
+          "offset": 28560,
+          "size": 141
+        },
+        {
+          "offset": 28756,
+          "size": 24
+        },
+        {
+          "offset": 28817,
+          "size": 140
+        },
+        {
+          "offset": 29013,
+          "size": 22
+        },
+        {
+          "offset": 29072,
+          "size": 140
+        },
+        {
+          "offset": 29269,
+          "size": 22
+        },
+        {
+          "offset": 29328,
+          "size": 140
+        },
+        {
+          "offset": 29524,
+          "size": 23
+        },
+        {
+          "offset": 29584,
+          "size": 141
+        },
+        {
+          "offset": 29781,
+          "size": 22
+        },
+        {
+          "offset": 29840,
+          "size": 140
+        },
+        {
+          "offset": 30037,
+          "size": 21
+        },
+        {
+          "offset": 30096,
+          "size": 139
+        },
+        {
+          "offset": 30352,
+          "size": 139
+        },
+        {
+          "offset": 30608,
+          "size": 138
+        },
+        {
+          "offset": 30863,
+          "size": 139
+        },
+        {
+          "offset": 31118,
+          "size": 144
+        },
+        {
+          "offset": 31373,
+          "size": 142
+        },
+        {
+          "offset": 31628,
+          "size": 147
+        },
+        {
+          "offset": 31883,
+          "size": 149
+        },
+        {
+          "offset": 32138,
+          "size": 150
+        },
+        {
+          "offset": 32364,
+          "size": 19
+        },
+        {
+          "offset": 32392,
+          "size": 149
+        },
+        {
+          "offset": 32620,
+          "size": 16
+        },
+        {
+          "offset": 32645,
+          "size": 153
+        },
+        {
+          "offset": 32875,
+          "size": 17
+        },
+        {
+          "offset": 32901,
+          "size": 153
+        },
+        {
+          "offset": 33127,
+          "size": 21
+        },
+        {
+          "offset": 33156,
+          "size": 155
+        },
+        {
+          "offset": 33382,
+          "size": 25
+        },
+        {
+          "offset": 33412,
+          "size": 154
+        },
+        {
+          "offset": 33639,
+          "size": 24
+        },
+        {
+          "offset": 33668,
+          "size": 153
+        },
+        {
+          "offset": 33895,
+          "size": 20
+        },
+        {
+          "offset": 33924,
+          "size": 153
+        },
+        {
+          "offset": 34179,
+          "size": 154
+        },
+        {
+          "offset": 34436,
+          "size": 153
+        },
+        {
+          "offset": 34692,
+          "size": 153
+        },
+        {
+          "offset": 34943,
+          "size": 159
+        },
+        {
+          "offset": 35199,
+          "size": 159
+        },
+        {
+          "offset": 35462,
+          "size": 152
+        },
+        {
+          "offset": 35717,
+          "size": 154
+        },
+        {
+          "offset": 35974,
+          "size": 154
+        },
+        {
+          "offset": 36230,
+          "size": 155
+        },
+        {
+          "offset": 36486,
+          "size": 156
+        },
+        {
+          "offset": 36741,
+          "size": 159
+        },
+        {
+          "offset": 36957,
+          "size": 17
+        },
+        {
+          "offset": 36998,
+          "size": 163
+        },
+        {
+          "offset": 37213,
+          "size": 16
+        },
+        {
+          "offset": 37254,
+          "size": 163
+        },
+        {
+          "offset": 37510,
+          "size": 163
+        },
+        {
+          "offset": 37766,
+          "size": 163
+        },
+        {
+          "offset": 38025,
+          "size": 159
+        },
+        {
+          "offset": 38280,
+          "size": 163
+        },
+        {
+          "offset": 38537,
+          "size": 162
+        },
+        {
+          "offset": 38791,
+          "size": 164
+        },
+        {
+          "offset": 39049,
+          "size": 162
+        },
+        {
+          "offset": 39304,
+          "size": 163
+        },
+        {
+          "offset": 39468,
+          "size": 25
+        },
+        {
+          "offset": 39558,
+          "size": 165
+        },
+        {
+          "offset": 39724,
+          "size": 22
+        },
+        {
+          "offset": 39814,
+          "size": 165
+        },
+        {
+          "offset": 39980,
+          "size": 24
+        },
+        {
+          "offset": 40058,
+          "size": 176
+        },
+        {
+          "offset": 40244,
+          "size": 16
+        },
+        {
+          "offset": 40311,
+          "size": 179
+        },
+        {
+          "offset": 40540,
+          "size": 20
+        },
+        {
+          "offset": 40567,
+          "size": 178
+        },
+        {
+          "offset": 40747,
+          "size": 24
+        },
+        {
+          "offset": 40786,
+          "size": 29
+        },
+        {
+          "offset": 40822,
+          "size": 206
+        },
+        {
+          "offset": 41051,
+          "size": 20
+        },
+        {
+          "offset": 41085,
+          "size": 199
+        },
+        {
+          "offset": 41305,
+          "size": 23
+        },
+        {
+          "offset": 41344,
+          "size": 195
+        },
+        {
+          "offset": 41561,
+          "size": 24
+        },
+        {
+          "offset": 41599,
+          "size": 196
+        },
+        {
+          "offset": 41819,
+          "size": 28
+        },
+        {
+          "offset": 41855,
+          "size": 195
+        },
+        {
+          "offset": 42084,
+          "size": 18
+        },
+        {
+          "offset": 42109,
+          "size": 195
+        },
+        {
+          "offset": 42364,
+          "size": 195
+        },
+        {
+          "offset": 42617,
+          "size": 197
+        },
+        {
+          "offset": 42859,
+          "size": 209
+        },
+        {
+          "offset": 43115,
+          "size": 209
+        },
+        {
+          "offset": 43373,
+          "size": 185
+        },
+        {
+          "offset": 43559,
+          "size": 22
+        },
+        {
+          "offset": 43630,
+          "size": 184
+        },
+        {
+          "offset": 43816,
+          "size": 20
+        },
+        {
+          "offset": 43886,
+          "size": 184
+        },
+        {
+          "offset": 44072,
+          "size": 19
+        },
+        {
+          "offset": 44143,
+          "size": 183
+        },
+        {
+          "offset": 44328,
+          "size": 19
+        },
+        {
+          "offset": 44399,
+          "size": 183
+        },
+        {
+          "offset": 44584,
+          "size": 18
+        },
+        {
+          "offset": 44615,
+          "size": 16
+        },
+        {
+          "offset": 44656,
+          "size": 183
+        },
+        {
+          "offset": 44840,
+          "size": 18
+        },
+        {
+          "offset": 44912,
+          "size": 202
+        },
+        {
+          "offset": 45126,
+          "size": 19
+        },
+        {
+          "offset": 45168,
+          "size": 202
+        },
+        {
+          "offset": 45424,
+          "size": 202
+        },
+        {
+          "offset": 45680,
+          "size": 202
+        },
+        {
+          "offset": 45935,
+          "size": 203
+        },
+        {
+          "offset": 46150,
+          "size": 17
+        },
+        {
+          "offset": 46190,
+          "size": 208
+        },
+        {
+          "offset": 46399,
+          "size": 24
+        },
+        {
+          "offset": 46446,
+          "size": 207
+        },
+        {
+          "offset": 46662,
+          "size": 18
+        },
+        {
+          "offset": 46701,
+          "size": 205
+        },
+        {
+          "offset": 46912,
+          "size": 24
+        },
+        {
+          "offset": 46956,
+          "size": 206
+        },
+        {
+          "offset": 47168,
+          "size": 24
+        },
+        {
+          "offset": 47211,
+          "size": 206
+        },
+        {
+          "offset": 47419,
+          "size": 33
+        },
+        {
+          "offset": 47466,
+          "size": 207
+        },
+        {
+          "offset": 47681,
+          "size": 26
+        },
+        {
+          "offset": 47720,
+          "size": 209
+        },
+        {
+          "offset": 47938,
+          "size": 30
+        },
+        {
+          "offset": 47976,
+          "size": 209
+        },
+        {
+          "offset": 48194,
+          "size": 31
+        },
+        {
+          "offset": 48232,
+          "size": 209
+        },
+        {
+          "offset": 48450,
+          "size": 31
+        },
+        {
+          "offset": 48488,
+          "size": 209
+        },
+        {
+          "offset": 48714,
+          "size": 23
+        },
+        {
+          "offset": 48743,
+          "size": 211
+        },
+        {
+          "offset": 48970,
+          "size": 23
+        },
+        {
+          "offset": 48999,
+          "size": 211
+        },
+        {
+          "offset": 49223,
+          "size": 26
+        },
+        {
+          "offset": 49255,
+          "size": 213
+        },
+        {
+          "offset": 49470,
+          "size": 35
+        },
+        {
+          "offset": 49511,
+          "size": 208
+        },
+        {
+          "offset": 49726,
+          "size": 35
+        },
+        {
+          "offset": 49767,
+          "size": 208
+        },
+        {
+          "offset": 49982,
+          "size": 27
+        },
+        {
+          "offset": 50023,
+          "size": 208
+        },
+        {
+          "offset": 50238,
+          "size": 26
+        },
+        {
+          "offset": 50279,
+          "size": 209
+        },
+        {
+          "offset": 50500,
+          "size": 21
+        },
+        {
+          "offset": 50535,
+          "size": 213
+        },
+        {
+          "offset": 50793,
+          "size": 211
+        },
+        {
+          "offset": 51049,
+          "size": 214
+        },
+        {
+          "offset": 51305,
+          "size": 214
+        },
+        {
+          "offset": 51561,
+          "size": 222
+        },
+        {
+          "offset": 51807,
+          "size": 233
+        },
+        {
+          "offset": 52042,
+          "size": 16
+        },
+        {
+          "offset": 52063,
+          "size": 234
+        },
+        {
+          "offset": 52315,
+          "size": 265
+        },
+        {
+          "offset": 52582,
+          "size": 254
+        },
+        {
+          "offset": 52839,
+          "size": 254
+        },
+        {
+          "offset": 53095,
+          "size": 12457
+        },
+        {
+          "offset": 66667,
+          "size": 181
+        },
+        {
+          "offset": 66904,
+          "size": 40
+        }
+      ],
+      "entropy_blocks": [
+        {
+          "offset": 0,
+          "entropy": 0.1656
+        },
+        {
+          "offset": 256,
+          "entropy": -0.0
+        },
+        {
+          "offset": 512,
+          "entropy": -0.0
+        },
+        {
+          "offset": 768,
+          "entropy": -0.0
+        },
+        {
+          "offset": 1024,
+          "entropy": -0.0
+        },
+        {
+          "offset": 1280,
+          "entropy": -0.0
+        },
+        {
+          "offset": 1536,
+          "entropy": -0.0
+        },
+        {
+          "offset": 1792,
+          "entropy": -0.0
+        },
+        {
+          "offset": 2048,
+          "entropy": -0.0
+        },
+        {
+          "offset": 2304,
+          "entropy": -0.0
+        },
+        {
+          "offset": 2560,
+          "entropy": -0.0
+        },
+        {
+          "offset": 2816,
+          "entropy": -0.0
+        },
+        {
+          "offset": 3072,
+          "entropy": -0.0
+        },
+        {
+          "offset": 3328,
+          "entropy": -0.0
+        },
+        {
+          "offset": 3584,
+          "entropy": -0.0
+        },
+        {
+          "offset": 3840,
+          "entropy": -0.0
+        },
+        {
+          "offset": 4096,
+          "entropy": -0.0
+        },
+        {
+          "offset": 4352,
+          "entropy": -0.0
+        },
+        {
+          "offset": 4608,
+          "entropy": -0.0
+        },
+        {
+          "offset": 4864,
+          "entropy": -0.0
+        },
+        {
+          "offset": 5120,
+          "entropy": -0.0
+        },
+        {
+          "offset": 5376,
+          "entropy": -0.0
+        },
+        {
+          "offset": 5632,
+          "entropy": -0.0
+        },
+        {
+          "offset": 5888,
+          "entropy": -0.0
+        },
+        {
+          "offset": 6144,
+          "entropy": -0.0
+        },
+        {
+          "offset": 6400,
+          "entropy": -0.0
+        },
+        {
+          "offset": 6656,
+          "entropy": -0.0
+        },
+        {
+          "offset": 6912,
+          "entropy": -0.0
+        },
+        {
+          "offset": 7168,
+          "entropy": -0.0
+        },
+        {
+          "offset": 7424,
+          "entropy": -0.0
+        },
+        {
+          "offset": 7680,
+          "entropy": -0.0
+        },
+        {
+          "offset": 7936,
+          "entropy": -0.0
+        },
+        {
+          "offset": 8192,
+          "entropy": -0.0
+        },
+        {
+          "offset": 8448,
+          "entropy": -0.0
+        },
+        {
+          "offset": 8704,
+          "entropy": -0.0
+        },
+        {
+          "offset": 8960,
+          "entropy": -0.0
+        },
+        {
+          "offset": 9216,
+          "entropy": -0.0
+        },
+        {
+          "offset": 9472,
+          "entropy": -0.0
+        },
+        {
+          "offset": 9728,
+          "entropy": -0.0
+        },
+        {
+          "offset": 9984,
+          "entropy": -0.0
+        },
+        {
+          "offset": 10240,
+          "entropy": -0.0
+        },
+        {
+          "offset": 10496,
+          "entropy": -0.0
+        },
+        {
+          "offset": 10752,
+          "entropy": -0.0
+        },
+        {
+          "offset": 11008,
+          "entropy": -0.0
+        },
+        {
+          "offset": 11264,
+          "entropy": -0.0
+        },
+        {
+          "offset": 11520,
+          "entropy": -0.0
+        },
+        {
+          "offset": 11776,
+          "entropy": -0.0
+        },
+        {
+          "offset": 12032,
+          "entropy": -0.0
+        },
+        {
+          "offset": 12288,
+          "entropy": -0.0
+        },
+        {
+          "offset": 12544,
+          "entropy": -0.0
+        },
+        {
+          "offset": 12800,
+          "entropy": -0.0
+        },
+        {
+          "offset": 13056,
+          "entropy": -0.0
+        },
+        {
+          "offset": 13312,
+          "entropy": -0.0
+        },
+        {
+          "offset": 13568,
+          "entropy": -0.0
+        },
+        {
+          "offset": 13824,
+          "entropy": -0.0
+        },
+        {
+          "offset": 14080,
+          "entropy": -0.0
+        },
+        {
+          "offset": 14336,
+          "entropy": -0.0
+        },
+        {
+          "offset": 14592,
+          "entropy": -0.0
+        },
+        {
+          "offset": 14848,
+          "entropy": -0.0
+        },
+        {
+          "offset": 15104,
+          "entropy": -0.0
+        },
+        {
+          "offset": 15360,
+          "entropy": -0.0
+        },
+        {
+          "offset": 15616,
+          "entropy": -0.0
+        },
+        {
+          "offset": 15872,
+          "entropy": -0.0
+        },
+        {
+          "offset": 16128,
+          "entropy": -0.0
+        },
+        {
+          "offset": 16384,
+          "entropy": -0.0
+        },
+        {
+          "offset": 16640,
+          "entropy": -0.0
+        },
+        {
+          "offset": 16896,
+          "entropy": -0.0
+        },
+        {
+          "offset": 17152,
+          "entropy": -0.0
+        },
+        {
+          "offset": 17408,
+          "entropy": -0.0
+        },
+        {
+          "offset": 17664,
+          "entropy": -0.0
+        },
+        {
+          "offset": 17920,
+          "entropy": -0.0
+        },
+        {
+          "offset": 18176,
+          "entropy": 0.0737
+        },
+        {
+          "offset": 18432,
+          "entropy": 0.0369
+        },
+        {
+          "offset": 18688,
+          "entropy": 0.0737
+        },
+        {
+          "offset": 18944,
+          "entropy": 0.0369
+        },
+        {
+          "offset": 19200,
+          "entropy": -0.0
+        },
+        {
+          "offset": 19456,
+          "entropy": -0.0
+        },
+        {
+          "offset": 19712,
+          "entropy": -0.0
+        },
+        {
+          "offset": 19968,
+          "entropy": 0.1388
+        },
+        {
+          "offset": 20224,
+          "entropy": 0.092
+        },
+        {
+          "offset": 20480,
+          "entropy": 0.2993
+        },
+        {
+          "offset": 20736,
+          "entropy": 0.5159
+        },
+        {
+          "offset": 20992,
+          "entropy": 0.5584
+        },
+        {
+          "offset": 21248,
+          "entropy": 0.5584
+        },
+        {
+          "offset": 21504,
+          "entropy": 0.6715
+        },
+        {
+          "offset": 21760,
+          "entropy": 0.7591
+        },
+        {
+          "offset": 22016,
+          "entropy": 0.8442
+        },
+        {
+          "offset": 22272,
+          "entropy": 0.7227
+        },
+        {
+          "offset": 22528,
+          "entropy": 0.9697
+        },
+        {
+          "offset": 22784,
+          "entropy": 0.8732
+        },
+        {
+          "offset": 23040,
+          "entropy": 0.993
+        },
+        {
+          "offset": 23296,
+          "entropy": 0.913
+        },
+        {
+          "offset": 23552,
+          "entropy": 0.8705
+        },
+        {
+          "offset": 23808,
+          "entropy": 0.9819
+        },
+        {
+          "offset": 24064,
+          "entropy": 0.846
+        },
+        {
+          "offset": 24320,
+          "entropy": 0.8617
+        },
+        {
+          "offset": 24576,
+          "entropy": 0.9087
+        },
+        {
+          "offset": 24832,
+          "entropy": 0.987
+        },
+        {
+          "offset": 25088,
+          "entropy": 1.171
+        },
+        {
+          "offset": 25344,
+          "entropy": 1.2959
+        },
+        {
+          "offset": 25600,
+          "entropy": 1.6357
+        },
+        {
+          "offset": 25856,
+          "entropy": 1.8728
+        },
+        {
+          "offset": 26112,
+          "entropy": 1.9974
+        },
+        {
+          "offset": 26368,
+          "entropy": 2.1521
+        },
+        {
+          "offset": 26624,
+          "entropy": 2.2071
+        },
+        {
+          "offset": 26880,
+          "entropy": 2.2403
+        },
+        {
+          "offset": 27136,
+          "entropy": 2.3516
+        },
+        {
+          "offset": 27392,
+          "entropy": 2.4713
+        },
+        {
+          "offset": 27648,
+          "entropy": 2.5666
+        },
+        {
+          "offset": 27904,
+          "entropy": 2.6909
+        },
+        {
+          "offset": 28160,
+          "entropy": 2.7141
+        },
+        {
+          "offset": 28416,
+          "entropy": 2.8106
+        },
+        {
+          "offset": 28672,
+          "entropy": 2.8729
+        },
+        {
+          "offset": 28928,
+          "entropy": 2.9249
+        },
+        {
+          "offset": 29184,
+          "entropy": 2.9463
+        },
+        {
+          "offset": 29440,
+          "entropy": 2.9416
+        },
+        {
+          "offset": 29696,
+          "entropy": 2.8807
+        },
+        {
+          "offset": 29952,
+          "entropy": 2.867
+        },
+        {
+          "offset": 30208,
+          "entropy": 2.9167
+        },
+        {
+          "offset": 30464,
+          "entropy": 2.9176
+        },
+        {
+          "offset": 30720,
+          "entropy": 2.9516
+        },
+        {
+          "offset": 30976,
+          "entropy": 3.0712
+        },
+        {
+          "offset": 31232,
+          "entropy": 2.9482
+        },
+        {
+          "offset": 31488,
+          "entropy": 2.9462
+        },
+        {
+          "offset": 31744,
+          "entropy": 2.8365
+        },
+        {
+          "offset": 32000,
+          "entropy": 2.6529
+        },
+        {
+          "offset": 32256,
+          "entropy": 2.609
+        },
+        {
+          "offset": 32512,
+          "entropy": 2.6615
+        },
+        {
+          "offset": 32768,
+          "entropy": 2.5317
+        },
+        {
+          "offset": 33024,
+          "entropy": 2.5238
+        },
+        {
+          "offset": 33280,
+          "entropy": 2.4724
+        },
+        {
+          "offset": 33536,
+          "entropy": 2.4258
+        },
+        {
+          "offset": 33792,
+          "entropy": 2.3319
+        },
+        {
+          "offset": 34048,
+          "entropy": 2.4105
+        },
+        {
+          "offset": 34304,
+          "entropy": 2.4806
+        },
+        {
+          "offset": 34560,
+          "entropy": 2.54
+        },
+        {
+          "offset": 34816,
+          "entropy": 2.5411
+        },
+        {
+          "offset": 35072,
+          "entropy": 2.5071
+        },
+        {
+          "offset": 35328,
+          "entropy": 2.4982
+        },
+        {
+          "offset": 35584,
+          "entropy": 2.4134
+        },
+        {
+          "offset": 35840,
+          "entropy": 2.263
+        },
+        {
+          "offset": 36096,
+          "entropy": 2.152
+        },
+        {
+          "offset": 36352,
+          "entropy": 2.0153
+        },
+        {
+          "offset": 36608,
+          "entropy": 1.7717
+        },
+        {
+          "offset": 36864,
+          "entropy": 1.8041
+        },
+        {
+          "offset": 37120,
+          "entropy": 1.8046
+        },
+        {
+          "offset": 37376,
+          "entropy": 2.0534
+        },
+        {
+          "offset": 37632,
+          "entropy": 2.0047
+        },
+        {
+          "offset": 37888,
+          "entropy": 1.9221
+        },
+        {
+          "offset": 38144,
+          "entropy": 1.84
+        },
+        {
+          "offset": 38400,
+          "entropy": 1.7385
+        },
+        {
+          "offset": 38656,
+          "entropy": 1.779
+        },
+        {
+          "offset": 38912,
+          "entropy": 1.583
+        },
+        {
+          "offset": 39168,
+          "entropy": 1.4553
+        },
+        {
+          "offset": 39424,
+          "entropy": 1.3636
+        },
+        {
+          "offset": 39680,
+          "entropy": 1.2807
+        },
+        {
+          "offset": 39936,
+          "entropy": 1.1162
+        },
+        {
+          "offset": 40192,
+          "entropy": 1.1189
+        },
+        {
+          "offset": 40448,
+          "entropy": 0.9414
+        },
+        {
+          "offset": 40704,
+          "entropy": 0.8021
+        },
+        {
+          "offset": 40960,
+          "entropy": 0.831
+        },
+        {
+          "offset": 41216,
+          "entropy": 0.7594
+        },
+        {
+          "offset": 41472,
+          "entropy": 0.7728
+        },
+        {
+          "offset": 41728,
+          "entropy": 0.8133
+        },
+        {
+          "offset": 41984,
+          "entropy": 0.89
+        },
+        {
+          "offset": 42240,
+          "entropy": 1.0498
+        },
+        {
+          "offset": 42496,
+          "entropy": 1.1407
+        },
+        {
+          "offset": 42752,
+          "entropy": 1.1236
+        },
+        {
+          "offset": 43008,
+          "entropy": 1.1987
+        },
+        {
+          "offset": 43264,
+          "entropy": 1.3069
+        },
+        {
+          "offset": 43520,
+          "entropy": 1.3224
+        },
+        {
+          "offset": 43776,
+          "entropy": 1.3152
+        },
+        {
+          "offset": 44032,
+          "entropy": 1.2714
+        },
+        {
+          "offset": 44288,
+          "entropy": 1.1441
+        },
+        {
+          "offset": 44544,
+          "entropy": 1.3038
+        },
+        {
+          "offset": 44800,
+          "entropy": 1.3038
+        },
+        {
+          "offset": 45056,
+          "entropy": 1.0288
+        },
+        {
+          "offset": 45312,
+          "entropy": 1.1236
+        },
+        {
+          "offset": 45568,
+          "entropy": 1.02
+        },
+        {
+          "offset": 45824,
+          "entropy": 0.8994
+        },
+        {
+          "offset": 46080,
+          "entropy": 0.9015
+        },
+        {
+          "offset": 46336,
+          "entropy": 0.8475
+        },
+        {
+          "offset": 46592,
+          "entropy": 0.8318
+        },
+        {
+          "offset": 46848,
+          "entropy": 0.7691
+        },
+        {
+          "offset": 47104,
+          "entropy": 0.6273
+        },
+        {
+          "offset": 47360,
+          "entropy": 0.4751
+        },
+        {
+          "offset": 47616,
+          "entropy": 0.4771
+        },
+        {
+          "offset": 47872,
+          "entropy": 0.462
+        },
+        {
+          "offset": 48128,
+          "entropy": 0.4224
+        },
+        {
+          "offset": 48384,
+          "entropy": 0.441
+        },
+        {
+          "offset": 48640,
+          "entropy": 0.4323
+        },
+        {
+          "offset": 48896,
+          "entropy": 0.3599
+        },
+        {
+          "offset": 49152,
+          "entropy": 0.3047
+        },
+        {
+          "offset": 49408,
+          "entropy": 0.2866
+        },
+        {
+          "offset": 49664,
+          "entropy": 0.3492
+        },
+        {
+          "offset": 49920,
+          "entropy": 0.3957
+        },
+        {
+          "offset": 50176,
+          "entropy": 0.417
+        },
+        {
+          "offset": 50432,
+          "entropy": 0.4218
+        },
+        {
+          "offset": 50688,
+          "entropy": 0.5717
+        },
+        {
+          "offset": 50944,
+          "entropy": 0.6119
+        },
+        {
+          "offset": 51200,
+          "entropy": 0.5573
+        },
+        {
+          "offset": 51456,
+          "entropy": 0.4917
+        },
+        {
+          "offset": 51712,
+          "entropy": 0.3335
+        },
+        {
+          "offset": 51968,
+          "entropy": 0.1396
+        },
+        {
+          "offset": 52224,
+          "entropy": 0.1027
+        },
+        {
+          "offset": 52480,
+          "entropy": 0.0737
+        },
+        {
+          "offset": 52736,
+          "entropy": 0.1027
+        },
+        {
+          "offset": 52992,
+          "entropy": 0.0737
+        },
+        {
+          "offset": 53248,
+          "entropy": -0.0
+        },
+        {
+          "offset": 53504,
+          "entropy": -0.0
+        },
+        {
+          "offset": 53760,
+          "entropy": -0.0
+        },
+        {
+          "offset": 54016,
+          "entropy": -0.0
+        },
+        {
+          "offset": 54272,
+          "entropy": -0.0
+        },
+        {
+          "offset": 54528,
+          "entropy": -0.0
+        },
+        {
+          "offset": 54784,
+          "entropy": -0.0
+        },
+        {
+          "offset": 55040,
+          "entropy": -0.0
+        },
+        {
+          "offset": 55296,
+          "entropy": -0.0
+        },
+        {
+          "offset": 55552,
+          "entropy": -0.0
+        },
+        {
+          "offset": 55808,
+          "entropy": -0.0
+        },
+        {
+          "offset": 56064,
+          "entropy": -0.0
+        },
+        {
+          "offset": 56320,
+          "entropy": -0.0
+        },
+        {
+          "offset": 56576,
+          "entropy": -0.0
+        },
+        {
+          "offset": 56832,
+          "entropy": -0.0
+        },
+        {
+          "offset": 57088,
+          "entropy": -0.0
+        },
+        {
+          "offset": 57344,
+          "entropy": -0.0
+        },
+        {
+          "offset": 57600,
+          "entropy": -0.0
+        },
+        {
+          "offset": 57856,
+          "entropy": -0.0
+        },
+        {
+          "offset": 58112,
+          "entropy": -0.0
+        },
+        {
+          "offset": 58368,
+          "entropy": -0.0
+        },
+        {
+          "offset": 58624,
+          "entropy": -0.0
+        },
+        {
+          "offset": 58880,
+          "entropy": -0.0
+        },
+        {
+          "offset": 59136,
+          "entropy": -0.0
+        },
+        {
+          "offset": 59392,
+          "entropy": -0.0
+        },
+        {
+          "offset": 59648,
+          "entropy": -0.0
+        },
+        {
+          "offset": 59904,
+          "entropy": -0.0
+        },
+        {
+          "offset": 60160,
+          "entropy": -0.0
+        },
+        {
+          "offset": 60416,
+          "entropy": -0.0
+        },
+        {
+          "offset": 60672,
+          "entropy": -0.0
+        },
+        {
+          "offset": 60928,
+          "entropy": -0.0
+        },
+        {
+          "offset": 61184,
+          "entropy": -0.0
+        },
+        {
+          "offset": 61440,
+          "entropy": -0.0
+        },
+        {
+          "offset": 61696,
+          "entropy": -0.0
+        },
+        {
+          "offset": 61952,
+          "entropy": -0.0
+        },
+        {
+          "offset": 62208,
+          "entropy": -0.0
+        },
+        {
+          "offset": 62464,
+          "entropy": -0.0
+        },
+        {
+          "offset": 62720,
+          "entropy": -0.0
+        },
+        {
+          "offset": 62976,
+          "entropy": -0.0
+        },
+        {
+          "offset": 63232,
+          "entropy": -0.0
+        },
+        {
+          "offset": 63488,
+          "entropy": -0.0
+        },
+        {
+          "offset": 63744,
+          "entropy": -0.0
+        },
+        {
+          "offset": 64000,
+          "entropy": -0.0
+        },
+        {
+          "offset": 64256,
+          "entropy": -0.0
+        },
+        {
+          "offset": 64512,
+          "entropy": -0.0
+        },
+        {
+          "offset": 64768,
+          "entropy": -0.0
+        },
+        {
+          "offset": 65024,
+          "entropy": -0.0
+        },
+        {
+          "offset": 65280,
+          "entropy": -0.0
+        },
+        {
+          "offset": 65536,
+          "entropy": 5.7334
+        },
+        {
+          "offset": 65792,
+          "entropy": 5.9358
+        },
+        {
+          "offset": 66048,
+          "entropy": 5.7606
+        },
+        {
+          "offset": 66304,
+          "entropy": 5.8075
+        },
+        {
+          "offset": 66560,
+          "entropy": 2.8185
+        },
+        {
+          "offset": 66816,
+          "entropy": 1.3972
+        }
+      ]
+    },
+    "br02": {
+      "size": 66896,
+      "sha256": "aad252910b8fa8082b90e05894066060a4c790ccd1f6b3eb62cafd540d0ee20d",
+      "entropy": 1.4888,
+      "unique_bytes": 256,
+      "strings": [
+        {
+          "offset": 16,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 18240,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 18496,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 18759,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 19014,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 19274,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 19531,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 19789,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 20046,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 20079,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 20304,
+          "text": ",,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 20322,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 20331,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 20561,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 20580,
+          "text": ",,,,"
+        },
+        {
+          "offset": 20591,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 20816,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 20850,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 21032,
+          "text": ",,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 21060,
+          "text": "888F"
+        },
+        {
+          "offset": 21072,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 21105,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 21314,
+          "text": "[[g[["
+        },
+        {
+          "offset": 21328,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 21362,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 21586,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 21620,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 21801,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 21842,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 21876,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 22098,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 22117,
+          "text": "B$aa"
+        },
+        {
+          "offset": 22137,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 22354,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 22386,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 22572,
+          "text": ",,,,,,,,,,,"
+        },
+        {
+          "offset": 22596,
+          "text": "`~MH"
+        },
+        {
+          "offset": 22609,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 22649,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 22831,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 22865,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 22885,
+          "text": "uDDD"
+        },
+        {
+          "offset": 22907,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 23087,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 23121,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 23145,
+          "text": "JBBa"
+        },
+        {
+          "offset": 23163,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 23344,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 23377,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 23419,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 23600,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 23633,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 23673,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 23856,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 23873,
+          "text": "m[2&"
+        },
+        {
+          "offset": 23888,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 23905,
+          "text": "$B$B"
+        },
+        {
+          "offset": 23929,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 24144,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 24163,
+          "text": "$aa$BB"
+        },
+        {
+          "offset": 24171,
+          "text": "$$aR"
+        },
+        {
+          "offset": 24177,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 24399,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 24435,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 24626,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 24654,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 24691,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 24889,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 24909,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 24947,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25148,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 25163,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25202,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25220,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25406,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 25412,
+          "text": ",apd"
+        },
+        {
+          "offset": 25418,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25436,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 25443,
+          "text": "RR,,,,,,,,"
+        },
+        {
+          "offset": 25457,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 25478,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25650,
+          "text": ":aaaa::"
+        },
+        {
+          "offset": 25675,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25712,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 25736,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25914,
+          "text": "a::::R"
+        },
+        {
+          "offset": 25930,
+          "text": "B,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 25962,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 25994,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 26189,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 26210,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 26220,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 26236,
+          "text": "FmmmmmFF"
+        },
+        {
+          "offset": 26252,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 26446,
+          "text": ",,,,,,,,,,,"
+        },
+        {
+          "offset": 26464,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 26476,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 26509,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 26664,
+          "text": ":::a"
+        },
+        {
+          "offset": 26674,
+          "text": "Fmmm888888mm"
+        },
+        {
+          "offset": 26702,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 26713,
+          "text": ",,,,"
+        },
+        {
+          "offset": 26719,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 26733,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 26766,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 26917,
+          "text": ":::$"
+        },
+        {
+          "offset": 26929,
+          "text": "8g22222222gg8m"
+        },
+        {
+          "offset": 26959,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 26989,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 27022,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 27179,
+          "text": "Fmg2'"
+        },
+        {
+          "offset": 27197,
+          "text": "2g[m"
+        },
+        {
+          "offset": 27216,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 27260,
+          "text": "1L1L"
+        },
+        {
+          "offset": 27279,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 27431,
+          "text": "Fm8gg"
+        },
+        {
+          "offset": 27447,
+          "text": "HHHH"
+        },
+        {
+          "offset": 27459,
+          "text": "F8ICuD"
+        },
+        {
+          "offset": 27472,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 27535,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 27696,
+          "text": "MMM/"
+        },
+        {
+          "offset": 27727,
+          "text": "R,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 27792,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 27988,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 28027,
+          "text": "zzzP<"
+        },
+        {
+          "offset": 28048,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 28205,
+          "text": "1LLz"
+        },
+        {
+          "offset": 28236,
+          "text": "\"hpBR"
+        },
+        {
+          "offset": 28244,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 28258,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 28269,
+          "text": ",,,,"
+        },
+        {
+          "offset": 28283,
+          "text": "zLz`%P<SQS`0"
+        },
+        {
+          "offset": 28304,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 28452,
+          "text": "82Z&M/"
+        },
+        {
+          "offset": 28459,
+          "text": "LLzSQQQ"
+        },
+        {
+          "offset": 28499,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 28514,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 28525,
+          "text": ",,,,"
+        },
+        {
+          "offset": 28560,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 28713,
+          "text": "1LzSS"
+        },
+        {
+          "offset": 28742,
+          "text": "[88u=?"
+        },
+        {
+          "offset": 28749,
+          "text": "\"pJ:R"
+        },
+        {
+          "offset": 28755,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 28781,
+          "text": ",,,,"
+        },
+        {
+          "offset": 28804,
+          "text": "LSLL"
+        },
+        {
+          "offset": 28817,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 28966,
+          "text": "M1LzL`Qy#"
+        },
+        {
+          "offset": 29008,
+          "text": "a:R,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 29037,
+          "text": ",,,,"
+        },
+        {
+          "offset": 29072,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 29257,
+          "text": "i4]]"
+        },
+        {
+          "offset": 29268,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 29293,
+          "text": ",,,,"
+        },
+        {
+          "offset": 29328,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 29510,
+          "text": "2g+]"
+        },
+        {
+          "offset": 29524,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 29549,
+          "text": ",,,,"
+        },
+        {
+          "offset": 29569,
+          "text": "k(\"\""
+        },
+        {
+          "offset": 29576,
+          "text": "Z'gF"
+        },
+        {
+          "offset": 29584,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 29734,
+          "text": "1LzQ#"
+        },
+        {
+          "offset": 29748,
+          "text": "tttt"
+        },
+        {
+          "offset": 29781,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 29805,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 29840,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 29989,
+          "text": "/1zS#"
+        },
+        {
+          "offset": 30001,
+          "text": "tttttt"
+        },
+        {
+          "offset": 30037,
+          "text": ",,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 30060,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 30085,
+          "text": "~&Z'"
+        },
+        {
+          "offset": 30096,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 30240,
+          "text": "F882"
+        },
+        {
+          "offset": 30245,
+          "text": "/1zS#"
+        },
+        {
+          "offset": 30293,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 30301,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 30318,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 30352,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 30501,
+          "text": "M/0SQ"
+        },
+        {
+          "offset": 30550,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 30558,
+          "text": ",,,,,,,,,,,,R"
+        },
+        {
+          "offset": 30574,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 30590,
+          "text": "C]4wk"
+        },
+        {
+          "offset": 30608,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 30774,
+          "text": "KKKK."
+        },
+        {
+          "offset": 30807,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 30817,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 30830,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 30846,
+          "text": "IT\"dk"
+        },
+        {
+          "offset": 30863,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 31022,
+          "text": "KKKKKKK"
+        },
+        {
+          "offset": 31073,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 31086,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 31118,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 31284,
+          "text": "EEEEEE"
+        },
+        {
+          "offset": 31315,
+          "text": "B$:R"
+        },
+        {
+          "offset": 31332,
+          "text": ",,,,,R:"
+        },
+        {
+          "offset": 31340,
+          "text": "RR,,,,,,,,,,"
+        },
+        {
+          "offset": 31356,
+          "text": "::i?w"
+        },
+        {
+          "offset": 31373,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 31535,
+          "text": "EEfEfffEEE"
+        },
+        {
+          "offset": 31550,
+          "text": "L1MM"
+        },
+        {
+          "offset": 31589,
+          "text": ",,,,"
+        },
+        {
+          "offset": 31596,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 31628,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 31793,
+          "text": "fffff"
+        },
+        {
+          "offset": 31844,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 31851,
+          "text": "R,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 31883,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 32042,
+          "text": "SQ####"
+        },
+        {
+          "offset": 32060,
+          "text": "z1/M&"
+        },
+        {
+          "offset": 32067,
+          "text": "w=@g"
+        },
+        {
+          "offset": 32099,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 32107,
+          "text": "R,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 32125,
+          "text": "Dccu"
+        },
+        {
+          "offset": 32138,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 32295,
+          "text": "&/LzSQQ#"
+        },
+        {
+          "offset": 32305,
+          "text": "yyyyy"
+        },
+        {
+          "offset": 32312,
+          "text": "QSzL1/"
+        },
+        {
+          "offset": 32364,
+          "text": ",,,,,,,,,,,,,,,,,@"
+        },
+        {
+          "offset": 32392,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 32567,
+          "text": "`QzL1M&ZZ"
+        },
+        {
+          "offset": 32584,
+          "text": "JD=i"
+        },
+        {
+          "offset": 32620,
+          "text": ",,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 32646,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R"
+        },
+        {
+          "offset": 32808,
+          "text": "&M/L"
+        },
+        {
+          "offset": 32813,
+          "text": "SS`S"
+        },
+        {
+          "offset": 32875,
+          "text": ",,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 32899,
+          "text": "i$,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 33068,
+          "text": "LzzS"
+        },
+        {
+          "offset": 33082,
+          "text": "M&Z'"
+        },
+        {
+          "offset": 33127,
+          "text": ",,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 33157,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 33326,
+          "text": "LLL1"
+        },
+        {
+          "offset": 33363,
+          "text": "ICC'g8n"
+        },
+        {
+          "offset": 33382,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 33413,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 33575,
+          "text": "m8g'"
+        },
+        {
+          "offset": 33639,
+          "text": ",,,,,,,,,,,,,,,,,,,,,:"
+        },
+        {
+          "offset": 33669,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 33895,
+          "text": ",,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 33925,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 34081,
+          "text": "nnnF"
+        },
+        {
+          "offset": 34151,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 34171,
+          "text": ":aCC"
+        },
+        {
+          "offset": 34181,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 34342,
+          "text": "g8mF"
+        },
+        {
+          "offset": 34388,
+          "text": "uCI8"
+        },
+        {
+          "offset": 34407,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 34436,
+          "text": "B,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 34599,
+          "text": "2g8F"
+        },
+        {
+          "offset": 34606,
+          "text": "Fmmmm8mFFFF"
+        },
+        {
+          "offset": 34627,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 34662,
+          "text": ",,,,,,,,,,,"
+        },
+        {
+          "offset": 34693,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 34863,
+          "text": "nnnnn"
+        },
+        {
+          "offset": 34883,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 34918,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 34950,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 35110,
+          "text": "d{~'gmn"
+        },
+        {
+          "offset": 35137,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 35174,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 35206,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 35379,
+          "text": ":::B"
+        },
+        {
+          "offset": 35391,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 35428,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 35441,
+          "text": "IIII"
+        },
+        {
+          "offset": 35462,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 35648,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 35684,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 35717,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 35903,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 35923,
+          "text": ",,,,"
+        },
+        {
+          "offset": 35939,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 35974,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 36158,
+          "text": "R,,,,,,,,,"
+        },
+        {
+          "offset": 36178,
+          "text": ",,,,"
+        },
+        {
+          "offset": 36194,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 36230,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 36393,
+          "text": ";\"cI"
+        },
+        {
+          "offset": 36414,
+          "text": "R,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 36431,
+          "text": ",,,,"
+        },
+        {
+          "offset": 36449,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 36486,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 36671,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 36695,
+          "text": "BBB$aR,,"
+        },
+        {
+          "offset": 36704,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 36741,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 36928,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 36958,
+          "text": ",,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 36982,
+          "text": "JBBI"
+        },
+        {
+          "offset": 36998,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 37185,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 37214,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 37254,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 37441,
+          "text": ",,,,"
+        },
+        {
+          "offset": 37469,
+          "text": "BR,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 37493,
+          "text": "BB$$$"
+        },
+        {
+          "offset": 37510,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 37697,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 37728,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 37763,
+          "text": "JaR,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 37952,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 37984,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 38025,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 38188,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 38207,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 38239,
+          "text": "a,,,,,,,,,,,"
+        },
+        {
+          "offset": 38280,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R"
+        },
+        {
+          "offset": 38443,
+          "text": "J,,,,"
+        },
+        {
+          "offset": 38463,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 38472,
+          "text": "p=pp"
+        },
+        {
+          "offset": 38477,
+          "text": "cpc]d"
+        },
+        {
+          "offset": 38496,
+          "text": "R,,,,,,,,,,"
+        },
+        {
+          "offset": 38538,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 38706,
+          "text": "B$aBJ"
+        },
+        {
+          "offset": 38717,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 38734,
+          "text": "ccd="
+        },
+        {
+          "offset": 38753,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 38794,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 38973,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 38986,
+          "text": "=TY>]c"
+        },
+        {
+          "offset": 39010,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 39019,
+          "text": "aaaB"
+        },
+        {
+          "offset": 39050,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 39228,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 39256,
+          "text": "uPW ]D"
+        },
+        {
+          "offset": 39266,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 39305,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 39468,
+          "text": ",,,,"
+        },
+        {
+          "offset": 39484,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 39513,
+          "text": "PW cJa"
+        },
+        {
+          "offset": 39522,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 39544,
+          "text": "JJBB$"
+        },
+        {
+          "offset": 39560,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 39724,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 39739,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 39775,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 39783,
+          "text": "Raa:a"
+        },
+        {
+          "offset": 39815,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 39980,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 39994,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 40030,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 40070,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 40235,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 40249,
+          "text": ",,,,,,,,,,,"
+        },
+        {
+          "offset": 40286,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 40324,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 40491,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 40504,
+          "text": ",,,,,,,,,,,"
+        },
+        {
+          "offset": 40542,
+          "text": ",,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 40580,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 40747,
+          "text": ",,,,,,,,,"
+        },
+        {
+          "offset": 40759,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 40799,
+          "text": ",,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 40833,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41003,
+          "text": ",,,,,,,,"
+        },
+        {
+          "offset": 41014,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41044,
+          "text": ",,,,"
+        },
+        {
+          "offset": 41055,
+          "text": ",,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41089,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41299,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 41311,
+          "text": ",,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41345,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41555,
+          "text": ",,,,,"
+        },
+        {
+          "offset": 41567,
+          "text": ",,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41599,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41810,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 41820,
+          "text": "wIa,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 41855,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 42066,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 42073,
+          "text": "B@cd@B"
+        },
+        {
+          "offset": 42084,
+          "text": ",,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 42109,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 42321,
+          "text": ",,,,,,,,R"
+        },
+        {
+          "offset": 42344,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 42364,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 42577,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 42602,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 42617,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 42831,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 42859,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 43076,
+          "text": "777d"
+        },
+        {
+          "offset": 43083,
+          "text": "a,,,,,,,,,,,"
+        },
+        {
+          "offset": 43115,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 43340,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 43373,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 43559,
+          "text": ",,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 43596,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 43630,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 43816,
+          "text": ",,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 43852,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 43886,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44072,
+          "text": ",,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44106,
+          "text": "$,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44143,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44328,
+          "text": ",,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44363,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44399,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44584,
+          "text": ",,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44606,
+          "text": "xd]p"
+        },
+        {
+          "offset": 44617,
+          "text": "i$,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44656,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44840,
+          "text": ",,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 44876,
+          "text": ",,,,,,,,,,"
+        },
+        {
+          "offset": 44912,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 45132,
+          "text": ",,,,,,,,,,,,,N"
+        },
+        {
+          "offset": 45168,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 45387,
+          "text": ",,,,,,,,,,,"
+        },
+        {
+          "offset": 45424,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 45636,
+          "text": "pdXs]"
+        },
+        {
+          "offset": 45643,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 45680,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 45898,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 45935,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 46154,
+          "text": ",,,,,,,,,,,,,"
+        },
+        {
+          "offset": 46190,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 46409,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 46436,
+          "text": "W\"ZN"
+        },
+        {
+          "offset": 46446,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 46665,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 46688,
+          "text": "c94>"
+        },
+        {
+          "offset": 46701,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 46922,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 46956,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,$"
+        },
+        {
+          "offset": 47178,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 47211,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R"
+        },
+        {
+          "offset": 47434,
+          "text": ",,,,,,,,,,,,,,,,,,R"
+        },
+        {
+          "offset": 47466,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 47690,
+          "text": ",,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 47720,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 47946,
+          "text": ",,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 47971,
+          "text": "?T4D"
+        },
+        {
+          "offset": 47976,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 48203,
+          "text": ",,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 48232,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 48459,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 48488,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 48698,
+          "text": "ihGh"
+        },
+        {
+          "offset": 48714,
+          "text": ",,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 48732,
+          "text": "7]qq"
+        },
+        {
+          "offset": 48744,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 48968,
+          "text": "4I,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 49000,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 49226,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 49255,
+          "text": "R,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 49482,
+          "text": ",,,,,,,,,,,,,,,$"
+        },
+        {
+          "offset": 49512,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 49738,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 49768,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 49994,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 50025,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 50250,
+          "text": ",,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 50281,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 50506,
+          "text": ",,,,,,,,,,,,,,,ar]"
+        },
+        {
+          "offset": 50538,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 50763,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 50787,
+          "text": "Jrq?4I"
+        },
+        {
+          "offset": 50794,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 51018,
+          "text": "B,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 51049,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 51276,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 51294,
+          "text": "B,,,,"
+        },
+        {
+          "offset": 51306,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 51522,
+          "text": ",,,,"
+        },
+        {
+          "offset": 51529,
+          "text": "CJR,,,,,,,,,,,,"
+        },
+        {
+          "offset": 51551,
+          "text": ",,,,,a"
+        },
+        {
+          "offset": 51562,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 51789,
+          "text": ",,,,,,,,,,,,"
+        },
+        {
+          "offset": 51807,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 51817,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 52041,
+          "text": "R,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 52063,
+          "text": ",,,,,,"
+        },
+        {
+          "offset": 52073,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 52299,
+          "text": ",,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 52317,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 52329,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 52573,
+          "text": ",,,,,,,"
+        },
+        {
+          "offset": 52585,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 52840,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+        },
+        {
+          "offset": 53095,
+          "text": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,!"
+        },
+        {
+          "offset": 65676,
+          "text": "z##7]"
+        },
+        {
+          "offset": 65688,
+          "text": "|)(1`"
+        },
+        {
+          "offset": 65995,
+          "text": "(t&&A,"
+        },
+        {
+          "offset": 66023,
+          "text": ".r((Kb"
+        },
+        {
+          "offset": 66045,
+          "text": "01(^"
+        },
+        {
+          "offset": 66121,
+          "text": "**=_"
+        },
+        {
+          "offset": 66509,
+          "text": "::/q"
+        },
+        {
+          "offset": 66608,
+          "text": "EAGL240 metal bin attachment for runtime texture management"
+        },
+        {
+          "offset": 66868,
+          "text": "br02"
+        }
+      ],
+      "zero_runs": [
+        {
+          "offset": 66667,
+          "size": 181
+        }
+      ],
+      "entropy_blocks": [
+        {
+          "offset": 0,
+          "entropy": 0.4201
+        },
+        {
+          "offset": 256,
+          "entropy": -0.0
+        },
+        {
+          "offset": 512,
+          "entropy": -0.0
+        },
+        {
+          "offset": 768,
+          "entropy": -0.0
+        },
+        {
+          "offset": 1024,
+          "entropy": -0.0
+        },
+        {
+          "offset": 1280,
+          "entropy": -0.0
+        },
+        {
+          "offset": 1536,
+          "entropy": -0.0
+        },
+        {
+          "offset": 1792,
+          "entropy": -0.0
+        },
+        {
+          "offset": 2048,
+          "entropy": -0.0
+        },
+        {
+          "offset": 2304,
+          "entropy": -0.0
+        },
+        {
+          "offset": 2560,
+          "entropy": -0.0
+        },
+        {
+          "offset": 2816,
+          "entropy": -0.0
+        },
+        {
+          "offset": 3072,
+          "entropy": -0.0
+        },
+        {
+          "offset": 3328,
+          "entropy": -0.0
+        },
+        {
+          "offset": 3584,
+          "entropy": -0.0
+        },
+        {
+          "offset": 3840,
+          "entropy": -0.0
+        },
+        {
+          "offset": 4096,
+          "entropy": -0.0
+        },
+        {
+          "offset": 4352,
+          "entropy": -0.0
+        },
+        {
+          "offset": 4608,
+          "entropy": -0.0
+        },
+        {
+          "offset": 4864,
+          "entropy": -0.0
+        },
+        {
+          "offset": 5120,
+          "entropy": -0.0
+        },
+        {
+          "offset": 5376,
+          "entropy": -0.0
+        },
+        {
+          "offset": 5632,
+          "entropy": -0.0
+        },
+        {
+          "offset": 5888,
+          "entropy": -0.0
+        },
+        {
+          "offset": 6144,
+          "entropy": -0.0
+        },
+        {
+          "offset": 6400,
+          "entropy": -0.0
+        },
+        {
+          "offset": 6656,
+          "entropy": -0.0
+        },
+        {
+          "offset": 6912,
+          "entropy": -0.0
+        },
+        {
+          "offset": 7168,
+          "entropy": -0.0
+        },
+        {
+          "offset": 7424,
+          "entropy": -0.0
+        },
+        {
+          "offset": 7680,
+          "entropy": -0.0
+        },
+        {
+          "offset": 7936,
+          "entropy": -0.0
+        },
+        {
+          "offset": 8192,
+          "entropy": -0.0
+        },
+        {
+          "offset": 8448,
+          "entropy": -0.0
+        },
+        {
+          "offset": 8704,
+          "entropy": -0.0
+        },
+        {
+          "offset": 8960,
+          "entropy": -0.0
+        },
+        {
+          "offset": 9216,
+          "entropy": -0.0
+        },
+        {
+          "offset": 9472,
+          "entropy": -0.0
+        },
+        {
+          "offset": 9728,
+          "entropy": -0.0
+        },
+        {
+          "offset": 9984,
+          "entropy": -0.0
+        },
+        {
+          "offset": 10240,
+          "entropy": -0.0
+        },
+        {
+          "offset": 10496,
+          "entropy": -0.0
+        },
+        {
+          "offset": 10752,
+          "entropy": -0.0
+        },
+        {
+          "offset": 11008,
+          "entropy": -0.0
+        },
+        {
+          "offset": 11264,
+          "entropy": -0.0
+        },
+        {
+          "offset": 11520,
+          "entropy": -0.0
+        },
+        {
+          "offset": 11776,
+          "entropy": -0.0
+        },
+        {
+          "offset": 12032,
+          "entropy": -0.0
+        },
+        {
+          "offset": 12288,
+          "entropy": -0.0
+        },
+        {
+          "offset": 12544,
+          "entropy": -0.0
+        },
+        {
+          "offset": 12800,
+          "entropy": -0.0
+        },
+        {
+          "offset": 13056,
+          "entropy": -0.0
+        },
+        {
+          "offset": 13312,
+          "entropy": -0.0
+        },
+        {
+          "offset": 13568,
+          "entropy": -0.0
+        },
+        {
+          "offset": 13824,
+          "entropy": -0.0
+        },
+        {
+          "offset": 14080,
+          "entropy": -0.0
+        },
+        {
+          "offset": 14336,
+          "entropy": -0.0
+        },
+        {
+          "offset": 14592,
+          "entropy": -0.0
+        },
+        {
+          "offset": 14848,
+          "entropy": -0.0
+        },
+        {
+          "offset": 15104,
+          "entropy": -0.0
+        },
+        {
+          "offset": 15360,
+          "entropy": -0.0
+        },
+        {
+          "offset": 15616,
+          "entropy": -0.0
+        },
+        {
+          "offset": 15872,
+          "entropy": -0.0
+        },
+        {
+          "offset": 16128,
+          "entropy": -0.0
+        },
+        {
+          "offset": 16384,
+          "entropy": -0.0
+        },
+        {
+          "offset": 16640,
+          "entropy": -0.0
+        },
+        {
+          "offset": 16896,
+          "entropy": -0.0
+        },
+        {
+          "offset": 17152,
+          "entropy": -0.0
+        },
+        {
+          "offset": 17408,
+          "entropy": -0.0
+        },
+        {
+          "offset": 17664,
+          "entropy": -0.0
+        },
+        {
+          "offset": 17920,
+          "entropy": -0.0
+        },
+        {
+          "offset": 18176,
+          "entropy": 0.0737
+        },
+        {
+          "offset": 18432,
+          "entropy": 0.0369
+        },
+        {
+          "offset": 18688,
+          "entropy": 0.1106
+        },
+        {
+          "offset": 18944,
+          "entropy": 0.0737
+        },
+        {
+          "offset": 19200,
+          "entropy": 0.1897
+        },
+        {
+          "offset": 19456,
+          "entropy": 0.3672
+        },
+        {
+          "offset": 19712,
+          "entropy": 0.4644
+        },
+        {
+          "offset": 19968,
+          "entropy": 0.6621
+        },
+        {
+          "offset": 20224,
+          "entropy": 0.7186
+        },
+        {
+          "offset": 20480,
+          "entropy": 0.9792
+        },
+        {
+          "offset": 20736,
+          "entropy": 1.2319
+        },
+        {
+          "offset": 20992,
+          "entropy": 1.3657
+        },
+        {
+          "offset": 21248,
+          "entropy": 1.4333
+        },
+        {
+          "offset": 21504,
+          "entropy": 1.5715
+        },
+        {
+          "offset": 21760,
+          "entropy": 1.6556
+        },
+        {
+          "offset": 22016,
+          "entropy": 1.7864
+        },
+        {
+          "offset": 22272,
+          "entropy": 1.7054
+        },
+        {
+          "offset": 22528,
+          "entropy": 1.9152
+        },
+        {
+          "offset": 22784,
+          "entropy": 1.9871
+        },
+        {
+          "offset": 23040,
+          "entropy": 2.057
+        },
+        {
+          "offset": 23296,
+          "entropy": 1.9715
+        },
+        {
+          "offset": 23552,
+          "entropy": 1.8617
+        },
+        {
+          "offset": 23808,
+          "entropy": 1.8219
+        },
+        {
+          "offset": 24064,
+          "entropy": 1.6189
+        },
+        {
+          "offset": 24320,
+          "entropy": 1.5143
+        },
+        {
+          "offset": 24576,
+          "entropy": 1.4969
+        },
+        {
+          "offset": 24832,
+          "entropy": 1.4079
+        },
+        {
+          "offset": 25088,
+          "entropy": 1.3276
+        },
+        {
+          "offset": 25344,
+          "entropy": 1.3842
+        },
+        {
+          "offset": 25600,
+          "entropy": 1.6937
+        },
+        {
+          "offset": 25856,
+          "entropy": 2.0111
+        },
+        {
+          "offset": 26112,
+          "entropy": 2.1974
+        },
+        {
+          "offset": 26368,
+          "entropy": 2.3676
+        },
+        {
+          "offset": 26624,
+          "entropy": 2.3372
+        },
+        {
+          "offset": 26880,
+          "entropy": 2.3672
+        },
+        {
+          "offset": 27136,
+          "entropy": 2.5487
+        },
+        {
+          "offset": 27392,
+          "entropy": 2.6219
+        },
+        {
+          "offset": 27648,
+          "entropy": 2.6592
+        },
+        {
+          "offset": 27904,
+          "entropy": 2.7575
+        },
+        {
+          "offset": 28160,
+          "entropy": 2.8024
+        },
+        {
+          "offset": 28416,
+          "entropy": 2.8239
+        },
+        {
+          "offset": 28672,
+          "entropy": 2.83
+        },
+        {
+          "offset": 28928,
+          "entropy": 2.8863
+        },
+        {
+          "offset": 29184,
+          "entropy": 2.9395
+        },
+        {
+          "offset": 29440,
+          "entropy": 2.9439
+        },
+        {
+          "offset": 29696,
+          "entropy": 2.9241
+        },
+        {
+          "offset": 29952,
+          "entropy": 2.8982
+        },
+        {
+          "offset": 30208,
+          "entropy": 2.8889
+        },
+        {
+          "offset": 30464,
+          "entropy": 2.9752
+        },
+        {
+          "offset": 30720,
+          "entropy": 2.9907
+        },
+        {
+          "offset": 30976,
+          "entropy": 3.0872
+        },
+        {
+          "offset": 31232,
+          "entropy": 3.052
+        },
+        {
+          "offset": 31488,
+          "entropy": 3.0066
+        },
+        {
+          "offset": 31744,
+          "entropy": 2.9603
+        },
+        {
+          "offset": 32000,
+          "entropy": 2.6719
+        },
+        {
+          "offset": 32256,
+          "entropy": 2.7633
+        },
+        {
+          "offset": 32512,
+          "entropy": 2.7817
+        },
+        {
+          "offset": 32768,
+          "entropy": 2.7218
+        },
+        {
+          "offset": 33024,
+          "entropy": 2.7448
+        },
+        {
+          "offset": 33280,
+          "entropy": 2.6333
+        },
+        {
+          "offset": 33536,
+          "entropy": 2.6891
+        },
+        {
+          "offset": 33792,
+          "entropy": 2.7301
+        },
+        {
+          "offset": 34048,
+          "entropy": 2.7347
+        },
+        {
+          "offset": 34304,
+          "entropy": 2.709
+        },
+        {
+          "offset": 34560,
+          "entropy": 2.7625
+        },
+        {
+          "offset": 34816,
+          "entropy": 2.7931
+        },
+        {
+          "offset": 35072,
+          "entropy": 2.7223
+        },
+        {
+          "offset": 35328,
+          "entropy": 2.693
+        },
+        {
+          "offset": 35584,
+          "entropy": 2.5337
+        },
+        {
+          "offset": 35840,
+          "entropy": 2.3273
+        },
+        {
+          "offset": 36096,
+          "entropy": 2.2018
+        },
+        {
+          "offset": 36352,
+          "entropy": 2.1164
+        },
+        {
+          "offset": 36608,
+          "entropy": 2.0628
+        },
+        {
+          "offset": 36864,
+          "entropy": 2.1533
+        },
+        {
+          "offset": 37120,
+          "entropy": 2.1475
+        },
+        {
+          "offset": 37376,
+          "entropy": 2.3219
+        },
+        {
+          "offset": 37632,
+          "entropy": 2.3171
+        },
+        {
+          "offset": 37888,
+          "entropy": 2.4329
+        },
+        {
+          "offset": 38144,
+          "entropy": 2.4226
+        },
+        {
+          "offset": 38400,
+          "entropy": 2.4087
+        },
+        {
+          "offset": 38656,
+          "entropy": 2.4761
+        },
+        {
+          "offset": 38912,
+          "entropy": 2.4499
+        },
+        {
+          "offset": 39168,
+          "entropy": 2.4853
+        },
+        {
+          "offset": 39424,
+          "entropy": 2.4128
+        },
+        {
+          "offset": 39680,
+          "entropy": 2.3083
+        },
+        {
+          "offset": 39936,
+          "entropy": 2.0302
+        },
+        {
+          "offset": 40192,
+          "entropy": 1.9638
+        },
+        {
+          "offset": 40448,
+          "entropy": 1.6808
+        },
+        {
+          "offset": 40704,
+          "entropy": 1.5392
+        },
+        {
+          "offset": 40960,
+          "entropy": 1.4618
+        },
+        {
+          "offset": 41216,
+          "entropy": 1.2997
+        },
+        {
+          "offset": 41472,
+          "entropy": 1.1002
+        },
+        {
+          "offset": 41728,
+          "entropy": 1.0513
+        },
+        {
+          "offset": 41984,
+          "entropy": 1.1319
+        },
+        {
+          "offset": 42240,
+          "entropy": 1.1661
+        },
+        {
+          "offset": 42496,
+          "entropy": 1.2474
+        },
+        {
+          "offset": 42752,
+          "entropy": 1.1958
+        },
+        {
+          "offset": 43008,
+          "entropy": 1.2445
+        },
+        {
+          "offset": 43264,
+          "entropy": 1.302
+        },
+        {
+          "offset": 43520,
+          "entropy": 1.3476
+        },
+        {
+          "offset": 43776,
+          "entropy": 1.4492
+        },
+        {
+          "offset": 44032,
+          "entropy": 1.4104
+        },
+        {
+          "offset": 44288,
+          "entropy": 1.4195
+        },
+        {
+          "offset": 44544,
+          "entropy": 1.5456
+        },
+        {
+          "offset": 44800,
+          "entropy": 1.5599
+        },
+        {
+          "offset": 45056,
+          "entropy": 1.4537
+        },
+        {
+          "offset": 45312,
+          "entropy": 1.5225
+        },
+        {
+          "offset": 45568,
+          "entropy": 1.4974
+        },
+        {
+          "offset": 45824,
+          "entropy": 1.3896
+        },
+        {
+          "offset": 46080,
+          "entropy": 1.3867
+        },
+        {
+          "offset": 46336,
+          "entropy": 1.3507
+        },
+        {
+          "offset": 46592,
+          "entropy": 1.2601
+        },
+        {
+          "offset": 46848,
+          "entropy": 1.2553
+        },
+        {
+          "offset": 47104,
+          "entropy": 1.1549
+        },
+        {
+          "offset": 47360,
+          "entropy": 1.109
+        },
+        {
+          "offset": 47616,
+          "entropy": 1.0542
+        },
+        {
+          "offset": 47872,
+          "entropy": 1.0542
+        },
+        {
+          "offset": 48128,
+          "entropy": 1.0777
+        },
+        {
+          "offset": 48384,
+          "entropy": 1.1266
+        },
+        {
+          "offset": 48640,
+          "entropy": 1.0934
+        },
+        {
+          "offset": 48896,
+          "entropy": 1.1344
+        },
+        {
+          "offset": 49152,
+          "entropy": 1.1451
+        },
+        {
+          "offset": 49408,
+          "entropy": 1.1549
+        },
+        {
+          "offset": 49664,
+          "entropy": 1.1109
+        },
+        {
+          "offset": 49920,
+          "entropy": 1.1451
+        },
+        {
+          "offset": 50176,
+          "entropy": 1.1012
+        },
+        {
+          "offset": 50432,
+          "entropy": 1.023
+        },
+        {
+          "offset": 50688,
+          "entropy": 1.0934
+        },
+        {
+          "offset": 50944,
+          "entropy": 0.9662
+        },
+        {
+          "offset": 51200,
+          "entropy": 0.8888
+        },
+        {
+          "offset": 51456,
+          "entropy": 0.7591
+        },
+        {
+          "offset": 51712,
+          "entropy": 0.5531
+        },
+        {
+          "offset": 51968,
+          "entropy": 0.3599
+        },
+        {
+          "offset": 52224,
+          "entropy": 0.3224
+        },
+        {
+          "offset": 52480,
+          "entropy": 0.2498
+        },
+        {
+          "offset": 52736,
+          "entropy": 0.1474
+        },
+        {
+          "offset": 52992,
+          "entropy": 0.0737
+        },
+        {
+          "offset": 53248,
+          "entropy": -0.0
+        },
+        {
+          "offset": 53504,
+          "entropy": -0.0
+        },
+        {
+          "offset": 53760,
+          "entropy": -0.0
+        },
+        {
+          "offset": 54016,
+          "entropy": -0.0
+        },
+        {
+          "offset": 54272,
+          "entropy": -0.0
+        },
+        {
+          "offset": 54528,
+          "entropy": -0.0
+        },
+        {
+          "offset": 54784,
+          "entropy": -0.0
+        },
+        {
+          "offset": 55040,
+          "entropy": -0.0
+        },
+        {
+          "offset": 55296,
+          "entropy": -0.0
+        },
+        {
+          "offset": 55552,
+          "entropy": -0.0
+        },
+        {
+          "offset": 55808,
+          "entropy": -0.0
+        },
+        {
+          "offset": 56064,
+          "entropy": -0.0
+        },
+        {
+          "offset": 56320,
+          "entropy": -0.0
+        },
+        {
+          "offset": 56576,
+          "entropy": -0.0
+        },
+        {
+          "offset": 56832,
+          "entropy": -0.0
+        },
+        {
+          "offset": 57088,
+          "entropy": -0.0
+        },
+        {
+          "offset": 57344,
+          "entropy": -0.0
+        },
+        {
+          "offset": 57600,
+          "entropy": -0.0
+        },
+        {
+          "offset": 57856,
+          "entropy": -0.0
+        },
+        {
+          "offset": 58112,
+          "entropy": -0.0
+        },
+        {
+          "offset": 58368,
+          "entropy": -0.0
+        },
+        {
+          "offset": 58624,
+          "entropy": -0.0
+        },
+        {
+          "offset": 58880,
+          "entropy": -0.0
+        },
+        {
+          "offset": 59136,
+          "entropy": -0.0
+        },
+        {
+          "offset": 59392,
+          "entropy": -0.0
+        },
+        {
+          "offset": 59648,
+          "entropy": -0.0
+        },
+        {
+          "offset": 59904,
+          "entropy": -0.0
+        },
+        {
+          "offset": 60160,
+          "entropy": -0.0
+        },
+        {
+          "offset": 60416,
+          "entropy": -0.0
+        },
+        {
+          "offset": 60672,
+          "entropy": -0.0
+        },
+        {
+          "offset": 60928,
+          "entropy": -0.0
+        },
+        {
+          "offset": 61184,
+          "entropy": -0.0
+        },
+        {
+          "offset": 61440,
+          "entropy": -0.0
+        },
+        {
+          "offset": 61696,
+          "entropy": -0.0
+        },
+        {
+          "offset": 61952,
+          "entropy": -0.0
+        },
+        {
+          "offset": 62208,
+          "entropy": -0.0
+        },
+        {
+          "offset": 62464,
+          "entropy": -0.0
+        },
+        {
+          "offset": 62720,
+          "entropy": -0.0
+        },
+        {
+          "offset": 62976,
+          "entropy": -0.0
+        },
+        {
+          "offset": 63232,
+          "entropy": -0.0
+        },
+        {
+          "offset": 63488,
+          "entropy": -0.0
+        },
+        {
+          "offset": 63744,
+          "entropy": -0.0
+        },
+        {
+          "offset": 64000,
+          "entropy": -0.0
+        },
+        {
+          "offset": 64256,
+          "entropy": -0.0
+        },
+        {
+          "offset": 64512,
+          "entropy": -0.0
+        },
+        {
+          "offset": 64768,
+          "entropy": -0.0
+        },
+        {
+          "offset": 65024,
+          "entropy": -0.0
+        },
+        {
+          "offset": 65280,
+          "entropy": -0.0
+        },
+        {
+          "offset": 65536,
+          "entropy": 5.9204
+        },
+        {
+          "offset": 65792,
+          "entropy": 5.9367
+        },
+        {
+          "offset": 66048,
+          "entropy": 5.9234
+        },
+        {
+          "offset": 66304,
+          "entropy": 5.9999
+        },
+        {
+          "offset": 66560,
+          "entropy": 2.8238
+        },
+        {
+          "offset": 66816,
+          "entropy": 1.2853
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "common_prefix": 16,
+    "common_suffix": 5,
+    "different_bytes": 66437,
+    "difference_windows": [
+      [
+        16,
+        19527
+      ],
+      [
+        19529,
+        19774
+      ],
+      [
+        19776,
+        19781
+      ],
+      [
+        19783,
+        20042
+      ],
+      [
+        20044,
+        20558
+      ],
+      [
+        20560,
+        20794
+      ],
+      [
+        20796,
+        20813
+      ],
+      [
+        20815,
+        21049
+      ],
+      [
+        21051,
+        21069
+      ],
+      [
+        21071,
+        21304
+      ],
+      [
+        21306,
+        21560
+      ],
+      [
+        21562,
+        21851
+      ],
+      [
+        21853,
+        22109
+      ],
+      [
+        22111,
+        22350
+      ],
+      [
+        22352,
+        22840
+      ],
+      [
+        22842,
+        23096
+      ],
+      [
+        23098,
+        23119
+      ],
+      [
+        23121,
+        23352
+      ],
+      [
+        23354,
+        23609
+      ],
+      [
+        23611,
+        23630
+      ],
+      [
+        23632,
+        23866
+      ],
+      [
+        23868,
+        24123
+      ],
+      [
+        24125,
+        26949
+      ],
+      [
+        26951,
+        26957
+      ],
+      [
+        26959,
+        27523
+      ],
+      [
+        27525,
+        28024
+      ],
+      [
+        28026,
+        28229
+      ],
+      [
+        28231,
+        28280
+      ],
+      [
+        28282,
+        28550
+      ],
+      [
+        28552,
+        28796
+      ],
+      [
+        28798,
+        29574
+      ],
+      [
+        29576,
+        30084
+      ],
+      [
+        30086,
+        31777
+      ],
+      [
+        31779,
+        32578
+      ],
+      [
+        32580,
+        32826
+      ],
+      [
+        32828,
+        33859
+      ],
+      [
+        33861,
+        34114
+      ],
+      [
+        34116,
+        34624
+      ],
+      [
+        34626,
+        34878
+      ],
+      [
+        34880,
+        35200
+      ],
+      [
+        35202,
+        35420
+      ],
+      [
+        35422,
+        35968
+      ],
+      [
+        35970,
+        36224
+      ],
+      [
+        36226,
+        38182
+      ],
+      [
+        38184,
+        38476
+      ],
+      [
+        38478,
+        38751
+      ],
+      [
+        38753,
+        38990
+      ],
+      [
+        38992,
+        40231
+      ],
+      [
+        40233,
+        40500
+      ],
+      [
+        40502,
+        40786
+      ],
+      [
+        40788,
+        42059
+      ],
+      [
+        42061,
+        44122
+      ],
+      [
+        44124,
+        44633
+      ],
+      [
+        44635,
+        44644
+      ],
+      [
+        44646,
+        45400
+      ],
+      [
+        45402,
+        45912
+      ],
+      [
+        45914,
+        46942
+      ],
+      [
+        46944,
+        47176
+      ],
+      [
+        47178,
+        48707
+      ],
+      [
+        48709,
+        48962
+      ],
+      [
+        48964,
+        50015
+      ],
+      [
+        50017,
+        50241
+      ],
+      [
+        50243,
+        50488
+      ],
+      [
+        50490,
+        50527
+      ],
+      [
+        50529,
+        65551
+      ],
+      [
+        65568,
+        65568
+      ],
+      [
+        65571,
+        65586
+      ],
+      [
+        65588,
+        65597
+      ],
+      [
+        65599,
+        65600
+      ],
+      [
+        65603,
+        65620
+      ],
+      [
+        65622,
+        65624
+      ],
+      [
+        65626,
+        65636
+      ],
+      [
+        65638,
+        65679
+      ],
+      [
+        65681,
+        65718
+      ],
+      [
+        65720,
+        65724
+      ],
+      [
+        65727,
+        65757
+      ],
+      [
+        65759,
+        65764
+      ],
+      [
+        65766,
+        65772
+      ],
+      [
+        65774,
+        65817
+      ],
+      [
+        65819,
+        65836
+      ],
+      [
+        65838,
+        65839
+      ],
+      [
+        65843,
+        65856
+      ],
+      [
+        65858,
+        65905
+      ],
+      [
+        65907,
+        65937
+      ],
+      [
+        65939,
+        65964
+      ],
+      [
+        65968,
+        66004
+      ],
+      [
+        66006,
+        66020
+      ],
+      [
+        66023,
+        66072
+      ],
+      [
+        66074,
+        66084
+      ],
+      [
+        66086,
+        66111
+      ],
+      [
+        66113,
+        66123
+      ],
+      [
+        66125,
+        66126
+      ],
+      [
+        66128,
+        66128
+      ],
+      [
+        66130,
+        66139
+      ],
+      [
+        66141,
+        66141
+      ],
+      [
+        66143,
+        66156
+      ],
+      [
+        66158,
+        66196
+      ],
+      [
+        66198,
+        66267
+      ],
+      [
+        66269,
+        66272
+      ],
+      [
+        66274,
+        66275
+      ],
+      [
+        66277,
+        66283
+      ],
+      [
+        66287,
+        66325
+      ],
+      [
+        66327,
+        66352
+      ],
+      [
+        66355,
+        66397
+      ],
+      [
+        66399,
+        66412
+      ],
+      [
+        66414,
+        66432
+      ],
+      [
+        66434,
+        66460
+      ],
+      [
+        66462,
+        66472
+      ],
+      [
+        66474,
+        66476
+      ],
+      [
+        66478,
+        66516
+      ],
+      [
+        66518,
+        66520
+      ],
+      [
+        66522,
+        66548
+      ],
+      [
+        66551,
+        66568
+      ],
+      [
+        66570,
+        66591
+      ],
+      [
+        66871,
+        66871
+      ]
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "pass": 69,
+  "source_blocks": 3159,
+  "missing_files": 0,
+  "resource_family_tables": 36,
+  "unique_resources": 36,
+  "orders": [
+    "RGBA",
+    "BGRA",
+    "ARGB",
+    "ABGR"
+  ],
+  "tail_values": [
+    "69000100f00090000000000000000000"
+  ],
+  "rows": [
+    {
+      "name": "pl01",
+      "family": "V2CP_0",
+      "blocks": 101,
+      "variants": 2,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl02",
+      "family": "V2CP_0",
+      "blocks": 101,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl03",
+      "family": "V2CP_0",
+      "blocks": 101,
+      "variants": 4,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl04",
+      "family": "V2CP_0",
+      "blocks": 101,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl05",
+      "family": "V2CP_0",
+      "blocks": 101,
+      "variants": 4,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl06",
+      "family": "V2CP_0",
+      "blocks": 101,
+      "variants": 4,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl07",
+      "family": "V2CP_0",
+      "blocks": 101,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl08",
+      "family": "V2CP_0",
+      "blocks": 101,
+      "variants": 4,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl09",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 2,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl10",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 2,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl11",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 2,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl12",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl13",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl14",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl15",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl16",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 2,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl17",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl18",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl19",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl20",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl21",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl22",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl23",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl24",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl25",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl26",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl27",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl28",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl29",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl30",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl31",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl32",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl33",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl34",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl35",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 3,
+      "tail": "69000100f00090000000000000000000"
+    },
+    {
+      "name": "pl36",
+      "family": "V2CP_0",
+      "blocks": 77,
+      "variants": 1,
+      "tail": "69000100f00090000000000000000000"
+    }
+  ]
+}

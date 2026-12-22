@@ -1,0 +1,581 @@
+{
+  "files": [
+    {
+      "file": "V2CP_D_A.ssh",
+      "decoded_size": 212160,
+      "decoded_sha256": "5cd1913506cd47e8704af4d44ddd3a25e22f5ff6d696da775462bfd0412bab41",
+      "directory_count": 11,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 67056,
+          "end": 68464,
+          "size": 1408,
+          "sha256": "ff8952112fcd73a901b63086bad9666071d775057bfcb5e4253671af57a61a91",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl02",
+          "offset": 68464,
+          "end": 69872,
+          "size": 1408,
+          "sha256": "331cbce960f50d126b647c187406e9e671ccb3d8784147827a115a82164cf4e7",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl03",
+          "offset": 69872,
+          "end": 71280,
+          "size": 1408,
+          "sha256": "cba3cbeb12e2318448031d2200593cbe11cf511cca44db15c8addc51f8678a53",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl04",
+          "offset": 71280,
+          "end": 72688,
+          "size": 1408,
+          "sha256": "de7ea2b9a9eb30e3bfe39dd5f4007bd9c1bf1262d77028b3da25a7511d1746e8",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl05",
+          "offset": 72688,
+          "end": 74096,
+          "size": 1408,
+          "sha256": "35574e2ce3cb3aa5bb957d8b3468c897a9f269b1dd8477e14b43b5dc8c10f445",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl06",
+          "offset": 74096,
+          "end": 75504,
+          "size": 1408,
+          "sha256": "883df65a1cadd13b364c65ccbf838bb5a724eafe1164ad558510cb84c801c91b",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl07",
+          "offset": 75504,
+          "end": 76912,
+          "size": 1408,
+          "sha256": "ba799bd49ea1b9660604bb9b8b034e57b4c7426e58d8b83ce0366568a83a69ce",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl08",
+          "offset": 76912,
+          "end": 78320,
+          "size": 1408,
+          "sha256": "2507ede59dce910150fbd2c47c86dba09834642d3263a36c9dc6353bac59242f",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "br01",
+          "offset": 78320,
+          "end": 145264,
+          "size": 66944,
+          "sha256": "5e14959050c54c254e358827c28ea44e70af7ae99eb71f005d6f4184463d29d6",
+          "signature": "02 10 00 01 00 01 00 01 00 00 00 00 00 00 00 00"
+        },
+        {
+          "name": "br02",
+          "offset": 145264,
+          "end": 1398035013,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "end": 212160,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        }
+      ]
+    },
+    {
+      "file": "V2CP_D_B.ssh",
+      "decoded_size": 212160,
+      "decoded_sha256": "5cd1913506cd47e8704af4d44ddd3a25e22f5ff6d696da775462bfd0412bab41",
+      "directory_count": 11,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 67056,
+          "end": 68464,
+          "size": 1408,
+          "sha256": "ff8952112fcd73a901b63086bad9666071d775057bfcb5e4253671af57a61a91",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl02",
+          "offset": 68464,
+          "end": 69872,
+          "size": 1408,
+          "sha256": "331cbce960f50d126b647c187406e9e671ccb3d8784147827a115a82164cf4e7",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl03",
+          "offset": 69872,
+          "end": 71280,
+          "size": 1408,
+          "sha256": "cba3cbeb12e2318448031d2200593cbe11cf511cca44db15c8addc51f8678a53",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl04",
+          "offset": 71280,
+          "end": 72688,
+          "size": 1408,
+          "sha256": "de7ea2b9a9eb30e3bfe39dd5f4007bd9c1bf1262d77028b3da25a7511d1746e8",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl05",
+          "offset": 72688,
+          "end": 74096,
+          "size": 1408,
+          "sha256": "35574e2ce3cb3aa5bb957d8b3468c897a9f269b1dd8477e14b43b5dc8c10f445",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl06",
+          "offset": 74096,
+          "end": 75504,
+          "size": 1408,
+          "sha256": "883df65a1cadd13b364c65ccbf838bb5a724eafe1164ad558510cb84c801c91b",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl07",
+          "offset": 75504,
+          "end": 76912,
+          "size": 1408,
+          "sha256": "ba799bd49ea1b9660604bb9b8b034e57b4c7426e58d8b83ce0366568a83a69ce",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl08",
+          "offset": 76912,
+          "end": 78320,
+          "size": 1408,
+          "sha256": "2507ede59dce910150fbd2c47c86dba09834642d3263a36c9dc6353bac59242f",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "br01",
+          "offset": 78320,
+          "end": 145264,
+          "size": 66944,
+          "sha256": "5e14959050c54c254e358827c28ea44e70af7ae99eb71f005d6f4184463d29d6",
+          "signature": "02 10 00 01 00 01 00 01 00 00 00 00 00 00 00 00"
+        },
+        {
+          "name": "br02",
+          "offset": 145264,
+          "end": 1398035013,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "end": 212160,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        }
+      ]
+    },
+    {
+      "file": "V2CP_D_C.ssh",
+      "decoded_size": 212160,
+      "decoded_sha256": "4d91406dcdd4ee95aaba07d3f2cbe717779de8d3a94fce1efe6569ec84b462fa",
+      "directory_count": 11,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 67056,
+          "end": 68464,
+          "size": 1408,
+          "sha256": "ff8952112fcd73a901b63086bad9666071d775057bfcb5e4253671af57a61a91",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl02",
+          "offset": 68464,
+          "end": 69872,
+          "size": 1408,
+          "sha256": "331cbce960f50d126b647c187406e9e671ccb3d8784147827a115a82164cf4e7",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl03",
+          "offset": 69872,
+          "end": 71280,
+          "size": 1408,
+          "sha256": "cba3cbeb12e2318448031d2200593cbe11cf511cca44db15c8addc51f8678a53",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl04",
+          "offset": 71280,
+          "end": 72688,
+          "size": 1408,
+          "sha256": "de7ea2b9a9eb30e3bfe39dd5f4007bd9c1bf1262d77028b3da25a7511d1746e8",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl05",
+          "offset": 72688,
+          "end": 74096,
+          "size": 1408,
+          "sha256": "35574e2ce3cb3aa5bb957d8b3468c897a9f269b1dd8477e14b43b5dc8c10f445",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl06",
+          "offset": 74096,
+          "end": 75504,
+          "size": 1408,
+          "sha256": "883df65a1cadd13b364c65ccbf838bb5a724eafe1164ad558510cb84c801c91b",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl07",
+          "offset": 75504,
+          "end": 76912,
+          "size": 1408,
+          "sha256": "ba799bd49ea1b9660604bb9b8b034e57b4c7426e58d8b83ce0366568a83a69ce",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl08",
+          "offset": 76912,
+          "end": 78320,
+          "size": 1408,
+          "sha256": "2507ede59dce910150fbd2c47c86dba09834642d3263a36c9dc6353bac59242f",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "br01",
+          "offset": 78320,
+          "end": 145264,
+          "size": 66944,
+          "sha256": "5e14959050c54c254e358827c28ea44e70af7ae99eb71f005d6f4184463d29d6",
+          "signature": "02 10 00 01 00 01 00 01 00 00 00 00 00 00 00 00"
+        },
+        {
+          "name": "br02",
+          "offset": 145264,
+          "end": 1398035013,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "end": 212160,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        }
+      ]
+    },
+    {
+      "file": "V2CP_D_D.ssh",
+      "decoded_size": 212160,
+      "decoded_sha256": "4d91406dcdd4ee95aaba07d3f2cbe717779de8d3a94fce1efe6569ec84b462fa",
+      "directory_count": 11,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 67056,
+          "end": 68464,
+          "size": 1408,
+          "sha256": "ff8952112fcd73a901b63086bad9666071d775057bfcb5e4253671af57a61a91",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl02",
+          "offset": 68464,
+          "end": 69872,
+          "size": 1408,
+          "sha256": "331cbce960f50d126b647c187406e9e671ccb3d8784147827a115a82164cf4e7",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl03",
+          "offset": 69872,
+          "end": 71280,
+          "size": 1408,
+          "sha256": "cba3cbeb12e2318448031d2200593cbe11cf511cca44db15c8addc51f8678a53",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl04",
+          "offset": 71280,
+          "end": 72688,
+          "size": 1408,
+          "sha256": "de7ea2b9a9eb30e3bfe39dd5f4007bd9c1bf1262d77028b3da25a7511d1746e8",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl05",
+          "offset": 72688,
+          "end": 74096,
+          "size": 1408,
+          "sha256": "35574e2ce3cb3aa5bb957d8b3468c897a9f269b1dd8477e14b43b5dc8c10f445",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl06",
+          "offset": 74096,
+          "end": 75504,
+          "size": 1408,
+          "sha256": "883df65a1cadd13b364c65ccbf838bb5a724eafe1164ad558510cb84c801c91b",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl07",
+          "offset": 75504,
+          "end": 76912,
+          "size": 1408,
+          "sha256": "ba799bd49ea1b9660604bb9b8b034e57b4c7426e58d8b83ce0366568a83a69ce",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl08",
+          "offset": 76912,
+          "end": 78320,
+          "size": 1408,
+          "sha256": "2507ede59dce910150fbd2c47c86dba09834642d3263a36c9dc6353bac59242f",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "br01",
+          "offset": 78320,
+          "end": 145264,
+          "size": 66944,
+          "sha256": "5e14959050c54c254e358827c28ea44e70af7ae99eb71f005d6f4184463d29d6",
+          "signature": "02 10 00 01 00 01 00 01 00 00 00 00 00 00 00 00"
+        },
+        {
+          "name": "br02",
+          "offset": 145264,
+          "end": 1398035013,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "end": 212160,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        }
+      ]
+    },
+    {
+      "file": "V2CP_D_E.ssh",
+      "decoded_size": 212160,
+      "decoded_sha256": "4d91406dcdd4ee95aaba07d3f2cbe717779de8d3a94fce1efe6569ec84b462fa",
+      "directory_count": 11,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 67056,
+          "end": 68464,
+          "size": 1408,
+          "sha256": "ff8952112fcd73a901b63086bad9666071d775057bfcb5e4253671af57a61a91",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl02",
+          "offset": 68464,
+          "end": 69872,
+          "size": 1408,
+          "sha256": "331cbce960f50d126b647c187406e9e671ccb3d8784147827a115a82164cf4e7",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl03",
+          "offset": 69872,
+          "end": 71280,
+          "size": 1408,
+          "sha256": "cba3cbeb12e2318448031d2200593cbe11cf511cca44db15c8addc51f8678a53",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl04",
+          "offset": 71280,
+          "end": 72688,
+          "size": 1408,
+          "sha256": "de7ea2b9a9eb30e3bfe39dd5f4007bd9c1bf1262d77028b3da25a7511d1746e8",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl05",
+          "offset": 72688,
+          "end": 74096,
+          "size": 1408,
+          "sha256": "35574e2ce3cb3aa5bb957d8b3468c897a9f269b1dd8477e14b43b5dc8c10f445",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl06",
+          "offset": 74096,
+          "end": 75504,
+          "size": 1408,
+          "sha256": "883df65a1cadd13b364c65ccbf838bb5a724eafe1164ad558510cb84c801c91b",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl07",
+          "offset": 75504,
+          "end": 76912,
+          "size": 1408,
+          "sha256": "ba799bd49ea1b9660604bb9b8b034e57b4c7426e58d8b83ce0366568a83a69ce",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl08",
+          "offset": 76912,
+          "end": 78320,
+          "size": 1408,
+          "sha256": "2507ede59dce910150fbd2c47c86dba09834642d3263a36c9dc6353bac59242f",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "br01",
+          "offset": 78320,
+          "end": 145264,
+          "size": 66944,
+          "sha256": "5e14959050c54c254e358827c28ea44e70af7ae99eb71f005d6f4184463d29d6",
+          "signature": "02 10 00 01 00 01 00 01 00 00 00 00 00 00 00 00"
+        },
+        {
+          "name": "br02",
+          "offset": 145264,
+          "end": 1398035013,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "end": 212160,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        }
+      ]
+    },
+    {
+      "file": "V2CP_D_F.ssh",
+      "decoded_size": 212160,
+      "decoded_sha256": "37ff3a9ee563bbfc1455ad9fa358f1477d1c72bed1f07eca8360ff5d8c402913",
+      "directory_count": 11,
+      "entries": [
+        {
+          "name": "pl01",
+          "offset": 67056,
+          "end": 68464,
+          "size": 1408,
+          "sha256": "ff8952112fcd73a901b63086bad9666071d775057bfcb5e4253671af57a61a91",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl02",
+          "offset": 68464,
+          "end": 69872,
+          "size": 1408,
+          "sha256": "331cbce960f50d126b647c187406e9e671ccb3d8784147827a115a82164cf4e7",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl03",
+          "offset": 69872,
+          "end": 71280,
+          "size": 1408,
+          "sha256": "cba3cbeb12e2318448031d2200593cbe11cf511cca44db15c8addc51f8678a53",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl04",
+          "offset": 71280,
+          "end": 72688,
+          "size": 1408,
+          "sha256": "de7ea2b9a9eb30e3bfe39dd5f4007bd9c1bf1262d77028b3da25a7511d1746e8",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl05",
+          "offset": 72688,
+          "end": 74096,
+          "size": 1408,
+          "sha256": "35574e2ce3cb3aa5bb957d8b3468c897a9f269b1dd8477e14b43b5dc8c10f445",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl06",
+          "offset": 74096,
+          "end": 75504,
+          "size": 1408,
+          "sha256": "883df65a1cadd13b364c65ccbf838bb5a724eafe1164ad558510cb84c801c91b",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl07",
+          "offset": 75504,
+          "end": 76912,
+          "size": 1408,
+          "sha256": "ba799bd49ea1b9660604bb9b8b034e57b4c7426e58d8b83ce0366568a83a69ce",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "pl08",
+          "offset": 76912,
+          "end": 78320,
+          "size": 1408,
+          "sha256": "2507ede59dce910150fbd2c47c86dba09834642d3263a36c9dc6353bac59242f",
+          "signature": "21 10 04 00 00 01 01 00 00 01 00 00 00 20 00 00"
+        },
+        {
+          "name": "br01",
+          "offset": 78320,
+          "end": 145264,
+          "size": 66944,
+          "sha256": "5e14959050c54c254e358827c28ea44e70af7ae99eb71f005d6f4184463d29d6",
+          "signature": "02 10 00 01 00 01 00 01 00 00 00 00 00 00 00 00"
+        },
+        {
+          "name": "br02",
+          "offset": 145264,
+          "end": 1398035013,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        },
+        {
+          "name": "Buy ",
+          "offset": 1398035013,
+          "end": 212160,
+          "size": 0,
+          "sha256": null,
+          "signature": ""
+        }
+      ]
+    }
+  ],
+  "note": "Directory entries parsed for structural comparison; offsets and sizes require validation."
+}
