@@ -18,5 +18,7 @@ jobs:
           curl -L --fail --retry 3 -o godot.zip https://github.com/godotengine/godot/releases/download/4.4.1-stable/Godot_v4.4.1-stable_linux.x86_64.zip
           unzip -q godot.zip
           sudo install -m 0755 Godot_v4.4.1-stable_linux.x86_64 /usr/local/bin/godot
-      - name: Import and parse project
+      - name: Import project and parse scripts
         run: godot --headless --editor --path . --quit
+      - name: Launch main scene headlessly
+        run: godot --headless --path . --quit-after 5
