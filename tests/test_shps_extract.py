@@ -13,7 +13,7 @@ from tools.shps_extract import (
 
 def make_shps() -> bytes:
     # Two PL records; the first models the validated EAGL trailer at +0x420.
-    data = bytearray(48 + 1408)
+    data = bytearray(40 + 1408 + 1408)
     data[:4] = b"G359"
     struct.pack_into("<II", data, 4, len(data), 2)
     data[24:28] = b"pl01"
