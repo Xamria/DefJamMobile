@@ -163,7 +163,8 @@ def _copy_and_hash(source: Path, entry: ArchiveEntry, destination: Path) -> str:
 def import_profile(source_root: Path, output_root: Path, profile: str,
                    dry_run: bool = False) -> dict:
     archives = PROFILES[profile]
-    output_root.mkdir(parents=True, exist_ok=True)
+    if not dry_run:
+        output_root.mkdir(parents=True, exist_ok=True)
     manifest = {
         "schema": 1,
         "profile": profile,
