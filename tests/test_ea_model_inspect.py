@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 from tools.ea_model_inspect import ModelFormatError, inspect_model, parse_elf_object
+from tools.resource_import import read_archive_index
 
 
 def _literal_refpack(data: bytes) -> bytes:
@@ -111,6 +112,31 @@ class EAModelInspectTests(unittest.TestCase):
             self.assertEqual(saved["summary"]["model_count"], 1)
             self.assertEqual((output / "model.elf").read_bytes(), elf)
             self.assertEqual((output / "model_data.bin").read_bytes(), bytes(range(16)))
+
+    def test_inspects_real_v2cm_character_model_when_assets_are_available(self):
+        repository_root = Path(__file__).resolve().parents[1]
+        archive = (
+            repository_root
+            / "game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV"
+        )
+        if not archive.is_file():
+            self.skipTest("V2CM.VIV is not included in this checkout")
+        _, entries = read_archive_index(archive)
+        entry = next(item for item in entries if item.name == "V2CM_B1_01A.o")
+        with archive.open("rb") as stream:
+            stream.seek(entry.offset)
+            compressed = stream.read(entry.size)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "V2CM_B1_01A.o"
+            source.write_bytes(compressed)
+            manifest = inspect_model(source, root / "model")
+            summary = manifest["summary"]
+            self.assertGreater(summary["bone_count"], 0)
+            self.assertEqual(summary["skeleton_count"], 1)
+            self.assertEqual(summary["model_count"], 1)
+            self.assertGreater(summary["texture_shape_count"], 0)
+            self.assertGreater(summary["microcode_count"], 0)
 
     def test_rejects_non_mips_object(self):
         elf = bytearray(_make_elf())
