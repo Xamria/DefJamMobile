@@ -24,6 +24,13 @@ jobs:
             scripts
             native
           sparse-checkout-cone-mode: true
+      - name: Build Linux editor GDExtension
+        shell: bash
+        run: |
+          python3 -m pip install --user scons
+          git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp
+          export PATH="$HOME/.local/bin:$PATH"
+          scons platform=linux target=template_debug arch=x86_64
       - name: Install Godot 4.8
         shell: bash
         run: |
