@@ -1,0 +1,796 @@
+
+===========================================================================
+al01: instances=195 lengths={384: 7, 288: 172, 320: 4, 400: 4, 368: 1, 304: 1, 352: 4, 336: 2} unique_hashes=20
+NONZERO SPANS:
+  0xf0..0xf2 len=2
+    HEX: 7c10
+    TXT: |.
+  0xf4..0xf5 len=1
+    HEX: 01
+    TXT: .
+  0xf8..0xf9 len=1
+    HEX: 6e
+    TXT: n
+  0xfc..0xfd len=1
+    HEX: 20
+    TXT:  
+  0x100..0x102 len=2
+    HEX: 7010
+    TXT: p.
+  0x104..0x108 len=4
+    HEX: 616c3031
+    TXT: al01
+  0x110..0x111 len=1
+    HEX: 6f
+    TXT: o
+  0x114..0x115 len=1
+    HEX: 04
+    TXT: .
+  0x118..0x11b len=3
+    HEX: 612c63
+    TXT: a,c
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=007c1000 LE=1080320 BE=8130560
+  0xf3 bytes=00010000 LE=256 BE=65536
+  0xf7 bytes=006e0000 LE=28160 BE=7208960
+  0xfb bytes=00200000 LE=8192 BE=2097152
+  0xff bytes=00701000 LE=1077248 BE=7344128
+  0x103 bytes=00616c30 LE=812409088 BE=6384688
+  0x107 bytes=31000000 LE=49 BE=822083584
+  0x10f bytes=006f0000 LE=28416 BE=7274496
+  0x113 bytes=00040000 LE=1024 BE=262144
+  0x117 bytes=00612c63 LE=1663852800 BE=6368355
+VARYING BYTE OFFSETS:
+  0xf8: {68: 15, 124: 1, 106: 1, 122: 1, 70: 1, 76: 1, 134: 1, 132: 2, 110: 111, 114: 56, 116: 2}
+  0xfc: {40: 1, 32: 98, 30: 9, 34: 56, 28: 2, 26: 4}
+  0x118: {100: 26, 97: 169}
+
+===========================================================================
+pl01: instances=101 lengths={352: 101} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3031
+    TXT: pl01
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=31000000 LE=49 BE=822083584
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl02: instances=101 lengths={352: 101} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3032
+    TXT: pl02
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=32000000 LE=50 BE=838860800
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl03: instances=101 lengths={352: 101} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3033
+    TXT: pl03
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=33000000 LE=51 BE=855638016
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl04: instances=101 lengths={352: 101} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3034
+    TXT: pl04
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=34000000 LE=52 BE=872415232
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl05: instances=101 lengths={352: 101} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3035
+    TXT: pl05
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=35000000 LE=53 BE=889192448
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl06: instances=101 lengths={352: 101} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3036
+    TXT: pl06
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=36000000 LE=54 BE=905969664
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl07: instances=101 lengths={352: 101} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3037
+    TXT: pl07
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=37000000 LE=55 BE=922746880
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl08: instances=101 lengths={352: 77, 256: 24} unique_hashes=2
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3038
+    TXT: pl08
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=38000000 LE=56 BE=939524096
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl09: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3039
+    TXT: pl09
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c30 LE=812412928 BE=7367728
+  0xf7 bytes=39000000 LE=57 BE=956301312
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl10: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3130
+    TXT: pl10
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=30000000 LE=48 BE=805306368
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl11: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3131
+    TXT: pl11
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=31000000 LE=49 BE=822083584
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl12: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3132
+    TXT: pl12
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=32000000 LE=50 BE=838860800
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl13: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3133
+    TXT: pl13
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=33000000 LE=51 BE=855638016
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl14: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3134
+    TXT: pl14
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=34000000 LE=52 BE=872415232
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl15: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3135
+    TXT: pl15
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=35000000 LE=53 BE=889192448
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl16: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3136
+    TXT: pl16
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=36000000 LE=54 BE=905969664
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl17: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3137
+    TXT: pl17
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=37000000 LE=55 BE=922746880
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl18: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3138
+    TXT: pl18
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=38000000 LE=56 BE=939524096
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl19: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3139
+    TXT: pl19
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c31 LE=829190144 BE=7367729
+  0xf7 bytes=39000000 LE=57 BE=956301312
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl20: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3230
+    TXT: pl20
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=30000000 LE=48 BE=805306368
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl21: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3231
+    TXT: pl21
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=31000000 LE=49 BE=822083584
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl22: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3232
+    TXT: pl22
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=32000000 LE=50 BE=838860800
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl23: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3233
+    TXT: pl23
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=33000000 LE=51 BE=855638016
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl24: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3234
+    TXT: pl24
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=34000000 LE=52 BE=872415232
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl25: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3235
+    TXT: pl25
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=35000000 LE=53 BE=889192448
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl26: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3236
+    TXT: pl26
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=36000000 LE=54 BE=905969664
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl27: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3237
+    TXT: pl27
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=37000000 LE=55 BE=922746880
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl28: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3238
+    TXT: pl28
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=38000000 LE=56 BE=939524096
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl29: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3239
+    TXT: pl29
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c32 LE=845967360 BE=7367730
+  0xf7 bytes=39000000 LE=57 BE=956301312
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl30: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3330
+    TXT: pl30
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c33 LE=862744576 BE=7367731
+  0xf7 bytes=30000000 LE=48 BE=805306368
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl31: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3331
+    TXT: pl31
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c33 LE=862744576 BE=7367731
+  0xf7 bytes=31000000 LE=49 BE=822083584
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl32: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3332
+    TXT: pl32
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c33 LE=862744576 BE=7367731
+  0xf7 bytes=32000000 LE=50 BE=838860800
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl33: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3333
+    TXT: pl33
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c33 LE=862744576 BE=7367731
+  0xf7 bytes=33000000 LE=51 BE=855638016
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl34: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3334
+    TXT: pl34
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c33 LE=862744576 BE=7367731
+  0xf7 bytes=34000000 LE=52 BE=872415232
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl35: instances=77 lengths={352: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3335
+    TXT: pl35
+  0x100..0x108 len=8
+    HEX: 4275792045525453
+    TXT: Buy ERTS
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c33 LE=862744576 BE=7367731
+  0xf7 bytes=35000000 LE=53 BE=889192448
+  0xff bytes=00427579 LE=2037727744 BE=4355449
+  0x103 bytes=20455254 LE=1414677792 BE=541413972
+  0x107 bytes=53000000 LE=83 BE=1392508928
+VARYING BYTE OFFSETS:
+
+===========================================================================
+pl36: instances=77 lengths={256: 77} unique_hashes=1
+NONZERO SPANS:
+  0xf0..0xf1 len=1
+    HEX: 70
+    TXT: p
+  0xf4..0xf8 len=4
+    HEX: 706c3336
+    TXT: pl36
+32-BIT WORD CANDIDATES (LE / BE):
+  0xef bytes=00700000 LE=28672 BE=7340032
+  0xf3 bytes=00706c33 LE=862744576 BE=7367731
+  0xf7 bytes=36000000 LE=54 BE=905969664
+VARYING BYTE OFFSETS:

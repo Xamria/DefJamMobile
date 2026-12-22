@@ -1,0 +1,246 @@
+{
+  "total_blocks": 3159,
+  "records_with_trailer_hash": 3159,
+  "equation_failures": 0,
+  "errors": [],
+  "by_name": {
+    "pl01": {
+      "blocks": 101,
+      "trailer_352": 101,
+      "delta_352": 101,
+      "equation_ok": 101
+    },
+    "pl02": {
+      "blocks": 101,
+      "trailer_352": 101,
+      "delta_352": 101,
+      "equation_ok": 101
+    },
+    "pl03": {
+      "blocks": 101,
+      "trailer_352": 101,
+      "delta_352": 101,
+      "equation_ok": 101
+    },
+    "pl04": {
+      "blocks": 101,
+      "trailer_352": 101,
+      "delta_352": 101,
+      "equation_ok": 101
+    },
+    "pl05": {
+      "blocks": 101,
+      "trailer_352": 101,
+      "delta_352": 101,
+      "equation_ok": 101
+    },
+    "pl06": {
+      "blocks": 101,
+      "trailer_352": 101,
+      "delta_352": 101,
+      "equation_ok": 101
+    },
+    "pl07": {
+      "blocks": 101,
+      "trailer_352": 101,
+      "delta_352": 101,
+      "equation_ok": 101
+    },
+    "pl08": {
+      "blocks": 101,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 101,
+      "trailer_256": 24,
+      "delta_256": 24
+    },
+    "pl09": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl10": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl11": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl12": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl13": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl14": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl15": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl16": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl17": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl18": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl19": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl20": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl21": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl22": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl23": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl24": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl25": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl26": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl27": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl28": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl29": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl30": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl31": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl32": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl33": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl34": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl35": {
+      "blocks": 77,
+      "trailer_352": 77,
+      "delta_352": 77,
+      "equation_ok": 77
+    },
+    "pl36": {
+      "blocks": 77,
+      "trailer_256": 77,
+      "delta_256": 77,
+      "equation_ok": 77
+    },
+    "al01": {
+      "blocks": 195,
+      "trailer_384": 7,
+      "delta_384": 7,
+      "equation_ok": 195,
+      "trailer_288": 172,
+      "delta_288": 172,
+      "trailer_320": 4,
+      "delta_320": 4,
+      "trailer_400": 4,
+      "delta_400": 4,
+      "trailer_368": 1,
+      "delta_368": 1,
+      "trailer_304": 1,
+      "delta_304": 1,
+      "trailer_352": 4,
+      "delta_352": 4,
+      "trailer_336": 2,
+      "delta_336": 2
+    }
+  }
+}

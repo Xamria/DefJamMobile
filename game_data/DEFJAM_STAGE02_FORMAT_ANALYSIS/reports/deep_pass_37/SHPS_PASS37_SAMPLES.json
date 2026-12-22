@@ -1,0 +1,1394 @@
+[
+  {
+    "file": "V2CP_210_0002_A01_01.ssh",
+    "name": "pl01",
+    "offset": 36848,
+    "size": 1408,
+    "header16": "21100400000101000001000000200000",
+    "first128_hex": "2110040000010100000100000020000000000000000000020000000400000006000000080000000b0000000d00000011000000290000002c0000002f0000003200000036000000390000003d000000410000001300000016000000180000001a0000001d00000020000000230000002600000044000000470000004a0000004e",
+    "first128_ascii": "!............ .....................................)...,.../...2...6...9...=...A....................... ...#...&...D...G...J...N",
+    "printable_runs": [
+      {
+        "offset": 972,
+        "text": "&&&v"
+      },
+      {
+        "offset": 1056,
+        "text": "EAGL240 metal bin attachment for runtime texture management"
+      },
+      {
+        "offset": 1300,
+        "text": "pl01"
+      },
+      {
+        "offset": 1312,
+        "text": "Buy ERTS"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 1056,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 1064,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 1074,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 1097,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0011_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 4992,
+    "header16": "02e00d00440034000000000000000000",
+    "first128_hex": "02e00d004400340000000000000000002d2d5252525252525252526666525252525252525266665252525252525252526666666652525252525d5d526666525252525d7667525252662d525252766476645d662d2d66767676767676767676797976767676767676766666767676767676767676667966796776767676767676",
+    "first128_ascii": "....D.4.........--RRRRRRRRRffRRRRRRRRffRRRRRRRRRffffRRRRR]]RffRRRR]vgRRRf-RRRvdvd]f--fvvvvvvvvvyyvvvvvvvvffvvvvvvvvvfyfygvvvvvvv",
+    "printable_runs": [
+      {
+        "offset": 16,
+        "text": "--RRRRRRRRRffRRRRRRRRffRRRRRRRRRffffRRRRR]]RffRRRR]vgRRRf-RRRvdvd]f--fvvvvvvvvvyyvvvvvvvvffvvvvvvvvvfyfygvvvvvvvyfgvvvv"
+      },
+      {
+        "offset": 139,
+        "text": "vyygv"
+      },
+      {
+        "offset": 149,
+        "text": "yyf-ffvv"
+      },
+      {
+        "offset": 162,
+        "text": "vffvvv"
+      },
+      {
+        "offset": 170,
+        "text": "vvvfyvvvv"
+      },
+      {
+        "offset": 180,
+        "text": "vvvvyyyfgvgg"
+      },
+      {
+        "offset": 196,
+        "text": "yyfvvvv"
+      },
+      {
+        "offset": 207,
+        "text": "vyfvvv"
+      },
+      {
+        "offset": 217,
+        "text": "yff-ffv"
+      },
+      {
+        "offset": 230,
+        "text": "vffvvv"
+      },
+      {
+        "offset": 239,
+        "text": "vvffvvg"
+      },
+      {
+        "offset": 251,
+        "text": "vfffygvgg"
+      },
+      {
+        "offset": 265,
+        "text": "yfggg"
+      },
+      {
+        "offset": 275,
+        "text": "vyfvgv"
+      },
+      {
+        "offset": 285,
+        "text": "yff-ffv"
+      },
+      {
+        "offset": 298,
+        "text": "yfyfvv"
+      },
+      {
+        "offset": 307,
+        "text": "vgfyv"
+      },
+      {
+        "offset": 319,
+        "text": "vfyyffvv"
+      },
+      {
+        "offset": 332,
+        "text": "yffvgv"
+      },
+      {
+        "offset": 343,
+        "text": "vyfgvv"
+      },
+      {
+        "offset": 353,
+        "text": "yff-ffv"
+      },
+      {
+        "offset": 366,
+        "text": "yfffvv"
+      },
+      {
+        "offset": 376,
+        "text": "vffvv"
+      },
+      {
+        "offset": 387,
+        "text": "vffyyfgg"
+      },
+      {
+        "offset": 400,
+        "text": "yyfgvv"
+      },
+      {
+        "offset": 411,
+        "text": "yyfvgg"
+      },
+      {
+        "offset": 421,
+        "text": "yff-ffyv"
+      },
+      {
+        "offset": 434,
+        "text": "yfffv"
+      },
+      {
+        "offset": 444,
+        "text": "ffyvg"
+      },
+      {
+        "offset": 454,
+        "text": "vfyfyffvv"
+      },
+      {
+        "offset": 468,
+        "text": "yfygv"
+      },
+      {
+        "offset": 479,
+        "text": "yfyggg"
+      },
+      {
+        "offset": 488,
+        "text": "vyff-fffv"
+      },
+      {
+        "offset": 501,
+        "text": "vffyfy"
+      },
+      {
+        "offset": 512,
+        "text": "yyfvg"
+      },
+      {
+        "offset": 523,
+        "text": "yfffyfvv"
+      },
+      {
+        "offset": 536,
+        "text": "yyfgg"
+      },
+      {
+        "offset": 547,
+        "text": "yffggd"
+      },
+      {
+        "offset": 555,
+        "text": "vvyff-ffy"
+      },
+      {
+        "offset": 570,
+        "text": "yfffy"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 4608,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 4616,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 4626,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 4649,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0014_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 3456,
+    "header16": "0240080024003a000000000000000000",
+    "first128_hex": "0240080024003a000000000000000000e18c9b919ea29e8d7688888d97a497d8d6d89e9188d9e0e2d9dde2e2e0d89e91dddbe1e1dba78c8d979e9e8d80888888979e91d7d6d897978d9edae0e5e5e5e2ddac8891dde1dbdbdba78c91919e918d8088888088978dd9d6dda4978d91acdde8e8e8e8e5ac9e91dadbdbdbaf9b8c91",
+    "first128_ascii": ".@..$.:.................v.......................................................................................................",
+    "printable_runs": [
+      {
+        "offset": 3168,
+        "text": "EAGL240 metal bin attachment for runtime texture management"
+      },
+      {
+        "offset": 3428,
+        "text": "al01"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 3168,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 3176,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 3186,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 3209,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0016_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 4864,
+    "header16": "02a00d003e0038000000000000000000",
+    "first128_hex": "02a00d003e0038000000000000000000e18c9b8c9b9b9b8c7986868c9ba79bdbafdba7919bdbe1e1dbdbe2e1db8c9b8c9e9b9b8c7686868c9ba79bdbafdba78c88dbe1e1dbdbe1e1e1db9ba7afe1dba78c8c9b9b9b8c808686889b9ea7afd6ab9b978c9eabdbe1e7e5e1dda78c8c979b9b8c808686889b8ca7afafd89b9b8d9e",
+    "first128_ascii": "....>.8.................y...........................v...........................................................................",
+    "printable_runs": [
+      {
+        "offset": 3369,
+        "text": "yyyyyy"
+      },
+      {
+        "offset": 3398,
+        "text": "yyyyy"
+      },
+      {
+        "offset": 3426,
+        "text": "fyyyyyyyyyyy"
+      },
+      {
+        "offset": 3439,
+        "text": "yyyyy"
+      },
+      {
+        "offset": 3454,
+        "text": "yyyyyyyyyyyy"
+      },
+      {
+        "offset": 3468,
+        "text": "yyyy"
+      },
+      {
+        "offset": 4544,
+        "text": "EAGL240 metal bin attachment for runtime texture management"
+      },
+      {
+        "offset": 4804,
+        "text": "al01"
+      },
+      {
+        "offset": 4832,
+        "text": "Buy ERTS"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 4544,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 4552,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 4562,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 4585,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0017_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 4608,
+    "header16": "02500c00380038000000000000000000",
+    "first128_hex": "02500c00380038000000000000000000e1dbafafafaba7aba7a7a7a7ababafafafdbdbe1e1e7e1dbafa7abafaba7a7a7a79ba79ba79b9b9b8c9b8c8c8c8c868c8c8c9b9ba7abafdbdbafaba7a79b9b9b9b9b9b9ba79ba7abafafdbdbdbdbdbdbafa7a7aba7a79b9b9b9b9b8c8c8c8c86868c86797979798686868c9b9ba7abdb",
+    "first128_ascii": ".P..8.8............................................................................................................yyyy.........",
+    "printable_runs": [
+      {
+        "offset": 115,
+        "text": "yyyy"
+      },
+      {
+        "offset": 170,
+        "text": "yyyyyyy"
+      },
+      {
+        "offset": 220,
+        "text": "yyyyyyyfyyyyyy"
+      },
+      {
+        "offset": 247,
+        "text": "yyyyy"
+      },
+      {
+        "offset": 276,
+        "text": "yyyyfyfffyyyyyy"
+      },
+      {
+        "offset": 300,
+        "text": "yyyyfyfyy"
+      },
+      {
+        "offset": 330,
+        "text": "yyyyfyfyfyffyyyyy"
+      },
+      {
+        "offset": 356,
+        "text": "yyyyyffyyy"
+      },
+      {
+        "offset": 386,
+        "text": "yyyyffyffffyyyyyy"
+      },
+      {
+        "offset": 413,
+        "text": "yyvyyyyyy"
+      },
+      {
+        "offset": 441,
+        "text": "yyyvyyffyyvyyyyyyy"
+      },
+      {
+        "offset": 472,
+        "text": "yyyyy"
+      },
+      {
+        "offset": 498,
+        "text": "yyvyyyyyyvyyyyyy"
+      },
+      {
+        "offset": 528,
+        "text": "yyyyy"
+      },
+      {
+        "offset": 555,
+        "text": "yvyyyyyy"
+      },
+      {
+        "offset": 564,
+        "text": "yyyy"
+      },
+      {
+        "offset": 613,
+        "text": "vyyyy"
+      },
+      {
+        "offset": 2308,
+        "text": "vf-fyfy"
+      },
+      {
+        "offset": 2323,
+        "text": "vgv]]gv"
+      },
+      {
+        "offset": 2334,
+        "text": "gdgvv"
+      },
+      {
+        "offset": 2363,
+        "text": "vg---fffgggvgdvvdddRRdggv"
+      },
+      {
+        "offset": 2389,
+        "text": "gdgdggv"
+      },
+      {
+        "offset": 2412,
+        "text": "vvdd"
+      },
+      {
+        "offset": 2419,
+        "text": "vg---f--d]dgdRgg]]]RR]]dgvd]RRRdddg"
+      },
+      {
+        "offset": 2457,
+        "text": "ggd]"
+      },
+      {
+        "offset": 2464,
+        "text": "dRdd]dRgv"
+      },
+      {
+        "offset": 2474,
+        "text": "vdR------RRR]RRddRRRRRRRR]vdRRRRR]]dg"
+      },
+      {
+        "offset": 2512,
+        "text": "vdRR]"
+      },
+      {
+        "offset": 2519,
+        "text": "dRRRRRRRRdvgRR---f--RRRRRRd]RRRRRRRRR]RRRRRRR]dggg]RRRdvRRRRRRRRRRRRRR------RRRRRR]RRRRRRRRRRRRRRRRRR]]]ddRRRRRRRRRRRRRRRRRRRR---f--RRRRRRRRRRRRRRRRRRRRRRRRR]]RRRRRRRRRRRRRRRRRRRRRRR------RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR---f--RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR-R-------RRRR-RRRRRRRRRR-RRRR-RRRRRR-RRRRRRRRR-R-RRRRRRR----ff----R-R-R-RR-R-RRR--RRR-RRRRRR-RRR-RR-RR-R-RR-R-R------f--------R--R-R-R----R---R-RR-R--R--R---R---R----------fy--------------------R------R-------------------------------------------------------------------------------f-ff"
+      },
+      {
+        "offset": 3097,
+        "text": "y-ff-----------fffffffy----y--y-fffyyy-----yfy-y--f-"
+      },
+      {
+        "offset": 4208,
+        "text": "EAGL240 metal bin attachment for runtime texture management"
+      },
+      {
+        "offset": 4468,
+        "text": "al01"
+      },
+      {
+        "offset": 4496,
+        "text": "Buy ERTS"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 4208,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 4216,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 4226,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 4249,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0018_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 9728,
+    "header16": "02702000940038000000000000000000",
+    "first128_hex": "02702000940038000000000000000000eeebebe7e1dbaba79ba7afdbdbdbdbdbafdbafafafabababa7a7a7a7a7a7a79b9ba79ba7a7a7a7abababafafdbdbdbafdbafdbdbafafafafaba7abababafababa79b9b8c8c8c868679797979868c9b9b9b9b8c8c8c8c8c8c868686868686798679868c8c8c9b9b9b9b9b8c8679797986",
+    "first128_ascii": ".p ...8.................................................................................yyyy..................y.y...........yyy.",
+    "printable_runs": [
+      {
+        "offset": 88,
+        "text": "yyyy"
+      },
+      {
+        "offset": 131,
+        "text": "yyyyyyyyyyyyyy"
+      },
+      {
+        "offset": 236,
+        "text": "yyyy"
+      },
+      {
+        "offset": 257,
+        "text": "yyyyyy"
+      },
+      {
+        "offset": 272,
+        "text": "yyyyyyyyyyyfyyyyyyyy"
+      },
+      {
+        "offset": 384,
+        "text": "yyyy"
+      },
+      {
+        "offset": 406,
+        "text": "yyyyy"
+      },
+      {
+        "offset": 420,
+        "text": "yyyyyy"
+      },
+      {
+        "offset": 428,
+        "text": "yyyyyyyy"
+      },
+      {
+        "offset": 555,
+        "text": "yyyy"
+      },
+      {
+        "offset": 568,
+        "text": "yyyyy"
+      },
+      {
+        "offset": 576,
+        "text": "yyyffyy"
+      },
+      {
+        "offset": 715,
+        "text": "yyfyy"
+      },
+      {
+        "offset": 726,
+        "text": "yyyfy"
+      },
+      {
+        "offset": 864,
+        "text": "yyyy"
+      },
+      {
+        "offset": 874,
+        "text": "yyyy"
+      },
+      {
+        "offset": 5423,
+        "text": "gRgvvR]v"
+      },
+      {
+        "offset": 5474,
+        "text": "vvvv"
+      },
+      {
+        "offset": 5563,
+        "text": "vvgv"
+      },
+      {
+        "offset": 5571,
+        "text": "vRvvg]]g"
+      },
+      {
+        "offset": 5621,
+        "text": "gvvvv"
+      },
+      {
+        "offset": 5709,
+        "text": "dvvgdv"
+      },
+      {
+        "offset": 5719,
+        "text": "RRdvdRRd"
+      },
+      {
+        "offset": 5739,
+        "text": "ddvdgd"
+      },
+      {
+        "offset": 5769,
+        "text": "gggvv"
+      },
+      {
+        "offset": 5857,
+        "text": "dgvd]vv"
+      },
+      {
+        "offset": 5867,
+        "text": "]RgdvRRd"
+      },
+      {
+        "offset": 5898,
+        "text": "v]RRf"
+      },
+      {
+        "offset": 5917,
+        "text": "dvgvvg"
+      },
+      {
+        "offset": 6005,
+        "text": "Rgg]Rggvv"
+      },
+      {
+        "offset": 6015,
+        "text": "vR]ddRR]g"
+      },
+      {
+        "offset": 6026,
+        "text": "vRR]v"
+      },
+      {
+        "offset": 6035,
+        "text": "RRgdgg"
+      },
+      {
+        "offset": 6046,
+        "text": "v]]Rf"
+      },
+      {
+        "offset": 6065,
+        "text": "vvvg"
+      },
+      {
+        "offset": 6152,
+        "text": "vRdgRRgdgg"
+      },
+      {
+        "offset": 6163,
+        "text": "dRRddRRRg"
+      },
+      {
+        "offset": 6175,
+        "text": "RRRg"
+      },
+      {
+        "offset": 6183,
+        "text": "RRddg]"
+      },
+      {
+        "offset": 6194,
+        "text": "gRRRf"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 9360,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 9368,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 9378,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 9401,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0019_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 9984,
+    "header16": "02a0210094003a000000000000000000",
+    "first128_hex": "02a0210094003a0000000000000000005252525252525d64646776808d919ea4aaaed7dae0e2e2e0e5e0e2e0ddd8aeaca69e978d80766764645d525252646464646464646467767676808080807680888d97979e9e979e97919e979e97807667662d2d2d2d798c9babababababa7a7a7abababa7ababa7ababa7aba7a7ababab",
+    "first128_ascii": "..!...:.........RRRRRR]ddgv..........................vgdd]RRRddddddddgvvv....v................vgf----y..........................",
+    "printable_runs": [
+      {
+        "offset": 16,
+        "text": "RRRRRR]ddgv"
+      },
+      {
+        "offset": 53,
+        "text": "vgdd]RRRddddddddgvvv"
+      },
+      {
+        "offset": 94,
+        "text": "vgf----y"
+      },
+      {
+        "offset": 164,
+        "text": "RRRRRRR]ddgvg"
+      },
+      {
+        "offset": 200,
+        "text": "vddd]RRRRR]]]]R]d]dgv"
+      },
+      {
+        "offset": 243,
+        "text": "yf----f"
+      },
+      {
+        "offset": 311,
+        "text": "yRRRRRRRRRR]]]gdggv"
+      },
+      {
+        "offset": 348,
+        "text": "vvdd]R]R]]RRRRRRR]dgv"
+      },
+      {
+        "offset": 391,
+        "text": "yf----f"
+      },
+      {
+        "offset": 460,
+        "text": "RRRRRR]]dgggv"
+      },
+      {
+        "offset": 497,
+        "text": "vgdd]RRRRRRRR]RR]g"
+      },
+      {
+        "offset": 535,
+        "text": "yyfff-----f"
+      },
+      {
+        "offset": 608,
+        "text": "RRRR]]ddgv"
+      },
+      {
+        "offset": 647,
+        "text": "vvvvvvddddgggd"
+      },
+      {
+        "offset": 680,
+        "text": "vyyyfff------y"
+      },
+      {
+        "offset": 756,
+        "text": "RRRR]]]]ddgvv"
+      },
+      {
+        "offset": 793,
+        "text": "vgvv"
+      },
+      {
+        "offset": 831,
+        "text": "yfyff-----y"
+      },
+      {
+        "offset": 904,
+        "text": "RRRRRRRRRR]]ddgv"
+      },
+      {
+        "offset": 938,
+        "text": "vggddgv"
+      },
+      {
+        "offset": 983,
+        "text": "yf----f"
+      },
+      {
+        "offset": 1052,
+        "text": "RRRRRRRRRRR]dvgv"
+      },
+      {
+        "offset": 1088,
+        "text": "ggd]]v"
+      },
+      {
+        "offset": 1131,
+        "text": "ff----f"
+      },
+      {
+        "offset": 1200,
+        "text": "RRRRRRRRRR]dg"
+      },
+      {
+        "offset": 1237,
+        "text": "vgdddg"
+      },
+      {
+        "offset": 1275,
+        "text": "yyff------f"
+      },
+      {
+        "offset": 1348,
+        "text": "RRRRRRRRRR]dgvv"
+      },
+      {
+        "offset": 1424,
+        "text": "gg-------f"
+      },
+      {
+        "offset": 1496,
+        "text": "RRRRRRRRRR]ddvv"
+      },
+      {
+        "offset": 1562,
+        "text": "ggdddggddd---------y"
+      },
+      {
+        "offset": 1644,
+        "text": "RRRRRRRR]]dvgv"
+      },
+      {
+        "offset": 1684,
+        "text": "vgvgvggggggv"
+      },
+      {
+        "offset": 1705,
+        "text": "vgddddddf-------f-------y"
+      },
+      {
+        "offset": 1792,
+        "text": "RRRRRR]ddvv"
+      },
+      {
+        "offset": 1832,
+        "text": "vvggggvgvg"
+      },
+      {
+        "offset": 1852,
+        "text": "vggvvvvvvggddf-ff--------y"
+      },
+      {
+        "offset": 1940,
+        "text": "RRRRR]dddv"
+      },
+      {
+        "offset": 1979,
+        "text": "vvggggv"
+      },
+      {
+        "offset": 2007,
+        "text": "vvvvvvvvvfyfyff---f"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 9664,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 9672,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 9682,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 9705,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0020_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 3584,
+    "header16": "02b008006e0014000000000000000000",
+    "first128_hex": "02b008006e0014000000000000000000aba7a7a79b9b9b8c8c8c8c8c8c8c8686868caba7abafafaba7abebe1dbafafdbebe7dbafafafe1ab9b9b9ba7a7a7a7a7afe1dbafdbe1afa7abdbabafe1f2ebe1afababdba7a7a7abababa7a7a7abdbebe7e1e1e1e1e1e1e1e1e7e7e7e1e1e1e1e1e1dbe1e1e1e1e1e1dbe1e1dbe19b9b",
+    "first128_ascii": "....n...........................................................................................................................",
+    "printable_runs": [
+      {
+        "offset": 3280,
+        "text": "EAGL240 metal bin attachment for runtime texture management"
+      },
+      {
+        "offset": 3540,
+        "text": "al01"
+      },
+      {
+        "offset": 3568,
+        "text": "Buy ERTS"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 3280,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 3288,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 3298,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 3321,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0021_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 4608,
+    "header16": "02c00c003a0038000000000000000000",
+    "first128_hex": "02c00c003a0038000000000000000000a7a7afafafaba7a79b9b9b9b9b9b9b9b9b9b8c9b8c9b8c9b9b9ba7a7a7a7aba7a7a7a7a79ba7a7a7ababa7abababa7a7a7a7a7aba7abababafdba7a7dbafafaba7a79b9b9b9b9b9b9b9b9b9b8c8c8c8c8c9b9b9ba7a7a7aba7a7a7a7a7a7a7a7a7a7a7a7aba7aba7aba7a7a7a7a7a7a7",
+    "first128_ascii": "....:.8.........................................................................................................................",
+    "printable_runs": [
+      {
+        "offset": 2757,
+        "text": "vvvv"
+      },
+      {
+        "offset": 2812,
+        "text": "vvvgvvvvv"
+      },
+      {
+        "offset": 2868,
+        "text": "yvggggvvvgvv"
+      },
+      {
+        "offset": 2898,
+        "text": "vvgvv"
+      },
+      {
+        "offset": 2912,
+        "text": "vyyy"
+      },
+      {
+        "offset": 2921,
+        "text": "vvyv"
+      },
+      {
+        "offset": 2926,
+        "text": "ygvfvgvgvfvv"
+      },
+      {
+        "offset": 2940,
+        "text": "vvvv"
+      },
+      {
+        "offset": 2952,
+        "text": "vvgvvgfvgg"
+      },
+      {
+        "offset": 2966,
+        "text": "gvyvyyyy"
+      },
+      {
+        "offset": 2979,
+        "text": "vvfvyfgvfgvfgvfgv"
+      },
+      {
+        "offset": 2998,
+        "text": "vyvvy"
+      },
+      {
+        "offset": 3010,
+        "text": "vvvfvgfggfv"
+      },
+      {
+        "offset": 3022,
+        "text": "vvyvyvffy"
+      },
+      {
+        "offset": 3034,
+        "text": "yffgvfvfyggffgfvgfvvy"
+      },
+      {
+        "offset": 3057,
+        "text": "yyvy"
+      },
+      {
+        "offset": 3064,
+        "text": "yvvvygvyvgyvgfvyvyyvyyyfy"
+      },
+      {
+        "offset": 3092,
+        "text": "fffvffffffgfffffgffvy"
+      },
+      {
+        "offset": 3114,
+        "text": "yyyy"
+      },
+      {
+        "offset": 3122,
+        "text": "yyvyyygy"
+      },
+      {
+        "offset": 3131,
+        "text": "yyvfffy"
+      },
+      {
+        "offset": 3139,
+        "text": "yyyyyyyyy"
+      },
+      {
+        "offset": 3150,
+        "text": "ffyyfyfyyfyfyfyfyyfy"
+      },
+      {
+        "offset": 3172,
+        "text": "yyyy"
+      },
+      {
+        "offset": 3196,
+        "text": "yyyyyyyyy"
+      },
+      {
+        "offset": 3210,
+        "text": "yyyyy"
+      },
+      {
+        "offset": 3216,
+        "text": "yyyyyy"
+      },
+      {
+        "offset": 4320,
+        "text": "EAGL240 metal bin attachment for runtime texture management"
+      },
+      {
+        "offset": 4580,
+        "text": "al01"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 4320,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 4328,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 4338,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 4361,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0022_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 7936,
+    "header16": "0280190094002c000000000000000000",
+    "first128_hex": "0280190094002c000000000000000000afafafababababa7aba7abafafafafafabababa7a7a7a7a7ababafafafafafabababa7a7a7a79b9b8c8c8c8c8c8c9b9b9b9b9b9b9b8c9b8c8c9b9b9ba7a79ba7a7a7a7a7a7a7a79ba79ba7a7abababa7a7a7a7a7a7ababa7a7a7a7a7a7a7a7abafafafafababababa7a7a7a79b9b9b9b",
+    "first128_ascii": "......,.........................................................................................................................",
+    "printable_runs": [
+      {
+        "offset": 6195,
+        "text": "gggv"
+      },
+      {
+        "offset": 6343,
+        "text": "gv]g"
+      },
+      {
+        "offset": 6491,
+        "text": "gv]g"
+      },
+      {
+        "offset": 7584,
+        "text": "EAGL240 metal bin attachment for runtime texture management"
+      },
+      {
+        "offset": 7844,
+        "text": "al01"
+      },
+      {
+        "offset": 7872,
+        "text": "Buy ERTS"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 7584,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 7592,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 7602,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 7625,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0023_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 2688,
+    "header16": "024005003c0016000000000000000000",
+    "first128_hex": "024005003c001600000000000000000066868686868c8686868c9b868686869b8c868686868686868686868686868686868686868686868686868686868686868686868686868686868686666686868ca78c9b9b9ba7afafdbafdbafa79b9b9b8c868c868686868686868686868686869b9b9b8c8c86868c8c86868686868686",
+    "first128_ascii": ".@..<...........f..........................................................ff...................................................",
+    "printable_runs": [
+      {
+        "offset": 1274,
+        "text": "yfyy"
+      },
+      {
+        "offset": 2400,
+        "text": "EAGL240 metal bin attachment for runtime texture management"
+      },
+      {
+        "offset": 2660,
+        "text": "al01"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 2400,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 2408,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 2418,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 2441,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "file": "V2CP_210_0024_A01_01.ssh",
+    "name": "al01",
+    "offset": 36848,
+    "size": 4224,
+    "header16": "02200b00760018000000000000000000",
+    "first128_hex": "02200b00760018000000000000000000e5e0dad8d9e2d8acacaed9dad8d9d8d8d6d6d7acaed7d8d8d9aed8d9dad9d8a9acaaacd8a9a2daa9d6acaad8dadde2e5e2e8ddd8d6d6dad8a2d6daaca6a9d6daacacacacd8a4a2a9a4a9aa9e9e9ea2a288d7d9ac9ea4918876aeaa6788765d6797a2a9aca6a99edaaea2acd6d6aaa6d8",
+    "first128_ascii": ". ..v...................................................................................................v..g.v]g................",
+    "printable_runs": [
+      {
+        "offset": 130,
+        "text": "RRRR"
+      },
+      {
+        "offset": 366,
+        "text": "vRRR"
+      },
+      {
+        "offset": 484,
+        "text": "dRRR"
+      },
+      {
+        "offset": 602,
+        "text": "RRRR"
+      },
+      {
+        "offset": 720,
+        "text": "]RRR"
+      },
+      {
+        "offset": 838,
+        "text": "vRRR"
+      },
+      {
+        "offset": 956,
+        "text": "dRRR"
+      },
+      {
+        "offset": 1074,
+        "text": "dRRR"
+      },
+      {
+        "offset": 1192,
+        "text": "dRRR"
+      },
+      {
+        "offset": 1310,
+        "text": "d]RRv"
+      },
+      {
+        "offset": 1428,
+        "text": "d]RRv"
+      },
+      {
+        "offset": 1545,
+        "text": "vd]RRg]g"
+      },
+      {
+        "offset": 1584,
+        "text": "vddd"
+      },
+      {
+        "offset": 1664,
+        "text": "dRRRgRRgvv"
+      },
+      {
+        "offset": 1685,
+        "text": "vgdv"
+      },
+      {
+        "offset": 1702,
+        "text": "gdddg"
+      },
+      {
+        "offset": 1711,
+        "text": "dd]v"
+      },
+      {
+        "offset": 1720,
+        "text": "vdvd"
+      },
+      {
+        "offset": 1727,
+        "text": "dgvgdd"
+      },
+      {
+        "offset": 1781,
+        "text": "v]RRRRRRdddgddgdgv"
+      },
+      {
+        "offset": 1803,
+        "text": "dd]dv"
+      },
+      {
+        "offset": 1809,
+        "text": "vvdggvvd]g"
+      },
+      {
+        "offset": 1820,
+        "text": "ddd]dggddR]]v"
+      },
+      {
+        "offset": 1838,
+        "text": "gddd"
+      },
+      {
+        "offset": 1848,
+        "text": "g]]vgddg"
+      },
+      {
+        "offset": 1865,
+        "text": "vgvddg"
+      },
+      {
+        "offset": 1899,
+        "text": "gRdRRRRRRdddvdddddv"
+      },
+      {
+        "offset": 1920,
+        "text": "d]]]dfggdddddfd]ddd]dRdvdR]]]]d"
+      },
+      {
+        "offset": 1953,
+        "text": "gvvdddv"
+      },
+      {
+        "offset": 1962,
+        "text": "g]]vd]-d]R]d"
+      },
+      {
+        "offset": 1976,
+        "text": "dgvv"
+      },
+      {
+        "offset": 1982,
+        "text": "gddddfv"
+      },
+      {
+        "offset": 1990,
+        "text": "dddv"
+      },
+      {
+        "offset": 1999,
+        "text": "fggvv"
+      },
+      {
+        "offset": 2016,
+        "text": "ggRdRRRRRR-dgfg]dddggv]]]]dfvdd]dd]-d]dd]-]Rddd]d-]Rdd"
+      },
+      {
+        "offset": 2071,
+        "text": "ddv]-dv"
+      },
+      {
+        "offset": 2080,
+        "text": "vR]dRR-d]R]d"
+      },
+      {
+        "offset": 2094,
+        "text": "ygvdvdfddddfv"
+      },
+      {
+        "offset": 2108,
+        "text": "ddfv"
+      },
+      {
+        "offset": 2114,
+        "text": "vvgfddgv"
+      }
+    ],
+    "keyword_hits": [
+      {
+        "needle": "EAGL",
+        "offset": 3904,
+        "context_hex": "69000100f000900000000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f72"
+      },
+      {
+        "needle": "meta",
+        "offset": 3912,
+        "context_hex": "00000000000000004541474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d65"
+      },
+      {
+        "needle": "attachment",
+        "offset": 3922,
+        "context_hex": "474c323430206d6574616c2062696e206174746163686d656e7420666f722072756e74696d652074657874757265206d"
+      },
+      {
+        "needle": "texture",
+        "offset": 3945,
+        "context_hex": "656e7420666f722072756e74696d652074657874757265206d616e6167656d656e740000000000000000000000000000"
+      }
+    ]
+  }
+]

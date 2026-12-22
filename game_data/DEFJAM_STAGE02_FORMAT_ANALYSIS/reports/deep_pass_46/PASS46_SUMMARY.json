@@ -1,0 +1,13 @@
+{
+  "source_files": 5291,
+  "decoded_files": 5291,
+  "blocks": 3159,
+  "manifest_entries": 3159,
+  "pass32_sha256_matches": 3159,
+  "pass35_record_matches": 3159,
+  "pass39_unique_matches": 3159,
+  "pre_eagl_sha256_matches": 3159,
+  "trailer_sha256_matches": 3159,
+  "errors": 0,
+  "output": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_46"
+}

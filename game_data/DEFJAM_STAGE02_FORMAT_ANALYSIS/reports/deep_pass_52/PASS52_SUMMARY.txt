@@ -1,0 +1,93 @@
+Blocks: 2964
+Names: 36
+Errors: 0
+
+PER NAME:
+pl01: {'instances': 101, 'unique_sequences': 2, 'sequence_counts': [77, 24]}
+pl02: {'instances': 101, 'unique_sequences': 3, 'sequence_counts': [42, 35, 24]}
+pl03: {'instances': 101, 'unique_sequences': 4, 'sequence_counts': [42, 27, 24, 8]}
+pl04: {'instances': 101, 'unique_sequences': 3, 'sequence_counts': [42, 35, 24]}
+pl05: {'instances': 101, 'unique_sequences': 4, 'sequence_counts': [42, 27, 24, 8]}
+pl06: {'instances': 101, 'unique_sequences': 4, 'sequence_counts': [42, 27, 24, 8]}
+pl07: {'instances': 101, 'unique_sequences': 3, 'sequence_counts': [42, 35, 24]}
+pl08: {'instances': 101, 'unique_sequences': 4, 'sequence_counts': [42, 27, 24, 8]}
+pl09: {'instances': 77, 'unique_sequences': 2, 'sequence_counts': [42, 35]}
+pl10: {'instances': 77, 'unique_sequences': 2, 'sequence_counts': [42, 35]}
+pl11: {'instances': 77, 'unique_sequences': 2, 'sequence_counts': [42, 35]}
+pl12: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl13: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl14: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl15: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl16: {'instances': 77, 'unique_sequences': 2, 'sequence_counts': [42, 35]}
+pl17: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl18: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl19: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl20: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl21: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl22: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl23: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl24: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl25: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl26: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl27: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl28: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl29: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl30: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl31: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl32: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl33: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+pl34: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl35: {'instances': 77, 'unique_sequences': 3, 'sequence_counts': [42, 27, 8]}
+pl36: {'instances': 77, 'unique_sequences': 1, 'sequence_counts': [77]}
+
+TOP CROSS-NAME RELATIONSHIPS:
+pl21 vs pl24: equal_pairs=4/260; first_delta=65495 (123/260); second_delta=0 (260/260); equal_second=260
+pl18 vs pl21: equal_pairs=4/260; first_delta=10496 (114/260); second_delta=0 (260/260); equal_second=260
+pl18 vs pl24: equal_pairs=4/260; first_delta=10455 (113/260); second_delta=0 (260/260); equal_second=260
+pl12 vs pl14: equal_pairs=4/260; first_delta=61696 (49/260); second_delta=0 (260/260); equal_second=260
+pl13 vs pl16: equal_pairs=4/260; first_delta=2560 (46/260); second_delta=0 (260/260); equal_second=260
+pl17 vs pl20: equal_pairs=4/260; first_delta=7680 (46/260); second_delta=0 (260/260); equal_second=260
+pl17 vs pl23: equal_pairs=4/260; first_delta=7650 (46/260); second_delta=0 (260/260); equal_second=260
+pl20 vs pl23: equal_pairs=4/260; first_delta=65506 (46/260); second_delta=0 (260/260); equal_second=260
+pl29 vs pl32: equal_pairs=4/260; first_delta=57856 (46/260); second_delta=0 (260/260); equal_second=260
+pl16 vs pl19: equal_pairs=4/260; first_delta=1792 (45/260); second_delta=0 (260/260); equal_second=260
+pl16 vs pl22: equal_pairs=4/260; first_delta=1785 (45/260); second_delta=0 (260/260); equal_second=260
+pl19 vs pl22: equal_pairs=4/260; first_delta=65529 (45/260); second_delta=0 (260/260); equal_second=260
+pl28 vs pl31: equal_pairs=4/260; first_delta=63744 (45/260); second_delta=0 (260/260); equal_second=260
+pl12 vs pl20: equal_pairs=4/260; first_delta=9472 (44/260); second_delta=0 (260/260); equal_second=260
+pl13 vs pl19: equal_pairs=4/260; first_delta=3840 (44/260); second_delta=0 (260/260); equal_second=260
+pl13 vs pl22: equal_pairs=4/260; first_delta=3833 (44/260); second_delta=0 (260/260); equal_second=260
+pl14 vs pl17: equal_pairs=4/260; first_delta=6400 (44/260); second_delta=0 (260/260); equal_second=260
+pl12 vs pl17: equal_pairs=4/260; first_delta=3328 (40/260); second_delta=0 (260/260); equal_second=260
+pl12 vs pl23: equal_pairs=4/260; first_delta=9448 (40/260); second_delta=0 (260/260); equal_second=260
+pl14 vs pl20: equal_pairs=4/260; first_delta=12544 (40/260); second_delta=0 (260/260); equal_second=260
+pl14 vs pl23: equal_pairs=4/260; first_delta=12520 (40/260); second_delta=0 (260/260); equal_second=260
+pl30 vs pl33: equal_pairs=4/260; first_delta=55040 (124/260); second_delta=0 (259/260); equal_second=259
+pl15 vs pl18: equal_pairs=4/260; first_delta=10496 (96/260); second_delta=0 (259/260); equal_second=259
+pl15 vs pl21: equal_pairs=4/260; first_delta=20992 (88/260); second_delta=0 (259/260); equal_second=259
+pl15 vs pl24: equal_pairs=4/260; first_delta=20951 (86/260); second_delta=0 (259/260); equal_second=259
+pl29 vs pl35: equal_pairs=4/260; first_delta=53041 (40/260); second_delta=0 (256/260); equal_second=256
+pl32 vs pl35: equal_pairs=4/260; first_delta=59185 (40/260); second_delta=0 (256/260); equal_second=256
+pl33 vs pl36: equal_pairs=4/260; first_delta=55122 (87/260); second_delta=0 (210/260); equal_second=210
+pl30 vs pl36: equal_pairs=4/260; first_delta=44626 (87/260); second_delta=0 (209/260); equal_second=209
+pl03 vs pl19: equal_pairs=4/260; first_delta=60127 (50/260); second_delta=65530 (175/260); equal_second=4
+pl03 vs pl13: equal_pairs=4/260; first_delta=56804 (40/260); second_delta=65530 (175/260); equal_second=4
+pl03 vs pl16: equal_pairs=4/260; first_delta=58852 (40/260); second_delta=65530 (175/260); equal_second=4
+pl03 vs pl22: equal_pairs=4/260; first_delta=60637 (40/260); second_delta=65530 (175/260); equal_second=4
+pl25 vs pl26: equal_pairs=4/260; first_delta=12283 (45/260); second_delta=13 (150/260); equal_second=4
+pl27 vs pl30: equal_pairs=4/260; first_delta=0 (210/260); second_delta=55 (140/260); equal_second=4
+pl27 vs pl33: equal_pairs=4/260; first_delta=55040 (117/260); second_delta=55 (139/260); equal_second=4
+pl05 vs pl17: equal_pairs=4/260; first_delta=6173 (42/260); second_delta=65535 (135/260); equal_second=6
+pl05 vs pl12: equal_pairs=4/260; first_delta=792 (40/260); second_delta=65535 (135/260); equal_second=6
+pl05 vs pl14: equal_pairs=4/260; first_delta=63256 (40/260); second_delta=65535 (135/260); equal_second=6
+pl05 vs pl20: equal_pairs=4/260; first_delta=10264 (40/260); second_delta=65535 (135/260); equal_second=6
+pl05 vs pl23: equal_pairs=4/260; first_delta=10240 (40/260); second_delta=65535 (135/260); equal_second=6
+pl31 vs pl34: equal_pairs=4/260; first_delta=62995 (46/260); second_delta=0 (133/260); equal_second=133
+pl28 vs pl34: equal_pairs=4/260; first_delta=61710 (40/260); second_delta=0 (133/260); equal_second=133
+pl05 vs pl09: equal_pairs=4/260; first_delta=3093 (40/260); second_delta=2 (128/260); equal_second=4
+pl01 vs pl08: equal_pairs=4/260; first_delta=26749 (40/260); second_delta=0 (122/260); equal_second=122
+pl27 vs pl36: equal_pairs=4/260; first_delta=44626 (90/260); second_delta=55 (116/260); equal_second=4
+pl01 vs pl05: equal_pairs=4/260; first_delta=2843 (44/260); second_delta=4 (111/260); equal_second=11
+pl02 vs pl26: equal_pairs=4/260; first_delta=6629 (40/260); second_delta=65530 (107/260); equal_second=4
+pl09 vs pl13: equal_pairs=4/260; first_delta=60129 (40/260); second_delta=65534 (103/260); equal_second=17
+pl09 vs pl16: equal_pairs=4/260; first_delta=62177 (40/260); second_delta=65534 (103/260); equal_second=17
