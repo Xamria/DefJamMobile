@@ -68,7 +68,12 @@ a decoded `.shps` container:
 
 ```sh
 python tools/ea_texture_extract.py path/to/sample.shps build/textures/sample
+python tools/ea_texture_extract.py path/to/decoded_shps_directory build/all-textures
 ```
+
+Directory mode recursively processes `.ssh`, `.shps`, and `.decoded` files,
+preserves their relative paths, and writes `ea_texture_batch_manifest.json`
+with per-file counts and errors. It never overwrites existing outputs.
 
 It parses the full SHPS directory (including non-PL entries), locates EA type-2
 8bpp image records, reads their attached type-33/type-59 RGBA8888 palettes,
