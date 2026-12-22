@@ -178,7 +178,7 @@ class ShpsDecoderTests(unittest.TestCase):
         )
 
     def test_extracts_type2_indexed_image_to_png(self):
-        decoded = bytearray(32 + 20 + 1040)
+        decoded = bytearray(32 + 32 + 1040)
         decoded[:4] = b"SHPS"
         decoded[12:16] = b"G359"
         struct.pack_into("<II", decoded, 4, len(decoded), 1)
@@ -186,10 +186,11 @@ class ShpsDecoderTests(unittest.TestCase):
         struct.pack_into("<I", decoded, 20, 32)
         block = memoryview(decoded)[32:]
         block[0] = 2
-        block[1:4] = (20).to_bytes(3, "little")
+        block[1:4] = (32).to_bytes(3, "little")
         struct.pack_into("<HH", block, 4, 2, 2)
         block[16:20] = bytes((0, 1, 2, 3))
-        palette_header = 20
+        block[20:32] = bytes(12)  # row/block alignment padding
+        palette_header = 32
         block[palette_header] = 0x21
         block[palette_header + 1:palette_header + 4] = (0x410).to_bytes(3, "little")
         struct.pack_into("<HH", block, palette_header + 4, 256, 1)
@@ -246,12 +247,39 @@ class ShpsDecoderTests(unittest.TestCase):
             )
             self.assertEqual((texture["width"], texture["height"]), (108, 28))
             self.assertEqual(texture["image_data_size"], 3024)
+            self.assertEqual(texture["row_stride"], 108)
+            self.assertEqual(texture["trailing_alignment_size"], 0)
             self.assertEqual(texture["palette"]["size"], 1024)
             self.assertTrue(texture["palette"]["swizzled"])
             self.assertEqual(
                 texture["palette"]["alpha_conversion"],
                 "PS2 0..128 to PNG 0..255",
             )
+
+    def test_extracts_all_stage100_texture_samples(self):
+        repository_root = Path(__file__).resolve().parents[1]
+        sample_dir = (
+            repository_root
+            / "game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded"
+        )
+        samples = sorted(sample_dir.glob("*.SHPS.decoded"))
+        if not samples:
+            self.skipTest("Stage 02 decoded samples are not present in this checkout")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            exported = 0
+            for sample in samples:
+                manifest = extract_type2_textures(sample, root / sample.stem)
+                exported += manifest["textures_extracted"]
+                self.assertEqual(manifest["textures_extracted"], 1, sample.name)
+                texture = manifest["textures"][0]
+                self.assertEqual(
+                    texture["image_data_size"],
+                    (texture["row_stride"] * texture["height"] + 15) & ~15,
+                    sample.name,
+                )
+            self.assertEqual(len(samples), 23)
+            self.assertEqual(exported, 23)
 
     def test_extracts_short_1312_byte_pl_trailer(self):
         # PASS45 confirms 1312-byte PL blocks carry a 256-byte EAGL trailer.
