@@ -1,0 +1,226 @@
+{
+  "pass": "STAGE02_DEEP_PASS_01",
+  "roots": [
+    {
+      "label": "ORIGINAL_GAME",
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2"
+    },
+    {
+      "label": "EXTRACTED_BIG",
+      "path": "/data/data/com.termux/files/home/storage/shared/Download/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers"
+    }
+  ],
+  "files_scanned": 32455,
+  "total_file_bytes": 5933187848,
+  "elapsed_seconds": 47.27,
+  "family_counts": {
+    "REFPACK": 23353,
+    "SHPS_AT_6": 5609,
+    "UNKNOWN_BINARY_OR_CUSTOM": 1170,
+    "EA_AUDIO_SCHL_CANDIDATE": 1159,
+    "BIG_CONTAINER": 749,
+    "ELF": 98,
+    "MPC_CANDIDATE": 93,
+    "EA_AUDIO_ABKC_CANDIDATE": 88,
+    "EA_AUDIO_BNKL_CANDIDATE": 66,
+    "XML_OR_TEXT_CANDIDATE": 56,
+    "SHPS_AT_0": 10,
+    "TEXT_BY_EXTENSION_ONLY": 2,
+    "SONY_VAG": 2
+  },
+  "extension_counts": {
+    ".00": {
+      "files": 3,
+      "bytes": 8355271
+    },
+    ".a1c": {
+      "files": 1,
+      "bytes": 3236
+    },
+    ".abk": {
+      "files": 88,
+      "bytes": 17567916
+    },
+    ".ai": {
+      "files": 28,
+      "bytes": 256784
+    },
+    ".asf": {
+      "files": 561,
+      "bytes": 425550180
+    },
+    ".ast": {
+      "files": 30,
+      "bytes": 529725824
+    },
+    ".bfx": {
+      "files": 1,
+      "bytes": 156
+    },
+    ".big": {
+      "files": 17597,
+      "bytes": 233853855
+    },
+    ".bin": {
+      "files": 40,
+      "bytes": 5707
+    },
+    ".cli": {
+      "files": 31,
+      "bytes": 25330
+    },
+    ".cnf": {
+      "files": 1,
+      "bytes": 56
+    },
+    ".csi": {
+      "files": 8,
+      "bytes": 10596
+    },
+    ".csv": {
+      "files": 1,
+      "bytes": 1754
+    },
+    ".dat": {
+      "files": 537,
+      "bytes": 342960938
+    },
+    ".dd2": {
+      "files": 1,
+      "bytes": 2629
+    },
+    ".ddp": {
+      "files": 1,
+      "bytes": 1451008
+    },
+    ".elf": {
+      "files": 1,
+      "bytes": 2076871
+    },
+    ".evt": {
+      "files": 7,
+      "bytes": 18393
+    },
+    ".fx": {
+      "files": 2,
+      "bytes": 236
+    },
+    ".hdr": {
+      "files": 535,
+      "bytes": 62004
+    },
+    ".ico": {
+      "files": 6,
+      "bytes": 145056
+    },
+    ".img": {
+      "files": 21,
+      "bytes": 3331717
+    },
+    ".ipu": {
+      "files": 1,
+      "bytes": 12210495
+    },
+    ".irr": {
+      "files": 573,
+      "bytes": 2234176
+    },
+    ".irx": {
+      "files": 18,
+      "bytes": 474928
+    },
+    ".jdi": {
+      "files": 41,
+      "bytes": 470304
+    },
+    ".loc": {
+      "files": 12,
+      "bytes": 852922
+    },
+    ".map": {
+      "files": 1,
+      "bytes": 148175
+    },
+    ".mnl": {
+      "files": 155,
+      "bytes": 73042
+    },
+    ".mpc": {
+      "files": 93,
+      "bytes": 132806088
+    },
+    ".mpf": {
+      "files": 33,
+      "bytes": 580360
+    },
+    ".mus": {
+      "files": 99,
+      "bytes": 728316000
+    },
+    ".o": {
+      "files": 3623,
+      "bytes": 74973873
+    },
+    ".ord": {
+      "files": 306,
+      "bytes": 67150179
+    },
+    ".orl": {
+      "files": 306,
+      "bytes": 2224974
+    },
+    ".pfx": {
+      "files": 63,
+      "bytes": 60953
+    },
+    ".sfn": {
+      "files": 28,
+      "bytes": 228864
+    },
+    ".sod": {
+      "files": 2,
+      "bytes": 518796
+    },
+    ".spy": {
+      "files": 8,
+      "bytes": 7462
+    },
+    ".ssh": {
+      "files": 5619,
+      "bytes": 229250315
+    },
+    ".ttf": {
+      "files": 20,
+      "bytes": 1123497
+    },
+    ".txt": {
+      "files": 2,
+      "bytes": 3580
+    },
+    ".vag": {
+      "files": 2,
+      "bytes": 3993456
+    },
+    ".viv": {
+      "files": 1024,
+      "bytes": 3108009376
+    },
+    ".xml": {
+      "files": 925,
+      "bytes": 2070516
+    }
+  },
+  "xml_files_examined": 930,
+  "xml_valid": 42,
+  "audio_candidates": 1315,
+  "unknown_binary_candidates": 1170,
+  "errors": 0,
+  "outputs": [
+    "FILE_LEVEL_ANALYSIS.csv",
+    "EXTENSION_SUMMARY.csv",
+    "SIGNATURE_PREFIXES.csv",
+    "XML_STRUCTURES.json",
+    "AUDIO_FORMAT_CANDIDATES.json",
+    "UNKNOWN_BINARY_CANDIDATES.json"
+  ]
+}

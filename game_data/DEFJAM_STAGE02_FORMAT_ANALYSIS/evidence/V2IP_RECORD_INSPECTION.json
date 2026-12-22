@@ -1,0 +1,626 @@
+{
+  "file": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/ASSETS/V2IP.VIV",
+  "actual_size": 28342285,
+  "magic": "BIGF",
+  "header": {
+    "size_le": 28342285,
+    "size_be": 226013185,
+    "count_le": 3925868544,
+    "count_be": 234,
+    "field_0c_be": 5016,
+    "field_10_be": 5024,
+    "field_14_be": 158058
+  },
+  "candidate_names": [
+    {
+      "name_offset": 24,
+      "name": "V2IP_001A.o",
+      "previous_16_bytes": "00 00 00 ea 00 00 13 98 00 00 13 a0 00 02 69 6a",
+      "next_16_bytes": "00 02 7d 10 00 03 08 77 56 32 49 50 5f 30 30 31",
+      "words_before_be": [
+        5016,
+        5024,
+        158058
+      ],
+      "words_before_le": [
+        2551382016,
+        2685599744,
+        1785266688
+      ],
+      "next_words_be": [
+        163088,
+        198775
+      ]
+    },
+    {
+      "name_offset": 44,
+      "name": "V2IP_001A.ssh",
+      "previous_16_bytes": "5f 30 30 31 41 2e 6f 00 00 02 7d 10 00 03 08 77",
+      "next_16_bytes": "00 05 85 90 00 00 05 56 56 32 49 50 5f 30 30 31",
+      "words_before_be": [
+        1093562112,
+        163088,
+        198775
+      ],
+      "words_before_le": [
+        7286337,
+        276627968,
+        1997013760
+      ],
+      "next_words_be": [
+        361872,
+        1366
+      ]
+    },
+    {
+      "name_offset": 66,
+      "name": "V2IP_001A_F.o",
+      "previous_16_bytes": "30 31 41 2e 73 73 68 00 00 05 85 90 00 00 05 56",
+      "next_16_bytes": "00 05 8a f0 00 02 2d 5b 56 32 49 50 5f 30 30 32",
+      "words_before_be": [
+        1936943104,
+        361872,
+        1366
+      ],
+      "words_before_le": [
+        6845299,
+        2424636672,
+        1443168256
+      ],
+      "next_words_be": [
+        363248,
+        142683
+      ]
+    },
+    {
+      "name_offset": 88,
+      "name": "V2IP_002A.o",
+      "previous_16_bytes": "30 31 41 5f 46 2e 6f 00 00 05 8a f0 00 02 2d 5b",
+      "next_16_bytes": "00 07 b8 50 00 02 88 17 56 32 49 50 5f 30 30 32",
+      "words_before_be": [
+        1177448192,
+        363248,
+        142683
+      ],
+      "words_before_le": [
+        7286342,
+        4035577088,
+        1529676288
+      ],
+      "next_words_be": [
+        505936,
+        165911
+      ]
+    },
+    {
+      "name_offset": 108,
+      "name": "V2IP_002A.ssh",
+      "previous_16_bytes": "5f 30 30 32 41 2e 6f 00 00 07 b8 50 00 02 88 17",
+      "next_16_bytes": "00 0a 40 70 00 00 06 4d 56 32 49 50 5f 30 30 32",
+      "words_before_be": [
+        1093562112,
+        505936,
+        165911
+      ],
+      "words_before_le": [
+        7286337,
+        1354237696,
+        394789376
+      ],
+      "next_words_be": [
+        671856,
+        1613
+      ]
+    },
+    {
+      "name_offset": 130,
+      "name": "V2IP_002A_F.o",
+      "previous_16_bytes": "30 32 41 2e 73 73 68 00 00 0a 40 70 00 00 06 4d",
+      "next_16_bytes": "00 0a 46 c0 00 02 4d b5 56 32 49 50 5f 30 30 33",
+      "words_before_be": [
+        1936943104,
+        671856,
+        1613
+      ],
+      "words_before_le": [
+        6845299,
+        1883245056,
+        1292238848
+      ],
+      "next_words_be": [
+        673472,
+        150965
+      ]
+    },
+    {
+      "name_offset": 152,
+      "name": "V2IP_003A.o",
+      "previous_16_bytes": "30 32 41 5f 46 2e 6f 00 00 0a 46 c0 00 02 4d b5",
+      "next_16_bytes": "00 0c 94 80 00 02 e8 3d 56 32 49 50 5f 30 30 33",
+      "words_before_be": [
+        1177448192,
+        673472,
+        150965
+      ],
+      "words_before_le": [
+        7286342,
+        3225815552,
+        3041722880
+      ],
+      "next_words_be": [
+        824448,
+        190525
+      ]
+    },
+    {
+      "name_offset": 172,
+      "name": "V2IP_003A.ssh",
+      "previous_16_bytes": "5f 30 30 33 41 2e 6f 00 00 0c 94 80 00 02 e8 3d",
+      "next_16_bytes": "00 0f 7c c0 00 00 06 8e 56 32 49 50 5f 30 30 33",
+      "words_before_be": [
+        1093562112,
+        824448,
+        190525
+      ],
+      "words_before_le": [
+        7286337,
+        2157186048,
+        1038615040
+      ],
+      "next_words_be": [
+        1014976,
+        1678
+      ]
+    },
+    {
+      "name_offset": 194,
+      "name": "V2IP_003A_F.o",
+      "previous_16_bytes": "30 33 41 2e 73 73 68 00 00 0f 7c c0 00 00 06 8e",
+      "next_16_bytes": "00 0f 83 50 00 02 6a 71 56 32 49 50 5f 30 30 34",
+      "words_before_be": [
+        1936943104,
+        1014976,
+        1678
+      ],
+      "words_before_le": [
+        6845299,
+        3229355776,
+        2382757888
+      ],
+      "next_words_be": [
+        1016656,
+        158321
+      ]
+    },
+    {
+      "name_offset": 216,
+      "name": "V2IP_004A.o",
+      "previous_16_bytes": "30 33 41 5f 46 2e 6f 00 00 0f 83 50 00 02 6a 71",
+      "next_16_bytes": "00 11 ed d0 00 03 02 27 56 32 49 50 5f 30 30 34",
+      "words_before_be": [
+        1177448192,
+        1016656,
+        158321
+      ],
+      "words_before_le": [
+        7286342,
+        1350766336,
+        1902772736
+      ],
+      "next_words_be": [
+        1174992,
+        197159
+      ]
+    },
+    {
+      "name_offset": 236,
+      "name": "V2IP_004A.ssh",
+      "previous_16_bytes": "5f 30 30 34 41 2e 6f 00 00 11 ed d0 00 03 02 27",
+      "next_16_bytes": "00 14 f0 00 00 00 06 36 56 32 49 50 5f 30 30 34",
+      "words_before_be": [
+        1093562112,
+        1174992,
+        197159
+      ],
+      "words_before_le": [
+        7286337,
+        3505197312,
+        654443264
+      ],
+      "next_words_be": [
+        1372160,
+        1590
+      ]
+    },
+    {
+      "name_offset": 258,
+      "name": "V2IP_004A_F.o",
+      "previous_16_bytes": "30 34 41 2e 73 73 68 00 00 14 f0 00 00 00 06 36",
+      "next_16_bytes": "00 14 f6 40 00 02 56 07 56 32 49 50 5f 30 30 35",
+      "words_before_be": [
+        1936943104,
+        1372160,
+        1590
+      ],
+      "words_before_le": [
+        6845299,
+        15733760,
+        906362880
+      ],
+      "next_words_be": [
+        1373760,
+        153095
+      ]
+    },
+    {
+      "name_offset": 280,
+      "name": "V2IP_005A.o",
+      "previous_16_bytes": "30 34 41 5f 46 2e 6f 00 00 14 f6 40 00 02 56 07",
+      "next_16_bytes": "00 17 4c 50 00 03 7b fd 56 32 49 50 5f 30 30 35",
+      "words_before_be": [
+        1177448192,
+        1373760,
+        153095
+      ],
+      "words_before_le": [
+        7286342,
+        1089868800,
+        123077120
+      ],
+      "next_words_be": [
+        1526864,
+        228349
+      ]
+    },
+    {
+      "name_offset": 300,
+      "name": "V2IP_005A.ssh",
+      "previous_16_bytes": "5f 30 30 35 41 2e 6f 00 00 17 4c 50 00 03 7b fd",
+      "next_16_bytes": "00 1a c8 50 00 00 06 21 56 32 49 50 5f 30 30 35",
+      "words_before_be": [
+        1093562112,
+        1526864,
+        228349
+      ],
+      "words_before_le": [
+        7286337,
+        1347163904,
+        4252697344
+      ],
+      "next_words_be": [
+        1755216,
+        1569
+      ]
+    },
+    {
+      "name_offset": 322,
+      "name": "V2IP_005A_F.o",
+      "previous_16_bytes": "30 35 41 2e 73 73 68 00 00 1a c8 50 00 00 06 21",
+      "next_16_bytes": "00 1a ce 80 00 02 a1 17 56 32 49 50 5f 30 30 36",
+      "words_before_be": [
+        1936943104,
+        1755216,
+        1569
+      ],
+      "words_before_le": [
+        6845299,
+        1355291136,
+        554041344
+      ],
+      "next_words_be": [
+        1756800,
+        172311
+      ]
+    },
+    {
+      "name_offset": 344,
+      "name": "V2IP_006A.o",
+      "previous_16_bytes": "30 35 41 5f 46 2e 6f 00 00 1a ce 80 00 02 a1 17",
+      "next_16_bytes": "00 1d 6f a0 00 03 40 ce 56 32 49 50 5f 30 30 36",
+      "words_before_be": [
+        1177448192,
+        1756800,
+        172311
+      ],
+      "words_before_le": [
+        7286342,
+        2160990720,
+        396427776
+      ],
+      "next_words_be": [
+        1929120,
+        213198
+      ]
+    },
+    {
+      "name_offset": 364,
+      "name": "V2IP_006A.ssh",
+      "previous_16_bytes": "5f 30 30 36 41 2e 6f 00 00 1d 6f a0 00 03 40 ce",
+      "next_16_bytes": "00 20 b0 70 00 00 06 24 56 32 49 50 5f 30 30 36",
+      "words_before_be": [
+        1093562112,
+        1929120,
+        213198
+      ],
+      "words_before_le": [
+        7286337,
+        2691636480,
+        3460301568
+      ],
+      "next_words_be": [
+        2142320,
+        1572
+      ]
+    },
+    {
+      "name_offset": 386,
+      "name": "V2IP_006A_F.o",
+      "previous_16_bytes": "30 36 41 2e 73 73 68 00 00 20 b0 70 00 00 06 24",
+      "next_16_bytes": "00 20 b6 a0 00 02 5f 35 56 32 49 50 5f 30 30 37",
+      "words_before_be": [
+        1936943104,
+        2142320,
+        1572
+      ],
+      "words_before_le": [
+        6845299,
+        1890590720,
+        604372992
+      ],
+      "next_words_be": [
+        2143904,
+        155445
+      ]
+    },
+    {
+      "name_offset": 408,
+      "name": "V2IP_007A.o",
+      "previous_16_bytes": "30 36 41 5f 46 2e 6f 00 00 20 b6 a0 00 02 5f 35",
+      "next_16_bytes": "00 23 15 e0 00 03 4c f8 56 32 49 50 5f 30 30 37",
+      "words_before_be": [
+        1177448192,
+        2143904,
+        155445
+      ],
+      "words_before_le": [
+        7286342,
+        2696290304,
+        895418880
+      ],
+      "next_words_be": [
+        2299360,
+        216312
+      ]
+    },
+    {
+      "name_offset": 428,
+      "name": "V2IP_007A.ssh",
+      "previous_16_bytes": "5f 30 30 37 41 2e 6f 00 00 23 15 e0 00 03 4c f8",
+      "next_16_bytes": "00 26 62 e0 00 00 05 94 56 32 49 50 5f 30 30 37",
+      "words_before_be": [
+        1093562112,
+        2299360,
+        216312
+      ],
+      "words_before_le": [
+        7286337,
+        3759481600,
+        4165731072
+      ],
+      "next_words_be": [
+        2515680,
+        1428
+      ]
+    },
+    {
+      "name_offset": 450,
+      "name": "V2IP_007A_F.o",
+      "previous_16_bytes": "30 37 41 2e 73 73 68 00 00 26 62 e0 00 00 05 94",
+      "next_16_bytes": "00 26 68 80 00 02 97 18 56 32 49 50 5f 30 30 38",
+      "words_before_be": [
+        1936943104,
+        2515680,
+        1428
+      ],
+      "words_before_le": [
+        6845299,
+        3764528640,
+        2483355648
+      ],
+      "next_words_be": [
+        2517120,
+        169752
+      ]
+    },
+    {
+      "name_offset": 472,
+      "name": "V2IP_008A.o",
+      "previous_16_bytes": "30 37 41 5f 46 2e 6f 00 00 26 68 80 00 02 97 18",
+      "next_16_bytes": "00 28 ff a0 00 03 25 35 56 32 49 50 5f 30 30 38",
+      "words_before_be": [
+        1177448192,
+        2517120,
+        169752
+      ],
+      "words_before_le": [
+        7286342,
+        2154309120,
+        412549632
+      ],
+      "next_words_be": [
+        2686880,
+        206133
+      ]
+    },
+    {
+      "name_offset": 492,
+      "name": "V2IP_008A.ssh",
+      "previous_16_bytes": "5f 30 30 38 41 2e 6f 00 00 28 ff a0 00 03 25 35",
+      "next_16_bytes": "00 2c 24 e0 00 00 06 41 56 32 49 50 5f 30 30 38",
+      "words_before_be": [
+        1093562112,
+        2686880,
+        206133
+      ],
+      "words_before_le": [
+        7286337,
+        2701076480,
+        891618048
+      ],
+      "next_words_be": [
+        2893024,
+        1601
+      ]
+    },
+    {
+      "name_offset": 514,
+      "name": "V2IP_008A_F.o",
+      "previous_16_bytes": "30 38 41 2e 73 73 68 00 00 2c 24 e0 00 00 06 41",
+      "next_16_bytes": "00 2c 2b 30 00 02 98 49 56 32 49 50 5f 30 30 39",
+      "words_before_be": [
+        1936943104,
+        2893024,
+        1601
+      ],
+      "words_before_le": [
+        6845299,
+        3760466944,
+        1090912256
+      ],
+      "next_words_be": [
+        2894640,
+        170057
+      ]
+    },
+    {
+      "name_offset": 536,
+      "name": "V2IP_009A.o",
+      "previous_16_bytes": "30 38 41 5f 46 2e 6f 00 00 2c 2b 30 00 02 98 49",
+      "next_16_bytes": "00 2e c3 80 00 02 ff 7e 56 32 49 50 5f 30 30 39",
+      "words_before_be": [
+        1177448192,
+        2894640,
+        170057
+      ],
+      "words_before_le": [
+        7286342,
+        808135680,
+        1234698752
+      ],
+      "next_words_be": [
+        3064704,
+        196478
+      ]
+    },
+    {
+      "name_offset": 556,
+      "name": "V2IP_009A.ssh",
+      "previous_16_bytes": "5f 30 30 39 41 2e 6f 00 00 2e c3 80 00 02 ff 7e",
+      "next_16_bytes": "00 31 c3 00 00 00 06 3d 56 32 49 50 5f 30 30 39",
+      "words_before_be": [
+        1093562112,
+        3064704,
+        196478
+      ],
+      "words_before_le": [
+        7286337,
+        2160274944,
+        2130641408
+      ],
+      "next_words_be": [
+        3261184,
+        1597
+      ]
+    },
+    {
+      "name_offset": 578,
+      "name": "V2IP_009A_F.o",
+      "previous_16_bytes": "30 39 41 2e 73 73 68 00 00 31 c3 00 00 00 06 3d",
+      "next_16_bytes": "00 31 c9 40 00 02 99 af 56 32 49 50 5f 30 31 30",
+      "words_before_be": [
+        1936943104,
+        3261184,
+        1597
+      ],
+      "words_before_le": [
+        6845299,
+        12792064,
+        1023803392
+      ],
+      "next_words_be": [
+        3262784,
+        170415
+      ]
+    },
+    {
+      "name_offset": 600,
+      "name": "V2IP_010A.o",
+      "previous_16_bytes": "30 39 41 5f 46 2e 6f 00 00 31 c9 40 00 02 99 af",
+      "next_16_bytes": "00 34 62 f0 00 02 ef 1c 56 32 49 50 5f 30 31 30",
+      "words_before_be": [
+        1177448192,
+        3262784,
+        170415
+      ],
+      "words_before_le": [
+        7286342,
+        1086927104,
+        2946040320
+      ],
+      "next_words_be": [
+        3433200,
+        192284
+      ]
+    },
+    {
+      "name_offset": 620,
+      "name": "V2IP_010A.ssh",
+      "previous_16_bytes": "5f 30 31 30 41 2e 6f 00 00 34 62 f0 00 02 ef 1c",
+      "next_16_bytes": "00 37 52 10 00 00 06 30 56 32 49 50 5f 30 31 30",
+      "words_before_be": [
+        1093562112,
+        3433200,
+        192284
+      ],
+      "words_before_le": [
+        7286337,
+        4032967680,
+        485425664
+      ],
+      "next_words_be": [
+        3625488,
+        1584
+      ]
+    },
+    {
+      "name_offset": 642,
+      "name": "V2IP_010A_F.o",
+      "previous_16_bytes": "31 30 41 2e 73 73 68 00 00 37 52 10 00 00 06 30",
+      "next_16_bytes": "00 37 58 40 00 02 85 7e 56 32 49 50 5f 30 31 31",
+      "words_before_be": [
+        1936943104,
+        3625488,
+        1584
+      ],
+      "words_before_le": [
+        6845299,
+        273823488,
+        805699584
+      ],
+      "next_words_be": [
+        3627072,
+        165246
+      ]
+    }
+  ],
+  "candidate_first_payload": {
+    "offset": 5024,
+    "size": 158058,
+    "end_offset": 163082,
+    "inside_file": true,
+    "first_64_bytes_hex": "10 fb 04 22 70 e1 7f 45 4c 46 01 01 01 00 14 00 03 03 01 00 08 1c 00 e1 80 21 04 00 00 40 92 20 09 0d 34 e0 28 00 06 00 1d 1c 02 00 00 01 03 48 89 40 11 4e 87 80 03 00 3f c0 00 0f 8f 8b 40 03",
+    "first_64_bytes_ascii": "...\"p..ELF...............!...@. ..4.(..........H.@.N....?.....@.",
+    "last_32_bytes_hex": "84 28 57 04 7b 80 3c ab c0 57 3b 07 e0 90 17 04 00 01 10 f0 04 1f 04 4b 04 07 e0 08 00 00 00 fc",
+    "next_32_bytes_after_candidate": "00 00 00 00 00 00 10 fb 06 10 c0 e4 53 48 50 53 c0 10 06 00 03 00 00 00 47 33 35 39 41 30 30 31"
+  }
+}

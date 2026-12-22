@@ -1,0 +1,193 @@
+{
+  "file": "/data/data/com.termux/files/home/storage/shared/Download/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_3.VIV",
+  "file_size": 26554644,
+  "declared_count": 2842,
+  "parsed_count": 2842,
+  "count_matches": true,
+  "duplicate_name_groups": 7,
+  "duplicates": [
+    {
+      "name": "v2cp_141_0012_c1.o",
+      "entries": [
+        {
+          "index": 426,
+          "name": "V2CP_141_0012_C1.o",
+          "offset": 5930048,
+          "size": 15295,
+          "end": 5945343,
+          "inside_file": true,
+          "sha256": "373563e0c31b43c2f7d941b23fdf74f7732eddb984e1e1be0e1729f309692dbb"
+        },
+        {
+          "index": 427,
+          "name": "V2CP_141_0012_C1.o",
+          "offset": 5945344,
+          "size": 15295,
+          "end": 5960639,
+          "inside_file": true,
+          "sha256": "373563e0c31b43c2f7d941b23fdf74f7732eddb984e1e1be0e1729f309692dbb"
+        }
+      ],
+      "same_size": true,
+      "same_sha256": true,
+      "same_offset": false
+    },
+    {
+      "name": "v2cp_141_0013_c1.o",
+      "entries": [
+        {
+          "index": 434,
+          "name": "V2CP_141_0013_C1.o",
+          "offset": 6045232,
+          "size": 16308,
+          "end": 6061540,
+          "inside_file": true,
+          "sha256": "c1df8ab8a80f6b30eeb7e692c35bbf659a0852b6ee44243212f610fe90142f2c"
+        },
+        {
+          "index": 435,
+          "name": "V2CP_141_0013_C1.o",
+          "offset": 6061552,
+          "size": 16308,
+          "end": 6077860,
+          "inside_file": true,
+          "sha256": "c1df8ab8a80f6b30eeb7e692c35bbf659a0852b6ee44243212f610fe90142f2c"
+        }
+      ],
+      "same_size": true,
+      "same_sha256": true,
+      "same_offset": false
+    },
+    {
+      "name": "v2cp_141_0014_c1.o",
+      "entries": [
+        {
+          "index": 447,
+          "name": "V2CP_141_0014_C1.o",
+          "offset": 6249888,
+          "size": 17349,
+          "end": 6267237,
+          "inside_file": true,
+          "sha256": "b3b4005ab7af6c519c09798ea757f62697a6197f476e797619fe015320a8ca61"
+        },
+        {
+          "index": 448,
+          "name": "V2CP_141_0014_C1.o",
+          "offset": 6267248,
+          "size": 17349,
+          "end": 6284597,
+          "inside_file": true,
+          "sha256": "b3b4005ab7af6c519c09798ea757f62697a6197f476e797619fe015320a8ca61"
+        }
+      ],
+      "same_size": true,
+      "same_sha256": true,
+      "same_offset": false
+    },
+    {
+      "name": "v2cp_141_0018_c1.o",
+      "entries": [
+        {
+          "index": 496,
+          "name": "V2CP_141_0018_C1.o",
+          "offset": 6973792,
+          "size": 17096,
+          "end": 6990888,
+          "inside_file": true,
+          "sha256": "3abeaf1d6aa914e30a73b8747b299ab84715342ab19b68fa0cde0c9127df0aa6"
+        },
+        {
+          "index": 497,
+          "name": "V2CP_141_0018_C1.o",
+          "offset": 6990896,
+          "size": 17096,
+          "end": 7007992,
+          "inside_file": true,
+          "sha256": "3abeaf1d6aa914e30a73b8747b299ab84715342ab19b68fa0cde0c9127df0aa6"
+        }
+      ],
+      "same_size": true,
+      "same_sha256": true,
+      "same_offset": false
+    },
+    {
+      "name": "v2cp_141_0034_c1.o",
+      "entries": [
+        {
+          "index": 628,
+          "name": "V2CP_141_0034_C1.o",
+          "offset": 8942336,
+          "size": 16130,
+          "end": 8958466,
+          "inside_file": true,
+          "sha256": "e37345c507ceafdae27e4d03961cbb6dce77705dcb990ae77314891af57f370c"
+        },
+        {
+          "index": 629,
+          "name": "V2CP_141_0034_C1.o",
+          "offset": 8958480,
+          "size": 16130,
+          "end": 8974610,
+          "inside_file": true,
+          "sha256": "e37345c507ceafdae27e4d03961cbb6dce77705dcb990ae77314891af57f370c"
+        }
+      ],
+      "same_size": true,
+      "same_sha256": true,
+      "same_offset": false
+    },
+    {
+      "name": "v2cp_141_0035_c1.o",
+      "entries": [
+        {
+          "index": 651,
+          "name": "V2CP_141_0035_C1.o",
+          "offset": 9238896,
+          "size": 16427,
+          "end": 9255323,
+          "inside_file": true,
+          "sha256": "5831eb2418c9cda0941ad67c6e66c24069209deb033579099bdf2bc552b19c01"
+        },
+        {
+          "index": 652,
+          "name": "V2CP_141_0035_C1.o",
+          "offset": 9255328,
+          "size": 16427,
+          "end": 9271755,
+          "inside_file": true,
+          "sha256": "5831eb2418c9cda0941ad67c6e66c24069209deb033579099bdf2bc552b19c01"
+        }
+      ],
+      "same_size": true,
+      "same_sha256": true,
+      "same_offset": false
+    },
+    {
+      "name": "v2cp_141_0036_c1.o",
+      "entries": [
+        {
+          "index": 674,
+          "name": "V2CP_141_0036_C1.o",
+          "offset": 9534144,
+          "size": 16646,
+          "end": 9550790,
+          "inside_file": true,
+          "sha256": "c8920817d36ba7609530551e46da3a4a212547db3ec9b1da7bacf4af0943db8c"
+        },
+        {
+          "index": 675,
+          "name": "V2CP_141_0036_C1.o",
+          "offset": 9550800,
+          "size": 16646,
+          "end": 9567446,
+          "inside_file": true,
+          "sha256": "c8920817d36ba7609530551e46da3a4a212547db3ec9b1da7bacf4af0943db8c"
+        }
+      ],
+      "same_size": true,
+      "same_sha256": true,
+      "same_offset": false
+    }
+  ],
+  "errors": []
+}

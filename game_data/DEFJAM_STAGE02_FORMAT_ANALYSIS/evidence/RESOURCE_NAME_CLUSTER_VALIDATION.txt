@@ -1,0 +1,270 @@
+===== RESOURCE NAME CLUSTER VALIDATION =====
+Objects: 306
+
+===== FAMILY: BLAZIN =====
+
+MULTI-CLUSTER: N06P3_B names= 6 clusters= 2
+ cluster 1 count= 5 range= 0xe - 0x36 first= N06P3_B_d last= N06P3_B_t
+ cluster 2 count= 1 range= 0x3dbe - 0x3dbe first= t_t last= t_t
+Objects: 164
+Name occurrences: 821
+Total clusters: 165
+Cluster distribution: {1: 163, 2: 1}
+
+===== FAMILY: WRES_ALL =====
+
+MULTI-CLUSTER: wres001 names= 766 clusters= 2
+ cluster 1 count= 765 range= 0xe - 0x1e94 first= N01D4AA_d last= N7115_AP_t
+ cluster 2 count= 1 range= 0x89f08 - 0x89f08 first= e_f last= e_f
+
+MULTI-CLUSTER: wres002 names= 766 clusters= 2
+ cluster 1 count= 765 range= 0xe - 0x1e94 first= N01D4AA_d last= N7115_AP_t
+ cluster 2 count= 1 range= 0x89f08 - 0x89f08 first= e_f last= e_f
+
+MULTI-CLUSTER: wres017 names= 561 clusters= 2
+ cluster 1 count= 560 range= 0xe - 0x16d8 first= N0118AA1_d last= N7203_AP_t
+ cluster 2 count= 1 range= 0x4ffa8 - 0x4ffa8 first= e_f last= e_f
+
+MULTI-CLUSTER: wres025 names= 536 clusters= 2
+ cluster 1 count= 535 range= 0xe - 0x15de first= N0134AA1_d last= N7105_AP_t
+ cluster 2 count= 1 range= 0x1e150 - 0x1e150 first= UMigkwd_d last= UMigkwd_d
+
+MULTI-CLUSTER: wres026 names= 576 clusters= 2
+ cluster 1 count= 575 range= 0xe - 0x175a first= N01G4AA_d last= N7206_AP_t
+ cluster 2 count= 1 range= 0x6868 - 0x6868 first= WQ_f last= WQ_f
+
+MULTI-CLUSTER: wres036 names= 551 clusters= 2
+ cluster 1 count= 550 range= 0xe - 0x16c9 first= N0114AA1_d last= N7105_AP_t
+ cluster 2 count= 1 range= 0x26f50 - 0x26f50 first= UMigkwd_d last= UMigkwd_d
+
+MULTI-CLUSTER: wres048 names= 491 clusters= 2
+ cluster 1 count= 490 range= 0xe - 0x13fe first= N0104AA1_d last= N7103_AP_t
+ cluster 2 count= 1 range= 0x38e88 - 0x38e88 first= e_f last= e_f
+
+MULTI-CLUSTER: wres055 names= 501 clusters= 2
+ cluster 1 count= 500 range= 0xe - 0x1458 first= N0134AA1_d last= N7116_AP_t
+ cluster 2 count= 1 range= 0x374a8 - 0x374a8 first= e_f last= e_f
+
+MULTI-CLUSTER: wres060 names= 512 clusters= 3
+ cluster 1 count= 510 range= 0xe - 0x14fd first= N0108AA1_d last= N7104_AP_t
+ cluster 2 count= 1 range= 0x1757e - 0x1757e first= M_h last= M_h
+ cluster 3 count= 1 range= 0x1d9e0 - 0x1d9e0 first= UMigkwd_d last= UMigkwd_d
+
+MULTI-CLUSTER: wres061 names= 466 clusters= 2
+ cluster 1 count= 465 range= 0xe - 0x12e6 first= N0134AA1_d last= N7206_AP_t
+ cluster 2 count= 1 range= 0x38b14 - 0x38b14 first= e_f last= e_f
+
+MULTI-CLUSTER: wres063 names= 517 clusters= 3
+ cluster 1 count= 515 range= 0xe - 0x1525 first= N0103AA1_d last= N7203_AP_t
+ cluster 2 count= 1 range= 0x1e9ce - 0x1e9ce first= M_h last= M_h
+ cluster 3 count= 1 range= 0x24a30 - 0x24a30 first= UMigkwd_d last= UMigkwd_d
+
+MULTI-CLUSTER: wres093 names= 846 clusters= 2
+ cluster 1 count= 845 range= 0xe - 0x2209 first= N0108AA1_d last= N7102_AP_t
+ cluster 2 count= 1 range= 0x20b1e - 0x20b1e first= M_h last= M_h
+
+MULTI-CLUSTER: wres096 names= 631 clusters= 2
+ cluster 1 count= 630 range= 0xe - 0x198f first= N0152AA1_d last= N7111_AP_t
+ cluster 2 count= 1 range= 0x69368 - 0x69368 first= e_f last= e_f
+
+MULTI-CLUSTER: wres130 names= 511 clusters= 2
+ cluster 1 count= 510 range= 0xe - 0x14d5 first= N0127AA1_d last= N7202_AP_t
+ cluster 2 count= 1 range= 0x1af30 - 0x1af30 first= UMigkwd_d last= UMigkwd_d
+
+MULTI-CLUSTER: wres101 names= 646 clusters= 2
+ cluster 1 count= 645 range= 0xe - 0x1a1b first= N0147AA1_d last= N7111_AP_t
+ cluster 2 count= 1 range= 0x28cfe - 0x28cfe first= M_h last= M_h
+
+MULTI-CLUSTER: wres120 names= 391 clusters= 2
+ cluster 1 count= 390 range= 0xe - 0x1007 first= N0106AA1_d last= N7206_AP_t
+ cluster 2 count= 1 range= 0x151de - 0x151de first= M_h last= M_h
+
+MULTI-CLUSTER: wres135 names= 627 clusters= 3
+ cluster 1 count= 625 range= 0xe - 0x1967 first= N0118AA1_d last= N7102_AP_t
+ cluster 2 count= 1 range= 0xc408 - 0xc408 first= WQ_f last= WQ_f
+ cluster 3 count= 1 range= 0x6aa28 - 0x6aa28 first= e_f last= e_f
+Objects: 141
+Name occurrences: 81965
+Total clusters: 161
+Cluster distribution: {2: 14, 1: 124, 3: 3}
+
+===== FOUR INCOMPLETE WRES BASE IDS =====
+
+BASE: 'M' occurrences: 5
+  wres060 offset= 0x1757e name= 'M_h' suffix= h
+  nearby:
+    0x14dc N7104_AP_f
+    0x14e7 N7104_AP_h
+    0x14f2 N7104_AP_s
+    0x14fd N7104_AP_t
+    0x1757e M_h
+    0x1d9e0 UMigkwd_d
+  wres063 offset= 0x1e9ce name= 'M_h' suffix= h
+  nearby:
+    0x1504 N7203_AP_f
+    0x150f N7203_AP_h
+    0x151a N7203_AP_s
+    0x1525 N7203_AP_t
+    0x1e9ce M_h
+    0x24a30 UMigkwd_d
+  wres093 offset= 0x20b1e name= 'M_h' suffix= h
+  nearby:
+    0x21dd N7102_AP_d
+    0x21e8 N7102_AP_f
+    0x21f3 N7102_AP_h
+    0x21fe N7102_AP_s
+    0x2209 N7102_AP_t
+    0x20b1e M_h
+  wres101 offset= 0x28cfe name= 'M_h' suffix= h
+  nearby:
+    0x19ef N7111_AP_d
+    0x19fa N7111_AP_f
+    0x1a05 N7111_AP_h
+    0x1a10 N7111_AP_s
+    0x1a1b N7111_AP_t
+    0x28cfe M_h
+  wres120 offset= 0x151de name= 'M_h' suffix= h
+  nearby:
+    0xfdb N7206_AP_d
+    0xfe6 N7206_AP_f
+    0xff1 N7206_AP_h
+    0xffc N7206_AP_s
+    0x1007 N7206_AP_t
+    0x151de M_h
+
+BASE: 'UMigkwd' occurrences: 5
+  wres025 offset= 0x1e150 name= 'UMigkwd_d' suffix= d
+  nearby:
+    0x15b2 N7105_AP_d
+    0x15bd N7105_AP_f
+    0x15c8 N7105_AP_h
+    0x15d3 N7105_AP_s
+    0x15de N7105_AP_t
+    0x1e150 UMigkwd_d
+  wres036 offset= 0x26f50 name= 'UMigkwd_d' suffix= d
+  nearby:
+    0x169d N7105_AP_d
+    0x16a8 N7105_AP_f
+    0x16b3 N7105_AP_h
+    0x16be N7105_AP_s
+    0x16c9 N7105_AP_t
+    0x26f50 UMigkwd_d
+  wres060 offset= 0x1d9e0 name= 'UMigkwd_d' suffix= d
+  nearby:
+    0x14dc N7104_AP_f
+    0x14e7 N7104_AP_h
+    0x14f2 N7104_AP_s
+    0x14fd N7104_AP_t
+    0x1757e M_h
+    0x1d9e0 UMigkwd_d
+  wres063 offset= 0x24a30 name= 'UMigkwd_d' suffix= d
+  nearby:
+    0x1504 N7203_AP_f
+    0x150f N7203_AP_h
+    0x151a N7203_AP_s
+    0x1525 N7203_AP_t
+    0x1e9ce M_h
+    0x24a30 UMigkwd_d
+  wres130 offset= 0x1af30 name= 'UMigkwd_d' suffix= d
+  nearby:
+    0x14a9 N7202_AP_d
+    0x14b4 N7202_AP_f
+    0x14bf N7202_AP_h
+    0x14ca N7202_AP_s
+    0x14d5 N7202_AP_t
+    0x1af30 UMigkwd_d
+
+BASE: 'WQ' occurrences: 2
+  wres026 offset= 0x6868 name= 'WQ_f' suffix= f
+  nearby:
+    0x172e N7206_AP_d
+    0x1739 N7206_AP_f
+    0x1744 N7206_AP_h
+    0x174f N7206_AP_s
+    0x175a N7206_AP_t
+    0x6868 WQ_f
+  wres135 offset= 0xc408 name= 'WQ_f' suffix= f
+  nearby:
+    0x193b N7102_AP_d
+    0x1946 N7102_AP_f
+    0x1951 N7102_AP_h
+    0x195c N7102_AP_s
+    0x1967 N7102_AP_t
+    0xc408 WQ_f
+
+BASE: 'e' occurrences: 8
+  wres001 offset= 0x89f08 name= 'e_f' suffix= f
+  nearby:
+    0x1e68 N7115_AP_d
+    0x1e73 N7115_AP_f
+    0x1e7e N7115_AP_h
+    0x1e89 N7115_AP_s
+    0x1e94 N7115_AP_t
+    0x89f08 e_f
+  wres002 offset= 0x89f08 name= 'e_f' suffix= f
+  nearby:
+    0x1e68 N7115_AP_d
+    0x1e73 N7115_AP_f
+    0x1e7e N7115_AP_h
+    0x1e89 N7115_AP_s
+    0x1e94 N7115_AP_t
+    0x89f08 e_f
+  wres017 offset= 0x4ffa8 name= 'e_f' suffix= f
+  nearby:
+    0x16ac N7203_AP_d
+    0x16b7 N7203_AP_f
+    0x16c2 N7203_AP_h
+    0x16cd N7203_AP_s
+    0x16d8 N7203_AP_t
+    0x4ffa8 e_f
+  wres048 offset= 0x38e88 name= 'e_f' suffix= f
+  nearby:
+    0x13d2 N7103_AP_d
+    0x13dd N7103_AP_f
+    0x13e8 N7103_AP_h
+    0x13f3 N7103_AP_s
+    0x13fe N7103_AP_t
+    0x38e88 e_f
+  wres055 offset= 0x374a8 name= 'e_f' suffix= f
+  nearby:
+    0x142c N7116_AP_d
+    0x1437 N7116_AP_f
+    0x1442 N7116_AP_h
+    0x144d N7116_AP_s
+    0x1458 N7116_AP_t
+    0x374a8 e_f
+  wres061 offset= 0x38b14 name= 'e_f' suffix= f
+  nearby:
+    0x12ba N7206_AP_d
+    0x12c5 N7206_AP_f
+    0x12d0 N7206_AP_h
+    0x12db N7206_AP_s
+    0x12e6 N7206_AP_t
+    0x38b14 e_f
+  wres096 offset= 0x69368 name= 'e_f' suffix= f
+  nearby:
+    0x1963 N7111_AP_d
+    0x196e N7111_AP_f
+    0x1979 N7111_AP_h
+    0x1984 N7111_AP_s
+    0x198f N7111_AP_t
+    0x69368 e_f
+  wres135 offset= 0x6aa28 name= 'e_f' suffix= f
+  nearby:
+    0x1946 N7102_AP_f
+    0x1951 N7102_AP_h
+    0x195c N7102_AP_s
+    0x1967 N7102_AP_t
+    0xc408 WQ_f
+    0x6aa28 e_f
+
+===== BLAZIN EXTRA t_t CHECK =====
+Object: N06P3_B
+Offset: 0x3dbe
+Record: {'start': 15806, 'end': 15810, 'name': 't_t', 'base_id': 't', 'suffix': 't'}
+
+===== NAME GROUP COMPLETENESS =====
+Unique WRES base IDs: 1292
+Complete five-suffix groups: 1288
+Incomplete groups: 4
+Completion rate: 99.69 %

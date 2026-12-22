@@ -1,0 +1,307 @@
+container,object,data_size,name_table_end_candidate,name_table_bytes,name_count,unique_base_ids,suffix_counts,relocation_count,relocations_before_candidate_end,relocations_after_candidate_end,first_relocation_source,first_relocation_target
+MOTION/BASE00.VIV.contents,base00,2197792,25514,25500,3545,709,"{""d"": 709, ""f"": 709, ""h"": 709, ""s"": 709, ""t"": 709}",27527,0,27527,25772,2183576
+MOTION/BLAZIN.VIV.contents,N0607_A,10464,,0,0,0,{},42,0,0,580,10404
+MOTION/BLAZIN.VIV.contents,N0607_B,11184,,0,0,0,{},42,0,0,604,11128
+MOTION/BLAZIN.VIV.contents,N0683_A,25248,,0,0,0,{},42,0,0,1288,25184
+MOTION/BLAZIN.VIV.contents,N0683_B,25776,,0,0,0,{},42,0,0,1300,25720
+MOTION/BLAZIN.VIV.contents,N06E4_A,7504,,0,0,0,{},42,0,0,460,7440
+MOTION/BLAZIN.VIV.contents,N06E4_B,8336,,0,0,0,{},42,0,0,484,8272
+MOTION/BLAZIN.VIV.contents,N06E9_A,8112,,0,0,0,{},42,0,0,468,8048
+MOTION/BLAZIN.VIV.contents,N06E9_B,9104,,0,0,0,{},42,0,0,492,9052
+MOTION/BLAZIN.VIV.contents,N06F1_A,16016,,0,0,0,{},39,0,0,652,15960
+MOTION/BLAZIN.VIV.contents,N06F1_B,11648,,0,0,0,{},42,0,0,648,11596
+MOTION/BLAZIN.VIV.contents,N06F4_A,37248,,0,0,0,{},39,0,0,1488,37188
+MOTION/BLAZIN.VIV.contents,N06F4_B,27312,,0,0,0,{},39,0,0,1096,27248
+MOTION/BLAZIN.VIV.contents,N06G1_A,15568,,0,0,0,{},39,0,0,628,15516
+MOTION/BLAZIN.VIV.contents,N06G1_B,11824,,0,0,0,{},42,0,0,616,11760
+MOTION/BLAZIN.VIV.contents,N06G3_A,10160,,0,0,0,{},42,0,0,576,10104
+MOTION/BLAZIN.VIV.contents,N06G3_B,11456,,0,0,0,{},42,0,0,600,11404
+MOTION/BLAZIN.VIV.contents,N06G4_A,7904,,0,0,0,{},39,0,0,340,7844
+MOTION/BLAZIN.VIV.contents,N06G4_B,5744,,0,0,0,{},42,0,0,336,5688
+MOTION/BLAZIN.VIV.contents,N06H2_A,24544,,0,0,0,{},39,0,0,988,24492
+MOTION/BLAZIN.VIV.contents,N06H2_B,24688,,0,0,0,{},39,0,0,996,24624
+MOTION/BLAZIN.VIV.contents,N06H3_A,21696,,0,0,0,{},42,0,0,1104,21640
+MOTION/BLAZIN.VIV.contents,N06H3_B,22144,,0,0,0,{},42,0,0,1104,22080
+MOTION/BLAZIN.VIV.contents,N06H5_A,11504,,0,0,0,{},39,0,0,480,11448
+MOTION/BLAZIN.VIV.contents,N06H5_B,7952,,0,0,0,{},42,0,0,444,7900
+MOTION/BLAZIN.VIV.contents,N06i0_A,24368,,0,0,0,{},39,0,0,988,24316
+MOTION/BLAZIN.VIV.contents,N06i0_B,16752,,0,0,0,{},42,0,0,876,16688
+MOTION/BLAZIN.VIV.contents,N06I4_A,17056,,0,0,0,{},42,0,0,892,17000
+MOTION/BLAZIN.VIV.contents,N06I4_B,17968,,0,0,0,{},42,0,0,916,17916
+MOTION/BLAZIN.VIV.contents,N06I6_A,44624,,0,0,0,{},39,0,0,1776,44572
+MOTION/BLAZIN.VIV.contents,N06I6_B,12048,,0,0,0,{},42,0,0,636,11996
+MOTION/BLAZIN.VIV.contents,N06I9_A,7824,,0,0,0,{},42,0,0,460,7772
+MOTION/BLAZIN.VIV.contents,N06I9_B,7744,,0,0,0,{},42,0,0,448,7692
+MOTION/BLAZIN.VIV.contents,N06J0_A,28496,,0,0,0,{},39,0,0,1144,28444
+MOTION/BLAZIN.VIV.contents,N06J0_B,7040,,0,0,0,{},42,0,0,420,6984
+MOTION/BLAZIN.VIV.contents,N06J1_A,20192,,0,0,0,{},42,0,0,1060,20132
+MOTION/BLAZIN.VIV.contents,N06J1_B,18608,,0,0,0,{},42,0,0,972,18548
+MOTION/BLAZIN.VIV.contents,N06J3_A,16064,,0,0,0,{},42,0,0,856,16008
+MOTION/BLAZIN.VIV.contents,N06J3_B,15616,,0,0,0,{},42,0,0,816,15560
+MOTION/BLAZIN.VIV.contents,N06J8_A,8624,,0,0,0,{},42,0,0,492,8572
+MOTION/BLAZIN.VIV.contents,N06J8_B,18272,,0,0,0,{},42,0,0,940,18220
+MOTION/BLAZIN.VIV.contents,N06K1_A,21680,,0,0,0,{},39,0,0,856,21620
+MOTION/BLAZIN.VIV.contents,N06K1_B,16064,,0,0,0,{},42,0,0,816,16008
+MOTION/BLAZIN.VIV.contents,N06K2_A,8832,,0,0,0,{},42,0,0,492,8772
+MOTION/BLAZIN.VIV.contents,N06K2_B,8784,,0,0,0,{},42,0,0,484,8732
+MOTION/BLAZIN.VIV.contents,N06K5_A,6128,,0,0,0,{},42,0,0,372,6064
+MOTION/BLAZIN.VIV.contents,N06K5_B,5280,,0,0,0,{},42,0,0,328,5224
+MOTION/BLAZIN.VIV.contents,N06K7_A,24000,,0,0,0,{},42,0,0,1236,23936
+MOTION/BLAZIN.VIV.contents,N06K7_B,44064,,0,0,0,{},39,0,0,1752,44012
+MOTION/BLAZIN.VIV.contents,N06K8_A,10368,,0,0,0,{},42,0,0,568,10304
+MOTION/BLAZIN.VIV.contents,N06K8_B,10960,,0,0,0,{},42,0,0,600,10904
+MOTION/BLAZIN.VIV.contents,N06K9_A,10848,,0,0,0,{},42,0,0,628,10788
+MOTION/BLAZIN.VIV.contents,N06K9_B,11552,,0,0,0,{},42,0,0,628,11496
+MOTION/BLAZIN.VIV.contents,N06L1_A,10512,,0,0,0,{},42,0,0,600,10452
+MOTION/BLAZIN.VIV.contents,N06L1_B,10864,,0,0,0,{},42,0,0,592,10812
+MOTION/BLAZIN.VIV.contents,N06L2_A,35152,,0,0,0,{},39,0,0,1404,35088
+MOTION/BLAZIN.VIV.contents,N06L2_B,8800,,0,0,0,{},42,0,0,520,8740
+MOTION/BLAZIN.VIV.contents,N06L3_A,8768,,0,0,0,{},42,0,0,492,8708
+MOTION/BLAZIN.VIV.contents,N06L3_B,8512,,0,0,0,{},42,0,0,484,8452
+MOTION/BLAZIN.VIV.contents,N06L4_A,28848,,0,0,0,{},39,0,0,1144,28796
+MOTION/BLAZIN.VIV.contents,N06L4_B,7904,,0,0,0,{},42,0,0,432,7848
+MOTION/BLAZIN.VIV.contents,N06L5_A,6368,,0,0,0,{},42,0,0,388,6316
+MOTION/BLAZIN.VIV.contents,N06L5_B,5840,,0,0,0,{},42,0,0,360,5780
+MOTION/BLAZIN.VIV.contents,N06L6_A,33728,,0,0,0,{},39,0,0,1348,33664
+MOTION/BLAZIN.VIV.contents,N06L6_B,33712,,0,0,0,{},39,0,0,1348,33648
+MOTION/BLAZIN.VIV.contents,N06L7_A,36640,,0,0,0,{},39,0,0,1456,36576
+MOTION/BLAZIN.VIV.contents,N06L7_B,29040,,0,0,0,{},39,0,0,1156,28976
+MOTION/BLAZIN.VIV.contents,N06L9_A,10224,,0,0,0,{},42,0,0,592,10172
+MOTION/BLAZIN.VIV.contents,N06L9_B,9856,,0,0,0,{},42,0,0,564,9800
+MOTION/BLAZIN.VIV.contents,N06M1_A,31088,,0,0,0,{},39,0,0,1200,31028
+MOTION/BLAZIN.VIV.contents,N06M1_B,20720,,0,0,0,{},42,0,0,1120,20668
+MOTION/BLAZIN.VIV.contents,N06M2_A,56368,,0,0,0,{},39,0,0,2224,56304
+MOTION/BLAZIN.VIV.contents,N06M2_B,15632,,0,0,0,{},42,0,0,796,15568
+MOTION/BLAZIN.VIV.contents,N06M3_A,18144,,0,0,0,{},39,0,0,732,18088
+MOTION/BLAZIN.VIV.contents,N06M3_B,13616,,0,0,0,{},42,0,0,700,13560
+MOTION/BLAZIN.VIV.contents,N06M4_A,42512,,0,0,0,{},39,0,0,1692,42456
+MOTION/BLAZIN.VIV.contents,N06M4_B,11712,,0,0,0,{},42,0,0,652,11648
+MOTION/BLAZIN.VIV.contents,N06M5_A,12560,,0,0,0,{},42,0,0,672,12500
+MOTION/BLAZIN.VIV.contents,N06M5_B,13168,,0,0,0,{},42,0,0,696,13108
+MOTION/BLAZIN.VIV.contents,N06M6_A,35952,,0,0,0,{},39,0,0,1428,35900
+MOTION/BLAZIN.VIV.contents,N06M6_B,14336,,0,0,0,{},42,0,0,732,14284
+MOTION/BLAZIN.VIV.contents,N06M7_A,36160,,0,0,0,{},39,0,0,1440,36104
+MOTION/BLAZIN.VIV.contents,N06M7_B,12768,,0,0,0,{},39,0,0,528,12708
+MOTION/BLAZIN.VIV.contents,N06M9_A,8976,,0,0,0,{},42,0,0,492,8912
+MOTION/BLAZIN.VIV.contents,N06M9_B,9424,,0,0,0,{},42,0,0,496,9364
+MOTION/BLAZIN.VIV.contents,N06N1_A,10400,,0,0,0,{},42,0,0,588,10348
+MOTION/BLAZIN.VIV.contents,N06N1_B,10160,,0,0,0,{},42,0,0,556,10104
+MOTION/BLAZIN.VIV.contents,N06N3_A,35264,,0,0,0,{},39,0,0,1408,35204
+MOTION/BLAZIN.VIV.contents,N06N3_B,34912,,0,0,0,{},39,0,0,1392,34860
+MOTION/BLAZIN.VIV.contents,N06N4_A,12224,,0,0,0,{},42,0,0,660,12160
+MOTION/BLAZIN.VIV.contents,N06N4_B,12144,,0,0,0,{},42,0,0,640,12084
+MOTION/BLAZIN.VIV.contents,N06N5_A,31648,,0,0,0,{},39,0,0,1264,31584
+MOTION/BLAZIN.VIV.contents,N06N5_B,28112,,0,0,0,{},39,0,0,1128,28048
+MOTION/BLAZIN.VIV.contents,N06N7_A,18016,,0,0,0,{},42,0,0,948,17952
+MOTION/BLAZIN.VIV.contents,N06N7_B,9632,,0,0,0,{},42,0,0,540,9572
+MOTION/BLAZIN.VIV.contents,N06N9_A,30544,,0,0,0,{},39,0,0,1224,30488
+MOTION/BLAZIN.VIV.contents,N06N9_B,9072,,0,0,0,{},42,0,0,544,9016
+MOTION/BLAZIN.VIV.contents,N06O2_A,34192,,0,0,0,{},39,0,0,1360,34136
+MOTION/BLAZIN.VIV.contents,N06O2_B,32848,,0,0,0,{},39,0,0,1308,32792
+MOTION/BLAZIN.VIV.contents,N06O3_A,16368,,0,0,0,{},42,0,0,852,16304
+MOTION/BLAZIN.VIV.contents,N06O3_B,15808,,0,0,0,{},42,0,0,808,15744
+MOTION/BLAZIN.VIV.contents,N06O4_A,10480,,0,0,0,{},42,0,0,592,10416
+MOTION/BLAZIN.VIV.contents,N06O4_B,11024,,0,0,0,{},42,0,0,592,10972
+MOTION/BLAZIN.VIV.contents,N06O7_A,17488,,0,0,0,{},42,0,0,928,17424
+MOTION/BLAZIN.VIV.contents,N06O7_B,38304,,0,0,0,{},39,0,0,1524,38244
+MOTION/BLAZIN.VIV.contents,N06O8_A,16400,,0,0,0,{},42,0,0,856,16336
+MOTION/BLAZIN.VIV.contents,N06O8_B,16576,,0,0,0,{},42,0,0,840,16524
+MOTION/BLAZIN.VIV.contents,N06O9_B,22256,,0,0,0,{},42,0,0,1096,22192
+MOTION/BLAZIN.VIV.contents,N06P1_B,25680,,0,0,0,{},39,0,0,1024,25620
+MOTION/BLAZIN.VIV.contents,N06P2_A,35632,,0,0,0,{},39,0,0,1416,35576
+MOTION/BLAZIN.VIV.contents,N06P3_A,29184,,0,0,0,{},39,0,0,1168,29128
+MOTION/BLAZIN.VIV.contents,N06P3_B,24192,,0,0,0,{},39,0,0,976,24136
+MOTION/BLAZIN.VIV.contents,N07E2_A,10784,,0,0,0,{},39,0,0,456,10728
+MOTION/BLAZIN.VIV.contents,N07E2_B,9088,,0,0,0,{},42,0,0,492,9036
+MOTION/BLAZIN.VIV.contents,N07G1_B,16960,,0,0,0,{},39,0,0,684,16908
+MOTION/BLAZIN.VIV.contents,N07G3_B,8848,,0,0,0,{},42,0,0,484,8796
+MOTION/BLAZIN.VIV.contents,N07G6_A,23264,,0,0,0,{},39,0,0,940,23200
+MOTION/BLAZIN.VIV.contents,N07G6_B,23344,,0,0,0,{},39,0,0,940,23280
+MOTION/BLAZIN.VIV.contents,N07G9_A,43104,,0,0,0,{},39,0,0,1692,43048
+MOTION/BLAZIN.VIV.contents,N07G9_B,33216,,0,0,0,{},39,0,0,1320,33152
+MOTION/BLAZIN.VIV.contents,N07H0_A,23136,,0,0,0,{},42,0,0,1192,23072
+MOTION/BLAZIN.VIV.contents,N07H0_B,22688,,0,0,0,{},42,0,0,1140,22632
+MOTION/BLAZIN.VIV.contents,N07H4_A,10720,,0,0,0,{},42,0,0,604,10656
+MOTION/BLAZIN.VIV.contents,N07H4_B,23248,,0,0,0,{},42,0,0,1204,23196
+MOTION/BLAZIN.VIV.contents,N07H5_A,46656,,0,0,0,{},39,0,0,1828,46600
+MOTION/BLAZIN.VIV.contents,N07H5_B,20208,,0,0,0,{},42,0,0,1048,20148
+MOTION/BLAZIN.VIV.contents,N07H7_A,31520,,0,0,0,{},39,0,0,1264,31456
+MOTION/BLAZIN.VIV.contents,N07H7_B,14768,,0,0,0,{},39,0,0,600,14716
+MOTION/BLAZIN.VIV.contents,N07I1_B,37408,,0,0,0,{},39,0,0,1492,37348
+MOTION/BLAZIN.VIV.contents,N07I4_B,23072,,0,0,0,{},42,0,0,1168,23008
+MOTION/BLAZIN.VIV.contents,N07I5_A,10256,,0,0,0,{},42,0,0,568,10192
+MOTION/BLAZIN.VIV.contents,N07I5_B,29728,,0,0,0,{},39,0,0,1192,29672
+MOTION/BLAZIN.VIV.contents,N07I7_B,12032,,0,0,0,{},42,0,0,640,11980
+MOTION/BLAZIN.VIV.contents,N07I8_A,11648,,0,0,0,{},42,0,0,652,11588
+MOTION/BLAZIN.VIV.contents,N07J1_A,12480,,0,0,0,{},42,0,0,672,12420
+MOTION/BLAZIN.VIV.contents,N07J3_A,10672,,0,0,0,{},39,0,0,444,10608
+MOTION/BLAZIN.VIV.contents,N07J3_B,28320,,0,0,0,{},39,0,0,1132,28256
+MOTION/BLAZIN.VIV.contents,N07J5_B,8000,,0,0,0,{},42,0,0,444,7940
+MOTION/BLAZIN.VIV.contents,N07J7_A,15440,,0,0,0,{},42,0,0,820,15388
+MOTION/BLAZIN.VIV.contents,N07K3_A,17936,,0,0,0,{},42,0,0,940,17880
+MOTION/BLAZIN.VIV.contents,N07K3_B,19664,,0,0,0,{},42,0,0,996,19600
+MOTION/BLAZIN.VIV.contents,N07K6_A,11072,,0,0,0,{},42,0,0,612,11012
+MOTION/BLAZIN.VIV.contents,N07K7_B,16848,,0,0,0,{},39,0,0,676,16792
+MOTION/BLAZIN.VIV.contents,N07K8_A,13856,,0,0,0,{},42,0,0,772,13804
+MOTION/BLAZIN.VIV.contents,N07K8_B,13536,,0,0,0,{},42,0,0,732,13484
+MOTION/BLAZIN.VIV.contents,N07K9_B,28832,,0,0,0,{},42,0,0,1428,28768
+MOTION/BLAZIN.VIV.contents,N06O9_A,21360,,0,0,0,{},42,0,0,1084,21304
+MOTION/BLAZIN.VIV.contents,N06P1_A,34064,,0,0,0,{},39,0,0,1348,34000
+MOTION/BLAZIN.VIV.contents,N06P2_B,33760,,0,0,0,{},39,0,0,1344,33696
+MOTION/BLAZIN.VIV.contents,N07G1_A,12640,,0,0,0,{},42,0,0,676,12580
+MOTION/BLAZIN.VIV.contents,N07G3_A,8368,,0,0,0,{},42,0,0,480,8308
+MOTION/BLAZIN.VIV.contents,N07H9_A,23200,,0,0,0,{},39,0,0,936,23136
+MOTION/BLAZIN.VIV.contents,N07H9_B,19296,,0,0,0,{},39,0,0,784,19240
+MOTION/BLAZIN.VIV.contents,N07I0_A,12768,,0,0,0,{},42,0,0,696,12712
+MOTION/BLAZIN.VIV.contents,N07I0_B,13120,,0,0,0,{},42,0,0,688,13064
+MOTION/BLAZIN.VIV.contents,N07I1_A,21280,,0,0,0,{},39,0,0,864,21224
+MOTION/BLAZIN.VIV.contents,N07I4_A,9280,,0,0,0,{},42,0,0,532,9228
+MOTION/BLAZIN.VIV.contents,N07I7_A,12352,,0,0,0,{},42,0,0,660,12288
+MOTION/BLAZIN.VIV.contents,N07I8_B,43232,,0,0,0,{},39,0,0,1704,43168
+MOTION/BLAZIN.VIV.contents,N07J1_B,12096,,0,0,0,{},42,0,0,660,12032
+MOTION/BLAZIN.VIV.contents,N07J5_A,8032,,0,0,0,{},42,0,0,460,7976
+MOTION/BLAZIN.VIV.contents,N07J7_B,16896,,0,0,0,{},42,0,0,864,16840
+MOTION/BLAZIN.VIV.contents,N07K6_B,11024,,0,0,0,{},42,0,0,600,10964
+MOTION/BLAZIN.VIV.contents,N07K7_A,18672,,0,0,0,{},39,0,0,744,18608
+MOTION/BLAZIN.VIV.contents,N07K9_A,38736,,0,0,0,{},39,0,0,1536,38672
+MOTION/WRES_ALL.VIV.contents,wres001,822096,1014,1000,100,20,"{""d"": 20, ""f"": 20, ""h"": 20, ""s"": 20, ""t"": 20}",5898,0,5898,7968,819000
+MOTION/WRES_ALL.VIV.contents,wres002,822096,1014,1000,100,20,"{""d"": 20, ""f"": 20, ""h"": 20, ""s"": 20, ""t"": 20}",5898,0,5898,7968,819000
+MOTION/WRES_ALL.VIV.contents,wres003,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres004,531664,719,705,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",5091,0,5091,6940,529008
+MOTION/WRES_ALL.VIV.contents,wres005,655936,619,605,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",4545,0,4545,6336,653552
+MOTION/WRES_ALL.VIV.contents,wres006,655936,619,605,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",4545,0,4545,6336,653552
+MOTION/WRES_ALL.VIV.contents,wres007,655936,619,605,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",4545,0,4545,6336,653552
+MOTION/WRES_ALL.VIV.contents,wres008,411648,854,840,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",4038,0,4038,5588,409536
+MOTION/WRES_ALL.VIV.contents,wres009,411648,854,840,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",4038,0,4038,5588,409536
+MOTION/WRES_ALL.VIV.contents,wres010,639024,624,610,60,12,"{""d"": 12, ""f"": 12, ""h"": 12, ""s"": 12, ""t"": 12}",4626,0,4626,6364,636580
+MOTION/WRES_ALL.VIV.contents,wres011,733872,554,540,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",6690,0,6690,9088,730400
+MOTION/WRES_ALL.VIV.contents,wres012,398736,1034,1020,100,20,"{""d"": 20, ""f"": 20, ""h"": 20, ""s"": 20, ""t"": 20}",3915,0,3915,5392,396672
+MOTION/WRES_ALL.VIV.contents,wres013,548272,929,915,90,18,"{""d"": 18, ""f"": 18, ""h"": 18, ""s"": 18, ""t"": 18}",5559,0,5559,7468,545380
+MOTION/WRES_ALL.VIV.contents,wres014,720288,849,835,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",6912,0,6912,9384,716692
+MOTION/WRES_ALL.VIV.contents,wres015,632736,584,570,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",5981,0,5981,8196,629620
+MOTION/WRES_ALL.VIV.contents,wres016,554928,759,745,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",4575,0,4575,6304,552536
+MOTION/WRES_ALL.VIV.contents,wres017,531072,684,670,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",4347,0,4347,6000,528800
+MOTION/WRES_ALL.VIV.contents,wres018,676512,559,545,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",4620,0,4620,6432,674088
+MOTION/WRES_ALL.VIV.contents,wres019,399744,1044,1030,100,20,"{""d"": 20, ""f"": 20, ""h"": 20, ""s"": 20, ""t"": 20}",4047,0,4047,5564,397624
+MOTION/WRES_ALL.VIV.contents,wres020,542928,534,520,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",4130,0,4130,5792,540756
+MOTION/WRES_ALL.VIV.contents,wres021,717072,664,650,60,12,"{""d"": 12, ""f"": 12, ""h"": 12, ""s"": 12, ""t"": 12}",4665,0,4665,6536,714612
+MOTION/WRES_ALL.VIV.contents,wres022,603488,834,820,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",4506,0,4506,6204,601132
+MOTION/WRES_ALL.VIV.contents,wres023,389280,964,950,90,18,"{""d"": 18, ""f"": 18, ""h"": 18, ""s"": 18, ""t"": 18}",3804,0,3804,5256,387284
+MOTION/WRES_ALL.VIV.contents,wres024,539072,734,720,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",4401,0,4401,6096,536760
+MOTION/WRES_ALL.VIV.contents,wres025,487424,674,660,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",4164,0,4164,5748,485252
+MOTION/WRES_ALL.VIV.contents,wres026,566896,364,350,35,7,"{""d"": 7, ""f"": 7, ""h"": 7, ""s"": 7, ""t"": 7}",4433,0,4433,6120,564552
+MOTION/WRES_ALL.VIV.contents,wres027,452064,769,755,75,15,"{""d"": 15, ""f"": 15, ""h"": 15, ""s"": 15, ""t"": 15}",4500,0,4500,6140,449712
+MOTION/WRES_ALL.VIV.contents,wres028,556752,429,415,40,8,"{""d"": 8, ""f"": 8, ""h"": 8, ""s"": 8, ""t"": 8}",4239,0,4239,5812,554528
+MOTION/WRES_ALL.VIV.contents,wres029,591216,879,865,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",6102,0,6102,8372,588040
+MOTION/WRES_ALL.VIV.contents,wres030,420096,784,770,75,15,"{""d"": 15, ""f"": 15, ""h"": 15, ""s"": 15, ""t"": 15}",3999,0,3999,5520,417992
+MOTION/WRES_ALL.VIV.contents,wres031,610944,524,510,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",5547,0,5547,7596,608040
+MOTION/WRES_ALL.VIV.contents,wres032,575456,469,455,45,9,"{""d"": 9, ""f"": 9, ""h"": 9, ""s"": 9, ""t"": 9}",5625,0,5625,7620,572524
+MOTION/WRES_ALL.VIV.contents,wres033,533136,484,470,45,9,"{""d"": 9, ""f"": 9, ""h"": 9, ""s"": 9, ""t"": 9}",3984,0,3984,5512,531036
+MOTION/WRES_ALL.VIV.contents,wres034,510368,529,515,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",4220,0,4220,5828,508148
+MOTION/WRES_ALL.VIV.contents,wres035,600272,269,255,25,5,"{""d"": 5, ""f"": 5, ""h"": 5, ""s"": 5, ""t"": 5}",4313,0,4313,5976,598000
+MOTION/WRES_ALL.VIV.contents,wres036,608688,509,495,45,9,"{""d"": 9, ""f"": 9, ""h"": 9, ""s"": 9, ""t"": 9}",4263,0,4263,5976,606456
+MOTION/WRES_ALL.VIV.contents,wres037,467808,579,565,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",3960,0,3960,5468,465732
+MOTION/WRES_ALL.VIV.contents,wres038,424240,564,550,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",4236,0,4236,5772,422020
+MOTION/WRES_ALL.VIV.contents,wres039,462128,584,570,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",4056,0,4056,5624,459984
+MOTION/WRES_ALL.VIV.contents,wres040,389184,669,655,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",3879,0,3879,5300,387144
+MOTION/WRES_ALL.VIV.contents,wres041,509856,674,660,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",4455,0,4455,6092,507512
+MOTION/WRES_ALL.VIV.contents,wres042,481808,554,540,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",3804,0,3804,5328,479812
+MOTION/WRES_ALL.VIV.contents,wres043,528992,614,600,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",4329,0,4329,6016,526708
+MOTION/WRES_ALL.VIV.contents,wres044,489648,464,450,45,9,"{""d"": 9, ""f"": 9, ""h"": 9, ""s"": 9, ""t"": 9}",3855,0,3855,5368,487616
+MOTION/WRES_ALL.VIV.contents,wres045,440256,414,400,40,8,"{""d"": 8, ""f"": 8, ""h"": 8, ""s"": 8, ""t"": 8}",3773,0,3773,5324,438264
+MOTION/WRES_ALL.VIV.contents,wres046,410096,759,745,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",3762,0,3762,5232,408116
+MOTION/WRES_ALL.VIV.contents,wres047,410304,614,600,60,12,"{""d"": 12, ""f"": 12, ""h"": 12, ""s"": 12, ""t"": 12}",3860,0,3860,5336,408260
+MOTION/WRES_ALL.VIV.contents,wres048,412816,654,640,60,12,"{""d"": 12, ""f"": 12, ""h"": 12, ""s"": 12, ""t"": 12}",3795,0,3795,5276,410816
+MOTION/WRES_ALL.VIV.contents,wres049,485680,599,585,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",3687,0,3687,5128,483744
+MOTION/WRES_ALL.VIV.contents,wres050,369936,769,755,75,15,"{""d"": 15, ""f"": 15, ""h"": 15, ""s"": 15, ""t"": 15}",3681,0,3681,5076,368004
+MOTION/WRES_ALL.VIV.contents,wres051,764288,434,420,40,8,"{""d"": 8, ""f"": 8, ""h"": 8, ""s"": 8, ""t"": 8}",5949,0,5949,8140,761184
+MOTION/WRES_ALL.VIV.contents,wres052,764288,434,420,40,8,"{""d"": 8, ""f"": 8, ""h"": 8, ""s"": 8, ""t"": 8}",5949,0,5949,8140,761184
+MOTION/WRES_ALL.VIV.contents,wres053,764288,434,420,40,8,"{""d"": 8, ""f"": 8, ""h"": 8, ""s"": 8, ""t"": 8}",5949,0,5949,8140,761184
+MOTION/WRES_ALL.VIV.contents,wres054,483808,684,670,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",3960,0,3960,5476,481736
+MOTION/WRES_ALL.VIV.contents,wres055,397840,734,720,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",3885,0,3885,5364,395800
+MOTION/WRES_ALL.VIV.contents,wres056,475280,364,350,35,7,"{""d"": 7, ""f"": 7, ""h"": 7, ""s"": 7, ""t"": 7}",3891,0,3891,5544,473216
+MOTION/WRES_ALL.VIV.contents,wres057,466112,679,665,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",4011,0,4011,5556,463988
+MOTION/WRES_ALL.VIV.contents,wres058,414048,589,575,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",3603,0,3603,4996,412144
+MOTION/WRES_ALL.VIV.contents,wres059,450176,769,755,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",3885,0,3885,5412,448140
+MOTION/WRES_ALL.VIV.contents,wres060,599888,499,485,45,9,"{""d"": 9, ""f"": 9, ""h"": 9, ""s"": 9, ""t"": 9}",3954,0,3954,5520,597804
+MOTION/WRES_ALL.VIV.contents,wres061,413200,524,510,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",3609,0,3609,4996,411296
+MOTION/WRES_ALL.VIV.contents,wres062,538816,604,590,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",4673,0,4673,6456,536364
+MOTION/WRES_ALL.VIV.contents,wres063,496944,609,595,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",3987,0,3987,5568,494844
+MOTION/WRES_ALL.VIV.contents,wres064,401312,364,350,35,7,"{""d"": 7, ""f"": 7, ""h"": 7, ""s"": 7, ""t"": 7}",3678,0,3678,5064,399368
+MOTION/WRES_ALL.VIV.contents,wres065,479632,674,660,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",4035,0,4035,5544,477516
+MOTION/WRES_ALL.VIV.contents,wres066,457904,334,320,30,6,"{""d"": 6, ""f"": 6, ""h"": 6, ""s"": 6, ""t"": 6}",3861,0,3861,5348,455868
+MOTION/WRES_ALL.VIV.contents,wres067,675296,529,515,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",6324,0,6324,8656,671996
+MOTION/WRES_ALL.VIV.contents,wres068,320416,604,590,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",3267,0,3267,4548,318704
+MOTION/WRES_ALL.VIV.contents,wres069,346192,694,680,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",3660,0,3660,5040,344276
+MOTION/WRES_ALL.VIV.contents,wres070,463696,519,505,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",4383,0,4383,5984,461396
+MOTION/WRES_ALL.VIV.contents,wres071,548352,714,700,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",5319,0,5319,7344,545568
+MOTION/WRES_ALL.VIV.contents,wres072,573968,764,750,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",6387,0,6387,8684,570656
+MOTION/WRES_ALL.VIV.contents,wres073,358864,574,560,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",4086,0,4086,5572,356720
+MOTION/WRES_ALL.VIV.contents,wres075,353008,699,685,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",3921,0,3921,5384,350948
+MOTION/WRES_ALL.VIV.contents,wres076,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres078,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres079,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres082,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres083,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres084,369936,769,755,75,15,"{""d"": 15, ""f"": 15, ""h"": 15, ""s"": 15, ""t"": 15}",3681,0,3681,5076,368004
+MOTION/WRES_ALL.VIV.contents,wres085,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres086,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres087,297504,439,425,40,8,"{""d"": 8, ""f"": 8, ""h"": 8, ""s"": 8, ""t"": 8}",2793,0,2793,3892,296028
+MOTION/WRES_ALL.VIV.contents,wres088,349440,754,740,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",3744,0,3744,5120,347480
+MOTION/WRES_ALL.VIV.contents,wres089,731632,869,855,85,17,"{""d"": 17, ""f"": 17, ""h"": 17, ""s"": 17, ""t"": 17}",7512,0,7512,10132,727728
+MOTION/WRES_ALL.VIV.contents,wres090,580416,974,960,95,19,"{""d"": 19, ""f"": 19, ""h"": 19, ""s"": 19, ""t"": 19}",5292,0,5292,7244,577664
+MOTION/WRES_ALL.VIV.contents,wres091,552672,814,800,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",4965,0,4965,6780,550080
+MOTION/WRES_ALL.VIV.contents,wres092,524368,604,590,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",5097,0,5097,7012,521708
+MOTION/WRES_ALL.VIV.contents,wres093,774208,719,705,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",6567,0,6567,8864,770792
+MOTION/WRES_ALL.VIV.contents,wres094,736912,889,875,85,17,"{""d"": 17, ""f"": 17, ""h"": 17, ""s"": 17, ""t"": 17}",6135,0,6135,8396,733708
+MOTION/WRES_ALL.VIV.contents,wres095,491328,719,705,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",3726,0,3726,5188,489372
+MOTION/WRES_ALL.VIV.contents,wres096,680768,919,905,90,18,"{""d"": 18, ""f"": 18, ""h"": 18, ""s"": 18, ""t"": 18}",4863,0,4863,6700,678216
+MOTION/WRES_ALL.VIV.contents,wres098,322176,524,510,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",3546,0,3546,4824,320312
+MOTION/WRES_ALL.VIV.contents,wres099,357712,739,725,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",3738,0,3738,5116,355752
+MOTION/WRES_ALL.VIV.contents,wres100,733280,869,855,85,17,"{""d"": 17, ""f"": 17, ""h"": 17, ""s"": 17, ""t"": 17}",7383,0,7383,9996,729436
+MOTION/WRES_ALL.VIV.contents,wres102,515984,834,820,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",4883,0,4883,6664,513428
+MOTION/WRES_ALL.VIV.contents,wres103,500992,624,610,60,12,"{""d"": 12, ""f"": 12, ""h"": 12, ""s"": 12, ""t"": 12}",5373,0,5373,7228,498192
+MOTION/WRES_ALL.VIV.contents,wres104,677024,734,720,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",6711,0,6711,9184,673520
+MOTION/WRES_ALL.VIV.contents,wres105,704000,719,705,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",6633,0,6633,8892,700540
+MOTION/WRES_ALL.VIV.contents,wres107,682848,779,765,75,15,"{""d"": 15, ""f"": 15, ""h"": 15, ""s"": 15, ""t"": 15}",4989,0,4989,6776,680228
+MOTION/WRES_ALL.VIV.contents,wres109,484016,389,375,35,7,"{""d"": 7, ""f"": 7, ""h"": 7, ""s"": 7, ""t"": 7}",4941,0,4941,6696,481432
+MOTION/WRES_ALL.VIV.contents,wres110,507264,754,740,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",5166,0,5166,7088,504560
+MOTION/WRES_ALL.VIV.contents,wres111,723008,869,855,85,17,"{""d"": 17, ""f"": 17, ""h"": 17, ""s"": 17, ""t"": 17}",7272,0,7272,9784,719232
+MOTION/WRES_ALL.VIV.contents,wres113,796080,769,755,75,15,"{""d"": 15, ""f"": 15, ""h"": 15, ""s"": 15, ""t"": 15}",6489,0,6489,8840,792684
+MOTION/WRES_ALL.VIV.contents,wres114,503488,674,660,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",5364,0,5364,7260,500684
+MOTION/WRES_ALL.VIV.contents,wres115,776224,564,550,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",7227,0,7227,9768,772468
+MOTION/WRES_ALL.VIV.contents,wres116,762400,789,775,75,15,"{""d"": 15, ""f"": 15, ""h"": 15, ""s"": 15, ""t"": 15}",6777,0,6777,9112,758860
+MOTION/WRES_ALL.VIV.contents,wres117,537520,449,435,40,8,"{""d"": 8, ""f"": 8, ""h"": 8, ""s"": 8, ""t"": 8}",4896,0,4896,6704,534964
+MOTION/WRES_ALL.VIV.contents,wres118,801840,514,500,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",6745,0,6745,9120,798328
+MOTION/WRES_ALL.VIV.contents,wres121,444720,714,700,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",3678,0,3678,5124,442784
+MOTION/WRES_ALL.VIV.contents,wres123,853952,689,675,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",6828,0,6828,9280,850400
+MOTION/WRES_ALL.VIV.contents,wres124,712192,939,925,90,18,"{""d"": 18, ""f"": 18, ""h"": 18, ""s"": 18, ""t"": 18}",4941,0,4941,6828,709596
+MOTION/WRES_ALL.VIV.contents,wres125,438496,644,630,60,12,"{""d"": 12, ""f"": 12, ""h"": 12, ""s"": 12, ""t"": 12}",3918,0,3918,5396,436440
+MOTION/WRES_ALL.VIV.contents,wres126,752384,739,725,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",6294,0,6294,8568,749112
+MOTION/WRES_ALL.VIV.contents,wres128,572064,564,550,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",4620,0,4620,6336,569640
+MOTION/WRES_ALL.VIV.contents,wres129,838752,599,585,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",6144,0,6144,8424,835536
+MOTION/WRES_ALL.VIV.contents,wres130,540304,519,505,50,10,"{""d"": 10, ""f"": 10, ""h"": 10, ""s"": 10, ""t"": 10}",3951,0,3951,5484,538220
+MOTION/WRES_ALL.VIV.contents,wres133,563024,814,800,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",5072,0,5072,6912,560364
+MOTION/WRES_ALL.VIV.contents,wres137,761632,724,710,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",6701,0,6701,9044,758132
+MOTION/WRES_ALL.VIV.contents,wres138,717344,714,700,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",5339,0,5339,7272,714552
+MOTION/WRES_ALL.VIV.contents,wres140,847264,464,450,45,9,"{""d"": 9, ""f"": 9, ""h"": 9, ""s"": 9, ""t"": 9}",6390,0,6390,8712,843924
+MOTION/WRES_ALL.VIV.contents,wres141,485248,499,485,45,9,"{""d"": 9, ""f"": 9, ""h"": 9, ""s"": 9, ""t"": 9}",3801,0,3801,5292,483244
+MOTION/WRES_ALL.VIV.contents,wres074,342960,749,735,70,14,"{""d"": 14, ""f"": 14, ""h"": 14, ""s"": 14, ""t"": 14}",3531,0,3531,4908,341104
+MOTION/WRES_ALL.VIV.contents,wres077,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres080,140416,179,165,15,3,"{""d"": 3, ""f"": 3, ""h"": 3, ""s"": 3, ""t"": 3}",1161,0,1161,1700,139776
+MOTION/WRES_ALL.VIV.contents,wres081,367888,869,855,85,17,"{""d"": 17, ""f"": 17, ""h"": 17, ""s"": 17, ""t"": 17}",3801,0,3801,5220,365892
+MOTION/WRES_ALL.VIV.contents,wres097,413680,659,645,60,12,"{""d"": 12, ""f"": 12, ""h"": 12, ""s"": 12, ""t"": 12}",3444,0,3444,4788,411864
+MOTION/WRES_ALL.VIV.contents,wres101,623184,769,755,75,15,"{""d"": 15, ""f"": 15, ""h"": 15, ""s"": 15, ""t"": 15}",4998,0,4998,6844,620564
+MOTION/WRES_ALL.VIV.contents,wres106,438224,579,565,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",3960,0,3960,5432,436140
+MOTION/WRES_ALL.VIV.contents,wres108,423584,564,550,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",3872,0,3872,5272,421552
+MOTION/WRES_ALL.VIV.contents,wres112,885936,694,680,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",6825,0,6825,9296,882384
+MOTION/WRES_ALL.VIV.contents,wres119,572640,504,490,45,9,"{""d"": 9, ""f"": 9, ""h"": 9, ""s"": 9, ""t"": 9}",4807,0,4807,6584,570128
+MOTION/WRES_ALL.VIV.contents,wres120,381568,399,385,35,7,"{""d"": 7, ""f"": 7, ""h"": 7, ""s"": 7, ""t"": 7}",3030,0,3030,4244,379972
+MOTION/WRES_ALL.VIV.contents,wres122,680288,919,905,90,18,"{""d"": 18, ""f"": 18, ""h"": 18, ""s"": 18, ""t"": 18}",5592,0,5592,7588,677376
+MOTION/WRES_ALL.VIV.contents,wres127,766768,824,810,80,16,"{""d"": 16, ""f"": 16, ""h"": 16, ""s"": 16, ""t"": 16}",5324,0,5324,7308,763972
+MOTION/WRES_ALL.VIV.contents,wres131,349440,289,275,25,5,"{""d"": 5, ""f"": 5, ""h"": 5, ""s"": 5, ""t"": 5}",3027,0,3027,4252,347844
+MOTION/WRES_ALL.VIV.contents,wres132,439280,719,705,65,13,"{""d"": 13, ""f"": 13, ""h"": 13, ""s"": 13, ""t"": 13}",3609,0,3609,5004,437384
+MOTION/WRES_ALL.VIV.contents,wres134,724528,874,860,85,17,"{""d"": 17, ""f"": 17, ""h"": 17, ""s"": 17, ""t"": 17}",6233,0,6233,8508,721268
+MOTION/WRES_ALL.VIV.contents,wres135,679264,869,855,85,17,"{""d"": 17, ""f"": 17, ""h"": 17, ""s"": 17, ""t"": 17}",4838,0,4838,6656,676720
+MOTION/WRES_ALL.VIV.contents,wres136,389456,589,575,55,11,"{""d"": 11, ""f"": 11, ""h"": 11, ""s"": 11, ""t"": 11}",3729,0,3729,5144,387504
+MOTION/WRES_ALL.VIV.contents,wres139,590336,454,440,40,8,"{""d"": 8, ""f"": 8, ""h"": 8, ""s"": 8, ""t"": 8}",4959,0,4959,6832,587740
