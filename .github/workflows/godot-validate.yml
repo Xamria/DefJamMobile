@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install Godot
+      - name: Install Godot 4.8
         shell: bash
         run: |
           curl -L --fail --retry 3 -o godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
@@ -37,7 +37,15 @@ jobs:
         run: |
           yes | sdkmanager --licenses >/dev/null
           sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0" "ndk;28.1.13356709"
-      - name: Build native Android ARM64 GDExtension\n        shell: bash\n        run: |\n          python3 -m pip install --user scons\n          git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp\n          export ANDROID_NDK_ROOT="$ANDROID_HOME/ndk/28.1.13356709"\n          export PATH="$HOME/.local/bin:$PATH"\n          scons platform=android target=template_debug arch=arm64\n      - name: Install Godot and Android export templates
+      - name: Build native Android ARM64 GDExtension
+        shell: bash
+        run: |
+          python3 -m pip install --user scons
+          git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp
+          export ANDROID_NDK_ROOT="$ANDROID_HOME/ndk/28.1.13356709"
+          export PATH="$HOME/.local/bin:$PATH"
+          scons platform=android target=template_debug arch=arm64
+      - name: Install Godot 4.8 and Android export templates
         shell: bash
         run: |
           curl -L --fail --retry 3 -o godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
