@@ -109,13 +109,13 @@ def parse_shps_directory(data: bytes) -> list[dict[str, Any]]:
         )
     if count > MAX_DIRECTORY_ENTRIES:
         raise ShpsFormatError(f"Implausible SHPS directory count: {count}")
-    directory_end = 24 + count * 8
+    directory_end = 16 + count * 8
     if directory_end > len(data):
         raise ShpsFormatError("SHPS directory extends beyond decoded data")
 
     entries: list[dict[str, Any]] = []
     for index in range(count):
-        pos = 24 + index * 8
+        pos = 16 + index * 8
         raw_name = data[pos:pos + 4]
         try:
             name = raw_name.decode("ascii")
