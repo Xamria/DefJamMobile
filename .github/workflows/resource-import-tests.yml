@@ -17,6 +17,10 @@ on:
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
 
+concurrency:
+  group: resource-import-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   unit-tests:
     runs-on: ubuntu-latest
