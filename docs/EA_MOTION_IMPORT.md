@@ -9,7 +9,7 @@ The motion archives contain paired resources with `.mnl`, `.ord` and `.orl` exte
 - `base00.ord` begins directly with an ELF32 little-endian MIPS ET_REL header, but its ELF section table is beyond the end of the `.ord` payload.
 - `MOTION/BLAZIN.VIV` contains `N0607_A.ord` and `N0607_A.orl` resources that begin with the `10 FB` RefPack signature. Both are decoded independently, then concatenated in ORD+ORL order.
 - The BLAZIN `.mnl` file does not match the counted-ASCII BASE00 variant and is intentionally retained as an opaque variant. The probe does not infer a shared MNL schema from the BASE00 sample.
-- The key structural finding is that the decoded `.ord` and `.orl` payloads together form a valid ELF32 little-endian MIPS ET_REL object: the ELF header starts in `.ord`, while section-table and string/symbol metadata extend into `.orl`. This split-object layout is validated on both the unwrapped BASE00 pair and the RefPack-wrapped BLAZIN pair.
+- The key structural finding is that the decoded `.ord` and `.orl` payloads together form a valid ELF32 little-endian MIPS ET_REL object: the ELF header starts in `.ord`, while section-table and string/symbol metadata extend into `.orl`. This split-object layout is validated on both the unwrapped BASE00 pair and the RefPack-wrapped BLAZIN pair. The combined BASE00 ELF has a 2,197,792-byte `.data` section and 27,527 `.rel.data` relocations; the BLAZIN `N0607_A` ELF has a 10,464-byte `.data` section and 42 `.rel.data` relocations. Both expose a named `__AnimationBank:::` symbol. The probe now preserves named symbol values/sizes and relocation offset ranges, symbol references and sample records to support a later animation-bank layout analysis.
 
 ## Probe output
 
