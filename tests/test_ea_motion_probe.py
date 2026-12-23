@@ -91,5 +91,34 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertIn("does not decode keyframes", result["interpretation_boundary"])
 
 
+    def test_additional_blazin_clip_pairs_are_valid_split_elf_objects(self):
+        root = Path(__file__).resolve().parents[1]
+        motion = (
+            root
+            / "game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION"
+            / "BLAZIN.VIV.contents"
+        )
+        for stem in ("N0607_B", "N0683_A", "N0683_B", "N06E4_A", "N06E4_B"):
+            with self.subTest(stem=stem):
+                paths = [motion / "blazin.mnl", motion / f"{stem}.ord", motion / f"{stem}.orl"]
+                if not all(path.is_file() for path in paths):
+                    self.skipTest(f"Additional BLAZIN sample {stem} is not included")
+                result = probe_motion_pair(*paths)
+                elf = result["combined_elf"]
+                self.assertEqual(elf["elf_class"], 32)
+                self.assertEqual(elf["endianness"], "little")
+                self.assertEqual(elf["machine"], 8)
+                self.assertGreater(elf["summary"]["relocation_count"], 0)
+                self.assertGreater(elf["summary"]["data_section_size"], 0)
+                addends = elf["relocation_implicit_addend_summary"]
+                self.assertEqual(addends["count"], elf["summary"]["relocation_count"])
+                self.assertEqual(addends["invalid_target_count"], 0)
+                self.assertEqual(
+                    addends["values_below_data_section_size"],
+                    addends["count"],
+                )
+                self.assertTrue(elf["animation_bank_symbols"])
+
+
 if __name__ == "__main__":
     unittest.main()
