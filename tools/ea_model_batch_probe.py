@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import struct
 import sys
 from pathlib import Path
 from typing import Any
@@ -49,7 +50,7 @@ def probe_archive(
             if parsed["summary"]["model_count"] == 0:
                 continue
             report = probe_elf_object(decoded)
-        except (ModelFormatError, ShpsFormatError, ValueError, struct_error_types()) as exc:
+        except (ModelFormatError, ShpsFormatError, ValueError, struct.error) as exc:
             key = type(exc).__name__
             failures[key] = failures.get(key, 0) + 1
             continue
@@ -94,12 +95,6 @@ def probe_archive(
         "models": reports,
         "candidate_limit_reached": examined == max_candidates and len(reports) < max_models,
     }
-
-
-def struct_error_types():
-    # Kept local so malformed binary unpack errors are counted as input failures.
-    import struct
-    return struct.error
 
 
 def probe_archives(
