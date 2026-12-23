@@ -170,26 +170,63 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
 
     var body_material := StandardMaterial3D.new()
     body_material.albedo_color = color
-    body_material.metallic = 0.08
-    body_material.roughness = 0.58
+    body_material.metallic = 0.04
+    body_material.roughness = 0.72
     var pants_material := StandardMaterial3D.new()
     pants_material.albedo_color = color.darkened(0.48)
     var skin_material := StandardMaterial3D.new()
     skin_material.albedo_color = Color(0.68, 0.43, 0.29)
 
-    var body := _add_capsule(root, Vector3(0, 1.05, 0), 0.43, 1.2, body_material)
-    _add_sphere(root, Vector3(0, 1.95, 0), 0.32, skin_material)
-    var left_arm := _add_capsule(root, Vector3(-0.52, 1.1, 0), 0.15, 0.85, body_material, Vector3(0, 0, -0.25))
-    var right_arm := _add_capsule(root, Vector3(0.52, 1.1, 0), 0.15, 0.85, body_material, Vector3(0, 0, 0.25))
-    _add_capsule(root, Vector3(-0.22, 0.35, 0), 0.19, 0.75, pants_material)
-    _add_capsule(root, Vector3(0.22, 0.35, 0), 0.19, 0.75, pants_material)
+    var body: MeshInstance3D
+    var left_arm: Node3D
+    var right_arm: Node3D
+    var model_instance: Node3D
+    const IMPORTED_FIGHTER_PATH := "res://assets/imported/DefJam_DefaultMale_TPose.glb"
+    if ResourceLoader.exists(IMPORTED_FIGHTER_PATH):
+        var imported_scene := load(IMPORTED_FIGHTER_PATH) as PackedScene
+        if imported_scene != null:
+            model_instance = imported_scene.instantiate() as Node3D
+            if model_instance != null:
+                model_instance.scale = Vector3.ONE * 0.09
+                root.add_child(model_instance)
+                body = _find_mesh_instance(model_instance)
+                if body != null:
+                    body.material_override = body_material
+                else:
+                    model_instance.queue_free()
+                    model_instance = null
+
+    if model_instance == null:
+        body = _add_capsule(root, Vector3(0, 1.05, 0), 0.43, 1.2, body_material)
+        _add_sphere(root, Vector3(0, 1.95, 0), 0.32, skin_material)
+        left_arm = _add_capsule(root, Vector3(-0.52, 1.1, 0), 0.15, 0.85, body_material, Vector3(0, 0, -0.25))
+        right_arm = _add_capsule(root, Vector3(0.52, 1.1, 0), 0.15, 0.85, body_material, Vector3(0, 0, 0.25))
+        _add_capsule(root, Vector3(-0.22, 0.35, 0), 0.19, 0.75, pants_material)
+        _add_capsule(root, Vector3(0.22, 0.35, 0), 0.19, 0.75, pants_material)
 
     var name_tag := Label3D.new()
     name_tag.text = label_text
     name_tag.position = Vector3(0, 2.45, 0)
     name_tag.font_size = 30
     root.add_child(name_tag)
-    return {"root": root, "base_color": color, "body": body, "left_arm": left_arm, "right_arm": right_arm, "name_tag": name_tag}
+    return {
+        "root": root,
+        "base_color": color,
+        "body": body,
+        "left_arm": left_arm,
+        "right_arm": right_arm,
+        "model_instance": model_instance,
+        "name_tag": name_tag
+    }
+
+func _find_mesh_instance(node: Node) -> MeshInstance3D:
+    if node is MeshInstance3D:
+        return node as MeshInstance3D
+    for child in node.get_children():
+        var found := _find_mesh_instance(child)
+        if found != null:
+            return found
+    return null
 
 func _add_capsule(parent: Node3D, pos: Vector3, radius: float, height: float, material: Material, rotation := Vector3.ZERO) -> MeshInstance3D:
     var mesh := MeshInstance3D.new()
