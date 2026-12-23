@@ -43,6 +43,7 @@ def summarize_vif(vif: bytes) -> list[dict]:
             "payload_size": len(payload),
             "payload_sha256": hashlib.sha256(payload).hexdigest(),
             "payload_prefix_hex": payload[:32].hex(),
+            "payload_hex": payload.hex(),
         })
     return records
 
