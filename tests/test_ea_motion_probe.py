@@ -40,8 +40,15 @@ class EAMotionProbeTests(unittest.TestCase):
             27527,
         )
         self.assertEqual(result["combined_elf"]["relocation_sections"][".rel.data"]["count"], 27527)
-        self.assertEqual(result["combined_elf"]["relocation_implicit_addend_summary"]["count"], 27527)
-        self.assertEqual(result["combined_elf"]["relocation_implicit_addend_summary"]["invalid_target_count"], 0)
+        addends = result["combined_elf"]["relocation_implicit_addend_summary"]
+        self.assertEqual(addends["count"], 27527)
+        self.assertEqual(addends["invalid_target_count"], 0)
+        self.assertEqual(addends["zero_count"], 1)
+        self.assertEqual(addends["unique_value_count"], 23260)
+        self.assertEqual(addends["minimum_value"], 0)
+        self.assertEqual(addends["maximum_value"], 2183576)
+        self.assertEqual(addends["values_below_data_section_size"], 27527)
+        self.assertEqual(addends["most_common_values"][0], {"value": 32376, "count": 570})
         self.assertFalse(result["orl"]["wrapped_refpack"])
         self.assertGreater(result["orl"]["decoded_size"], 0)
 
@@ -66,8 +73,15 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(result["combined_elf"]["machine"], 8)
         self.assertEqual(result["combined_elf"]["summary"]["relocation_count"], 42)
         self.assertEqual(result["combined_elf"]["summary"]["data_section_size"], 10464)
-        self.assertEqual(result["combined_elf"]["relocation_implicit_addend_summary"]["count"], 42)
-        self.assertEqual(result["combined_elf"]["relocation_implicit_addend_summary"]["invalid_target_count"], 0)
+        addends = result["combined_elf"]["relocation_implicit_addend_summary"]
+        self.assertEqual(addends["count"], 42)
+        self.assertEqual(addends["invalid_target_count"], 0)
+        self.assertEqual(addends["zero_count"], 1)
+        self.assertEqual(addends["unique_value_count"], 38)
+        self.assertEqual(addends["minimum_value"], 0)
+        self.assertEqual(addends["maximum_value"], 10404)
+        self.assertEqual(addends["values_below_data_section_size"], 42)
+        self.assertEqual(addends["most_common_values"][0], {"value": 428, "count": 4})
         self.assertTrue(result["combined_elf"]["animation_bank_symbols"])
         self.assertEqual(len(result["combined_elf"]["animation_bank_data_windows"]), 1)
         self.assertEqual(
