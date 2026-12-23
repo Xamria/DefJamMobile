@@ -8,7 +8,37 @@ on:
   workflow_dispatch:
 
 jobs:
+  prepare-fighter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 1
+          sparse-checkout: |
+            tools/resource_import.py
+            tools/shps_extract.py
+            tools/ea_eagl_mesh.py
+            tools/ea_eagl_batch_export.py
+            tools/ea_eagl_assemble.py
+            game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Export and assemble original Def Jam body components
+        run: |
+          python tools/ea_eagl_batch_export.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --output-dir build/eagl/V2CM_library --max-entries 100
+          python tools/ea_eagl_assemble.py --output build/eagl/DefJam_DefaultMale_TPose.glb --part build/eagl/V2CM_library/00064_V2CM_B1_01A.glb --part build/eagl/V2CM_library/00067_V2CM_B2_01A.glb --part build/eagl/V2CM_library/00075_V2CM_M3_01A.glb --part build/eagl/V2CM_library/00076_V2CM_M4_01A.glb --part build/eagl/V2CM_library/00086_V2CM_M5_01A.glb --part build/eagl/V2CM_library/00069_V2CM_B6_01A.glb
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-fighter-model
+          path: build/eagl/DefJam_DefaultMale_TPose.glb
+          if-no-files-found: error
+          retention-days: 14
+
   validate:
+    needs: prepare-fighter
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,6 +54,11 @@ jobs:
             scripts
             native
           sparse-checkout-cone-mode: true
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: defjam-fighter-model
+          path: assets/imported
       - name: Build Linux editor GDExtension
         shell: bash
         run: |
@@ -99,6 +134,11 @@ jobs:
             scripts
             native
           sparse-checkout-cone-mode: true
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: defjam-fighter-model
+          path: assets/imported
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
