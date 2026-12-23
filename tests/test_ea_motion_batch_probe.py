@@ -34,6 +34,14 @@ class EAMotionBatchProbeTests(unittest.TestCase):
         self.assertEqual(result["summary"]["objects_with_local_data_section_symbol"], 162)
         self.assertEqual(result["summary"]["objects_with_all_addends_in_bounds"], 162)
         self.assertEqual(result["summary"]["objects_with_exactly_one_zero_addend"], 162)
+        self.assertEqual(result["summary"]["objects_with_tail_anchor_triplet"], 162)
+        for item in result["objects"]:
+            targets = item["relocation_targets"]
+            self.assertEqual(targets[-3]["implicit_addend"], 64)
+            self.assertEqual(targets[-1]["implicit_addend"], 76)
+            self.assertEqual(targets[0]["offset_from_data_end"], 12)
+            self.assertEqual(targets[1]["offset_from_data_end"], 16)
+            self.assertEqual(targets[2]["offset_from_data_end"], 24)
         self.assertEqual(
             result["summary"]["relocation_count_distribution"],
             {"39": 59, "42": 103},
