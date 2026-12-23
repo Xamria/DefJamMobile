@@ -92,7 +92,9 @@ func _build_arena() -> void:
     var key_light := DirectionalLight3D.new()
     key_light.rotation_degrees = Vector3(-52, -28, 0)
     key_light.light_energy = 1.35
-    key_light.shadow_enabled = true
+    # Keep the Android prototype on the low-cost rendering path while
+    # investigating device-specific freezes under sustained GPU load.
+    key_light.shadow_enabled = false
     add_child(key_light)
 
     var fill_light := OmniLight3D.new()
