@@ -78,7 +78,7 @@ class EAMotionProbeTests(unittest.TestCase):
             "N06L4_A", "N06L4_B", "N06N9_A", "N06N9_B"
         ])
         self.assertEqual(result["mnl"]["last_names"][-4:], [
-            "N06H4_A", "N06H4_B", "N06H7_A", "N06H7_B"
+            "N07H4_A", "N07H4_B", "N07H7_A", "N07H7_B"
         ])
         self.assertTrue(result["ord"]["wrapped_refpack"])
         self.assertGreater(result["ord"]["decoded_size"], 52)
