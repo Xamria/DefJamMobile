@@ -181,6 +181,7 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
     var left_arm: Node3D
     var right_arm: Node3D
     var model_instance: Node3D
+    var imported_materials: Array[Dictionary] = []
     var imported_fighter_path := "res://assets/imported/DefJam_DefaultMale_TPose.glb"
     if ResourceLoader.exists(imported_fighter_path):
         var imported_scene := load(imported_fighter_path) as PackedScene
@@ -190,6 +191,8 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
                 model_instance.scale = Vector3.ONE * 0.09
                 root.add_child(model_instance)
                 body = _find_mesh_instance(model_instance)
+                if body != null:
+                    imported_materials = _prepare_imported_materials(model_instance)
                 if body == null:
                     model_instance.queue_free()
                     model_instance = null
@@ -229,9 +232,28 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
         "left_arm": left_arm,
         "right_arm": right_arm,
         "model_instance": model_instance,
+        "imported_materials": imported_materials,
         "name_tag": name_tag,
         "team_marker": team_marker
     }
+
+func _prepare_imported_materials(node: Node) -> Array[Dictionary]:
+    var prepared: Array[Dictionary] = []
+    if node is MeshInstance3D:
+        var mesh_instance := node as MeshInstance3D
+        if mesh_instance.mesh != null:
+            for surface_index in range(mesh_instance.mesh.get_surface_count()):
+                var source_material := mesh_instance.get_active_material(surface_index)
+                if source_material is StandardMaterial3D:
+                    var instance := (source_material as StandardMaterial3D).duplicate() as StandardMaterial3D
+                    mesh_instance.set_surface_override_material(surface_index, instance)
+                    prepared.append({
+                        "material": instance,
+                        "base_color": instance.albedo_color
+                    })
+    for child in node.get_children():
+        prepared.append_array(_prepare_imported_materials(child))
+    return prepared
 
 func _find_mesh_instance(node: Node) -> MeshInstance3D:
     if node is MeshInstance3D:
@@ -392,6 +414,9 @@ func _update_fighter_visual(fighter: Dictionary, flash: float) -> void:
         var material := body.material_override as StandardMaterial3D
         if material != null:
             material.albedo_color = Color.WHITE if flash > 0.0 else fighter["base_color"]
+    for entry in fighter.get("imported_materials", []):
+        var imported_material: StandardMaterial3D = entry["material"]
+        imported_material.albedo_color = Color.WHITE if flash > 0.0 else entry["base_color"]
     var tag: Label3D = fighter.get("name_tag")
     if tag != null:
         tag.modulate = Color.WHITE if flash > 0.0 else fighter["base_color"]
