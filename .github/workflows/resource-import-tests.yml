@@ -75,6 +75,7 @@ jobs:
           tests.test_ea_motion_batch_probe
           tests.test_ea_vif_probe
           tests.test_ea_vif_batch_probe
+          tests.test_ea_eagl_mesh
           -v
       - name: Export audited Def Jam texture samples
         run: >-
