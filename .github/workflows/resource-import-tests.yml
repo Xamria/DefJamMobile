@@ -85,12 +85,17 @@ jobs:
           --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV
           --entry V2CP_120_0001_C.o
           --output build/eagl-model-export/V2CP_120_0001_C.glb
+      - name: Export additional Def Jam fighter model variants
+        shell: bash
+        run: |
+          for entry in V2CP_120_9999_C.o V2CP_121_0001_C.o V2CP_121_0002_C.o; do
+            python tools/ea_eagl_mesh.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry "$entry" --output "build/eagl-model-export/${entry%.o}.glb"
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: defjam-eagl-model-preview
           path: |
-            build/eagl-model-export/V2CP_120_0001_C.glb
-            build/eagl-model-export/V2CP_120_0001_C.json
+            build/eagl-model-export/
           if-no-files-found: error
       - name: Probe split motion resources
         run: |
