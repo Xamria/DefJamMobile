@@ -22,6 +22,7 @@ jobs:
             tools/resource_import.py
             tools/shps_extract.py
             tools/ea_eagl_mesh.py
+            tools/ea_vif_probe.py
             tools/ea_eagl_batch_export.py
             tools/ea_eagl_assemble.py
             tools/ea_eagl_assemble_textured.py
@@ -37,9 +38,16 @@ jobs:
         run: |
           python tools/ea_eagl_batch_export.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --output-dir build/eagl/V2CM_library --max-entries 100
           python tools/ea_eagl_mesh.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/eagl/V2CP_120_0001_C.glb
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/eagl/V2CP_120_0001_C.vif.json
           python tools/ea_viv_texture_extract.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --output-dir build/eagl/V2CM_textures --entry V2CM_M1.ssh --entry V2CM_M2.ssh --entry V2CM_M3.ssh --entry V2CM_M4.ssh
           python tools/ea_viv_texture_extract.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --output-dir build/eagl/V2CP_textures --entry V2CP_120_0001_A01_01.ssh
           python tools/ea_eagl_assemble_textured.py --output build/eagl/DefJam_DefaultMale_TPose.glb --part build/eagl/V2CM_library/00070_V2CM_M1_01A.glb --texture build/eagl/V2CM_textures/textures/00030_V2CM_M1/cm_m_00.png --part build/eagl/V2CP_120_0001_C.glb --texture build/eagl/V2CP_textures/textures/00000_V2CP_120_0001_A01_01/0000_00.png --part build/eagl/V2CM_library/00075_V2CM_M3_01A.glb --texture build/eagl/V2CM_textures/textures/00032_V2CM_M3/cm_m_00.png --part build/eagl/V2CM_library/00076_V2CM_M4_01A.glb --texture build/eagl/V2CM_textures/textures/00033_V2CM_M4/cm_m_00.png --part build/eagl/V2CM_library/00086_V2CM_M5_01A.glb --texture build/eagl/V2CM_textures/textures/00030_V2CM_M1/cm_m_00.png --part build/eagl/V2CM_library/00087_V2CM_M6_01A.glb --texture build/eagl/V2CM_textures/textures/00031_V2CM_M2/cm_m_00.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-vif-inventory
+          path: build/eagl/V2CP_120_0001_C.vif.json
+          if-no-files-found: error
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
           name: defjam-fighter-model
