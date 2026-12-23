@@ -251,6 +251,23 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
     for value in implicit_addends:
         key = str(value)
         addend_counts[key] = addend_counts.get(key, 0) + 1
+    embedded_name_labels = []
+    relocation_addend_set = set(implicit_addends)
+    name_prefix = ord_path.stem.encode("ascii", errors="strict") + b"_"
+    for offset in sorted(relocation_addend_set):
+        if offset < 0 or not data_bytes.startswith(name_prefix, offset):
+            continue
+        name_end = data_bytes.find(b"\\0", offset, min(len(data_bytes), offset + len(name_prefix) + 8))
+        if name_end < 0:
+            continue
+        suffix = data_bytes[offset + len(name_prefix):name_end]
+        if len(suffix) == 1 and 97 <= suffix[0] <= 122:
+            embedded_name_labels.append({
+                "offset": offset,
+                "name": data_bytes[offset:name_end].decode("ascii"),
+                "suffix": chr(suffix[0]),
+                "referenced_by_relocation": True,
+            })
     addend_summary = {
         "count": len(implicit_addends),
         "invalid_target_count": invalid_relocation_targets,
@@ -306,6 +323,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             "relocation_sections": relocation_sections,
             "relocation_symbol_index_counts": relocation_symbol_indices,
             "relocation_symbol_metadata": relocation_symbol_metadata,
+            "embedded_name_labels": embedded_name_labels,
             "relocation_implicit_addend_summary": addend_summary,
             "relocation_implicit_addends_first_32": implicit_addends[:32],
             "relocation_offsets_first_32": relocation_offsets[:32],
