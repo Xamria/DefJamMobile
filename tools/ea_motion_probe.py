@@ -82,7 +82,6 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
     orl_raw = orl_path.read_bytes()
 
     ord_decoded, ord_decode = _decode_optional_refpack(ord_raw)
-    parsed = parse_elf_object(ord_decoded)
     orl_decoded, orl_decode = _decode_optional_refpack(orl_raw)
     combined_elf = ord_decoded + orl_decoded
     parsed = parse_elf_object(combined_elf)
