@@ -9,6 +9,7 @@ on:
       - "tools/ea_model_inspect.py"
       - "tools/ea_model_probe.py"
       - "tools/ea_model_batch_probe.py"
+      - "tools/ea_motion_probe.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
   push:
@@ -22,6 +23,7 @@ on:
       - "tools/ea_model_inspect.py"
       - "tools/ea_model_probe.py"
       - "tools/ea_model_batch_probe.py"
+      - "tools/ea_motion_probe.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
 
@@ -43,6 +45,8 @@ jobs:
             game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded
             game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
             game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV
+            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents
+            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents
           sparse-checkout-cone-mode: true
       - uses: actions/setup-python@v5
         with:
@@ -55,6 +59,7 @@ jobs:
           tests.test_ea_model_inspect
           tests.test_ea_model_probe
           tests.test_ea_model_batch_probe
+          tests.test_ea_motion_probe
           -v
       - name: Export audited Def Jam texture samples
         run: >-
