@@ -47,8 +47,8 @@ def summarize_vif(vif: bytes) -> list[dict]:
     return records
 
 
-def inspect_entry(archive: Path, entry_name: str) -> dict:
-    _, entries = read_archive_index(archive)
+def inspect_entry(archive: Path, entry_name: str, archive_entries=None) -> dict:
+    entries = archive_entries if archive_entries is not None else read_archive_index(archive)[1]
     matches = [entry for entry in entries if entry.name.lower() == entry_name.lower()]
     if len(matches) != 1:
         raise EaglFormatError(f"Expected one {entry_name!r} entry, found {len(matches)}")
