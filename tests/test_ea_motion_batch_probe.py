@@ -42,6 +42,12 @@ class EAMotionBatchProbeTests(unittest.TestCase):
             result["summary"]["pair_relocation_count_distribution"],
             {"42/42": 40, "39/42": 18, "39/39": 18, "42/39": 5, "missing/missing": 1},
         )
+        self.assertEqual(result["summary"]["data_section_offset_distribution"], {"64": 162})
+        self.assertEqual(result["summary"]["ord_minus_data_size_distribution"], {"64": 162})
+        self.assertEqual(
+            result["summary"]["orl_decoded_size_distribution"],
+            {"752": 59, "768": 103},
+        )
         self.assertEqual(result["summary"]["data_section_size_min"], 5280)
         self.assertEqual(result["summary"]["data_section_size_max"], 56368)
         probed = {item["name"]: item for item in result["objects"]}
