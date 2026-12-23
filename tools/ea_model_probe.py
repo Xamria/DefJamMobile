@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Produce evidence-backed EAGL model/relocation maps; does not decode meshes."""
 from __future__ import annotations
-import argparse, json, struct, sys
+import argparse, json, math, struct, sys
 from pathlib import Path
 from typing import Any
 try:
@@ -138,7 +138,7 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
                 matrix_offset = matrix_start + matrix_index * matrix_stride
                 values = struct.unpack_from("<16f", data_payload, matrix_offset)
                 finite_matrices = finite_matrices and all(
-                    __import__("math").isfinite(value) for value in values
+                    math.isfinite(value) for value in values
                 )
                 homogeneous_w_values.append(values[15])
                 if matrix_index < matrix_count - 1:
