@@ -72,8 +72,10 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
             sym_index,rel_type = info_word >> 8, info_word & 255
             sym = symbols[sym_index] if sym_index < len(symbols) else None
             item = {"relocation_section":relsec["name"],"target_section":target["name"] if target else None,"target_section_index":relsec["info"],"target_offset":target_offset,"type":rel_type,"symbol_index":sym_index,"symbol":sym["name"] if sym else None,"symbol_section_index":sym["section_index"] if sym else None,"symbol_value":sym["value"] if sym else None}
-            if target_offset+4 <= len(target_data): item["implicit_addend_u32"] = struct.unpack_from("<I",target_data,target_offset)[0]
-            if relsec["type"] == 4: item["explicit_addend"] = struct.unpack_from("<i",data,pos+8)[0]
+            if relsec["type"] == 9 and target_offset+4 <= len(target_data):
+                item["implicit_addend_u32"] = struct.unpack_from("<I",target_data,target_offset)[0]
+            if relsec["type"] == 4:
+                item["explicit_addend"] = struct.unpack_from("<i",data,pos+8)[0]
             relocations.append(item)
     grouped = {}
     for item in relocations:
