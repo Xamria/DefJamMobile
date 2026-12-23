@@ -1,6 +1,6 @@
 import unittest
 
-from tools.ea_vif_probe import summarize_vif
+from tools.ea_vif_probe import summarize_vif, summarize_vertex_aux
 
 
 class VifProbeTests(unittest.TestCase):
@@ -33,6 +33,34 @@ class VifProbeTests(unittest.TestCase):
         vif = unpack(bytes(16)) + kick + unpack(bytes([1]) * 16)
         rows = summarize_vif(vif)
         self.assertEqual([row["batch_index"] for row in rows], [0, 1])
+
+    def test_vertex_aux_summary_reports_aligned_palette_slot_candidates(self):
+        payload = b"".join(
+            __import__("struct").pack("<3fI", 0.0, 0.0, 0.0005, value)
+            for value in (0, 7, 14, 203, 7)
+        )
+        model = {"draws": [{"unpacks": [{
+            "format": 0x0c, "vu_address": 0x07c, "count": 5,
+            "payload_hex": payload.hex()
+        }]}]}
+        summary = summarize_vertex_aux(model)
+        self.assertEqual(summary["record_count"], 5)
+        self.assertEqual(summary["unique_fourth_component_count"], 4)
+        self.assertTrue(summary["all_fourth_components_divisible_by_7"])
+        self.assertEqual(summary["candidate_palette_slot_count"], 4)
+        self.assertEqual(summary["candidate_palette_slot_min"], 0)
+        self.assertEqual(summary["candidate_palette_slot_max"], 29)
+
+    def test_vertex_aux_summary_does_not_infer_slots_from_unaligned_values(self):
+        import struct
+        payload = struct.pack("<3fI", 0.0, 0.0, 0.0005, 8)
+        model = {"draws": [{"unpacks": [{
+            "format": 0x0c, "vu_address": 0x07c, "count": 1,
+            "payload_hex": payload.hex()
+        }]}]}
+        summary = summarize_vertex_aux(model)
+        self.assertFalse(summary["all_fourth_components_divisible_by_7"])
+        self.assertIsNone(summary["candidate_palette_slot_count"])
 
     def test_non_unpack_commands_are_ignored(self):
         vif = (0x14000000).to_bytes(4, "little")
