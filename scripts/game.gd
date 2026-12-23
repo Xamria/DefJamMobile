@@ -181,9 +181,9 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
     var left_arm: Node3D
     var right_arm: Node3D
     var model_instance: Node3D
-    const IMPORTED_FIGHTER_PATH := "res://assets/imported/DefJam_DefaultMale_TPose.glb"
-    if ResourceLoader.exists(IMPORTED_FIGHTER_PATH):
-        var imported_scene := load(IMPORTED_FIGHTER_PATH) as PackedScene
+    var imported_fighter_path := "res://assets/imported/DefJam_DefaultMale_TPose.glb"
+    if ResourceLoader.exists(imported_fighter_path):
+        var imported_scene := load(imported_fighter_path) as PackedScene
         if imported_scene != null:
             model_instance = imported_scene.instantiate() as Node3D
             if model_instance != null:
