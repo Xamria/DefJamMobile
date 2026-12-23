@@ -51,5 +51,7 @@ class EAModelProbeTests(unittest.TestCase):
             self.assertEqual(report["bone_entries"][0]["symbol"],"__Bone:::root.root")
             self.assertEqual(report["skeleton_header"]["raw_words_u32"][2],13)
             self.assertTrue(report["bone_table"]["skeleton_count_matches_bone_records"])
+            self.assertEqual(report["bone_table"]["relocations_inside_bone_records"],0)
+            self.assertEqual(report["bone_table"]["relocations_inside_skeleton_header_64_bytes"],0)
             self.assertEqual(report["summary"]["relocation_count"],len(report["relocations"]))
 if __name__=="__main__": unittest.main()
