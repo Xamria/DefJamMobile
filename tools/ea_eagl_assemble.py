@@ -8,7 +8,10 @@ import math
 import struct
 from pathlib import Path
 
-from ea_eagl_mesh import Mesh, write_glb
+try:
+    from .ea_eagl_mesh import Mesh, write_glb
+except ImportError:  # direct execution: python tools/ea_eagl_assemble.py
+    from ea_eagl_mesh import Mesh, write_glb
 
 
 def read_glb(path: Path) -> Mesh:
@@ -51,6 +54,8 @@ def read_glb(path: Path) -> Mesh:
     positions = read_accessor(attrs["POSITION"], 3, "f")
     normals = read_accessor(attrs["NORMAL"], 3, "f") if "NORMAL" in attrs else []
     uvs = read_accessor(attrs["TEXCOORD_0"], 2, "f") if "TEXCOORD_0" in attrs else []
+    vu_matrix_offsets = ([row[0] for row in read_accessor(attrs["_EA_VU_MATRIX_OFFSET"], 1, "I")]
+                         if "_EA_VU_MATRIX_OFFSET" in attrs else [0xffffffff] * len(positions))
     index_accessor = document["accessors"][primitive["indices"]]
     index_view = document["bufferViews"][index_accessor["bufferView"]]
     start = index_view.get("byteOffset", 0) + index_accessor.get("byteOffset", 0)
@@ -59,11 +64,11 @@ def read_glb(path: Path) -> Mesh:
         normals = [(0.0, 0.0, 0.0)] * len(positions)
     if not uvs:
         uvs = [(0.0, 0.0)] * len(positions)
-    if len(normals) != len(positions) or len(uvs) != len(positions):
+    if len(normals) != len(positions) or len(uvs) != len(positions) or len(vu_matrix_offsets) != len(positions):
         raise ValueError(f"Vertex attribute counts do not match in {path}")
     if any(i >= len(positions) for i in indices):
         raise ValueError(f"Index outside vertex buffer in {path}")
-    return Mesh(positions=positions, normals=normals, uvs=uvs, indices=indices, draws=1, parts=1)
+    return Mesh(positions=positions, normals=normals, uvs=uvs, vu_matrix_offsets=vu_matrix_offsets, indices=indices, draws=1, parts=1)
 
 
 def main() -> int:
@@ -80,6 +85,7 @@ def main() -> int:
         combined.positions.extend(component.positions)
         combined.normals.extend(component.normals)
         combined.uvs.extend(component.uvs)
+        combined.vu_matrix_offsets.extend(component.vu_matrix_offsets)
         combined.colors.extend([(1.0, 1.0, 1.0, 1.0)] * len(component.positions))
         combined.indices.extend(base + i for i in component.indices)
         combined.draws += component.draws
@@ -100,6 +106,9 @@ def main() -> int:
         "components": records,
         "vertices": len(combined.positions),
         "triangles": len(combined.indices) // 3,
+        "source_normal_vertices": sum(1 for n in combined.normals if sum(v * v for v in n) > 1e-8),
+        "vu_matrix_offset_vertices": sum(1 for v in combined.vu_matrix_offsets if v != 0xffffffff),
+        "vu_matrix_offset_stride_qwords": 7 if combined.vu_matrix_offsets and all(v == 0xffffffff or v % 7 == 0 for v in combined.vu_matrix_offsets) else None,
         "bounds_min": mins,
         "bounds_max": maxs,
         "note": "Static assembled T-pose from original V2CM PS2 mesh components; skin weights, texture pixels and animation are not yet applied."
