@@ -43,4 +43,6 @@ The 532-byte BLAZIN MNL is RefPack-compressed. Decoding produces 1,320 bytes wit
 
 For bounded BLAZIN objects (data sections up to 64 KiB), the JSON evidence also includes the complete raw `.data` section as hex, its SHA-256, and a byte window around every relocation target. This is intended to support byte-level structure correlation without prematurely assigning clip, channel, or pointer semantics. BASE00 is larger than this evidence limit, so its complete `.data` section is not embedded in JSON.
 
+A separate `tools/ea_motion_batch_probe.py` now walks every identifier in the decoded 164-name BLAZIN MNL and attempts its matching `.ord`/`.orl` pair. It emits one compact record per successfully parsed object, plus explicit missing-file and parse-error lists, A/B pair completeness, relocation-count distribution, data-section size range and unique data hashes. CI runs this batch alongside the six detailed raw-data probes. This broad scan is intended to identify structural families and outliers across the full bank before choosing additional representative objects for deeper decoding.
+
 The current evidence establishes the split-object and name-list formats and provides raw bytes for the next analysis pass. It still does not decode keyframes, timebase, interpolation, transform tracks, root motion or bone mapping.
