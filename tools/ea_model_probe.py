@@ -47,6 +47,49 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
         else:
             item.update({"window_hex":None,"window_length":0})
         anchors.append(item)
+    data_section_index = next((s["index"] for s in headers if s["name"] == ".data"), None)
+    data_payload = parsed["data_section"]
+    bone_symbols = sorted(
+        (a for a in anchors if a["name"].startswith("__Bone:::") and a["section_index"] == data_section_index),
+        key=lambda a: a["value"],
+    )
+    bbox_symbols = [a for a in anchors if a["name"].startswith("__BBOX:::") and a["section_index"] == data_section_index]
+    skeleton_symbols = [a for a in anchors if a["name"].startswith("__Skeleton:::") and a["section_index"] == data_section_index]
+    bone_table = {"status": "not_present" if not bone_symbols else "partial", "record_size_bytes": 16, "record_count": len(bone_symbols)}
+    if bone_symbols:
+        values = [a["value"] for a in bone_symbols]
+        in_bounds = all(value + 16 <= len(data_payload) for value in values)
+        records = [struct.unpack_from("<4I", data_payload, value) for value in values] if in_bounds else []
+        stride_verified = len(values) > 0 and all(values[i] == values[0] + i * 16 for i in range(len(values)))
+        ordinal_verified = bool(records) and [record[0] for record in records] == list(range(len(records)))
+        reserved_zero = bool(records) and all(record[1:] == (0, 0, 0) for record in records)
+        bbox_offset = bbox_symbols[0]["value"] if len(bbox_symbols) == 1 else None
+        skeleton_offset = skeleton_symbols[0]["value"] if len(skeleton_symbols) == 1 else None
+        bbox_prefix = values[0] - bbox_offset if bbox_offset is not None else None
+        table_end = values[0] + 16 * len(values)
+        skeleton_follows = skeleton_offset == table_end if skeleton_offset is not None else False
+        verified = bool(
+            in_bounds and stride_verified and ordinal_verified and reserved_zero
+            and bbox_prefix == 32 and skeleton_follows
+        )
+        bone_table.update({
+            "status": "verified" if verified else "partial",
+            "record_size_bytes": 16,
+            "record_count": len(values),
+            "first_record_offset": values[0],
+            "last_record_offset": values[-1],
+            "all_records_in_data_bounds": in_bounds,
+            "records_contiguous_at_16_byte_stride": stride_verified,
+            "ordinal_index_sequence_verified": ordinal_verified,
+            "reserved_words_zero": reserved_zero,
+            "bbox_to_bone_table_offset": bbox_prefix,
+            "bone_table_end_offset": table_end,
+            "skeleton_anchor_offset": skeleton_offset,
+            "skeleton_follows_immediately": skeleton_follows,
+            "first_index": records[0][0] if records else None,
+            "last_index": records[-1][0] if records else None,
+            "interpretation": "Symbol-labelled 16-byte bone records with a sequential ordinal at byte 0; parent hierarchy, transforms and skin weights are not decoded.",
+        })
     relocations = []
     for relsec in headers:
         if relsec["type"] not in (4,9): continue
@@ -95,7 +138,7 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
     for item in relocations:
         key = item["target_section"] or "<unknown>"
         grouped[key] = grouped.get(key,0)+1
-    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"model_anchors":anchors,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
+    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"model_anchors":anchors,"bone_table":bone_table,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
 
 def main() -> int:
     parser=argparse.ArgumentParser(description=__doc__)
