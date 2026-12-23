@@ -133,6 +133,7 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
         finite_matrices = True
         homogeneous_w_values = []
         interstitial_last_words = []
+        interstitial_parent_indices = []
         if matrices_in_bounds:
             for matrix_index in range(matrix_count):
                 matrix_offset = matrix_start + matrix_index * matrix_stride
@@ -144,6 +145,7 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
                 if matrix_index < matrix_count - 1:
                     metadata_offset = matrix_offset + matrix_size
                     metadata_words = struct.unpack_from("<12I", data_payload, metadata_offset)
+                    interstitial_parent_indices.append(metadata_words[3])
                     interstitial_last_words.append(metadata_words[-1])
         w_values_are_one = bool(homogeneous_w_values) and all(
             abs(value - 1.0) <= 1e-5 for value in homogeneous_w_values
@@ -152,9 +154,22 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
             len(interstitial_last_words) == matrix_count - 1
             and sorted(interstitial_last_words) == list(range(1, matrix_count))
         )
+        parent_indices_in_range = (
+            len(interstitial_parent_indices) == matrix_count - 1
+            and all(0 <= value < matrix_count for value in interstitial_parent_indices)
+        )
+        parent_index_entries = []
+        if parent_indices_in_range:
+            for bone_index, parent_index in enumerate(interstitial_parent_indices):
+                parent_index_entries.append({
+                    "bone_index": bone_index,
+                    "bone_symbol": bone_entries[bone_index]["symbol"],
+                    "parent_index_candidate": parent_index,
+                    "parent_symbol_candidate": bone_entries[parent_index]["symbol"],
+                })
         candidate_verified = (
             matrices_in_bounds and finite_matrices and w_values_are_one
-            and interstitial_word_permutation
+            and interstitial_word_permutation and parent_indices_in_range
         )
         candidate_transform_table = {
             "status": "repeatable_candidate_pattern" if candidate_verified else "partial",
@@ -170,6 +185,9 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
             "interstitial_record_count": len(interstitial_last_words),
             "interstitial_word_11_values": interstitial_last_words,
             "interstitial_word_11_is_permutation_1_to_n_minus_1": interstitial_word_permutation,
+            "parent_index_candidate_values": interstitial_parent_indices,
+            "parent_index_candidates_in_range": parent_indices_in_range,
+            "parent_index_candidate_entries": parent_index_entries,
             "interpretation": (
                 "Candidate matrix/metadata layout only: 64-byte blocks of 16 finite "
                 "little-endian float32 values repeat at 112-byte stride after the "
