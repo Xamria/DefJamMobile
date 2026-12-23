@@ -101,6 +101,15 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
             "data_section_offset": data_offset,
             "data_section_size": data_size,
             "data_section_sha256": data_evidence["sha256"],
+            "data_section_prefix_hex": data_evidence.get("full_hex", "")[:256],
+            "relocation_targets": [
+                {"offset": item["offset"], "implicit_addend": item["implicit_addend"]}
+                for item in elf["relocation_target_windows"]
+            ],
+            "animation_bank_window_hex": (
+                elf["animation_bank_data_windows"][0]["window_hex"]
+                if elf["animation_bank_data_windows"] else None
+            ),
             "relocation_count": relocation_count,
             "relocation_type_counts": elf["relocation_type_counts"],
             "relocation_symbol_metadata": elf["relocation_symbol_metadata"],
