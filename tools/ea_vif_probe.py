@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Inventory every VIF UNPACK stream in an EA EAGL model without guessing attributes.
+
+This probe preserves command metadata and payload fingerprints. It deliberately
+does not label unknown streams as skin weights; those require independent proof.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import struct
+import sys
+from collections import Counter
+from pathlib import Path
+
+from resource_import import read_archive_index
+from shps_extract import decode_refpack, ShpsFormatError
+from ea_eagl_mesh import EaglObject, EaglFormatError, flatten_dma, parse_vif
+
+
+def summarize_vif(vif: bytes) -> list[dict]:
+    records = []
+    for command in parse_vif(vif):
+        if not command["unpack"]:
+            continue
+        start = command["payload_offset"]
+        end = start + command["payload_size"]
+        payload = vif[start:end]
+        records.append({
+            "stream_offset": command["offset"],
+            "command": command["cmd"],
+            "format": command["format"],
+            "count": command["count"],
+            "vu_address": command["address"],
+            "unsigned": command["unsigned"],
+            "tops": command["tops"],
+            "payload_size": len(payload),
+            "payload_sha256": hashlib.sha256(payload).hexdigest(),
+            "payload_prefix_hex": payload[:32].hex(),
+        })
+    return records
+
+
+def inspect_entry(archive: Path, entry_name: str) -> dict:
+    _, entries = read_archive_index(archive)
+    matches = [entry for entry in entries if entry.name.lower() == entry_name.lower()]
+    if len(matches) != 1:
+        raise EaglFormatError(f"Expected one {entry_name!r} entry, found {len(matches)}")
+    entry = matches[0]
+    with archive.open("rb") as stream:
+        stream.seek(entry.offset)
+        raw = stream.read(entry.size)
+    if len(raw) != entry.size:
+        raise EaglFormatError("Archive entry is truncated")
+    elf = decode_refpack(raw)[0] if raw.startswith(b"\x10\xfb") else raw
+    obj = EaglObject(elf)
+    models = []
+    for model in obj.symbols:
+        if not model.name.startswith("__Model:::"):
+            continue
+        m = model.value
+        geometry = obj.ptr(m + 0xcc)
+        if geometry is None or not 0 <= geometry < len(obj.data):
+            continue
+        programs = []
+        seen = set()
+        for part_index in range(1, 512):
+            entry_ptr = obj.ptr(geometry + part_index * 4)
+            if entry_ptr is None:
+                break
+            array = obj.ptr(entry_ptr)
+            if array is None:
+                continue
+            for i in range(64):
+                program = obj.ptr(array + i * 4)
+                if program is None or (obj.word(program) >> 24) != 1:
+                    break
+                if not (obj.external(program + 4) or "").endswith("__EAGLMicroCode"):
+                    break
+                if program not in seen:
+                    seen.add(program)
+                    programs.append(program)
+        draws = []
+        for program in programs:
+            at = program
+            for _ in range(20000):
+                if at + 8 > len(obj.data):
+                    break
+                word = obj.word(at)
+                if word == 0 and obj.word(at + 4) == 0 and at > program:
+                    break
+                if (word >> 24) == 1 and at > program and (obj.external(at + 4) or "").endswith("__EAGLMicroCode") and at in seen:
+                    break
+                chain = None
+                inline = False
+                if word == 0x04000002 and obj.ptr(at + 4) is not None:
+                    chain = obj.ptr(at + 4)
+                    at += 8
+                elif word == 0x14000004 and ((obj.word(at + 4) >> 28) & 7) in (3, 4):
+                    chain = at + 4
+                    inline = True
+                    at += 20
+                else:
+                    at += 4
+                if chain is None:
+                    continue
+                vif = flatten_dma(obj, chain, inline)
+                draws.append({"program_offset": program, "dma_offset": chain,
+                              "inline": inline, "unpacks": summarize_vif(vif)})
+        models.append({"name": model.name, "program_count": len(programs), "draws": draws})
+    return {"schema": 1, "archive": archive.name, "entry": entry.name, "models": models}
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--archive", type=Path, required=True)
+    parser.add_argument("--entry", default="V2CP_120_0001_C.o")
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    try:
+        if not args.archive.is_file():
+            raise FileNotFoundError(args.archive)
+        result = inspect_entry(args.archive, args.entry)
+        if args.output.exists():
+            raise FileExistsError(f"Refusing to overwrite {args.output}")
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    except (OSError, ValueError, ShpsFormatError, struct.error) as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+    totals = Counter(row["format"] for model in result["models"] for draw in model["draws"] for row in draw["unpacks"])
+    print(json.dumps({"models": len(result["models"]), "unpack_format_counts": dict(sorted(totals.items()))}, indent=2))
+    print(f"VIF inventory: {args.output}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
