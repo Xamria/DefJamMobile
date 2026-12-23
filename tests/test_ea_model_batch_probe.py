@@ -40,6 +40,10 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertEqual(report["bone_table"]["first_index"], 0)
                         self.assertEqual(report["bone_table"]["last_index"], 93)
                         self.assertEqual(report["bone_table"]["skeleton_count_field_value"], 94)
+                        self.assertEqual(len(report["bone_entries"]), 94)
+                        self.assertEqual(report["bone_entries"][0]["symbol"], "__Bone:::root.root")
+                        self.assertEqual(report["bone_entries"][-1]["symbol"], "__Bone:::root.R_foot_eff")
+                        self.assertEqual(report["skeleton_header"]["raw_words_u32"][2], 94)
                         self.assertTrue(report["bone_table"]["skeleton_count_matches_bone_records"])
                     if model["entry_name"] == "V2CM_B1_01A.o":
                         self.assertEqual(report["bone_table"]["status"], "verified")
