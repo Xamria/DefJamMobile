@@ -152,6 +152,20 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
             if relsec["type"] == 4:
                 item["explicit_addend"] = struct.unpack_from("<i",data,pos+8)[0]
             relocations.append(item)
+    if bone_table.get("status") == "verified":
+        bone_start = bone_table["first_record_offset"]
+        bone_end = bone_table["bone_table_end_offset"]
+        skeleton_start = bone_table["skeleton_anchor_offset"]
+        bone_table["relocations_inside_bone_records"] = sum(
+            1 for item in relocations
+            if item["target_section_index"] == data_section_index
+            and bone_start <= item["target_offset"] < bone_end
+        )
+        bone_table["relocations_inside_skeleton_header_64_bytes"] = sum(
+            1 for item in relocations
+            if item["target_section_index"] == data_section_index
+            and skeleton_start <= item["target_offset"] < skeleton_start + 64
+        )
     symbols_by_location = {}
     for symbol in parsed["symbols"]:
         if symbol["name"] and symbol["section_index"] != 0:
