@@ -428,6 +428,14 @@ func _build_main_menu_overlay(layer: CanvasLayer) -> void:
     subtitle.add_theme_font_size_override("font_size", 20)
     content.add_child(subtitle)
 
+    p2_mode_button = Button.new()
+    p2_mode_button.text = "РЕЖИМ: ПРОТИВ CPU"
+    p2_mode_button.custom_minimum_size = Vector2(300, 64)
+    p2_mode_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+    p2_mode_button.add_theme_font_size_override("font_size", 20)
+    p2_mode_button.pressed.connect(_toggle_p2_mode)
+    content.add_child(p2_mode_button)
+
     var start := Button.new()
     start.text = "НАЧАТЬ БОЙ"
     start.custom_minimum_size = Vector2(260, 76)
@@ -435,6 +443,12 @@ func _build_main_menu_overlay(layer: CanvasLayer) -> void:
     start.add_theme_font_size_override("font_size", 27)
     start.pressed.connect(_on_start_pressed)
     content.add_child(start)
+
+func _toggle_p2_mode() -> void:
+    p2_local = not p2_local
+    p2_mode_button.text = "РЕЖИМ: 2 ИГРОКА" if p2_local else "РЕЖИМ: ПРОТИВ CPU"
+    p2_title.text = "PLAYER 2" if p2_local else "CPU"
+    p2["name_tag"].text = "PLAYER 2" if p2_local else "CPU"
 
 func _on_start_pressed() -> void:
     _reset_match()
@@ -450,6 +464,8 @@ func _reset_match() -> void:
     p2["root"].position = Vector3(3.0, 0.0, 0.0)
     p1["root"].scale = Vector3.ONE
     p2["root"].scale = Vector3.ONE
+    p2["name_tag"].text = "PLAYER 2" if p2_local else "CPU"
+    p2_title.text = "PLAYER 2" if p2_local else "CPU"
     match_over = false
     result_overlay.visible = false
     main_menu_overlay.visible = false
