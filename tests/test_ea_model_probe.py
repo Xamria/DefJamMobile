@@ -10,6 +10,9 @@ class EAModelProbeTests(unittest.TestCase):
         report=probe_elf_object(_make_elf())
         self.assertEqual(report["summary"]["model_anchor_count"],1)
         self.assertEqual(report["summary"]["bbox_anchor_count"],1)
+        self.assertEqual(report["summary"]["bone_anchor_count"],1)
+        self.assertEqual(report["summary"]["shape_anchor_count"],1)
+        self.assertEqual(report["summary"]["primitive_state_anchor_count"],1)
         self.assertEqual(report["summary"]["relocation_count"],1)
         relocation=report["relocations"][0]
         self.assertEqual(relocation["target_section"],".data")
@@ -17,6 +20,14 @@ class EAModelProbeTests(unittest.TestCase):
         self.assertEqual(relocation["symbol"],"__Bone:::root.root")
         self.assertEqual(relocation["implicit_addend_u32"],0x07060504)
         self.assertIn("vertex",report["interpretation_boundary"])
+    def test_resolves_section_relative_relocation_to_exact_bone_symbol(self):
+        elf = bytearray(_make_elf())
+        section_table = struct.unpack_from("<I", elf, 32)[0]
+        data_section_offset = struct.unpack_from("<I", elf, section_table + 40 + 16)[0]
+        struct.pack_into("<I", elf, data_section_offset + 4, 4)
+        relocation = probe_elf_object(bytes(elf))["relocations"][0]
+        self.assertEqual(relocation["resolved_target_symbols_exact"], ["__Bone:::root.root"])
+
     def test_report_is_json_serializable(self):
         self.assertIn("relocations_by_target_section",json.dumps(probe_elf_object(_make_elf())))
     def test_real_v2cm_object_has_mapped_relocations_when_available(self):
