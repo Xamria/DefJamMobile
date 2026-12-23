@@ -12,6 +12,7 @@ on:
       - "tools/ea_motion_probe.py"
       - "tools/ea_motion_batch_probe.py"
       - "tools/ea_eagl_mesh.py"
+      - "tools/ea_eagl_batch_export.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
   push:
@@ -28,6 +29,7 @@ on:
       - "tools/ea_motion_probe.py"
       - "tools/ea_motion_batch_probe.py"
       - "tools/ea_eagl_mesh.py"
+      - "tools/ea_eagl_batch_export.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
 
@@ -91,6 +93,12 @@ jobs:
           --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
           --entry V2CM_B1_01A.o
           --output build/eagl-model-export/V2CM_B1_01A.glb
+      - name: Scan and export the V2CM character model library
+        run: >-
+          python tools/ea_eagl_batch_export.py
+          --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+          --output-dir build/eagl-model-export/V2CM_library
+          --max-entries 100
       - name: Export additional Def Jam fighter model variants
         shell: bash
         run: |
