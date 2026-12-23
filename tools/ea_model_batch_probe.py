@@ -133,11 +133,15 @@ def probe_archives(
                 "skeleton_header_words_u32": (
                     report.get("skeleton_header") or {}
                 ).get("raw_words_u32"),
+                "parent_index_candidate_values": (
+                    report.get("candidate_transform_table") or {}
+                ).get("parent_index_candidate_values"),
             })
     skeleton_comparisons = []
     for count, models in sorted(bone_groups.items()):
         names = [item["ordered_bone_symbols"] for item in models]
         headers = [item["skeleton_header_words_u32"] for item in models]
+        parent_maps = [item["parent_index_candidate_values"] for item in models]
         skeleton_comparisons.append({
             "bone_count": count,
             "model_count": len(models),
@@ -147,6 +151,10 @@ def probe_archives(
             ],
             "same_ordered_bone_symbols": bool(names) and all(value == names[0] for value in names),
             "same_raw_skeleton_header": bool(headers) and all(value == headers[0] for value in headers),
+            "same_parent_index_candidates": (
+                bool(parent_maps) and parent_maps[0] is not None
+                and all(value == parent_maps[0] for value in parent_maps)
+            ),
             "interpretation": "Exact byte/label comparison only; does not establish parent-child relationships or transform semantics.",
         })
     summary = {
