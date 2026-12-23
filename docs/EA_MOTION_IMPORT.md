@@ -35,7 +35,7 @@ Across all six samples:
 - Each has exactly 42 `.rel.data` records, all type 2 (`R_MIPS_32`), and every relocation record uses symbol index 1.
 - The probe now resolves that symbol-table entry rather than treating its empty name as unknown: it is an unnamed local `STT_SECTION` symbol (`type=3`, binding local) for section index 1, `.data`, with value 0. Thus the implicit addends are section-relative relocation addends targeting `.data`; after linking, these relocations resolve relative to the `.data` section base. This is stronger than merely observing that the values happen to fall within the section, but it still does not identify the semantic type of each target (clip record, table, byte stream, or other data).
 - Each has 38 unique implicit addend values, exactly one zero, and all 42 values are below the corresponding `.data` size.
-- The `__AnimationBank:::a` symbol is 4 bytes and begins exactly 32 bytes before the end of `.data` in every sample.
+- The `__AnimationBank:::a` symbol is 4 bytes and begins exactly 32 bytes before the end of `.data` in every sample. The five relocation addends 14, 24, 34, 44 and 54 each resolve to a null-terminated ASCII label at the beginning of `.data`: the current object name followed by suffixes `_d`, `_f`, `_h`, `_s` and `_t`. The probe verifies these five exact string targets in all six samples. The suffix meanings remain unknown.
 - The six `.data` sizes are 10,464; 11,184; 25,248; 25,776; 7,504; and 8,336 bytes respectively.
 - The relocation target-offset patterns vary by sample, so they are not treated as one fixed offset template.
 
