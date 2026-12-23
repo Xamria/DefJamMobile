@@ -54,11 +54,11 @@ jobs:
             echo "CASE_EXIT_CODE=$code"
           }
           ulimit -c unlimited || true
-          run_case editor_with_extension godot --headless --editor --path . --quit
+          run_case editor_with_extension godot --headless --editor --path . --quit-after 5
           run_case runtime_with_extension godot --headless --path . --quit-after 2
           if [ -f native/defjam.gdextension ]; then
             mv native/defjam.gdextension /tmp/defjam.gdextension.disabled
-            run_case editor_without_extension godot --headless --editor --path . --quit
+            run_case editor_without_extension godot --headless --editor --path . --quit-after 5
             mv /tmp/defjam.gdextension.disabled native/defjam.gdextension
           fi
           echo "===== CORE DUMP STATUS ====="
