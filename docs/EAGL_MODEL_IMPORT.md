@@ -1,14 +1,35 @@
 # EA EAGL model object probing
 
-The existing inspector validates RefPack-wrapped ELF32/MIPS ET_REL objects and exports the decoded ELF and raw .data section. The follow-on probe maps named model, bounding-box, primitive-state and skeleton anchors to owning ELF sections, then resolves each relocation target section/offset and referenced symbol.
+The inspector validates RefPack-wrapped ELF32/MIPS ET_REL objects and exports the decoded ELF and raw `.data` section. The single-object probe maps named model, bounding-box, primitive-state and skeleton anchors to owning ELF sections, then resolves each relocation target section/offset and referenced symbol.
 
 ```sh
 python tools/ea_model_inspect.py path/to/V2CM_B1_01A.o build/model-V2CM_B1_01A
 python tools/ea_model_probe.py build/model-V2CM_B1_01A/model.elf build/model-V2CM_B1_01A/model_probe.json
 ```
 
-The JSON report contains bounded hex windows around metadata anchors, relocation records (including implicit or explicit addends where available), and relocation counts grouped by target section. This evidence supports mapping pointer-like fields from __Model::: into referenced geometry data.
+The batch probe indexes multiple BIGF/BIG4 archives, examines RefPack-wrapped `.o` entries, and writes one JSON evidence report per model object plus a summary. It does not extract or rewrite the original archive contents.
+
+```sh
+python tools/ea_model_batch_probe.py build/eagl-model-probes \
+  game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV \
+  game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV \
+  --max-candidates 1000 --max-models 4
+```
+
+## Multi-object evidence collected
+
+CI run [#51289154376](https://github.com/Xamria/DefJamMobile/actions/runs/51289154376) examined real objects from both `V2CM.VIV` and `V2CP_2.VIV`:
+
+- 8 model objects probed (4 from each archive), with 639 relocations mapped and no decode/parse failures in the selected objects.
+- All 639 observed relocations target `.data`; the sampled objects use MIPS `R_MIPS_32` relocations (type 2) in `.rel.data`.
+- Each of the 8 reports contains a `__Model:::` and a `__BBOX:::` anchor.
+- Three V2CP examples show a repeated anchor relation: `__Skeleton:::` is at `.data + 0x600` relative to `__BBOX:::` in `V2CP_120_0001_C.o`, `V2CP_121_0001_C.o`, and `V2CP_121_0002_C.o`. This is an observed metadata-layout correlation, not a decoded skeleton or geometry schema.
+- The V2CP examples have `.data` sizes of 59,040, 62,640 and 63,344 bytes respectively; their `__Model:::` anchors are near the end of `.data`. The exact anchor offsets and relocation records are preserved in the artifact.
+
+The JSON reports include bounded hex windows around metadata anchors, relocation records, and relocation counts grouped by target section. For ELF `SHT_REL`, the probe records the implicit addend from the target section; for `SHT_RELA`, it records the explicit addend from the relocation entry.
 
 ## Important limitation
 
-A relocation target is not automatically a vertex or index buffer. The probe does not infer vertex formats, UVs, normals, skin weights, index widths or primitive topology. Those require cross-checking referenced data against model bounds, primitive state and repeatable layouts across independent model objects. Original archives are read-only; reports are written to a new output path.
+A relocation target is not automatically a vertex or index buffer. The probe does not infer vertex formats, UVs, normals, skin weights, index widths or primitive topology. The observed `PT_TRIANGLESTRIP` strings are primitive-state metadata and do not by themselves prove the layout of an index buffer. Those layouts still require cross-checking referenced data against model bounds, primitive state and repeatable patterns across independent objects.
+
+Original archives are read-only; reports are written to a new output path.
