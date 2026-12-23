@@ -66,8 +66,12 @@ jobs:
           echo "===== CAPTURE CORE AND BACKTRACE ====="
           sudo apt-get update
           sudo apt-get install -y gdb
+          echo "===== INSTALL MATCHING GODOT 4.8 DEBUG SYMBOLS ====="
+          curl -L --fail --retry 3 -o /tmp/godot-debug-symbols.zip https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.debugsymbols.zip
+          unzip -p /tmp/godot-debug-symbols.zip Godot_v4.8-stable_linux.x86_64.debugsymbols > /usr/local/bin/Godot_v4.8-stable_linux.x86_64.debugsymbols
+          ls -lh /usr/local/bin/Godot_v4.8-stable_linux.x86_64.debugsymbols
           if command -v coredumpctl >/dev/null && coredumpctl dump godot --output=/tmp/godot.core; then
-            gdb -batch -ex "set pagination off" -ex "thread apply all bt" /usr/local/bin/godot /tmp/godot.core || true
+            gdb -batch -ex "set pagination off" -ex "info sharedlibrary" -ex "thread apply all bt full" /usr/local/bin/godot /tmp/godot.core || true
           else
             echo "No retrievable Godot core dump"
           fi
