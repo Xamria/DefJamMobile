@@ -25,6 +25,7 @@ on:
       - "tools/ea_model_probe.py"
       - "tools/ea_model_batch_probe.py"
       - "tools/ea_motion_probe.py"
+      - "tools/ea_motion_batch_probe.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
 
