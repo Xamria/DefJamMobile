@@ -19,8 +19,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional
 
-from resource_import import read_archive_index
-from shps_extract import decode_refpack, ShpsFormatError
+try:
+    from .resource_import import read_archive_index
+    from .shps_extract import decode_refpack, ShpsFormatError
+except ImportError:  # direct execution: python tools/ea_eagl_mesh.py
+    from resource_import import read_archive_index
+    from shps_extract import decode_refpack, ShpsFormatError
 
 
 class EaglFormatError(ValueError):
