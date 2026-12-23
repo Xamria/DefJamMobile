@@ -59,6 +59,9 @@ class EAMotionBatchProbeTests(unittest.TestCase):
             item = probed[stem]
             self.assertEqual(item["relocation_count"], 42)
             self.assertEqual(item["relocation_type_counts"], {"2": 42})
+            self.assertEqual(len(item["relocation_targets"]), 42)
+            self.assertEqual(len(item["animation_bank_window_hex"]), 192)
+            self.assertEqual(len(item["data_section_prefix_hex"]), 256)
             self.assertEqual(len(item["embedded_name_labels"]), 5)
             self.assertEqual(
                 [label["suffix"] for label in item["embedded_name_labels"]],
