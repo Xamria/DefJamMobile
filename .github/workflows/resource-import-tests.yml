@@ -14,6 +14,7 @@ on:
       - "tools/ea_eagl_mesh.py"
       - "tools/ea_eagl_batch_export.py"
       - "tools/ea_eagl_assemble.py"
+      - "tools/ea_viv_texture_extract.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
   push:
@@ -32,6 +33,7 @@ on:
       - "tools/ea_eagl_mesh.py"
       - "tools/ea_eagl_batch_export.py"
       - "tools/ea_eagl_assemble.py"
+      - "tools/ea_viv_texture_extract.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
 
@@ -111,6 +113,10 @@ jobs:
           --part build/eagl-model-export/V2CM_library/00076_V2CM_M4_01A.glb
           --part build/eagl-model-export/V2CM_library/00086_V2CM_M5_01A.glb
           --part build/eagl-model-export/V2CM_library/00069_V2CM_B6_01A.glb
+      - name: Extract real body textures from V2CM and V2CP archives
+        run: |
+          python tools/ea_viv_texture_extract.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --output-dir build/eagl-model-export/V2CM_textures
+          python tools/ea_viv_texture_extract.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --output-dir build/eagl-model-export/V2CP_2_textures
       - name: Export additional Def Jam fighter model variants
         shell: bash
         run: |
