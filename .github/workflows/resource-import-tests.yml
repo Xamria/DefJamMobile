@@ -76,16 +76,8 @@ jobs:
           --max-models 4
       - name: Probe split motion resources
         run: |
-          python tools/ea_motion_probe.py
-          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.mnl
-          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.ord
-          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.orl
-          --output build/motion-probes/base00.json
-          python tools/ea_motion_probe.py
-          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl
-          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.ord
-          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.orl
-          --output build/motion-probes/blazin-N0607_A.json
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.orl --output build/motion-probes/base00.json
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.orl --output build/motion-probes/blazin-N0607_A.json
       - uses: actions/upload-artifact@v4
         with:
           name: defjam-ea-motion-probes
