@@ -184,7 +184,30 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
     for item in relocations:
         key = item["target_section"] or "<unknown>"
         grouped[key] = grouped.get(key,0)+1
-    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"model_anchors":anchors,"bone_table":bone_table,"bone_entries":bone_entries,"skeleton_header":skeleton_header,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
+    data_symbols = []
+    for symbol in parsed["symbols"]:
+        if symbol["section_index"] != data_section_index or not symbol["name"]:
+            continue
+        info = symbol["info"]
+        data_symbols.append({
+            "name": symbol["name"],
+            "value": symbol["value"],
+            "size": symbol["size"],
+            "binding": info >> 4,
+            "type": info & 15,
+            "info": info,
+        })
+    data_symbols.sort(key=lambda item: (item["value"], item["name"]))
+    for index, symbol in enumerate(data_symbols):
+        next_value = next(
+            (item["value"] for item in data_symbols[index + 1:]
+             if item["value"] > symbol["value"]),
+            None,
+        )
+        symbol["next_named_symbol_delta"] = (
+            next_value - symbol["value"] if next_value is not None else None
+        )
+    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"data_symbol_count":len(data_symbols),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"data_symbols":data_symbols,"model_anchors":anchors,"bone_table":bone_table,"bone_entries":bone_entries,"skeleton_header":skeleton_header,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
 
 def main() -> int:
     parser=argparse.ArgumentParser(description=__doc__)
