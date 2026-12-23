@@ -17,6 +17,8 @@ var status_label: Label
 var p1_bar: ProgressBar
 var p2_bar: ProgressBar
 var native_core: Object = null
+var result_overlay: Control
+var result_label: Label
 
 func _ready() -> void:
     _setup_input()
@@ -249,7 +251,9 @@ func _attack(attacker: Dictionary, defender: Dictionary, heavy: bool) -> void:
         status_label.text = "HEAVY HIT" if heavy else "HIT"
         if p1_health <= 0.0 or p2_health <= 0.0:
             match_over = true
-            status_label.text = "KNOCKOUT — " + ("CPU WINS" if p1_health <= 0.0 else "PLAYER WINS") + " | Press R"
+            var result_text := "CPU WINS" if p1_health <= 0.0 else "PLAYER WINS"
+            status_label.text = "KNOCKOUT — " + result_text
+            _show_result_screen(result_text)
     else:
         status_label.text = "HEAVY MISS" if heavy else "MISS"
 
@@ -310,6 +314,66 @@ func _build_hud() -> void:
     p2_bar.value = 100
     p2_bar.show_percentage = false
     right.add_child(p2_bar)
+
+    _build_result_overlay(layer)
+
+func _build_result_overlay(layer: CanvasLayer) -> void:
+    result_overlay = Control.new()
+    result_overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    result_overlay.visible = false
+    result_overlay.mouse_filter = Control.MOUSE_FILTER_STOP
+    layer.add_child(result_overlay)
+
+    var dim := ColorRect.new()
+    dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    dim.color = Color(0.015, 0.02, 0.035, 0.82)
+    dim.mouse_filter = Control.MOUSE_FILTER_STOP
+    result_overlay.add_child(dim)
+
+    var panel := PanelContainer.new()
+    panel.anchor_left = 0.28
+    panel.anchor_top = 0.22
+    panel.anchor_right = 0.72
+    panel.anchor_bottom = 0.78
+    panel.offset_left = 0
+    panel.offset_top = 0
+    panel.offset_right = 0
+    panel.offset_bottom = 0
+    result_overlay.add_child(panel)
+
+    var content := VBoxContainer.new()
+    content.alignment = BoxContainer.ALIGNMENT_CENTER
+    content.add_theme_constant_override("separation", 18)
+    panel.add_child(content)
+
+    var title := Label.new()
+    title.text = "KNOCKOUT"
+    title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    title.add_theme_font_size_override("font_size", 34)
+    content.add_child(title)
+
+    result_label = Label.new()
+    result_label.text = "CPU WINS"
+    result_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    result_label.add_theme_font_size_override("font_size", 27)
+    content.add_child(result_label)
+
+    var rematch := Button.new()
+    rematch.text = "РЕВАНШ"
+    rematch.custom_minimum_size = Vector2(240, 72)
+    rematch.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+    rematch.add_theme_font_size_override("font_size", 27)
+    rematch.pressed.connect(_on_rematch_pressed)
+    content.add_child(rematch)
+
+func _show_result_screen(result_text: String) -> void:
+    if result_label != null:
+        result_label.text = result_text
+    if result_overlay != null:
+        result_overlay.visible = true
+
+func _on_rematch_pressed() -> void:
+    get_tree().reload_current_scene()
 
 func _build_touch_controls() -> void:
     var layer := CanvasLayer.new()
