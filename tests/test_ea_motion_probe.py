@@ -64,7 +64,22 @@ class EAMotionProbeTests(unittest.TestCase):
             self.skipTest("BLAZIN motion sample files are not included")
 
         result = probe_motion_pair(*paths)
-        self.assertEqual(result["mnl"]["status"], "opaque_variant")
+        self.assertEqual(result["mnl"]["status"], "counted_ascii_name_list")
+        self.assertTrue(result["mnl"]["wrapped_refpack"])
+        self.assertEqual(result["mnl"]["decoded_size"], 1320)
+        self.assertEqual(result["mnl"]["declared_name_count"], 164)
+        self.assertEqual(result["mnl"]["parsed_name_count"], 164)
+        self.assertTrue(result["mnl"]["count_matches"])
+        self.assertEqual(result["mnl"]["unique_name_count"], 164)
+        self.assertEqual(result["mnl"]["duplicate_name_count"], 0)
+        self.assertIn("N0607_A", result["mnl"]["names"])
+        self.assertIn("N0607_B", result["mnl"]["names"])
+        self.assertEqual(result["mnl"]["first_names"][:4], [
+            "N06L4_A", "N06L4_B", "N06N9_A", "N06N9_B"
+        ])
+        self.assertEqual(result["mnl"]["last_names"][-4:], [
+            "N06H4_A", "N06H4_B", "N06H7_A", "N06H7_B"
+        ])
         self.assertTrue(result["ord"]["wrapped_refpack"])
         self.assertGreater(result["ord"]["decoded_size"], 52)
         self.assertTrue(result["orl"]["wrapped_refpack"])
