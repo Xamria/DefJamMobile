@@ -50,3 +50,15 @@ The first full-bank batch completed with 162 valid objects out of 164 names, no 
 Two observed structural classes exist: 59 objects have 39 relocations and a 752-byte decoded `.orl`; 103 objects have 42 relocations and a 768-byte decoded `.orl`. Their A/B pair distribution is 40 pairs with 42/42 relocations, 18 with 39/42, 18 with 39/39, and 5 with 42/39. The `.data` sizes range from 5,280 to 56,368 bytes, and all 162 data sections have distinct SHA-256 hashes. These are format/layout observations; they do not yet identify the meaning of the five suffix labels or the payload channels.
 
 The current evidence establishes the split-object and name-list formats and provides raw bytes for the next analysis pass. It still does not decode keyframes, timebase, interpolation, transform tracks, root motion or bone mapping.
+
+
+## Full-bank relocation anchor comparison
+
+The expanded 162-object report was compared by relocation order, not only by raw offset. This reveals a stable set of source locations relative to the end of each object's `.data` section:
+
+- Relocation records 0, 1 and 2 target `.data` offsets exactly 12, 16 and 24 bytes before the section end in every object.
+- Records 3–7 carry the five invariant string addends 54, 44, 34, 24 and 14. They point to the five verified object-name labels near the start of `.data`.
+- Every object has a final three-relocation sequence whose first and last implicit addends are exactly 64 and 76. In the 39-relocation class this sequence occupies records 36–38; in the 42-relocation class it occupies records 39–41. The middle addend varies by object.
+- These checks hold for all 162 valid objects. The batch JSON now records each relocation target's `offset_from_data_end` and reports the count satisfying the tail-anchor pattern. Tests assert the shared end-relative offsets and the 64 / variable / 76 terminal sequence.
+
+This is a structural alignment across the bank, not a decoded schema. In particular, the words at the fixed tail locations and the variable middle addend have not been assigned animation, clip, channel or pointer semantics. The 39-versus-42 relocation difference appears as three additional relocation entries before the final anchor sequence in the 42-entry class; the exact meaning of those extra references remains open.
