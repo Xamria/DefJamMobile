@@ -117,8 +117,41 @@ def probe_archives(
         probe_archive(path, output_root, max_candidates, max_models)
         for path in archive_paths
     ]
+    bone_groups: dict[int, list[dict[str, Any]]] = {}
+    for archive_result in results:
+        for model in archive_result["models"]:
+            report = json.loads((output_root / model["report"]).read_text(encoding="utf-8"))
+            bone_table = report.get("bone_table", {})
+            if bone_table.get("status") != "verified":
+                continue
+            count = bone_table["record_count"]
+            bone_groups.setdefault(count, []).append({
+                "archive": archive_result["archive"],
+                "entry_name": model["entry_name"],
+                "report": model["report"],
+                "ordered_bone_symbols": [entry["symbol"] for entry in report.get("bone_entries", [])],
+                "skeleton_header_words_u32": (
+                    report.get("skeleton_header") or {}
+                ).get("raw_words_u32"),
+            })
+    skeleton_comparisons = []
+    for count, models in sorted(bone_groups.items()):
+        names = [item["ordered_bone_symbols"] for item in models]
+        headers = [item["skeleton_header_words_u32"] for item in models]
+        skeleton_comparisons.append({
+            "bone_count": count,
+            "model_count": len(models),
+            "models": [
+                {"archive": item["archive"], "entry_name": item["entry_name"], "report": item["report"]}
+                for item in models
+            ],
+            "same_ordered_bone_symbols": bool(names) and all(value == names[0] for value in names),
+            "same_raw_skeleton_header": bool(headers) and all(value == headers[0] for value in headers),
+            "interpretation": "Exact byte/label comparison only; does not establish parent-child relationships or transform semantics.",
+        })
     summary = {
         "schema": 1,
+        "skeleton_comparisons": skeleton_comparisons,
         "archives": len(results),
         "object_candidates_examined": sum(item["candidates_examined"] for item in results),
         "model_objects_probed": sum(item["model_objects_probed"] for item in results),
