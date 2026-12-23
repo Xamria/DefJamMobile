@@ -68,9 +68,15 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
         bbox_prefix = values[0] - bbox_offset if bbox_offset is not None else None
         table_end = values[0] + 16 * len(values)
         skeleton_follows = skeleton_offset == table_end if skeleton_offset is not None else False
+        skeleton_count_value = (
+            struct.unpack_from("<I", data_payload, skeleton_offset + 8)[0]
+            if skeleton_offset is not None and skeleton_offset + 12 <= len(data_payload)
+            else None
+        )
+        skeleton_count_matches = skeleton_count_value == len(values)
         verified = bool(
             in_bounds and stride_verified and ordinal_verified and reserved_zero
-            and bbox_prefix == 32 and skeleton_follows
+            and bbox_prefix == 32 and skeleton_follows and skeleton_count_matches
         )
         bone_table.update({
             "status": "verified" if verified else "partial",
@@ -86,6 +92,9 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
             "bone_table_end_offset": table_end,
             "skeleton_anchor_offset": skeleton_offset,
             "skeleton_follows_immediately": skeleton_follows,
+            "skeleton_count_field_offset": 8,
+            "skeleton_count_field_value": skeleton_count_value,
+            "skeleton_count_matches_bone_records": skeleton_count_matches,
             "first_index": records[0][0] if records else None,
             "last_index": records[-1][0] if records else None,
             "interpretation": "Symbol-labelled 16-byte bone records with a sequential ordinal at byte 0; parent hierarchy, transforms and skin weights are not decoded.",
