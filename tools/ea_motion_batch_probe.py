@@ -67,6 +67,10 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
         addends = elf["relocation_implicit_addend_summary"]
         data_evidence = elf["data_section_evidence"]
         data_size = data_evidence["size"]
+        data_offset = next(
+            section["offset"] for section in elf["sections"]
+            if section["name"] == ".data"
+        )
         data_sizes.append(data_size)
         data_hashes.add(data_evidence["sha256"])
         relocation_count = elf["summary"]["relocation_count"]
@@ -94,6 +98,7 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
             "ord_decoded_size": report["ord"]["decoded_size"],
             "orl_decoded_size": report["orl"]["decoded_size"],
             "elf_size": elf["size"],
+            "data_section_offset": data_offset,
             "data_section_size": data_size,
             "data_section_sha256": data_evidence["sha256"],
             "relocation_count": relocation_count,
@@ -146,6 +151,16 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
         )),
         "relocation_type_totals": dict(sorted(
             relocation_type_totals.items(), key=lambda item: int(item[0])
+        )),
+        "data_section_offset_distribution": dict(Counter(
+            str(item["data_section_offset"]) for item in records
+        )),
+        "ord_minus_data_size_distribution": dict(Counter(
+            str(item["ord_decoded_size"] - item["data_section_size"])
+            for item in records
+        )),
+        "orl_decoded_size_distribution": dict(Counter(
+            str(item["orl_decoded_size"]) for item in records
         )),
         "pair_relocation_count_distribution": dict(pair_relocation_counts),
         "data_section_size_min": min(data_sizes) if data_sizes else None,
