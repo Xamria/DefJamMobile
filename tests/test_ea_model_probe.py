@@ -19,6 +19,11 @@ class EAModelProbeTests(unittest.TestCase):
         self.assertEqual(relocation["target_offset"],4)
         self.assertEqual(relocation["symbol"],"__Bone:::root.root")
         self.assertEqual(relocation["implicit_addend_u32"],0x07060504)
+        self.assertEqual(report["summary"]["data_symbol_count"], 6)
+        self.assertEqual(report["data_symbols"][0]["name"], "__Bone:::root.root")
+        self.assertEqual(report["data_symbols"][0]["binding"], 1)
+        self.assertEqual(report["data_symbols"][0]["type"], 1)
+        self.assertEqual(report["data_symbols"][0]["next_named_symbol_delta"], 4)
         self.assertIn("vertex",report["interpretation_boundary"])
     def test_resolves_section_relative_relocation_to_exact_bone_symbol(self):
         elf = bytearray(_make_elf())
