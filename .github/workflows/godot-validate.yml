@@ -63,6 +63,14 @@ jobs:
           fi
           echo "===== CORE DUMP STATUS ====="
           command -v coredumpctl >/dev/null && coredumpctl --no-pager list godot || true
+          echo "===== CAPTURE CORE AND BACKTRACE ====="
+          sudo apt-get update
+          sudo apt-get install -y gdb
+          if command -v coredumpctl >/dev/null && coredumpctl dump godot --output=/tmp/godot.core; then
+            gdb -batch -ex "set pagination off" -ex "thread apply all bt" /usr/local/bin/godot /tmp/godot.core || true
+          else
+            echo "No retrievable Godot core dump"
+          fi
           find . /tmp -maxdepth 3 -type f -name 'core*' -printf '%p %s bytes\\n' 2>/dev/null || true
       - name: Import project and parse scripts
         shell: bash
