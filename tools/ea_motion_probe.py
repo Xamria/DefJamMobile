@@ -42,7 +42,7 @@ def _sha256(data: bytes) -> str:
 
 
 def probe_mnl(raw: bytes) -> dict[str, Any]:
-    wrapped = raw.startswith(b"\\x10\\xfb")
+    wrapped = raw.startswith(b"\x10\xfb")
     if wrapped:
         decoded, consumed, trailing = decode_refpack(raw)
     else:
