@@ -1,0 +1,45 @@
+import tempfile
+import unittest
+from pathlib import Path
+
+from tools.ea_model_batch_probe import probe_archives
+from tools.resource_import import read_archive_index
+
+
+class EAModelBatchProbeTests(unittest.TestCase):
+    def test_real_models_across_v2cm_and_v2cp_archives(self):
+        root = Path(__file__).resolve().parents[1]
+        assets = root / "game_data/Def.Jam.Fight.for.NY_PS2/ASSETS"
+        archives = [assets / "V2CM.VIV", assets / "V2CP_2.VIV"]
+        if not all(path.is_file() for path in archives):
+            self.skipTest("V2CM.VIV and V2CP_2.VIV are not both included")
+
+        _, v2cp_entries = read_archive_index(archives[1])
+        self.assertIn("V2CP_210_0001_C.o", {entry.name for entry in v2cp_entries})
+
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "batch-probe"
+            result = probe_archives(
+                archives, output, max_candidates=1000, max_models=4
+            )
+            self.assertEqual(result["archives"], 2)
+            self.assertGreaterEqual(result["model_objects_probed"], 2)
+            self.assertGreater(result["relocations_mapped"], 0)
+            probed_archives = {
+                item["archive"]
+                for item in result["results"]
+                if item["model_objects_probed"] > 0
+            }
+            self.assertEqual(probed_archives, {"V2CM.VIV", "V2CP_2.VIV"})
+            self.assertTrue((output / "batch_model_probe.json").is_file())
+
+    def test_refuses_existing_output_directory(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "existing"
+            output.mkdir()
+            with self.assertRaises(FileExistsError):
+                probe_archives([], output)
+
+
+if __name__ == "__main__":
+    unittest.main()
