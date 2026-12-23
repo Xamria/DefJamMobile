@@ -128,7 +128,7 @@ jobs:
           env HOME=/tmp/godot-ci-home ANDROID_HOME=/nonexistent ANDROID_SDK_ROOT=/nonexistent PATH="$CLEAN_PATH" godot --headless --path . --quit-after 5
 
   android-arm64:
-    needs: validate
+    needs: prepare-fighter
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
