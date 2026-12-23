@@ -68,6 +68,13 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertTrue(candidate["all_matrix_word_15_values_equal_one"])
                         self.assertTrue(candidate["interstitial_word_11_is_permutation_1_to_n_minus_1"])
                         self.assertTrue(candidate["interstitial_word_3_values_in_range"])
+                        self.assertEqual(len(candidate["interstitial_records"]), 93)
+                        self.assertTrue(all(len(item["words_u32"]) == 12 for item in candidate["interstitial_records"]))
+                        self.assertEqual(
+                            candidate["interstitial_word_3_self_reference_count"]
+                            + candidate["interstitial_word_3_non_self_reference_count"],
+                            93,
+                        )
                         word_3_map = {
                             item["bone_symbol"]: item["word_3_candidate_symbol"]
                             for item in candidate["interstitial_word_3_candidate_entries"]
@@ -98,6 +105,13 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertEqual(candidate["interstitial_record_count"], 12)
                         self.assertTrue(candidate["interstitial_word_11_is_permutation_1_to_n_minus_1"])
                         self.assertTrue(candidate["interstitial_word_3_values_in_range"])
+                        self.assertEqual(len(candidate["interstitial_records"]), 12)
+                        self.assertTrue(all(len(item["words_u32"]) == 12 for item in candidate["interstitial_records"]))
+                        self.assertEqual(
+                            candidate["interstitial_word_3_self_reference_count"]
+                            + candidate["interstitial_word_3_non_self_reference_count"],
+                            12,
+                        )
                         word_3_map = {
                             item["bone_symbol"]: item["word_3_candidate_symbol"]
                             for item in candidate["interstitial_word_3_candidate_entries"]
