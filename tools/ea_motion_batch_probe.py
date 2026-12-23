@@ -39,8 +39,14 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
     missing: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
     relocation_counts: Counter[str] = Counter()
+    relocation_type_totals: Counter[str] = Counter()
     data_sizes: list[int] = []
     data_hashes: set[str] = set()
+    bank_anchor_valid_count = 0
+    five_label_count = 0
+    section_relative_symbol_count = 0
+    in_bounds_addend_count = 0
+    single_zero_addend_count = 0
 
     for stem in names:
         ord_path = objects_dir / f"{stem}.ord"
@@ -65,6 +71,24 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
         data_hashes.add(data_evidence["sha256"])
         relocation_count = elf["summary"]["relocation_count"]
         relocation_counts[str(relocation_count)] += 1
+        for kind, count in elf["relocation_type_counts"].items():
+            relocation_type_totals[kind] += count
+        if (elf["animation_bank_symbols"]
+                and elf["animation_bank_symbols"][0]["value"] == data_size - 32):
+            bank_anchor_valid_count += 1
+        if ([item["offset"] for item in elf["embedded_name_labels"]]
+                == [14, 24, 34, 44, 54]):
+            five_label_count += 1
+        if (elf["relocation_symbol_metadata"]
+                and elf["relocation_symbol_metadata"][0]["type"] == 3
+                and elf["relocation_symbol_metadata"][0]["binding"] == 0
+                and elf["relocation_symbol_metadata"][0]["section_name"] == ".data"):
+            section_relative_symbol_count += 1
+        if (addends["invalid_target_count"] == 0
+                and addends["values_below_data_section_size"] == addends["count"]):
+            in_bounds_addend_count += 1
+        if addends["zero_count"] == 1:
+            single_zero_addend_count += 1
         records.append({
             "name": stem,
             "ord_decoded_size": report["ord"]["decoded_size"],
@@ -80,6 +104,29 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
             "embedded_name_labels": elf["embedded_name_labels"],
         })
 
+    records_by_name = {item["name"]: item for item in records}
+    pair_comparisons = []
+    pair_relocation_counts: Counter[str] = Counter()
+    for stem in sorted(groups):
+        a = records_by_name.get(f"{stem}_A")
+        b = records_by_name.get(f"{stem}_B")
+        pair_key = (
+            f"{a['relocation_count'] if a else 'missing'}/"
+            f"{b['relocation_count'] if b else 'missing'}"
+        )
+        pair_relocation_counts[pair_key] += 1
+        pair_comparisons.append({
+            "stem": stem,
+            "a_data_size": a["data_section_size"] if a else None,
+            "b_data_size": b["data_section_size"] if b else None,
+            "a_relocation_count": a["relocation_count"] if a else None,
+            "b_relocation_count": b["relocation_count"] if b else None,
+            "b_minus_a_data_size": (
+                b["data_section_size"] - a["data_section_size"]
+                if a and b else None
+            ),
+        })
+
     summary = {
         "mnl_name_count": len(names),
         "unique_name_count": len(set(names)),
@@ -89,9 +136,18 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
         "objects_probed": len(records),
         "objects_missing": len(missing),
         "objects_with_errors": len(errors),
+        "objects_with_expected_bank_anchor": bank_anchor_valid_count,
+        "objects_with_five_relocation_linked_labels": five_label_count,
+        "objects_with_local_data_section_symbol": section_relative_symbol_count,
+        "objects_with_all_addends_in_bounds": in_bounds_addend_count,
+        "objects_with_exactly_one_zero_addend": single_zero_addend_count,
         "relocation_count_distribution": dict(sorted(
             relocation_counts.items(), key=lambda item: int(item[0])
         )),
+        "relocation_type_totals": dict(sorted(
+            relocation_type_totals.items(), key=lambda item: int(item[0])
+        )),
+        "pair_relocation_count_distribution": dict(pair_relocation_counts),
         "data_section_size_min": min(data_sizes) if data_sizes else None,
         "data_section_size_max": max(data_sizes) if data_sizes else None,
         "unique_data_section_hash_count": len(data_hashes),
@@ -107,6 +163,7 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
         },
         "summary": summary,
         "objects": records,
+        "pair_comparisons": pair_comparisons,
         "missing": missing,
         "errors": errors,
     }
