@@ -111,6 +111,15 @@ class EAMotionProbeTests(unittest.TestCase):
             sum(result["combined_elf"]["relocation_symbol_index_counts"].values()),
             42,
         )
+        relocation_symbols = result["combined_elf"]["relocation_symbol_metadata"]
+        self.assertEqual(len(relocation_symbols), 1)
+        self.assertEqual(relocation_symbols[0]["symbol_index"], 1)
+        self.assertEqual(relocation_symbols[0]["name"], "")
+        self.assertEqual(relocation_symbols[0]["type"], 3)
+        self.assertEqual(relocation_symbols[0]["section_index"], 1)
+        self.assertEqual(relocation_symbols[0]["section_name"], ".data")
+        self.assertEqual(relocation_symbols[0]["value"], 0)
+        self.assertEqual(relocation_symbols[0]["reference_count"], 42)
         self.assertIn("does not decode keyframes", result["interpretation_boundary"])
 
 
