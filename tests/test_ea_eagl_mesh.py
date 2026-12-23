@@ -47,6 +47,13 @@ class EaglMeshAuxAttributeTests(unittest.TestCase):
         self.assertEqual(accessor["componentType"], 5125)
         self.assertEqual(accessor["count"], 3)
         self.assertEqual(accessor["type"], "SCALAR")
+        attrs = document["meshes"][0]["primitives"][0]["attributes"]
+        slot_accessor = document["accessors"][attrs["_EA_VU_MATRIX_SLOT"]]
+        self.assertEqual(slot_accessor["componentType"], 5125)
+        self.assertEqual(slot_accessor["count"], 3)
+        slot_view = document["bufferViews"][slot_accessor["bufferView"]]
+        slot_values = struct.unpack_from("<3I", data[20 + json_size + 8:], slot_view.get("byteOffset", 0))
+        self.assertEqual(slot_values, (0, 1, 2))
 
 
 if __name__ == "__main__":
