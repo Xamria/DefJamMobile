@@ -51,6 +51,16 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertTrue(report["bone_table"]["skeleton_count_matches_bone_records"])
                         self.assertEqual(report["bone_table"]["relocations_inside_bone_records"], 0)
                         self.assertEqual(report["bone_table"]["relocations_inside_skeleton_header_64_bytes"], 0)
+                        candidate = report["candidate_transform_table"]
+                        self.assertEqual(candidate["status"], "repeatable_candidate_pattern")
+                        self.assertEqual(candidate["matrix_count"], 94)
+                        self.assertEqual(candidate["matrix_start_offset"], report["bone_table"]["skeleton_anchor_offset"] + 64)
+                        self.assertEqual(candidate["matrix_stride_bytes"], 112)
+                        self.assertEqual(candidate["matrix_size_bytes"], 64)
+                        self.assertEqual(candidate["interstitial_record_count"], 93)
+                        self.assertTrue(candidate["all_matrix_words_finite_f32"])
+                        self.assertTrue(candidate["all_matrix_word_15_values_equal_one"])
+                        self.assertTrue(candidate["interstitial_word_11_is_permutation_1_to_n_minus_1"])
                     if model["entry_name"] == "V2CM_B1_01A.o":
                         self.assertEqual(report["bone_table"]["status"], "verified")
                         self.assertEqual(report["bone_table"]["record_count"], 13)
