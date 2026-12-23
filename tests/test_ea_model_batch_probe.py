@@ -1,3 +1,5 @@
+import hashlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -28,6 +30,17 @@ class EAModelBatchProbeTests(unittest.TestCase):
             }
             self.assertEqual(probed_archives, {"V2CM.VIV", "V2CP_2.VIV"})
             self.assertTrue((output / "batch_model_probe.json").is_file())
+            for archive_result in result["results"]:
+                for model in archive_result["models"]:
+                    report_path = output / model["report"]
+                    report = json.loads(report_path.read_text(encoding="utf-8"))
+                    data_path = output / report["source"]["data_section_file"]
+                    data = data_path.read_bytes()
+                    self.assertEqual(len(data), report["source"]["data_section_size"])
+                    self.assertEqual(
+                        hashlib.sha256(data).hexdigest(),
+                        report["source"]["data_section_sha256"],
+                    )
 
     def test_refuses_existing_output_directory(self):
         with tempfile.TemporaryDirectory() as tmp:
