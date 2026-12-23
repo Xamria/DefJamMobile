@@ -116,6 +116,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
         {
             "name": item["name"],
             "type": item["type"],
+            "offset": item["offset"],
             "size": item["size"],
             "entry_size": item["entry_size"],
         }
