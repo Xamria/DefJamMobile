@@ -42,18 +42,28 @@ def _sha256(data: bytes) -> str:
 
 
 def probe_mnl(raw: bytes) -> dict[str, Any]:
+    wrapped = raw.startswith(b"\\x10\\xfb")
+    if wrapped:
+        decoded, consumed, trailing = decode_refpack(raw)
+    else:
+        decoded, consumed, trailing = raw, len(raw), 0
+
     result: dict[str, Any] = {
         "size": len(raw),
         "sha256": _sha256(raw),
         "prefix_hex": raw[:32].hex(),
+        "wrapped_refpack": wrapped,
+        "decoded_size": len(decoded),
+        "bytes_consumed": consumed,
+        "trailing_bytes": trailing,
         "status": "opaque_variant",
     }
-    if len(raw) < 9:
+    if len(decoded) < 9:
         result["reason"] = "too_short_for_counted_name_list"
         return result
-    count = int.from_bytes(raw[:4], "little")
-    reserved = raw[4:8]
-    payload = raw[8:]
+    count = int.from_bytes(decoded[:4], "little")
+    reserved = decoded[4:8]
+    payload = decoded[8:]
     if reserved != bytes(4) or not payload.endswith(b"."):
         result["reason"] = "header_or_terminator_does_not_match_counted_ascii_variant"
         return result
@@ -71,8 +81,11 @@ def probe_mnl(raw: bytes) -> dict[str, Any]:
         "declared_name_count": count,
         "parsed_name_count": len(names),
         "count_matches": count == len(names),
+        "unique_name_count": len(set(names)),
+        "duplicate_name_count": len(names) - len(set(names)),
         "first_names": names[:12],
         "last_names": names[-12:],
+        "names": names,
     })
     return result
 
