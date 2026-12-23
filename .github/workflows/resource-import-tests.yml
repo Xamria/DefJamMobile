@@ -10,6 +10,7 @@ on:
       - "tools/ea_model_probe.py"
       - "tools/ea_model_batch_probe.py"
       - "tools/ea_motion_probe.py"
+      - "tools/ea_motion_batch_probe.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
   push:
@@ -60,6 +61,7 @@ jobs:
           tests.test_ea_model_probe
           tests.test_ea_model_batch_probe
           tests.test_ea_motion_probe
+          tests.test_ea_motion_batch_probe
           -v
       - name: Export audited Def Jam texture samples
         run: >-
@@ -83,6 +85,7 @@ jobs:
           python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_B.orl --output build/motion-probes/blazin-N0683_B.json
           python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_A.orl --output build/motion-probes/blazin-N06E4_A.json
           python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_B.orl --output build/motion-probes/blazin-N06E4_B.json
+          python tools/ea_motion_batch_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents --output build/motion-probes/blazin-batch.json
       - uses: actions/upload-artifact@v4
         with:
           name: defjam-ea-motion-probes
