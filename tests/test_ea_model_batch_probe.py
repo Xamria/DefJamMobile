@@ -34,6 +34,14 @@ class EAModelBatchProbeTests(unittest.TestCase):
                 for model in archive_result["models"]:
                     report_path = output / model["report"]
                     report = json.loads(report_path.read_text(encoding="utf-8"))
+                    if archive_result["archive"] == "V2CP_2.VIV":
+                        self.assertEqual(report["bone_table"]["status"], "verified")
+                        self.assertEqual(report["bone_table"]["record_count"], 94)
+                        self.assertEqual(report["bone_table"]["first_index"], 0)
+                        self.assertEqual(report["bone_table"]["last_index"], 93)
+                    if model["entry_name"] == "V2CM_B1_01A.o":
+                        self.assertEqual(report["bone_table"]["status"], "verified")
+                        self.assertEqual(report["bone_table"]["record_count"], 13)
                     data_path = output / report["source"]["data_section_file"]
                     data = data_path.read_bytes()
                     self.assertEqual(len(data), report["source"]["data_section_size"])
