@@ -13,6 +13,7 @@ on:
       - "tools/ea_motion_batch_probe.py"
       - "tools/ea_eagl_mesh.py"
       - "tools/ea_eagl_batch_export.py"
+      - "tools/ea_eagl_assemble.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
   push:
@@ -30,6 +31,7 @@ on:
       - "tools/ea_motion_batch_probe.py"
       - "tools/ea_eagl_mesh.py"
       - "tools/ea_eagl_batch_export.py"
+      - "tools/ea_eagl_assemble.py"
       - "tests/**"
       - ".github/workflows/resource-import-tests.yml"
 
@@ -99,6 +101,16 @@ jobs:
           --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
           --output-dir build/eagl-model-export/V2CM_library
           --max-entries 100
+      - name: Assemble the first complete native Def Jam fighter body
+        run: >-
+          python tools/ea_eagl_assemble.py
+          --output build/eagl-model-export/DefJam_DefaultMale_TPose.glb
+          --part build/eagl-model-export/V2CM_library/00064_V2CM_B1_01A.glb
+          --part build/eagl-model-export/V2CM_library/00067_V2CM_B2_01A.glb
+          --part build/eagl-model-export/V2CM_library/00075_V2CM_M3_01A.glb
+          --part build/eagl-model-export/V2CM_library/00076_V2CM_M4_01A.glb
+          --part build/eagl-model-export/V2CM_library/00086_V2CM_M5_01A.glb
+          --part build/eagl-model-export/V2CM_library/00069_V2CM_B6_01A.glb
       - name: Export additional Def Jam fighter model variants
         shell: bash
         run: |
