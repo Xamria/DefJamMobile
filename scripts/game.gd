@@ -366,7 +366,7 @@ func _build_hud() -> void:
     row.add_child(right)
     p2_title = Label.new()
     p2_title.text = "CPU"
-    right_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+    p2_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
     right.add_child(p2_title)
     p2_bar = ProgressBar.new()
     p2_bar.max_value = 100
