@@ -14,9 +14,14 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from resource_import import read_archive_index
-from shps_extract import decode_refpack, ShpsFormatError
-from ea_eagl_mesh import EaglObject, EaglFormatError, flatten_dma, parse_vif
+try:
+    from .resource_import import read_archive_index
+    from .shps_extract import decode_refpack, ShpsFormatError
+    from .ea_eagl_mesh import EaglObject, EaglFormatError, flatten_dma, parse_vif
+except ImportError:  # direct execution: python tools/ea_vif_probe.py
+    from resource_import import read_archive_index
+    from shps_extract import decode_refpack, ShpsFormatError
+    from ea_eagl_mesh import EaglObject, EaglFormatError, flatten_dma, parse_vif
 
 
 def summarize_vif(vif: bytes) -> list[dict]:
