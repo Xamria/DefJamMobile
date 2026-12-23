@@ -458,6 +458,9 @@ def decode_model(obj: EaglObject, model_symbol: Symbol) -> tuple[Mesh, dict]:
     half = tuple(f32(obj.data, m + 0x5c + i * 4) for i in range(3))
     geometry = obj.ptr(m + 0xcc)
     mesh = Mesh()
+    for relocation in obj.relocations.values():
+        if relocation.external and "SHAPENAME=" in relocation.external:
+            mesh.textures.add(texture_name(relocation.external))
     if geometry is None or not (0 <= geometry < len(obj.data)):
         return mesh, {"geometry_pointer": geometry, "parts_found": 0}
     programs: set[int] = set()
