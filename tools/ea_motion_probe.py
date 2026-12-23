@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import struct
 import sys
 from pathlib import Path
 from typing import Any
@@ -148,6 +149,37 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
         key = str(item["symbol_index"])
         relocation_symbol_indices[key] = relocation_symbol_indices.get(key, 0) + 1
     relocation_offsets = [item["offset"] for item in parsed["relocations"]]
+    implicit_addends = []
+    invalid_relocation_targets = 0
+    for item in parsed["relocations"]:
+        if item["section"] != ".rel.data":
+            continue
+        offset = item["offset"]
+        if offset < 0 or offset + 4 > len(data_bytes):
+            invalid_relocation_targets += 1
+            continue
+        implicit_addends.append(struct.unpack_from("<I", data_bytes, offset)[0])
+    addend_counts: dict[str, int] = {}
+    for value in implicit_addends:
+        key = str(value)
+        addend_counts[key] = addend_counts.get(key, 0) + 1
+    addend_summary = {
+        "count": len(implicit_addends),
+        "invalid_target_count": invalid_relocation_targets,
+        "zero_count": sum(value == 0 for value in implicit_addends),
+        "unique_value_count": len(addend_counts),
+        "minimum_value": min(implicit_addends) if implicit_addends else None,
+        "maximum_value": max(implicit_addends) if implicit_addends else None,
+        "values_below_data_section_size": sum(
+            value < len(data_bytes) for value in implicit_addends
+        ),
+        "most_common_values": [
+            {"value": int(value), "count": count}
+            for value, count in sorted(
+                addend_counts.items(), key=lambda item: (-item[1], int(item[0]))
+            )[:16]
+        ],
+    }
     markers = {}
     for marker in (b".data", b".shstrtab", b".strtab", b".symtab", b".rel.data", b"__Bone:::", b"__Skeleton:::"):
         markers[marker.decode("ascii")] = orl_decoded.count(marker)
@@ -183,6 +215,8 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             "relocation_type_counts": relocation_types,
             "relocation_sections": relocation_sections,
             "relocation_symbol_index_counts": relocation_symbol_indices,
+            "relocation_implicit_addend_summary": addend_summary,
+            "relocation_implicit_addends_first_32": implicit_addends[:32],
             "relocation_offsets_first_32": relocation_offsets[:32],
             "relocation_offsets_last_32": relocation_offsets[-32:],
             "most_referenced_symbols": sorted(
