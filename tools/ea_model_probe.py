@@ -173,6 +173,12 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
                     "word_3_candidate_symbol": bone_entries[reference_index]["symbol"],
                     "is_self_reference": reference_index == bone_index,
                 })
+        word_3_self_reference_count = sum(
+            value == index for index, value in enumerate(interstitial_word_3_values)
+        )
+        word_3_non_self_reference_count = (
+            len(interstitial_word_3_values) - word_3_self_reference_count
+        )
         candidate_verified = (
             matrices_in_bounds and finite_matrices and w_values_are_one
             and interstitial_word_permutation and word_3_indices_in_range
@@ -193,6 +199,8 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
             "interstitial_word_11_is_permutation_1_to_n_minus_1": interstitial_word_permutation,
             "interstitial_word_3_candidate_values": interstitial_word_3_values,
             "interstitial_word_3_values_in_range": word_3_indices_in_range,
+            "interstitial_word_3_self_reference_count": word_3_self_reference_count,
+            "interstitial_word_3_non_self_reference_count": word_3_non_self_reference_count,
             "interstitial_word_3_candidate_entries": bone_reference_entries,
             "interstitial_records": interstitial_records,
             "interpretation": (
