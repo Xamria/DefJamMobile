@@ -113,7 +113,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             **ord_decode,
             "sha256_raw": _sha256(ord_raw),
             "sha256_decoded": _sha256(ord_decoded),
-            "standalone_elf_header_present": ord_decoded.startswith(b"\\x7fELF"),
+            "standalone_elf_header_present": ord_decoded.startswith(b"\x7fELF"),
             "standalone_parse_not_attempted": True,
         },
         "combined_elf": {
