@@ -25,6 +25,15 @@ class VifProbeTests(unittest.TestCase):
         self.assertEqual(row["payload_hex"], payload.hex())
         self.assertNotIn("skin_weights", row)
 
+    def test_kick_commands_separate_vertex_batches(self):
+        def unpack(payload):
+            word = (0x6c << 24) | (1 << 16) | 0x007c
+            return word.to_bytes(4, "little") + payload
+        kick = (0x14000000).to_bytes(4, "little")
+        vif = unpack(bytes(16)) + kick + unpack(bytes([1]) * 16)
+        rows = summarize_vif(vif)
+        self.assertEqual([row["batch_index"] for row in rows], [0, 1])
+
     def test_non_unpack_commands_are_ignored(self):
         vif = (0x14000000).to_bytes(4, "little")
         self.assertEqual(summarize_vif(vif), [])
