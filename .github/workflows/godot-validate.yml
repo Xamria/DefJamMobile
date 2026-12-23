@@ -1,4 +1,7 @@
 name: Godot validation and Android build
+concurrency:
+  group: defjam-godot-${{ github.ref }}
+  cancel-in-progress: true
 
 on:
   push:
