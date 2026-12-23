@@ -353,12 +353,24 @@ func _attack(attacker: Dictionary, defender: Dictionary, heavy: bool) -> void:
         status_label.text = "HEAVY MISS" if heavy else "MISS"
 
 func _animate_attack(fighter: Dictionary, heavy: bool) -> void:
-    var arm: Node3D = fighter["right_arm"]
-    var original_rotation: Vector3 = arm.rotation
-    var swing := Vector3(-1.0 if heavy else -0.72, 0.0, 0.0)
+    var arm: Node3D = fighter.get("right_arm")
     var tween := create_tween()
-    tween.tween_property(arm, "rotation", original_rotation + swing, 0.09)
-    tween.tween_property(arm, "rotation", original_rotation, 0.18)
+    if arm != null:
+        var original_rotation: Vector3 = arm.rotation
+        var swing := Vector3(-1.0 if heavy else -0.72, 0.0, 0.0)
+        tween.tween_property(arm, "rotation", original_rotation + swing, 0.09)
+        tween.tween_property(arm, "rotation", original_rotation, 0.18)
+        return
+
+    # Until the native skeleton/animation channels are wired, keep attacks visible
+    # on the imported bind-pose model with a short upper-body lean.
+    var model: Node3D = fighter.get("model_instance")
+    if model == null:
+        return
+    var original_z := model.rotation.z
+    var lean := 0.12 if heavy else 0.07
+    tween.tween_property(model, "rotation:z", original_z + lean, 0.09)
+    tween.tween_property(model, "rotation:z", original_z, 0.18)
 
 func _update_fighter_visual(fighter: Dictionary, flash: float) -> void:
     var material: StandardMaterial3D = fighter["body"].material_override
