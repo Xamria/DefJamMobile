@@ -26,7 +26,11 @@ except ImportError:  # direct execution: python tools/ea_vif_probe.py
 
 def summarize_vif(vif: bytes) -> list[dict]:
     records = []
+    batch_index = 0
     for command in parse_vif(vif):
+        if command["kick"]:
+            batch_index += 1
+            continue
         if not command["unpack"]:
             continue
         start = command["payload_offset"]
@@ -34,6 +38,7 @@ def summarize_vif(vif: bytes) -> list[dict]:
         payload = vif[start:end]
         records.append({
             "stream_offset": command["offset"],
+            "batch_index": batch_index,
             "command": command["cmd"],
             "format": command["format"],
             "count": command["count"],
