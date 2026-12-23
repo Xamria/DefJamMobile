@@ -30,6 +30,10 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertIn(".data", section_names)
         self.assertIn(".symtab", section_names)
         self.assertIn(".rel.data", section_names)
+        self.assertEqual(result["combined_elf"]["summary"]["relocation_count"], 27527)
+        self.assertEqual(result["combined_elf"]["summary"]["data_section_size"], 2197792)
+        self.assertTrue(result["combined_elf"]["animation_bank_symbols"])
+        self.assertEqual(result["combined_elf"]["relocation_sections"][".rel.data"]["count"], 27527)
         self.assertFalse(result["orl"]["wrapped_refpack"])
         self.assertGreater(result["orl"]["decoded_size"], 0)
 
@@ -52,6 +56,9 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertGreater(result["orl"]["decoded_size"], 0)
         self.assertEqual(result["combined_elf"]["elf_class"], 32)
         self.assertEqual(result["combined_elf"]["machine"], 8)
+        self.assertEqual(result["combined_elf"]["summary"]["relocation_count"], 42)
+        self.assertEqual(result["combined_elf"]["summary"]["data_section_size"], 10464)
+        self.assertTrue(result["combined_elf"]["animation_bank_symbols"])
         self.assertIn("does not decode keyframes", result["interpretation_boundary"])
 
 
