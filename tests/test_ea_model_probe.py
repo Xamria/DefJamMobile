@@ -43,5 +43,8 @@ class EAModelProbeTests(unittest.TestCase):
             report=probe_elf_object((folder/"decoded/model.elf").read_bytes())
             self.assertGreater(report["summary"]["model_anchor_count"],0)
             self.assertGreater(report["summary"]["relocation_count"],0)
+            self.assertEqual(report["bone_table"]["status"],"verified")
+            self.assertEqual(report["bone_table"]["record_count"],13)
+            self.assertEqual(report["bone_table"]["last_index"],12)
             self.assertEqual(report["summary"]["relocation_count"],len(report["relocations"]))
 if __name__=="__main__": unittest.main()
