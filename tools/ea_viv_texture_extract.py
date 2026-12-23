@@ -16,6 +16,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--entry", action="append", default=[], help="Exact .ssh entry name to extract; repeatable")
     args = parser.parse_args()
     if not args.archive.is_file():
         print(f"ERROR: archive not found: {args.archive}", file=sys.stderr)
@@ -23,6 +24,12 @@ def main() -> int:
 
     _, entries = read_archive_index(args.archive)
     sources = [e for e in entries if Path(e.name).suffix.lower() == ".ssh"]
+    if args.entry:
+        wanted = {name.lower() for name in args.entry}
+        sources = [e for e in sources if e.name.lower() in wanted]
+        missing = wanted - {e.name.lower() for e in sources}
+        if missing:
+            raise ValueError(f"Requested .ssh entries not found: {sorted(missing)}")
     args.output_dir.mkdir(parents=True, exist_ok=True)
     decoded_dir = args.output_dir / "decoded"
     decoded_dir.mkdir(parents=True, exist_ok=True)
