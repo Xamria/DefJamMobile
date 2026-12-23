@@ -1,0 +1,57 @@
+import unittest
+from pathlib import Path
+
+from tools.ea_motion_probe import probe_motion_pair
+
+
+class EAMotionProbeTests(unittest.TestCase):
+    def test_base00_unwrapped_elf_and_counted_name_list(self):
+        root = Path(__file__).resolve().parents[1]
+        motion = (
+            root
+            / "game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION"
+            / "BASE00.VIV.contents"
+        )
+        paths = [motion / "base00.mnl", motion / "base00.ord", motion / "base00.orl"]
+        if not all(path.is_file() for path in paths):
+            self.skipTest("BASE00 motion sample files are not included")
+
+        result = probe_motion_pair(*paths)
+        self.assertEqual(result["mnl"]["status"], "counted_ascii_name_list")
+        self.assertEqual(result["mnl"]["declared_name_count"], 709)
+        self.assertEqual(result["mnl"]["parsed_name_count"], 709)
+        self.assertTrue(result["mnl"]["count_matches"])
+        self.assertFalse(result["ord"]["wrapped_refpack"])
+        self.assertEqual(result["ord"]["elf_class"], 32)
+        self.assertEqual(result["ord"]["machine"], 8)
+        section_names = {item["name"] for item in result["ord"]["sections"]}
+        self.assertIn(".data", section_names)
+        self.assertIn(".symtab", section_names)
+        self.assertIn(".rel.data", section_names)
+        self.assertFalse(result["orl"]["wrapped_refpack"])
+        self.assertGreater(result["orl"]["decoded_size"], 0)
+
+    def test_blazin_refpack_wrapped_motion_pair(self):
+        root = Path(__file__).resolve().parents[1]
+        motion = (
+            root
+            / "game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION"
+            / "BLAZIN.VIV.contents"
+        )
+        paths = [motion / "blazin.mnl", motion / "N0607_A.ord", motion / "N0607_A.orl"]
+        if not all(path.is_file() for path in paths):
+            self.skipTest("BLAZIN motion sample files are not included")
+
+        result = probe_motion_pair(*paths)
+        self.assertEqual(result["mnl"]["status"], "opaque_variant")
+        self.assertTrue(result["ord"]["wrapped_refpack"])
+        self.assertGreater(result["ord"]["decoded_size"], 52)
+        self.assertEqual(result["ord"]["elf_class"], 32)
+        self.assertEqual(result["ord"]["machine"], 8)
+        self.assertTrue(result["orl"]["wrapped_refpack"])
+        self.assertGreater(result["orl"]["decoded_size"], 0)
+        self.assertIn("does not decode keyframes", result["interpretation_boundary"])
+
+
+if __name__ == "__main__":
+    unittest.main()
