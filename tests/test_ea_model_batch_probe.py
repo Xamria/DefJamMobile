@@ -30,6 +30,10 @@ class EAModelBatchProbeTests(unittest.TestCase):
             }
             self.assertEqual(probed_archives, {"V2CM.VIV", "V2CP_2.VIV"})
             self.assertTrue((output / "batch_model_probe.json").is_file())
+            comparison = next(item for item in result["skeleton_comparisons"] if item["bone_count"] == 94)
+            self.assertEqual(comparison["model_count"], 4)
+            self.assertTrue(comparison["same_ordered_bone_symbols"])
+            self.assertTrue(comparison["same_raw_skeleton_header"])
             for archive_result in result["results"]:
                 for model in archive_result["models"]:
                     report_path = output / model["report"]
