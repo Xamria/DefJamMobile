@@ -47,6 +47,7 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
     section_relative_symbol_count = 0
     in_bounds_addend_count = 0
     single_zero_addend_count = 0
+    tail_anchor_triplet_count = 0
 
     for stem in names:
         ord_path = objects_dir / f"{stem}.ord"
@@ -93,6 +94,13 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
             in_bounds_addend_count += 1
         if addends["zero_count"] == 1:
             single_zero_addend_count += 1
+        relocation_addends = [
+            item["implicit_addend"] for item in elf["relocation_target_windows"]
+        ]
+        if (len(relocation_addends) >= 3
+                and relocation_addends[-3] == 64
+                and relocation_addends[-1] == 76):
+            tail_anchor_triplet_count += 1
         records.append({
             "name": stem,
             "ord_decoded_size": report["ord"]["decoded_size"],
@@ -103,7 +111,11 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
             "data_section_sha256": data_evidence["sha256"],
             "data_section_prefix_hex": data_evidence.get("full_hex", "")[:256],
             "relocation_targets": [
-                {"offset": item["offset"], "implicit_addend": item["implicit_addend"]}
+                {
+                    "offset": item["offset"],
+                    "offset_from_data_end": data_size - item["offset"],
+                    "implicit_addend": item["implicit_addend"],
+                }
                 for item in elf["relocation_target_windows"]
             ],
             "animation_bank_window_hex": (
@@ -155,6 +167,7 @@ def probe_motion_batch(mnl_path: Path, objects_dir: Path) -> dict[str, Any]:
         "objects_with_local_data_section_symbol": section_relative_symbol_count,
         "objects_with_all_addends_in_bounds": in_bounds_addend_count,
         "objects_with_exactly_one_zero_addend": single_zero_addend_count,
+        "objects_with_tail_anchor_triplet": tail_anchor_triplet_count,
         "relocation_count_distribution": dict(sorted(
             relocation_counts.items(), key=lambda item: int(item[0])
         )),
