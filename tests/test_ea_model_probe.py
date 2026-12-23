@@ -1,0 +1,35 @@
+import json, tempfile, unittest
+from pathlib import Path
+from tests.test_ea_model_inspect import _make_elf
+from tools.ea_model_probe import probe_elf_object, ModelFormatError
+from tools.ea_model_inspect import inspect_model
+from tools.resource_import import read_archive_index
+
+class EAModelProbeTests(unittest.TestCase):
+    def test_maps_model_anchors_and_relocation_targets(self):
+        report=probe_elf_object(_make_elf())
+        self.assertEqual(report["summary"]["model_anchor_count"],1)
+        self.assertEqual(report["summary"]["bbox_anchor_count"],1)
+        self.assertEqual(report["summary"]["relocation_count"],1)
+        relocation=report["relocations"][0]
+        self.assertEqual(relocation["target_section"],".data")
+        self.assertEqual(relocation["target_offset"],4)
+        self.assertEqual(relocation["symbol"],"__Bone:::root.root")
+        self.assertIn("vertex",report["interpretation_boundary"])
+    def test_report_is_json_serializable(self):
+        self.assertIn("relocations_by_target_section",json.dumps(probe_elf_object(_make_elf())))
+    def test_real_v2cm_object_has_mapped_relocations_when_available(self):
+        root=Path(__file__).resolve().parents[1]
+        archive=root/"game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV"
+        if not archive.is_file(): self.skipTest("V2CM.VIV is not included in this checkout")
+        _,entries=read_archive_index(archive)
+        entry=next(item for item in entries if item.name=="V2CM_B1_01A.o")
+        with archive.open("rb") as stream: stream.seek(entry.offset); source=stream.read(entry.size)
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp); wrapped=folder/"model.o"; wrapped.write_bytes(source)
+            inspect_model(wrapped,folder/"decoded")
+            report=probe_elf_object((folder/"decoded/model.elf").read_bytes())
+            self.assertGreater(report["summary"]["model_anchor_count"],0)
+            self.assertGreater(report["summary"]["relocation_count"],0)
+            self.assertEqual(report["summary"]["relocation_count"],len(report["relocations"]))
+if __name__=="__main__": unittest.main()

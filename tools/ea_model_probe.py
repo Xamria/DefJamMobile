@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Produce evidence-backed EAGL model/relocation maps; does not decode meshes."""
+from __future__ import annotations
+import argparse, json, struct, sys
+from pathlib import Path
+from typing import Any
+try:
+    from .ea_model_inspect import ModelFormatError, parse_elf_object
+except ImportError:
+    from ea_model_inspect import ModelFormatError, parse_elf_object
+
+def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
+    parsed = parse_elf_object(data)
+    shoff = struct.unpack_from("<I", data, 32)[0]
+    shentsize, shnum, shstrndx = struct.unpack_from("<HHH", data, 46)
+    headers = []
+    for index in range(shnum):
+        pos = shoff + index * shentsize
+        name, kind, flags, address, offset, size, link, info, align, entsize = struct.unpack_from("<IIIIIIIIII", data, pos)
+        headers.append({"index":index,"name_offset":name,"type":kind,"flags":flags,"address":address,"offset":offset,"size":size,"link":link,"info":info,"alignment":align,"entry_size":entsize})
+    names_header = headers[shstrndx]
+    names_data = data[names_header["offset"]:names_header["offset"] + names_header["size"]]
+    for section in headers:
+        no = section["name_offset"]
+        end = names_data.find(b"\0", no) if no < len(names_data) else -1
+        if end < 0:
+            raise ModelFormatError("Invalid ELF section name while probing")
+        section["name"] = names_data[no:end].decode("utf-8", errors="replace")
+    by_index = {s["index"]:s for s in headers}
+    def section_bytes(index: int) -> bytes:
+        section = by_index.get(index)
+        if not section or index == 0: return b""
+        if section["type"] == 8: return bytes(section["size"])
+        return data[section["offset"]:section["offset"] + section["size"]]
+    sections = [{k:s[k] for k in ("index","name","type","flags","size","alignment","entry_size")} for s in headers if s["index"]]
+    anchors = []
+    for symbol in parsed["symbols"]:
+        name = symbol["name"]
+        if not name.startswith(("__Model:::","__BBOX:::","__EAGL::GeoPrimState:::","__Skeleton:::")): continue
+        section = by_index.get(symbol["section_index"])
+        item = {"name":name,"value":symbol["value"],"size":symbol["size"],"section_index":symbol["section_index"],"section":section["name"] if section else None}
+        if section and symbol["value"] <= section["size"]:
+            payload = section_bytes(symbol["section_index"])
+            start = symbol["value"]
+            end = min(len(payload), start + max(symbol["size"], window_size))
+            item.update({"window_offset":start,"window_hex":payload[start:end].hex(),"window_length":end-start})
+        else:
+            item.update({"window_hex":None,"window_length":0})
+        anchors.append(item)
+    relocations = []
+    for relsec in headers:
+        if relsec["type"] not in (4,9): continue
+        target = by_index.get(relsec["info"])
+        symtab = by_index.get(relsec["link"])
+        symbols = []
+        if symtab and symtab["type"] == 2:
+            strings_sec = by_index.get(symtab["link"])
+            strings = section_bytes(strings_sec["index"]) if strings_sec else b""
+            ent = symtab["entry_size"] or 16
+            for pos in range(symtab["offset"], symtab["offset"]+symtab["size"], ent):
+                no,value,size = struct.unpack_from("<III",data,pos)
+                info,other,shndx = struct.unpack_from("<BBH",data,pos+12)
+                stop = strings.find(b"\0",no) if no < len(strings) else -1
+                nm = strings[no:stop].decode("utf-8",errors="replace") if stop >= 0 and no else ""
+                symbols.append({"name":nm,"value":value,"size":size,"section_index":shndx,"info":info})
+        ent = relsec["entry_size"] or (12 if relsec["type"] == 4 else 8)
+        expected = 12 if relsec["type"] == 4 else 8
+        if ent < expected or relsec["size"] % ent: raise ModelFormatError("Invalid relocation table: "+relsec["name"])
+        target_data = section_bytes(relsec["info"])
+        for pos in range(relsec["offset"],relsec["offset"]+relsec["size"],ent):
+            target_offset,info_word = struct.unpack_from("<II",data,pos)
+            sym_index,rel_type = info_word >> 8, info_word & 255
+            sym = symbols[sym_index] if sym_index < len(symbols) else None
+            item = {"relocation_section":relsec["name"],"target_section":target["name"] if target else None,"target_section_index":relsec["info"],"target_offset":target_offset,"type":rel_type,"symbol_index":sym_index,"symbol":sym["name"] if sym else None,"symbol_section_index":sym["section_index"] if sym else None,"symbol_value":sym["value"] if sym else None}
+            if target_offset+4 <= len(target_data): item["implicit_addend_u32"] = struct.unpack_from("<I",target_data,target_offset)[0]
+            if relsec["type"] == 4: item["explicit_addend"] = struct.unpack_from("<i",data,pos+8)[0]
+            relocations.append(item)
+    grouped = {}
+    for item in relocations:
+        key = item["target_section"] or "<unknown>"
+        grouped[key] = grouped.get(key,0)+1
+    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"relocation_count":len(relocations),"relocations_by_target_section":grouped},"sections":sections,"model_anchors":anchors,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
+
+def main() -> int:
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("elf",type=Path)
+    parser.add_argument("output",type=Path)
+    args=parser.parse_args()
+    try:
+        report=probe_elf_object(args.elf.read_bytes())
+        with args.output.open("x",encoding="utf-8") as stream: json.dump(report,stream,indent=2,ensure_ascii=False); stream.write("\n")
+    except (OSError,ModelFormatError) as exc:
+        print("ERROR: "+str(exc),file=sys.stderr); return 1
+    print(json.dumps(report["summary"],indent=2)); print("Report: "+str(args.output)); return 0
+if __name__=="__main__": raise SystemExit(main())
