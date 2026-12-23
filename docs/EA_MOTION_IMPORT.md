@@ -27,3 +27,6 @@ The probe preserves original resources and writes only a new JSON report when an
 ## Not decoded yet
 
 The split ELF structure is now established for two representative pairs, but no claim is made about animation frame count, timebase, channel encoding, interpolation, compressed transform tracks, root motion, bone mapping or how MNL/ORD/ORL are assembled at runtime. The next analysis should correlate implicit-addend target locations and values with surrounding raw `.data` bytes and compare independent clips/banks. Since the relocation symbol index is unnamed in both current samples and the values alone do not establish semantics, no clip or bone decoder should be implemented from these statistics alone.
+## Expanded BLAZIN sample matrix
+
+The CI motion probe now includes five additional independently named BLAZIN ORD/ORL pairs (`N0607_B`, `N0683_A`, `N0683_B`, `N06E4_A` and `N06E4_B`) alongside the original `N0607_A` sample. Each pair is decoded independently and concatenated in ORD+ORL order, then checked as a split ELF32 little-endian MIPS object with in-bounds `.rel.data` targets and an `__AnimationBank:::` anchor. The test deliberately does not assume that the BLAZIN MNL is a decoded name list or that in-range addends are pointers. Per-sample counts and data layouts will be recorded only after the corresponding CI artifact is inspected.
