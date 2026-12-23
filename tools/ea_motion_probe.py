@@ -216,7 +216,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             info, other, section_index = struct.unpack_from("<BBH", combined_elf, pos + 12)
             if name_offset >= len(string_data):
                 raise ModelFormatError("Symbol name offset is outside .strtab")
-            name_end = string_data.find(b"\\0", name_offset)
+            name_end = string_data.find(b"\0", name_offset)
             if name_end < 0:
                 raise ModelFormatError("Unterminated symbol name in .strtab")
             name = string_data[name_offset:name_end].decode("ascii", errors="replace")
