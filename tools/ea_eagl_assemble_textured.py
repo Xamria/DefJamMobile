@@ -8,8 +8,12 @@ import math
 import struct
 from pathlib import Path
 
-from ea_eagl_assemble import read_glb
-from ea_eagl_mesh import compute_normals
+try:
+    from .ea_eagl_assemble import read_glb
+    from .ea_eagl_mesh import compute_normals
+except ImportError:  # direct execution: python tools/ea_eagl_assemble_textured.py
+    from ea_eagl_assemble import read_glb
+    from ea_eagl_mesh import compute_normals
 
 
 def align4(buffer: bytearray):
@@ -19,6 +23,16 @@ def align4(buffer: bytearray):
 def write_textured_glb(output: Path, parts: list[tuple[Path, Path | None]]):
     binary = bytearray()
     views, accessors, images, textures, materials, primitives = [], [], [], [], [], []
+
+    def uint_accessor(values):
+        align4(binary)
+        offset = len(binary)
+        binary.extend(struct.pack("<" + "I" * len(values), *values))
+        view = len(views)
+        views.append({"buffer": 0, "byteOffset": offset, "byteLength": len(values) * 4})
+        index = len(accessors)
+        accessors.append({"bufferView": view, "componentType": 5125, "count": len(values), "type": "SCALAR"})
+        return index
 
     def float_accessor(rows, width: int, kind: str, bounds: bool = False):
         align4(binary)
@@ -48,6 +62,16 @@ def write_textured_glb(output: Path, parts: list[tuple[Path, Path | None]]):
         pos_accessor = float_accessor(mesh.positions, 3, "VEC3", True)
         norm_accessor = float_accessor(normals, 3, "VEC3")
         uv_accessor = float_accessor(uvs, 2, "VEC2")
+        matrix_offset_accessor = None
+        matrix_slot_accessor = None
+        if len(mesh.vu_matrix_offsets) == len(mesh.positions) and any(v != 0xffffffff for v in mesh.vu_matrix_offsets):
+            matrix_offset_accessor = uint_accessor(mesh.vu_matrix_offsets)
+            populated_offsets = [v for v in mesh.vu_matrix_offsets if v != 0xffffffff]
+            if all(v % 7 == 0 for v in populated_offsets):
+                matrix_slot_accessor = uint_accessor([
+                    0xffffffff if v == 0xffffffff else v // 7
+                    for v in mesh.vu_matrix_offsets
+                ])
         align4(binary)
         index_offset = len(binary)
         binary.extend(struct.pack("<" + "I" * len(mesh.indices), *mesh.indices))
@@ -96,7 +120,9 @@ def write_textured_glb(output: Path, parts: list[tuple[Path, Path | None]]):
             "attributes": {
                 "POSITION": pos_accessor,
                 "NORMAL": norm_accessor,
-                "TEXCOORD_0": uv_accessor
+                "TEXCOORD_0": uv_accessor,
+                **({"_EA_VU_MATRIX_OFFSET": matrix_offset_accessor} if matrix_offset_accessor is not None else {}),
+                **({"_EA_VU_MATRIX_SLOT": matrix_slot_accessor} if matrix_slot_accessor is not None else {})
             },
             "indices": index_accessor,
             "material": material_index,
@@ -155,7 +181,9 @@ def main() -> int:
             "mesh": path.name,
             "texture": texture.name if texture else None,
             "vertices": len(mesh.positions),
-            "triangles": len(mesh.indices) // 3
+            "triangles": len(mesh.indices) // 3,
+            "vu_matrix_offset_vertices": sum(1 for v in mesh.vu_matrix_offsets if v != 0xffffffff),
+            "vu_matrix_palette_slots": len({v // 7 for v in mesh.vu_matrix_offsets if v != 0xffffffff and v % 7 == 0}) if mesh.vu_matrix_offsets and all(v == 0xffffffff or v % 7 == 0 for v in mesh.vu_matrix_offsets) else None
         })
     write_textured_glb(args.output, parts)
     all_meshes = [read_glb(p) for p, _ in parts]
@@ -170,7 +198,9 @@ def main() -> int:
         "triangles": sum(r["triangles"] for r in records),
         "bounds_min": mins,
         "bounds_max": maxs,
-        "status": "static bind-pose mesh; original UVs and decoded PNG textures embedded; skeletal animation not yet applied"
+        "vu_matrix_offset_vertices": sum(r["vu_matrix_offset_vertices"] for r in records),
+        "vu_matrix_palette_slots": sorted({v // 7 for mesh in all_meshes for v in mesh.vu_matrix_offsets if v != 0xffffffff and v % 7 == 0}),
+        "status": "static bind-pose mesh; original UVs, decoded PNG textures and raw VU matrix-offset metadata embedded; skeleton mapping and animation not yet applied"
     }
     args.output.with_suffix(".json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
