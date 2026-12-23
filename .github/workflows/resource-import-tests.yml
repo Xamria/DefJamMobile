@@ -85,6 +85,12 @@ jobs:
           --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV
           --entry V2CP_120_0001_C.o
           --output build/eagl-model-export/V2CP_120_0001_C.glb
+      - name: Export a Def Jam common body component
+        run: >-
+          python tools/ea_eagl_mesh.py
+          --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+          --entry V2CM_B1_01A.o
+          --output build/eagl-model-export/V2CM_B1_01A.glb
       - name: Export additional Def Jam fighter model variants
         shell: bash
         run: |
