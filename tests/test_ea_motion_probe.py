@@ -33,6 +33,12 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(result["combined_elf"]["summary"]["relocation_count"], 27527)
         self.assertEqual(result["combined_elf"]["summary"]["data_section_size"], 2197792)
         self.assertTrue(result["combined_elf"]["animation_bank_symbols"])
+        self.assertEqual(len(result["combined_elf"]["animation_bank_data_windows"]), 1)
+        self.assertGreater(result["combined_elf"]["animation_bank_data_windows"][0]["window_size"], 0)
+        self.assertEqual(
+            sum(result["combined_elf"]["relocation_symbol_index_counts"].values()),
+            27527,
+        )
         self.assertEqual(result["combined_elf"]["relocation_sections"][".rel.data"]["count"], 27527)
         self.assertFalse(result["orl"]["wrapped_refpack"])
         self.assertGreater(result["orl"]["decoded_size"], 0)
@@ -59,6 +65,11 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(result["combined_elf"]["summary"]["relocation_count"], 42)
         self.assertEqual(result["combined_elf"]["summary"]["data_section_size"], 10464)
         self.assertTrue(result["combined_elf"]["animation_bank_symbols"])
+        self.assertEqual(len(result["combined_elf"]["animation_bank_data_windows"]), 1)
+        self.assertEqual(
+            sum(result["combined_elf"]["relocation_symbol_index_counts"].values()),
+            42,
+        )
         self.assertIn("does not decode keyframes", result["interpretation_boundary"])
 
 
