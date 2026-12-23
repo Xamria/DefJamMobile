@@ -46,5 +46,7 @@ class EAModelProbeTests(unittest.TestCase):
             self.assertEqual(report["bone_table"]["status"],"verified")
             self.assertEqual(report["bone_table"]["record_count"],13)
             self.assertEqual(report["bone_table"]["last_index"],12)
+            self.assertEqual(report["bone_table"]["skeleton_count_field_value"],13)
+            self.assertTrue(report["bone_table"]["skeleton_count_matches_bone_records"])
             self.assertEqual(report["summary"]["relocation_count"],len(report["relocations"]))
 if __name__=="__main__": unittest.main()
