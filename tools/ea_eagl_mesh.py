@@ -5,8 +5,9 @@ This is an independent implementation of the PS2 EAGL path used by the game:
 ELF relocations -> __Model geometry list -> render programs -> PS2 DMA source
 chains -> VIF UNPACK batches -> slot-ordered triangle strips.
 
-The first exporter intentionally emits a static bind-pose mesh. It does not
-pretend to decode animation playback, material shaders, or bone weights.
+The exporter emits a static mesh with source VIF normals and preserves the
+per-vertex VU matrix-offset field as a custom glTF attribute. It does not yet
+resolve that field to a confirmed skeleton hierarchy or decode animation playback.
 """
 from __future__ import annotations
 
