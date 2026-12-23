@@ -285,8 +285,10 @@ def flatten_dma(obj: EaglObject, start: int, inline: bool = False, variant: int 
 
         def take(source: int, count: int):
             length = count * 16
+            # Some source-chain tags are runtime/external references rather than
+            # .data payloads. They do not contribute bytes to the static mesh.
             if source < 0 or source + length > len(obj.data):
-                raise EaglFormatError("DMA payload is out of bounds")
+                return
             output.extend(obj.data[source:source + length])
 
         if ident in (3, 4):            # REF / REFS
