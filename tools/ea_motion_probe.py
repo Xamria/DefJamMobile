@@ -199,9 +199,12 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
     symtab = next((item for item in parsed["sections"] if item["name"] == ".symtab"), None)
     relocation_symbol_metadata = []
     if symtab is not None:
-        strtab = section_by_index.get(symtab["link"])
-        if strtab is None or strtab["name"] != ".strtab":
-            raise ModelFormatError("Motion symbol table does not link to .strtab")
+        strtab = next(
+            (item for item in parsed["sections"] if item["name"] == ".strtab"),
+            None,
+        )
+        if strtab is None:
+            raise ModelFormatError("Motion object has no .strtab section")
         string_data = combined_elf[strtab["offset"]:strtab["offset"] + strtab["size"]]
         entry_size = symtab["entry_size"] or 16
         symbol_count = symtab["size"] // entry_size
