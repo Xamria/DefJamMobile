@@ -76,6 +76,14 @@ def probe_mnl(raw: bytes) -> dict[str, Any]:
     if not all(name and all(ch.isalnum() or ch == "_" for ch in name) for name in names):
         result["reason"] = "name_tokens_do_not_match_ascii_identifier_pattern"
         return result
+    suffix_groups: dict[str, set[str]] = {}
+    unmatched_suffixes = 0
+    for name in names:
+        if len(name) > 2 and name[-2] == "_" and name[-1] in ("A", "B"):
+            suffix_groups.setdefault(name[:-2], set()).add(name[-1])
+        else:
+            unmatched_suffixes += 1
+    complete_ab_pairs = sum(suffixes == {"A", "B"} for suffixes in suffix_groups.values())
     result.update({
         "status": "counted_ascii_name_list",
         "declared_name_count": count,
@@ -83,6 +91,10 @@ def probe_mnl(raw: bytes) -> dict[str, Any]:
         "count_matches": count == len(names),
         "unique_name_count": len(set(names)),
         "duplicate_name_count": len(names) - len(set(names)),
+        "ab_pair_group_count": len(suffix_groups),
+        "complete_ab_pair_count": complete_ab_pairs,
+        "incomplete_ab_pair_count": len(suffix_groups) - complete_ab_pairs,
+        "names_without_ab_suffix": unmatched_suffixes,
         "first_names": names[:12],
         "last_names": names[-12:],
         "names": names,
@@ -147,6 +159,27 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
         item for item in named_symbols if item["name"].startswith("__AnimationBank:::")
     ]
     data_bytes = parsed["data_section"]
+    data_section_evidence: dict[str, Any] = {
+        "size": len(data_bytes),
+        "sha256": _sha256(data_bytes),
+    }
+    if len(data_bytes) <= 64 * 1024:
+        data_section_evidence["full_hex"] = data_bytes.hex()
+    relocation_target_windows = []
+    for item in parsed["relocations"]:
+        if item["section"] != ".rel.data":
+            continue
+        offset = item["offset"]
+        if offset < 0 or offset + 4 > len(data_bytes):
+            continue
+        window_start = max(0, offset - 8)
+        window_end = min(len(data_bytes), offset + 12)
+        relocation_target_windows.append({
+            "offset": offset,
+            "implicit_addend": struct.unpack_from("<I", data_bytes, offset)[0],
+            "window_start": window_start,
+            "window_hex": data_bytes[window_start:window_end].hex(),
+        })
     animation_bank_windows = []
     for item in animation_bank_symbols:
         start = max(0, item["value"] - 64)
@@ -216,6 +249,8 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             "elf_type": parsed["type"],
             "machine": parsed["machine"],
             "summary": parsed["summary"],
+            "data_section_evidence": data_section_evidence,
+            "relocation_target_windows": relocation_target_windows,
             "sections": section_summary,
             "named_symbol_count": len(symbol_names),
             "named_symbol_prefixes": sorted({
