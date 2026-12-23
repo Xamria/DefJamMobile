@@ -1,4 +1,4 @@
-import json, tempfile, unittest
+import json, struct, tempfile, unittest
 from pathlib import Path
 from tests.test_ea_model_inspect import _make_elf
 from tools.ea_model_probe import probe_elf_object, ModelFormatError
