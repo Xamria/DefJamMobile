@@ -19,6 +19,7 @@ var p2_bar: ProgressBar
 var native_core: Object = null
 var result_overlay: Control
 var result_label: Label
+var main_menu_overlay: Control
 
 func _ready() -> void:
     _setup_input()
@@ -317,6 +318,7 @@ func _build_hud() -> void:
     right.add_child(p2_bar)
 
     _build_result_overlay(layer)
+    _build_main_menu_overlay(layer)
 
 func _build_result_overlay(layer: CanvasLayer) -> void:
     result_overlay = Control.new()
@@ -367,6 +369,14 @@ func _build_result_overlay(layer: CanvasLayer) -> void:
     rematch.pressed.connect(_on_rematch_pressed)
     content.add_child(rematch)
 
+    var main_menu := Button.new()
+    main_menu.text = "ГЛАВНОЕ МЕНЮ"
+    main_menu.custom_minimum_size = Vector2(240, 64)
+    main_menu.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+    main_menu.add_theme_font_size_override("font_size", 21)
+    main_menu.pressed.connect(_on_main_menu_pressed)
+    content.add_child(main_menu)
+
 func _show_result_screen(result_text: String) -> void:
     if result_label != null:
         result_label.text = result_text
@@ -374,7 +384,77 @@ func _show_result_screen(result_text: String) -> void:
         result_overlay.visible = true
 
 func _on_rematch_pressed() -> void:
-    get_tree().reload_current_scene()
+    _reset_match()
+
+func _on_main_menu_pressed() -> void:
+    result_overlay.visible = false
+    main_menu_overlay.visible = true
+    match_over = true
+
+func _build_main_menu_overlay(layer: CanvasLayer) -> void:
+    main_menu_overlay = Control.new()
+    main_menu_overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    main_menu_overlay.visible = false
+    main_menu_overlay.mouse_filter = Control.MOUSE_FILTER_STOP
+    layer.add_child(main_menu_overlay)
+
+    var dim := ColorRect.new()
+    dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    dim.color = Color(0.015, 0.02, 0.035, 0.9)
+    dim.mouse_filter = Control.MOUSE_FILTER_STOP
+    main_menu_overlay.add_child(dim)
+
+    var panel := PanelContainer.new()
+    panel.anchor_left = 0.28
+    panel.anchor_top = 0.22
+    panel.anchor_right = 0.72
+    panel.anchor_bottom = 0.78
+    main_menu_overlay.add_child(panel)
+
+    var content := VBoxContainer.new()
+    content.alignment = BoxContainer.ALIGNMENT_CENTER
+    content.add_theme_constant_override("separation", 22)
+    panel.add_child(content)
+
+    var title := Label.new()
+    title.text = "DEF JAM MOBILE"
+    title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    title.add_theme_font_size_override("font_size", 34)
+    content.add_child(title)
+
+    var subtitle := Label.new()
+    subtitle.text = "FIGHT FOR NEW YORK"
+    subtitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    subtitle.add_theme_font_size_override("font_size", 20)
+    content.add_child(subtitle)
+
+    var start := Button.new()
+    start.text = "НАЧАТЬ БОЙ"
+    start.custom_minimum_size = Vector2(260, 76)
+    start.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+    start.add_theme_font_size_override("font_size", 27)
+    start.pressed.connect(_on_start_pressed)
+    content.add_child(start)
+
+func _on_start_pressed() -> void:
+    _reset_match()
+
+func _reset_match() -> void:
+    p1_health = 100.0
+    p2_health = 100.0
+    p1_attack_timer = 0.0
+    p2_attack_timer = 0.0
+    p1_flash = 0.0
+    p2_flash = 0.0
+    p1["root"].position = Vector3(-3.0, 0.0, 0.0)
+    p2["root"].position = Vector3(3.0, 0.0, 0.0)
+    p1["root"].scale = Vector3.ONE
+    p2["root"].scale = Vector3.ONE
+    match_over = false
+    result_overlay.visible = false
+    main_menu_overlay.visible = false
+    status_label.text = "FIGHT! WASD / ARROWS • J PUNCH • K HEAVY • L BLOCK"
+    _update_hud()
 
 func _build_touch_controls() -> void:
     var layer := CanvasLayer.new()
