@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Batch-probe real EAGL model objects from BIGF/BIG4 archives.
+
+Only JSON evidence maps are emitted. Original archives and extracted object
+bytes remain untouched; this tool does not decode vertex/index/skin layouts.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+try:
+    from .ea_model_inspect import ModelFormatError, parse_elf_object
+    from .ea_model_probe import probe_elf_object
+    from .resource_import import read_archive_index
+    from .shps_extract import ShpsFormatError, decode_refpack
+except ImportError:
+    from ea_model_inspect import ModelFormatError, parse_elf_object
+    from ea_model_probe import probe_elf_object
+    from resource_import import read_archive_index
+    from shps_extract import ShpsFormatError, decode_refpack
+
+
+def probe_archive(
+    archive_path: Path,
+    output_root: Path,
+    max_candidates: int = 500,
+    max_models: int = 8,
+) -> dict[str, Any]:
+    if max_candidates < 1 or max_models < 1:
+        raise ValueError("candidate/model limits must be positive")
+    magic, entries = read_archive_index(archive_path)
+    candidates = [entry for entry in entries if entry.name.lower().endswith(".o")]
+    reports: list[dict[str, Any]] = []
+    failures: dict[str, int] = {}
+    examined = 0
+
+    for entry in candidates[:max_candidates]:
+        examined += 1
+        with archive_path.open("rb") as stream:
+            stream.seek(entry.offset)
+            wrapped = stream.read(entry.size)
+        try:
+            decoded, consumed, trailing = decode_refpack(wrapped)
+            parsed = parse_elf_object(decoded)
+            if parsed["summary"]["model_count"] == 0:
+                continue
+            report = probe_elf_object(decoded)
+        except (ModelFormatError, ShpsFormatError, ValueError, struct_error_types()) as exc:
+            key = type(exc).__name__
+            failures[key] = failures.get(key, 0) + 1
+            continue
+
+        report["source"] = {
+            "archive": archive_path.name,
+            "archive_magic": magic,
+            "entry_index": entry.index,
+            "entry_name": entry.name,
+            "entry_offset": entry.offset,
+            "compressed_size": len(wrapped),
+            "decoded_size": len(decoded),
+            "refpack_bytes_consumed": consumed,
+            "refpack_trailing_bytes": trailing,
+        }
+        report_name = f"{entry.index:05d}_{Path(entry.name).name}.json"
+        report_path = output_root / archive_path.stem / report_name
+        report_path.parent.mkdir(parents=True, exist_ok=True)
+        report_path.write_text(
+            json.dumps(report, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+        reports.append({
+            "entry_index": entry.index,
+            "entry_name": entry.name,
+            "report": report_path.relative_to(output_root).as_posix(),
+            "model_anchor_count": report["summary"]["model_anchor_count"],
+            "bbox_anchor_count": report["summary"]["bbox_anchor_count"],
+            "relocation_count": report["summary"]["relocation_count"],
+        })
+        if len(reports) >= max_models:
+            break
+
+    return {
+        "archive": archive_path.name,
+        "magic": magic,
+        "entry_count": len(entries),
+        "object_candidates": len(candidates),
+        "candidates_examined": examined,
+        "model_objects_probed": len(reports),
+        "decode_or_parse_failures": failures,
+        "models": reports,
+        "candidate_limit_reached": examined == max_candidates and len(reports) < max_models,
+    }
+
+
+def struct_error_types():
+    # Kept local so malformed binary unpack errors are counted as input failures.
+    import struct
+    return struct.error
+
+
+def probe_archives(
+    archive_paths: list[Path],
+    output_root: Path,
+    max_candidates: int = 500,
+    max_models: int = 8,
+) -> dict[str, Any]:
+    if output_root.exists():
+        raise FileExistsError(f"Refusing to overwrite existing output: {output_root}")
+    output_root.mkdir(parents=True)
+    results = [
+        probe_archive(path, output_root, max_candidates, max_models)
+        for path in archive_paths
+    ]
+    summary = {
+        "schema": 1,
+        "archives": len(results),
+        "object_candidates_examined": sum(item["candidates_examined"] for item in results),
+        "model_objects_probed": sum(item["model_objects_probed"] for item in results),
+        "relocations_mapped": sum(
+            model["relocation_count"]
+            for item in results for model in item["models"]
+        ),
+        "interpretation_boundary": (
+            "ELF metadata and relocation mapping only; vertex, index, UV, normal, "
+            "skin-weight and primitive-topology layouts are not decoded."
+        ),
+        "results": results,
+    }
+    (output_root / "batch_model_probe.json").write_text(
+        json.dumps(summary, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+    return summary
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("archives", nargs="+", type=Path)
+    parser.add_argument("--max-candidates", type=int, default=500)
+    parser.add_argument("--max-models", type=int, default=8)
+    args = parser.parse_args()
+    try:
+        result = probe_archives(
+            args.archives, args.output, args.max_candidates, args.max_models
+        )
+    except (OSError, ValueError) as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+    print(json.dumps({
+        key: result[key] for key in (
+            "archives", "object_candidates_examined", "model_objects_probed",
+            "relocations_mapped"
+        )
+    }, indent=2))
+    print(f"Report: {args.output / 'batch_model_probe.json'}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
