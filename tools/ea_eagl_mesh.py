@@ -341,13 +341,14 @@ def emit_batch(batch: Batch, scale, half, mesh: Mesh, line_list: bool = False):
 
         if batch.uv16 is not None and i * 8 + 8 <= len(batch.uv16):
             u, v, slot_a, slot_b = struct.unpack_from("<4h", batch.uv16, i * 8)
-            mesh.uvs.append((u / 4096.0, v / 4096.0))
+            mesh.uvs.append((u / 4096.0, 1.0 - v / 4096.0))
             if slot_a >= 0:
                 slots[slot_a // 3] = base + i
             if slot_b >= 0:
                 slots[slot_b // 3] = base + i
         elif batch.uvf is not None and i * 8 + 8 <= len(batch.uvf):
-            mesh.uvs.append(struct.unpack_from("<2f", batch.uvf, i * 8))
+            uv = struct.unpack_from("<2f", batch.uvf, i * 8)
+            mesh.uvs.append((uv[0], 1.0 - uv[1]))
             slots[i] = base + i
         else:
             mesh.uvs.append((0.0, 0.0))
