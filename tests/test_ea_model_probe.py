@@ -15,6 +15,7 @@ class EAModelProbeTests(unittest.TestCase):
         self.assertEqual(relocation["target_section"],".data")
         self.assertEqual(relocation["target_offset"],4)
         self.assertEqual(relocation["symbol"],"__Bone:::root.root")
+        self.assertEqual(relocation["implicit_addend_u32"],0x07060504)
         self.assertIn("vertex",report["interpretation_boundary"])
     def test_report_is_json_serializable(self):
         self.assertIn("relocations_by_target_section",json.dumps(probe_elf_object(_make_elf())))
