@@ -49,10 +49,14 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertEqual(report["bone_entries"][-1]["symbol"], "__Bone:::root.R_foot_eff")
                         self.assertEqual(report["skeleton_header"]["raw_words_u32"][2], 94)
                         self.assertTrue(report["bone_table"]["skeleton_count_matches_bone_records"])
+                        self.assertEqual(report["bone_table"]["relocations_inside_bone_records"], 0)
+                        self.assertEqual(report["bone_table"]["relocations_inside_skeleton_header_64_bytes"], 0)
                     if model["entry_name"] == "V2CM_B1_01A.o":
                         self.assertEqual(report["bone_table"]["status"], "verified")
                         self.assertEqual(report["bone_table"]["record_count"], 13)
                         self.assertEqual(report["bone_table"]["skeleton_count_field_value"], 13)
+                        self.assertEqual(report["bone_table"]["relocations_inside_bone_records"], 0)
+                        self.assertEqual(report["bone_table"]["relocations_inside_skeleton_header_64_bytes"], 0)
                     data_path = output / report["source"]["data_section_file"]
                     data = data_path.read_bytes()
                     self.assertEqual(len(data), report["source"]["data_section_size"])
