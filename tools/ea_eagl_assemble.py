@@ -108,6 +108,7 @@ def main() -> int:
         "triangles": len(combined.indices) // 3,
         "source_normal_vertices": sum(1 for n in combined.normals if sum(v * v for v in n) > 1e-8),
         "vu_matrix_offset_vertices": sum(1 for v in combined.vu_matrix_offsets if v != 0xffffffff),
+        "vu_matrix_palette_slots": len({v // 7 for v in combined.vu_matrix_offsets if v != 0xffffffff and v % 7 == 0}) if combined.vu_matrix_offsets and all(v == 0xffffffff or v % 7 == 0 for v in combined.vu_matrix_offsets) else None,
         "vu_matrix_offset_stride_qwords": 7 if combined.vu_matrix_offsets and all(v == 0xffffffff or v % 7 == 0 for v in combined.vu_matrix_offsets) else None,
         "bounds_min": mins,
         "bounds_max": maxs,
