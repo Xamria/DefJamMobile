@@ -34,6 +34,12 @@ class EAModelBatchProbeTests(unittest.TestCase):
             self.assertEqual(comparison["model_count"], 4)
             self.assertTrue(comparison["same_ordered_bone_symbols"])
             self.assertTrue(comparison["same_raw_skeleton_header"])
+            self.assertTrue(comparison["same_parent_index_candidates"])
+            comparison_13 = next(
+                item for item in result["skeleton_comparisons"]
+                if item["bone_count"] == 13
+            )
+            self.assertTrue(comparison_13["same_parent_index_candidates"])
             for archive_result in result["results"]:
                 for model in archive_result["models"]:
                     report_path = output / model["report"]
