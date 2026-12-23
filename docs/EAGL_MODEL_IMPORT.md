@@ -22,7 +22,7 @@ CI run [#51289154376](https://github.com/Xamria/DefJamMobile/actions/runs/512891
 
 - 8 model objects probed (4 from each archive), with 639 relocations mapped and no decode/parse failures in the selected objects.
 - All 639 observed relocations target `.data`; the sampled objects use MIPS `R_MIPS_32` relocations (type 2) in `.rel.data`.
-- Each of the 8 reports contains a `__Model:::` and a `__BBOX:::` anchor.
+- Each of the 8 reports contains a `__Model:::` and a `__BBOX:::` anchor. The probe now also records bone, skeleton, EAGL shape, primitive-state and morph anchors, and resolves exact section-relative references to named symbols when the offsets match exactly.
 - Three V2CP examples show a repeated anchor relation: `__Skeleton:::` is at `.data + 0x600` relative to `__BBOX:::` in `V2CP_120_0001_C.o`, `V2CP_121_0001_C.o`, and `V2CP_121_0002_C.o`. This is an observed metadata-layout correlation, not a decoded skeleton or geometry schema.
 - The V2CP examples have `.data` sizes of 59,040, 62,640 and 63,344 bytes respectively; their `__Model:::` anchors are near the end of `.data`. The exact anchor offsets, relocation records and SHA-256-verified raw `.data` sections are preserved in the artifact.
 
