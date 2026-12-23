@@ -132,6 +132,22 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
     animation_bank_symbols = [
         item for item in named_symbols if item["name"].startswith("__AnimationBank:::")
     ]
+    data_bytes = parsed["data_section"]
+    animation_bank_windows = []
+    for item in animation_bank_symbols:
+        start = max(0, item["value"] - 64)
+        end = min(len(data_bytes), item["value"] + max(item["size"], 1) + 64)
+        animation_bank_windows.append({
+            "symbol": item["name"],
+            "window_offset": start,
+            "window_size": end - start,
+            "window_hex": data_bytes[start:end].hex(),
+        })
+    relocation_symbol_indices: dict[str, int] = {}
+    for item in parsed["relocations"]:
+        key = str(item["symbol_index"])
+        relocation_symbol_indices[key] = relocation_symbol_indices.get(key, 0) + 1
+    relocation_offsets = [item["offset"] for item in parsed["relocations"]]
     markers = {}
     for marker in (b".data", b".shstrtab", b".strtab", b".symtab", b".rel.data", b"__Bone:::", b"__Skeleton:::"):
         markers[marker.decode("ascii")] = orl_decoded.count(marker)
@@ -162,9 +178,13 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             }),
             "named_symbols": named_symbols,
             "animation_bank_symbols": animation_bank_symbols,
+            "animation_bank_data_windows": animation_bank_windows,
             "sample_named_symbols": symbol_names[:32],
             "relocation_type_counts": relocation_types,
             "relocation_sections": relocation_sections,
+            "relocation_symbol_index_counts": relocation_symbol_indices,
+            "relocation_offsets_first_32": relocation_offsets[:32],
+            "relocation_offsets_last_32": relocation_offsets[-32:],
             "most_referenced_symbols": sorted(
                 ({"name": name, "count": count} for name, count in referenced_symbols.items()),
                 key=lambda item: (-item["count"], item["name"]),
