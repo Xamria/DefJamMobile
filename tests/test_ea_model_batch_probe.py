@@ -67,6 +67,13 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertEqual(report["bone_table"]["skeleton_count_field_value"], 13)
                         self.assertEqual(report["bone_table"]["relocations_inside_bone_records"], 0)
                         self.assertEqual(report["bone_table"]["relocations_inside_skeleton_header_64_bytes"], 0)
+                        candidate = report["candidate_transform_table"]
+                        self.assertEqual(candidate["status"], "repeatable_candidate_pattern")
+                        self.assertEqual(candidate["matrix_count"], 13)
+                        self.assertEqual(candidate["matrix_stride_bytes"], 112)
+                        self.assertEqual(candidate["matrix_size_bytes"], 64)
+                        self.assertEqual(candidate["interstitial_record_count"], 12)
+                        self.assertTrue(candidate["interstitial_word_11_is_permutation_1_to_n_minus_1"])
                     data_path = output / report["source"]["data_section_file"]
                     data = data_path.read_bytes()
                     self.assertEqual(len(data), report["source"]["data_section_size"])
