@@ -194,6 +194,45 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
     for item in parsed["relocations"]:
         key = str(item["symbol_index"])
         relocation_symbol_indices[key] = relocation_symbol_indices.get(key, 0) + 1
+
+    section_by_index = {item["index"]: item for item in parsed["sections"]}
+    symtab = next((item for item in parsed["sections"] if item["name"] == ".symtab"), None)
+    relocation_symbol_metadata = []
+    if symtab is not None:
+        strtab = section_by_index.get(symtab["link"])
+        if strtab is None or strtab["name"] != ".strtab":
+            raise ModelFormatError("Motion symbol table does not link to .strtab")
+        string_data = combined_elf[strtab["offset"]:strtab["offset"] + strtab["size"]]
+        entry_size = symtab["entry_size"] or 16
+        symbol_count = symtab["size"] // entry_size
+        for symbol_index_text, reference_count in sorted(
+            relocation_symbol_indices.items(), key=lambda item: int(item[0])
+        ):
+            symbol_index = int(symbol_index_text)
+            if symbol_index >= symbol_count:
+                raise ModelFormatError("Relocation references a symbol outside .symtab")
+            pos = symtab["offset"] + symbol_index * entry_size
+            name_offset, value, size = struct.unpack_from("<III", combined_elf, pos)
+            info, other, section_index = struct.unpack_from("<BBH", combined_elf, pos + 12)
+            if name_offset >= len(string_data):
+                raise ModelFormatError("Symbol name offset is outside .strtab")
+            name_end = string_data.find(b"\\0", name_offset)
+            if name_end < 0:
+                raise ModelFormatError("Unterminated symbol name in .strtab")
+            name = string_data[name_offset:name_end].decode("ascii", errors="replace")
+            relocation_symbol_metadata.append({
+                "symbol_index": symbol_index,
+                "reference_count": reference_count,
+                "name": name,
+                "value": value,
+                "size": size,
+                "binding": info >> 4,
+                "type": info & 15,
+                "other": other,
+                "section_index": section_index,
+                "section_name": section_by_index.get(section_index, {}).get("name"),
+            })
+
     relocation_offsets = [item["offset"] for item in parsed["relocations"]]
     implicit_addends = []
     invalid_relocation_targets = 0
@@ -263,6 +302,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             "relocation_type_counts": relocation_types,
             "relocation_sections": relocation_sections,
             "relocation_symbol_index_counts": relocation_symbol_indices,
+            "relocation_symbol_metadata": relocation_symbol_metadata,
             "relocation_implicit_addend_summary": addend_summary,
             "relocation_implicit_addends_first_32": implicit_addends[:32],
             "relocation_offsets_first_32": relocation_offsets[:32],
