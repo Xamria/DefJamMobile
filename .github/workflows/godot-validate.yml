@@ -37,6 +37,33 @@ jobs:
           curl -L --fail --retry 3 -o godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
           unzip -q godot.zip
           sudo install -m 0755 Godot_v4.8-stable_linux.x86_64 /usr/local/bin/godot
+      - name: Diagnose Godot headless startup
+        shell: bash
+        run: |
+          mkdir -p /tmp/godot-ci-home
+          CLEAN_PATH="$(printf '%s' "$PATH" | tr ':' '\n' | grep -Ev '/android|/sdk' | paste -sd: -)"
+          run_case() {
+            label="$1"
+            shift
+            echo "===== CASE: $label ====="
+            set +e
+            env HOME=/tmp/godot-ci-home ANDROID_HOME=/nonexistent ANDROID_SDK_ROOT=/nonexistent PATH="$CLEAN_PATH" "$@" >"/tmp/$label.log" 2>&1
+            code=$?
+            set -e
+            cat "/tmp/$label.log"
+            echo "CASE_EXIT_CODE=$code"
+          }
+          ulimit -c unlimited || true
+          run_case editor_with_extension godot --headless --editor --path . --quit
+          run_case runtime_with_extension godot --headless --path . --quit-after 2
+          if [ -f native/defjam.gdextension ]; then
+            mv native/defjam.gdextension /tmp/defjam.gdextension.disabled
+            run_case editor_without_extension godot --headless --editor --path . --quit
+            mv /tmp/defjam.gdextension.disabled native/defjam.gdextension
+          fi
+          echo "===== CORE DUMP STATUS ====="
+          command -v coredumpctl >/dev/null && coredumpctl --no-pager list godot || true
+          find . /tmp -maxdepth 3 -type f -name 'core*' -printf '%p %s bytes\\n' 2>/dev/null || true
       - name: Import project and parse scripts
         shell: bash
         run: |
