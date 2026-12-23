@@ -193,6 +193,7 @@ class Batch:
     uv16: Optional[bytes] = None
     uvf: Optional[bytes] = None
     normal: Optional[bytes] = None
+    vertex_aux: Optional[bytes] = None
     color: Optional[bytes] = None
     count: int = 0
     restarts: list[int] = field(default_factory=list)
@@ -204,6 +205,7 @@ class Mesh:
     positions: list[tuple[float, float, float]] = field(default_factory=list)
     uvs: list[tuple[float, float]] = field(default_factory=list)
     normals: list[tuple[float, float, float]] = field(default_factory=list)
+    vu_matrix_offsets: list[int] = field(default_factory=list)
     colors: list[tuple[float, float, float, float]] = field(default_factory=list)
     indices: list[int] = field(default_factory=list)
     draws: int = 0
@@ -364,12 +366,21 @@ def emit_batch(batch: Batch, scale, half, mesh: Mesh, line_list: bool = False):
         else:
             mesh.colors.append((1.0, 1.0, 1.0, 1.0))
 
+        aux_normal = None
+        matrix_offset = 0xffffffff
+        if batch.vertex_aux is not None and i * 16 + 16 <= len(batch.vertex_aux):
+            nx, ny, nz, matrix_offset = struct.unpack_from("<3fI", batch.vertex_aux, i * 16)
+            aux_normal = (nx, ny, nz)
         if batch.normal is not None and i * 12 + 12 <= len(batch.normal):
             normal = struct.unpack_from("<3f", batch.normal, i * 12)
+        else:
+            normal = aux_normal
+        if normal is not None:
             length = math.sqrt(sum(v * v for v in normal))
-            mesh.normals.append(tuple(v / length for v in normal) if length > 1e-10 else (0.0, 1.0, 0.0))
+            mesh.normals.append(tuple(v / length for v in normal) if length > 1e-10 else (0.0, 0.0, 0.0))
         else:
             mesh.normals.append((0.0, 0.0, 0.0))
+        mesh.vu_matrix_offsets.append(matrix_offset)
 
     if line_list or not slots:
         return
@@ -427,6 +438,8 @@ def decode_draw(obj: EaglObject, chain: int, inline: bool, scale, half, mesh: Me
             current.posf, current.count = payload, n
         elif fmt == 0x08 and current.normal is None:
             current.normal = payload
+        elif fmt == 0x0c and command["address"] == 0x07c and current.vertex_aux is None:
+            current.vertex_aux = payload
         elif fmt == 0x04 and current.uvf is None:
             current.uvf = payload
         elif fmt == 0x0e and current.color is None:
@@ -506,7 +519,8 @@ def decode_model(obj: EaglObject, model_symbol: Symbol) -> tuple[Mesh, dict]:
 
 
 def compute_normals(mesh: Mesh):
-    if len(mesh.normals) == len(mesh.positions) and any(sum(v * v for v in n) > 1e-8 for n in mesh.normals):
+    if (len(mesh.normals) == len(mesh.positions)
+            and all(sum(v * v for v in n) > 1e-8 for n in mesh.normals)):
         return mesh.normals
     accum = [[0.0, 0.0, 0.0] for _ in mesh.positions]
     for i in range(0, len(mesh.indices), 3):
@@ -548,9 +562,23 @@ def write_glb(path: Path, mesh: Mesh, name: str):
         accessors.append(accessor)
         return index
 
+    def append_uints(values):
+        while len(binary) % 4:
+            binary.append(0)
+        offset = len(binary)
+        binary.extend(struct.pack("<" + "I" * len(values), *values))
+        view = len(views)
+        views.append({"buffer": 0, "byteOffset": offset, "byteLength": len(values) * 4})
+        index = len(accessors)
+        accessors.append({"bufferView": view, "componentType": 5125, "count": len(values), "type": "SCALAR"})
+        return index
+
     position_accessor = append_floats(mesh.positions, 3, "VEC3", True)
     normal_accessor = append_floats(normals, 3, "VEC3")
     uv_accessor = append_floats(uvs, 2, "VEC2")
+    matrix_offset_accessor = None
+    if len(mesh.vu_matrix_offsets) == len(mesh.positions) and any(v != 0xffffffff for v in mesh.vu_matrix_offsets):
+        matrix_offset_accessor = append_uints(mesh.vu_matrix_offsets)
     while len(binary) % 4:
         binary.append(0)
     index_offset = len(binary)
@@ -566,7 +594,12 @@ def write_glb(path: Path, mesh: Mesh, name: str):
         "scenes": [{"nodes": [0]}],
         "nodes": [{"name": name, "mesh": 0}],
         "meshes": [{"name": name, "primitives": [{
-            "attributes": {"POSITION": position_accessor, "NORMAL": normal_accessor, "TEXCOORD_0": uv_accessor},
+            "attributes": {
+                "POSITION": position_accessor,
+                "NORMAL": normal_accessor,
+                "TEXCOORD_0": uv_accessor,
+                **({"_EA_VU_MATRIX_OFFSET": matrix_offset_accessor} if matrix_offset_accessor is not None else {})
+            },
             "indices": index_accessor,
             "material": 0,
             "mode": 4
@@ -631,6 +664,9 @@ def export_entry(archive: Path, entry_name: str, output: Path) -> dict:
         "model": symbol.name,
         "vertices": len(mesh.positions),
         "triangles": len(mesh.indices) // 3,
+        "source_normal_vertices": sum(1 for n in mesh.normals if sum(v * v for v in n) > 1e-8),
+        "vu_matrix_offset_vertices": sum(1 for v in mesh.vu_matrix_offsets if v != 0xffffffff),
+        "vu_matrix_offset_stride_qwords": 7 if mesh.vu_matrix_offsets and all(v == 0xffffffff or v % 7 == 0 for v in mesh.vu_matrix_offsets) else None,
         "draw_calls": mesh.draws,
         "parts": mesh.parts,
         "textures_referenced": sorted(mesh.textures),
