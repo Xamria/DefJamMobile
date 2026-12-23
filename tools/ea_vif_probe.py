@@ -53,6 +53,41 @@ def summarize_vif(vif: bytes) -> list[dict]:
     return records
 
 
+def summarize_vertex_aux(model: dict) -> dict:
+    """Summarize the V4-32 stream at VU address 0x07C without naming its semantics."""
+    vectors = []
+    fourth_components = []
+    for draw in model.get("draws", []):
+        for row in draw.get("unpacks", []):
+            if row.get("format") != 0x0c or row.get("vu_address") != 0x07c:
+                continue
+            payload = bytes.fromhex(row.get("payload_hex", ""))
+            count = min(row.get("count", 0), len(payload) // 16)
+            for index in range(count):
+                x, y, z, fourth = struct.unpack_from("<3fI", payload, index * 16)
+                vectors.append((x, y, z))
+                fourth_components.append(fourth)
+    finite_magnitudes = [
+        (x * x + y * y + z * z) ** 0.5
+        for x, y, z in vectors
+        if all(map(lambda value: value == value and abs(value) != float("inf"), (x, y, z)))
+    ]
+    aligned = bool(fourth_components) and all(value % 7 == 0 for value in fourth_components)
+    unique_values = sorted(set(fourth_components))
+    return {
+        "record_count": len(fourth_components),
+        "unique_fourth_component_count": len(unique_values),
+        "fourth_component_min": min(fourth_components) if fourth_components else None,
+        "fourth_component_max": max(fourth_components) if fourth_components else None,
+        "all_fourth_components_divisible_by_7": aligned,
+        "candidate_palette_slot_count": len({value // 7 for value in fourth_components}) if aligned else None,
+        "candidate_palette_slot_min": min(value // 7 for value in unique_values) if aligned else None,
+        "candidate_palette_slot_max": max(value // 7 for value in unique_values) if aligned else None,
+        "xyz_vector_magnitude_min": min(finite_magnitudes) if finite_magnitudes else None,
+        "xyz_vector_magnitude_max": max(finite_magnitudes) if finite_magnitudes else None,
+    }
+
+
 def inspect_entry(archive: Path, entry_name: str, archive_entries=None) -> dict:
     entries = archive_entries if archive_entries is not None else read_archive_index(archive)[1]
     matches = [entry for entry in entries if entry.name.lower() == entry_name.lower()]
@@ -119,7 +154,9 @@ def inspect_entry(archive: Path, entry_name: str, archive_entries=None) -> dict:
                 vif = flatten_dma(obj, chain, inline)
                 draws.append({"program_offset": program, "dma_offset": chain,
                               "inline": inline, "unpacks": summarize_vif(vif)})
-        models.append({"name": model.name, "program_count": len(programs), "draws": draws})
+        model_record = {"name": model.name, "program_count": len(programs), "draws": draws}
+        model_record["vertex_aux_summary"] = summarize_vertex_aux(model_record)
+        models.append(model_record)
     return {"schema": 1, "archive": archive.name, "entry": entry.name, "models": models}
 
 
