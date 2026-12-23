@@ -271,6 +271,7 @@ func _update_fighter_visual(fighter: Dictionary, flash: float) -> void:
 
 func _build_hud() -> void:
     var layer := CanvasLayer.new()
+    layer.layer = 10
     add_child(layer)
     var panel := PanelContainer.new()
     panel.anchor_right = 1.0
