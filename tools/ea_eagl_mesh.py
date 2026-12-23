@@ -578,8 +578,20 @@ def write_glb(path: Path, mesh: Mesh, name: str):
     normal_accessor = append_floats(normals, 3, "VEC3")
     uv_accessor = append_floats(uvs, 2, "VEC2")
     matrix_offset_accessor = None
-    if len(mesh.vu_matrix_offsets) == len(mesh.positions) and any(v != 0xffffffff for v in mesh.vu_matrix_offsets):
+    matrix_slot_accessor = None
+    valid_matrix_offsets = (
+        len(mesh.vu_matrix_offsets) == len(mesh.positions)
+        and any(v != 0xffffffff for v in mesh.vu_matrix_offsets)
+    )
+    if valid_matrix_offsets:
         matrix_offset_accessor = append_uints(mesh.vu_matrix_offsets)
+        # Observed EAGL vertex records address 7-qword VU matrix-palette entries.
+        # Keep the raw VU offset as authoritative; expose a slot only when every
+        # populated offset is aligned to the observed 7-qword record stride.
+        populated_offsets = [v for v in mesh.vu_matrix_offsets if v != 0xffffffff]
+        if all(v % 7 == 0 for v in populated_offsets):
+            matrix_slots = [0xffffffff if v == 0xffffffff else v // 7 for v in mesh.vu_matrix_offsets]
+            matrix_slot_accessor = append_uints(matrix_slots)
     while len(binary) % 4:
         binary.append(0)
     index_offset = len(binary)
@@ -599,7 +611,8 @@ def write_glb(path: Path, mesh: Mesh, name: str):
                 "POSITION": position_accessor,
                 "NORMAL": normal_accessor,
                 "TEXCOORD_0": uv_accessor,
-                **({"_EA_VU_MATRIX_OFFSET": matrix_offset_accessor} if matrix_offset_accessor is not None else {})
+                **({"_EA_VU_MATRIX_OFFSET": matrix_offset_accessor} if matrix_offset_accessor is not None else {}),
+                **({"_EA_VU_MATRIX_SLOT": matrix_slot_accessor} if matrix_slot_accessor is not None else {})
             },
             "indices": index_accessor,
             "material": 0,
@@ -667,6 +680,7 @@ def export_entry(archive: Path, entry_name: str, output: Path) -> dict:
         "triangles": len(mesh.indices) // 3,
         "source_normal_vertices": sum(1 for n in mesh.normals if sum(v * v for v in n) > 1e-8),
         "vu_matrix_offset_vertices": sum(1 for v in mesh.vu_matrix_offsets if v != 0xffffffff),
+        "vu_matrix_palette_slots": len({v // 7 for v in mesh.vu_matrix_offsets if v != 0xffffffff and v % 7 == 0}) if mesh.vu_matrix_offsets and all(v == 0xffffffff or v % 7 == 0 for v in mesh.vu_matrix_offsets) else None,
         "vu_matrix_offset_stride_qwords": 7 if mesh.vu_matrix_offsets and all(v == 0xffffffff or v % 7 == 0 for v in mesh.vu_matrix_offsets) else None,
         "draw_calls": mesh.draws,
         "parts": mesh.parts,
