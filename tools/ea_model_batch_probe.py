@@ -7,6 +7,7 @@ bytes remain untouched; this tool does not decode vertex/index/skin layouts.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import struct
 import sys
@@ -55,6 +56,12 @@ def probe_archive(
             failures[key] = failures.get(key, 0) + 1
             continue
 
+        report_name = f"{entry.index:05d}_{Path(entry.name).name}.json"
+        report_path = output_root / archive_path.stem / report_name
+        report_path.parent.mkdir(parents=True, exist_ok=True)
+        data_path = report_path.with_suffix(".data.bin")
+        data_section = parsed["data_section"]
+        data_path.write_bytes(data_section)
         report["source"] = {
             "archive": archive_path.name,
             "archive_magic": magic,
@@ -65,10 +72,10 @@ def probe_archive(
             "decoded_size": len(decoded),
             "refpack_bytes_consumed": consumed,
             "refpack_trailing_bytes": trailing,
+            "data_section_file": data_path.relative_to(output_root).as_posix(),
+            "data_section_size": len(data_section),
+            "data_section_sha256": hashlib.sha256(data_section).hexdigest(),
         }
-        report_name = f"{entry.index:05d}_{Path(entry.name).name}.json"
-        report_path = output_root / archive_path.stem / report_name
-        report_path.parent.mkdir(parents=True, exist_ok=True)
         report_path.write_text(
             json.dumps(report, indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
