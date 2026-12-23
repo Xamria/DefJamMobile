@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""Inspect paired Def Jam motion resources without decoding animation semantics."""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+try:
+    from .ea_model_inspect import ModelFormatError, parse_elf_object
+    from .shps_extract import ShpsFormatError, decode_refpack
+except ImportError:
+    from ea_model_inspect import ModelFormatError, parse_elf_object
+    from shps_extract import ShpsFormatError, decode_refpack
+
+
+def _decode_optional_refpack(raw: bytes) -> tuple[bytes, dict[str, Any]]:
+    if raw.startswith(b"\x10\xfb"):
+        decoded, consumed, trailing = decode_refpack(raw)
+        return decoded, {
+            "wrapped_refpack": True,
+            "compressed_size": len(raw),
+            "decoded_size": len(decoded),
+            "bytes_consumed": consumed,
+            "trailing_bytes": trailing,
+        }
+    return raw, {
+        "wrapped_refpack": False,
+        "compressed_size": len(raw),
+        "decoded_size": len(raw),
+        "bytes_consumed": len(raw),
+        "trailing_bytes": 0,
+    }
+
+
+def _sha256(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def probe_mnl(raw: bytes) -> dict[str, Any]:
+    result: dict[str, Any] = {
+        "size": len(raw),
+        "sha256": _sha256(raw),
+        "prefix_hex": raw[:32].hex(),
+        "status": "opaque_variant",
+    }
+    if len(raw) < 9:
+        result["reason"] = "too_short_for_counted_name_list"
+        return result
+    count = int.from_bytes(raw[:4], "little")
+    reserved = raw[4:8]
+    payload = raw[8:]
+    if reserved != bytes(4) or not payload.endswith(b"."):
+        result["reason"] = "header_or_terminator_does_not_match_counted_ascii_variant"
+        return result
+    try:
+        text = payload.decode("ascii")
+    except UnicodeDecodeError:
+        result["reason"] = "name_payload_is_not_ascii"
+        return result
+    names = text[:-1].split(".")
+    if not all(name and all(ch.isalnum() or ch == "_" for ch in name) for name in names):
+        result["reason"] = "name_tokens_do_not_match_ascii_identifier_pattern"
+        return result
+    result.update({
+        "status": "counted_ascii_name_list",
+        "declared_name_count": count,
+        "parsed_name_count": len(names),
+        "count_matches": count == len(names),
+        "first_names": names[:12],
+        "last_names": names[-12:],
+    })
+    return result
+
+
+def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[str, Any]:
+    mnl_raw = mnl_path.read_bytes()
+    ord_raw = ord_path.read_bytes()
+    orl_raw = orl_path.read_bytes()
+
+    ord_decoded, ord_decode = _decode_optional_refpack(ord_raw)
+    parsed = parse_elf_object(ord_decoded)
+    orl_decoded, orl_decode = _decode_optional_refpack(orl_raw)
+
+    section_summary = [
+        {
+            "name": item["name"],
+            "type": item["type"],
+            "size": item["size"],
+            "entry_size": item["entry_size"],
+        }
+        for item in parsed["sections"]
+    ]
+    symbol_names = [item["name"] for item in parsed["symbols"] if item["name"]]
+    relocation_types: dict[str, int] = {}
+    for item in parsed["relocations"]:
+        key = str(item["type"])
+        relocation_types[key] = relocation_types.get(key, 0) + 1
+
+    markers = {}
+    for marker in (b".data", b".shstrtab", b".strtab", b".symtab", b".rel.data", b"__Bone:::", b"__Skeleton:::"):
+        markers[marker.decode("ascii")] = orl_decoded.count(marker)
+
+    return {
+        "schema": 1,
+        "pair_stem": ord_path.stem,
+        "mnl": probe_mnl(mnl_raw),
+        "ord": {
+            **ord_decode,
+            "sha256_raw": _sha256(ord_raw),
+            "sha256_decoded": _sha256(ord_decoded),
+            "elf_class": parsed["elf_class"],
+            "endianness": parsed["endianness"],
+            "elf_type": parsed["type"],
+            "machine": parsed["machine"],
+            "summary": parsed["summary"],
+            "sections": section_summary,
+            "named_symbol_count": len(symbol_names),
+            "named_symbol_prefixes": sorted({
+                name.split(":::", 1)[0] + ":::" for name in symbol_names if ":::" in name
+            }),
+            "sample_named_symbols": symbol_names[:32],
+            "relocation_type_counts": relocation_types,
+        },
+        "orl": {
+            **orl_decode,
+            "sha256_raw": _sha256(orl_raw),
+            "sha256_decoded": _sha256(orl_decoded),
+            "prefix_hex": orl_decoded[:96].hex(),
+            "printable_ascii_ratio": (
+                sum(32 <= value < 127 or value in (9, 10, 13) for value in orl_decoded)
+                / len(orl_decoded) if orl_decoded else 0.0
+            ),
+            "marker_occurrences": markers,
+            "interpretation": (
+                "Companion bytes only; marker counts and prefixes are observations, "
+                "not a decoded relocation or animation schema."
+            ),
+        },
+        "interpretation_boundary": (
+            "The ORD payload is validated as ELF32 little-endian MIPS ET_REL. "
+            "This probe does not decode keyframes, timing, interpolation, bone channels "
+            "or the semantic relationship between MNL, ORD and ORL."
+        ),
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mnl", type=Path)
+    parser.add_argument("ord", type=Path)
+    parser.add_argument("orl", type=Path)
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    try:
+        result = probe_motion_pair(args.mnl, args.ord, args.orl)
+    except (OSError, ModelFormatError, ShpsFormatError, ValueError) as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+    rendered = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
+    if args.output:
+        if args.output.exists():
+            print(f"ERROR: refusing to overwrite {args.output}", file=sys.stderr)
+            return 1
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(rendered, encoding="utf-8")
+        print(f"Report: {args.output}")
+    else:
+        print(rendered, end="")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
