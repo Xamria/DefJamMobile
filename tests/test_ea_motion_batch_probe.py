@@ -22,6 +22,28 @@ class EAMotionBatchProbeTests(unittest.TestCase):
         self.assertEqual(result["summary"]["ab_pair_group_count"], 82)
         self.assertEqual(result["summary"]["complete_ab_pair_count"], 82)
         self.assertEqual(result["summary"]["incomplete_ab_pair_count"], 0)
+        self.assertEqual(result["summary"]["objects_probed"], 162)
+        self.assertEqual(result["summary"]["objects_missing"], 2)
+        self.assertEqual(result["summary"]["objects_with_errors"], 0)
+        self.assertEqual(
+            {item["name"] for item in result["missing"]},
+            {"N06I0_A", "N06I0_B"},
+        )
+        self.assertEqual(result["summary"]["objects_with_expected_bank_anchor"], 162)
+        self.assertEqual(result["summary"]["objects_with_five_relocation_linked_labels"], 162)
+        self.assertEqual(result["summary"]["objects_with_local_data_section_symbol"], 162)
+        self.assertEqual(result["summary"]["objects_with_all_addends_in_bounds"], 162)
+        self.assertEqual(result["summary"]["objects_with_exactly_one_zero_addend"], 162)
+        self.assertEqual(
+            result["summary"]["relocation_count_distribution"],
+            {"39": 59, "42": 103},
+        )
+        self.assertEqual(
+            result["summary"]["pair_relocation_count_distribution"],
+            {"42/42": 40, "39/42": 18, "39/39": 18, "42/39": 5, "missing/missing": 1},
+        )
+        self.assertEqual(result["summary"]["data_section_size_min"], 5280)
+        self.assertEqual(result["summary"]["data_section_size_max"], 56368)
         probed = {item["name"]: item for item in result["objects"]}
         for stem in (
             "N0607_A", "N0607_B", "N0683_A",
