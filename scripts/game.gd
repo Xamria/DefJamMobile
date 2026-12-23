@@ -190,9 +190,7 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
                 model_instance.scale = Vector3.ONE * 0.09
                 root.add_child(model_instance)
                 body = _find_mesh_instance(model_instance)
-                if body != null:
-                    body.material_override = body_material
-                else:
+                if body == null:
                     model_instance.queue_free()
                     model_instance = null
 
@@ -208,7 +206,22 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
     name_tag.text = label_text
     name_tag.position = Vector3(0, 2.45, 0)
     name_tag.font_size = 30
+    name_tag.modulate = color
     root.add_child(name_tag)
+
+    var marker_mesh := TorusMesh.new()
+    marker_mesh.inner_radius = 0.72
+    marker_mesh.outer_radius = 0.82
+    marker_mesh.rings = 32
+    marker_mesh.ring_segments = 8
+    var team_marker := MeshInstance3D.new()
+    team_marker.mesh = marker_mesh
+    team_marker.position = Vector3(0, 0.045, 0)
+    var marker_material := StandardMaterial3D.new()
+    marker_material.albedo_color = color
+    marker_material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+    team_marker.material_override = marker_material
+    root.add_child(team_marker)
     return {
         "root": root,
         "base_color": color,
@@ -216,7 +229,8 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
         "left_arm": left_arm,
         "right_arm": right_arm,
         "model_instance": model_instance,
-        "name_tag": name_tag
+        "name_tag": name_tag,
+        "team_marker": team_marker
     }
 
 func _find_mesh_instance(node: Node) -> MeshInstance3D:
@@ -373,8 +387,19 @@ func _animate_attack(fighter: Dictionary, heavy: bool) -> void:
     tween.tween_property(model, "rotation:z", original_z, 0.18)
 
 func _update_fighter_visual(fighter: Dictionary, flash: float) -> void:
-    var material: StandardMaterial3D = fighter["body"].material_override
-    material.albedo_color = Color.WHITE if flash > 0.0 else fighter["base_color"]
+    var body: MeshInstance3D = fighter.get("body")
+    if body != null:
+        var material := body.material_override as StandardMaterial3D
+        if material != null:
+            material.albedo_color = Color.WHITE if flash > 0.0 else fighter["base_color"]
+    var tag: Label3D = fighter.get("name_tag")
+    if tag != null:
+        tag.modulate = Color.WHITE if flash > 0.0 else fighter["base_color"]
+    var marker: MeshInstance3D = fighter.get("team_marker")
+    if marker != null:
+        var marker_material := marker.material_override as StandardMaterial3D
+        if marker_material != null:
+            marker_material.albedo_color = fighter["base_color"]
 
 func _build_hud() -> void:
     var layer := CanvasLayer.new()
