@@ -84,6 +84,8 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
     ord_decoded, ord_decode = _decode_optional_refpack(ord_raw)
     parsed = parse_elf_object(ord_decoded)
     orl_decoded, orl_decode = _decode_optional_refpack(orl_raw)
+    combined_elf = ord_decoded + orl_decoded
+    parsed = parse_elf_object(combined_elf)
 
     section_summary = [
         {
@@ -112,6 +114,12 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             **ord_decode,
             "sha256_raw": _sha256(ord_raw),
             "sha256_decoded": _sha256(ord_decoded),
+            "standalone_elf_header_present": ord_decoded.startswith(b"\\x7fELF"),
+            "standalone_parse_not_attempted": True,
+        },
+        "combined_elf": {
+            "size": len(combined_elf),
+            "sha256": _sha256(combined_elf),
             "elf_class": parsed["elf_class"],
             "endianness": parsed["endianness"],
             "elf_type": parsed["type"],
@@ -124,6 +132,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             }),
             "sample_named_symbols": symbol_names[:32],
             "relocation_type_counts": relocation_types,
+            "interpretation": "Validated ELF assembled by concatenating the decoded ORD and ORL payloads in that order.",
         },
         "orl": {
             **orl_decode,
@@ -141,7 +150,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             ),
         },
         "interpretation_boundary": (
-            "The ORD payload is validated as ELF32 little-endian MIPS ET_REL. "
+            "The concatenated ORD+ORL payload is validated as ELF32 little-endian MIPS ET_REL. "
             "This probe does not decode keyframes, timing, interpolation, bone channels "
             "or the semantic relationship between MNL, ORD and ORL."
         ),
