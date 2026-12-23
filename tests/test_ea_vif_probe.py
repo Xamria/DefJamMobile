@@ -22,6 +22,7 @@ class VifProbeTests(unittest.TestCase):
         self.assertTrue(row["tops"])
         self.assertEqual(row["payload_size"], 16)
         self.assertEqual(row["payload_prefix_hex"], payload.hex())
+        self.assertEqual(row["payload_hex"], payload.hex())
         self.assertNotIn("skin_weights", row)
 
     def test_non_unpack_commands_are_ignored(self):
