@@ -72,6 +72,10 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertTrue(result["mnl"]["count_matches"])
         self.assertEqual(result["mnl"]["unique_name_count"], 164)
         self.assertEqual(result["mnl"]["duplicate_name_count"], 0)
+        self.assertEqual(result["mnl"]["ab_pair_group_count"], 82)
+        self.assertEqual(result["mnl"]["complete_ab_pair_count"], 82)
+        self.assertEqual(result["mnl"]["incomplete_ab_pair_count"], 0)
+        self.assertEqual(result["mnl"]["names_without_ab_suffix"], 0)
         self.assertIn("N0607_A", result["mnl"]["names"])
         self.assertIn("N0607_B", result["mnl"]["names"])
         self.assertEqual(result["mnl"]["first_names"][:4], [
@@ -99,6 +103,10 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(addends["most_common_values"][0], {"value": 428, "count": 4})
         self.assertTrue(result["combined_elf"]["animation_bank_symbols"])
         self.assertEqual(len(result["combined_elf"]["animation_bank_data_windows"]), 1)
+        data_evidence = result["combined_elf"]["data_section_evidence"]
+        self.assertEqual(data_evidence["size"], 10464)
+        self.assertEqual(len(data_evidence["full_hex"]), 10464 * 2)
+        self.assertEqual(len(result["combined_elf"]["relocation_target_windows"]), 42)
         self.assertEqual(
             sum(result["combined_elf"]["relocation_symbol_index_counts"].values()),
             42,
