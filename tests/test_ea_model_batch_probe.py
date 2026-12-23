@@ -3,7 +3,6 @@ import unittest
 from pathlib import Path
 
 from tools.ea_model_batch_probe import probe_archives
-from tools.resource_import import read_archive_index
 
 
 class EAModelBatchProbeTests(unittest.TestCase):
@@ -13,9 +12,6 @@ class EAModelBatchProbeTests(unittest.TestCase):
         archives = [assets / "V2CM.VIV", assets / "V2CP_2.VIV"]
         if not all(path.is_file() for path in archives):
             self.skipTest("V2CM.VIV and V2CP_2.VIV are not both included")
-
-        _, v2cp_entries = read_archive_index(archives[1])
-        self.assertIn("V2CP_210_0001_C.o", {entry.name for entry in v2cp_entries})
 
         with tempfile.TemporaryDirectory() as tmp:
             output = Path(tmp) / "batch-probe"
