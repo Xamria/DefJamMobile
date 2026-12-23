@@ -22,9 +22,11 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(result["mnl"]["parsed_name_count"], 709)
         self.assertTrue(result["mnl"]["count_matches"])
         self.assertFalse(result["ord"]["wrapped_refpack"])
-        self.assertEqual(result["ord"]["elf_class"], 32)
-        self.assertEqual(result["ord"]["machine"], 8)
-        section_names = {item["name"] for item in result["ord"]["sections"]}
+        self.assertFalse(result["orl"]["wrapped_refpack"])
+        self.assertTrue(result["ord"]["standalone_elf_header_present"])
+        self.assertEqual(result["combined_elf"]["elf_class"], 32)
+        self.assertEqual(result["combined_elf"]["machine"], 8)
+        section_names = {item["name"] for item in result["combined_elf"]["sections"]}
         self.assertIn(".data", section_names)
         self.assertIn(".symtab", section_names)
         self.assertIn(".rel.data", section_names)
@@ -46,10 +48,10 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(result["mnl"]["status"], "opaque_variant")
         self.assertTrue(result["ord"]["wrapped_refpack"])
         self.assertGreater(result["ord"]["decoded_size"], 52)
-        self.assertEqual(result["ord"]["elf_class"], 32)
-        self.assertEqual(result["ord"]["machine"], 8)
         self.assertTrue(result["orl"]["wrapped_refpack"])
         self.assertGreater(result["orl"]["decoded_size"], 0)
+        self.assertEqual(result["combined_elf"]["elf_class"], 32)
+        self.assertEqual(result["combined_elf"]["machine"], 8)
         self.assertIn("does not decode keyframes", result["interpretation_boundary"])
 
 
