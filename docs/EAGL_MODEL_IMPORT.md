@@ -7,7 +7,7 @@ python tools/ea_model_inspect.py path/to/V2CM_B1_01A.o build/model-V2CM_B1_01A
 python tools/ea_model_probe.py build/model-V2CM_B1_01A/model.elf build/model-V2CM_B1_01A/model_probe.json
 ```
 
-The batch probe indexes multiple BIGF/BIG4 archives, examines RefPack-wrapped `.o` entries, and writes one JSON evidence report per model object plus a summary. It does not extract or rewrite the original archive contents.
+The batch probe indexes multiple BIGF/BIG4 archives, examines RefPack-wrapped `.o` entries, and writes one JSON evidence report per model object plus a summary. It also exports each selected ELF `.data` section as a separate binary file with its size and SHA-256 recorded in the report. These are analysis outputs, not modified archive contents.
 
 ```sh
 python tools/ea_model_batch_probe.py build/eagl-model-probes \
@@ -24,7 +24,7 @@ CI run [#51289154376](https://github.com/Xamria/DefJamMobile/actions/runs/512891
 - All 639 observed relocations target `.data`; the sampled objects use MIPS `R_MIPS_32` relocations (type 2) in `.rel.data`.
 - Each of the 8 reports contains a `__Model:::` and a `__BBOX:::` anchor.
 - Three V2CP examples show a repeated anchor relation: `__Skeleton:::` is at `.data + 0x600` relative to `__BBOX:::` in `V2CP_120_0001_C.o`, `V2CP_121_0001_C.o`, and `V2CP_121_0002_C.o`. This is an observed metadata-layout correlation, not a decoded skeleton or geometry schema.
-- The V2CP examples have `.data` sizes of 59,040, 62,640 and 63,344 bytes respectively; their `__Model:::` anchors are near the end of `.data`. The exact anchor offsets and relocation records are preserved in the artifact.
+- The V2CP examples have `.data` sizes of 59,040, 62,640 and 63,344 bytes respectively; their `__Model:::` anchors are near the end of `.data`. The exact anchor offsets, relocation records and SHA-256-verified raw `.data` sections are preserved in the artifact.
 
 The JSON reports include bounded hex windows around metadata anchors, relocation records, and relocation counts grouped by target section. For ELF `SHT_REL`, the probe records the implicit addend from the target section; for `SHT_RELA`, it records the explicit addend from the relocation entry.
 
