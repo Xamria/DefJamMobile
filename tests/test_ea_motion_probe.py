@@ -126,6 +126,14 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(relocation_symbols[0]["section_name"], ".data")
         self.assertEqual(relocation_symbols[0]["value"], 0)
         self.assertEqual(relocation_symbols[0]["reference_count"], 42)
+        labels = result["combined_elf"]["embedded_name_labels"]
+        self.assertEqual([item["suffix"] for item in labels], ["d", "f", "h", "s", "t"])
+        self.assertEqual([item["offset"] for item in labels], [14, 24, 34, 44, 54])
+        self.assertEqual(
+            [item["name"] for item in labels],
+            ["N0607_A_d", "N0607_A_f", "N0607_A_h", "N0607_A_s", "N0607_A_t"],
+        )
+        self.assertTrue(all(item["referenced_by_relocation"] for item in labels))
         self.assertIn("does not decode keyframes", result["interpretation_boundary"])
 
 
@@ -156,6 +164,10 @@ class EAMotionProbeTests(unittest.TestCase):
                     addends["count"],
                 )
                 self.assertTrue(elf["animation_bank_symbols"])
+                labels = elf["embedded_name_labels"]
+                self.assertEqual([item["suffix"] for item in labels], ["d", "f", "h", "s", "t"])
+                self.assertEqual([item["offset"] for item in labels], [14, 24, 34, 44, 54])
+                self.assertTrue(all(item["referenced_by_relocation"] for item in labels))
 
 
 if __name__ == "__main__":
