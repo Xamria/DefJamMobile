@@ -34,12 +34,12 @@ class EAModelBatchProbeTests(unittest.TestCase):
             self.assertEqual(comparison["model_count"], 4)
             self.assertTrue(comparison["same_ordered_bone_symbols"])
             self.assertTrue(comparison["same_raw_skeleton_header"])
-            self.assertTrue(comparison["same_parent_index_candidates"])
+            self.assertTrue(comparison["same_interstitial_word_3_candidates"])
             comparison_13 = next(
                 item for item in result["skeleton_comparisons"]
                 if item["bone_count"] == 13
             )
-            self.assertTrue(comparison_13["same_parent_index_candidates"])
+            self.assertTrue(comparison_13["same_interstitial_word_3_candidates"])
             for archive_result in result["results"]:
                 for model in archive_result["models"]:
                     report_path = output / model["report"]
@@ -67,21 +67,21 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertTrue(candidate["all_matrix_words_finite_f32"])
                         self.assertTrue(candidate["all_matrix_word_15_values_equal_one"])
                         self.assertTrue(candidate["interstitial_word_11_is_permutation_1_to_n_minus_1"])
-                        self.assertTrue(candidate["parent_index_candidates_in_range"])
-                        parent_map = {
-                            item["bone_symbol"]: item["parent_symbol_candidate"]
-                            for item in candidate["parent_index_candidate_entries"]
+                        self.assertTrue(candidate["interstitial_word_3_values_in_range"])
+                        word_3_map = {
+                            item["bone_symbol"]: item["word_3_candidate_symbol"]
+                            for item in candidate["interstitial_word_3_candidate_entries"]
                         }
                         self.assertEqual(
-                            parent_map["__Bone:::root.L_hipbone_eff"],
+                            word_3_map["__Bone:::root.L_hipbone_eff"],
                             "__Bone:::root.L_hipbone",
                         )
                         self.assertEqual(
-                            parent_map["__Bone:::root.L_leg_eff"],
+                            word_3_map["__Bone:::root.L_leg_eff"],
                             "__Bone:::root.L_leg2",
                         )
                         self.assertEqual(
-                            parent_map["__Bone:::root.Blink"],
+                            word_3_map["__Bone:::root.Blink"],
                             "__Bone:::root.HeadBones",
                         )
                     if model["entry_name"] == "V2CM_B1_01A.o":
@@ -97,13 +97,13 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertEqual(candidate["matrix_size_bytes"], 64)
                         self.assertEqual(candidate["interstitial_record_count"], 12)
                         self.assertTrue(candidate["interstitial_word_11_is_permutation_1_to_n_minus_1"])
-                        self.assertTrue(candidate["parent_index_candidates_in_range"])
-                        parent_map = {
-                            item["bone_symbol"]: item["parent_symbol_candidate"]
-                            for item in candidate["parent_index_candidate_entries"]
+                        self.assertTrue(candidate["interstitial_word_3_values_in_range"])
+                        word_3_map = {
+                            item["bone_symbol"]: item["word_3_candidate_symbol"]
+                            for item in candidate["interstitial_word_3_candidate_entries"]
                         }
                         self.assertEqual(
-                            parent_map["__Bone:::root.Head"],
+                            word_3_map["__Bone:::root.Head"],
                             "__Bone:::root.Chest",
                         )
                     data_path = output / report["source"]["data_section_file"]
