@@ -257,7 +257,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
     for offset in sorted(relocation_addend_set):
         if offset < 0 or not data_bytes.startswith(name_prefix, offset):
             continue
-        name_end = data_bytes.find(b"\\0", offset, min(len(data_bytes), offset + len(name_prefix) + 8))
+        name_end = data_bytes.find(b"\0", offset, min(len(data_bytes), offset + len(name_prefix) + 8))
         if name_end < 0:
             continue
         suffix = data_bytes[offset + len(name_prefix):name_end]
