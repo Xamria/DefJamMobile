@@ -122,6 +122,64 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
                 "raw_hex": data_payload[offset:offset + 64].hex(),
                 "interpretation": "Raw 16-word header snapshot; fields other than the independently checked bone-count word at +8 are not interpreted.",
             }
+    candidate_transform_table = {"status": "not_present"}
+    if bone_table.get("status") == "verified" and skeleton_header is not None:
+        matrix_start = bone_table["skeleton_anchor_offset"] + 64
+        matrix_stride = 112
+        matrix_size = 64
+        matrix_count = bone_table["record_count"]
+        matrix_end = matrix_start + (matrix_count - 1) * matrix_stride + matrix_size
+        matrices_in_bounds = matrix_end <= len(data_payload)
+        finite_matrices = True
+        homogeneous_w_values = []
+        interstitial_last_words = []
+        if matrices_in_bounds:
+            for matrix_index in range(matrix_count):
+                matrix_offset = matrix_start + matrix_index * matrix_stride
+                values = struct.unpack_from("<16f", data_payload, matrix_offset)
+                finite_matrices = finite_matrices and all(
+                    __import__("math").isfinite(value) for value in values
+                )
+                homogeneous_w_values.append(values[15])
+                if matrix_index < matrix_count - 1:
+                    metadata_offset = matrix_offset + matrix_size
+                    metadata_words = struct.unpack_from("<12I", data_payload, metadata_offset)
+                    interstitial_last_words.append(metadata_words[-1])
+        w_values_are_one = bool(homogeneous_w_values) and all(
+            abs(value - 1.0) <= 1e-5 for value in homogeneous_w_values
+        )
+        interstitial_word_permutation = (
+            len(interstitial_last_words) == matrix_count - 1
+            and sorted(interstitial_last_words) == list(range(1, matrix_count))
+        )
+        candidate_verified = (
+            matrices_in_bounds and finite_matrices and w_values_are_one
+            and interstitial_word_permutation
+        )
+        candidate_transform_table = {
+            "status": "repeatable_candidate_pattern" if candidate_verified else "partial",
+            "matrix_count": matrix_count,
+            "matrix_start_offset": matrix_start,
+            "matrix_stride_bytes": matrix_stride,
+            "matrix_size_bytes": matrix_size,
+            "matrix_span_end_offset": matrix_end,
+            "interstitial_gap_bytes": matrix_stride - matrix_size,
+            "matrices_in_data_bounds": matrices_in_bounds,
+            "all_matrix_words_finite_f32": finite_matrices,
+            "all_matrix_word_15_values_equal_one": w_values_are_one,
+            "interstitial_record_count": len(interstitial_last_words),
+            "interstitial_word_11_values": interstitial_last_words,
+            "interstitial_word_11_is_permutation_1_to_n_minus_1": interstitial_word_permutation,
+            "interpretation": (
+                "Candidate matrix/metadata layout only: 64-byte blocks of 16 finite "
+                "little-endian float32 values repeat at 112-byte stride after the "
+                "skeleton header; each matrix block has word 15 equal to 1.0, and "
+                "the last word in each 48-byte interstitial block forms a permutation "
+                "of 1..N-1 in these samples. Matrix coordinate convention, matrix "
+                "meaning, interstitial field semantics and parent-child hierarchy "
+                "are not established."
+            ),
+        }
     relocations = []
     for relsec in headers:
         if relsec["type"] not in (4,9): continue
@@ -207,7 +265,7 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
         symbol["next_named_symbol_delta"] = (
             next_value - symbol["value"] if next_value is not None else None
         )
-    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"data_symbol_count":len(data_symbols),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"data_symbols":data_symbols,"model_anchors":anchors,"bone_table":bone_table,"bone_entries":bone_entries,"skeleton_header":skeleton_header,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
+    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"data_symbol_count":len(data_symbols),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"data_symbols":data_symbols,"model_anchors":anchors,"bone_table":bone_table,"bone_entries":bone_entries,"skeleton_header":skeleton_header,"candidate_transform_table":candidate_transform_table,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
 
 def main() -> int:
     parser=argparse.ArgumentParser(description=__doc__)
