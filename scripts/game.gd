@@ -20,6 +20,9 @@ var native_core: Object = null
 var result_overlay: Control
 var result_label: Label
 var main_menu_overlay: Control
+var p2_local := false
+var p2_mode_button: Button
+var p2_title: Label
 
 func _ready() -> void:
     _setup_input()
@@ -42,7 +45,10 @@ func _process(delta: float) -> void:
     p1_flash = maxf(0.0, p1_flash - delta)
     p2_flash = maxf(0.0, p2_flash - delta)
     _move_player(delta)
-    _move_cpu(delta)
+    if p2_local:
+        _move_local_player2(delta)
+    else:
+        _move_cpu(delta)
     _face_each_other()
     _update_fighter_visual(p1, p1_flash)
     _update_fighter_visual(p2, p2_flash)
@@ -56,7 +62,14 @@ func _setup_input() -> void:
         "move_back": [KEY_S, KEY_DOWN],
         "attack": [KEY_J, KEY_SPACE],
         "heavy": [KEY_K, KEY_E],
-        "block": [KEY_L, KEY_SHIFT]
+        "block": [KEY_L, KEY_SHIFT],
+        "p2_left": [KEY_KP_4],
+        "p2_right": [KEY_KP_6],
+        "p2_forward": [KEY_KP_8],
+        "p2_back": [KEY_KP_5],
+        "p2_attack": [KEY_KP_1],
+        "p2_heavy": [KEY_KP_2],
+        "p2_block": [KEY_KP_3]
     }
     for action in keys:
         if not InputMap.has_action(action):
@@ -65,6 +78,34 @@ func _setup_input() -> void:
             var event := InputEventKey.new()
             event.physical_keycode = keycode
             InputMap.action_add_event(action, event)
+
+    _add_gamepad_axis("move_left", JOY_AXIS_LEFT_X, -1.0, 0)
+    _add_gamepad_axis("move_right", JOY_AXIS_LEFT_X, 1.0, 0)
+    _add_gamepad_axis("move_forward", JOY_AXIS_LEFT_Y, -1.0, 0)
+    _add_gamepad_axis("move_back", JOY_AXIS_LEFT_Y, 1.0, 0)
+    _add_gamepad_button("attack", JOY_BUTTON_A, 0)
+    _add_gamepad_button("heavy", JOY_BUTTON_X, 0)
+    _add_gamepad_button("block", JOY_BUTTON_LEFT_SHOULDER, 0)
+    _add_gamepad_axis("p2_left", JOY_AXIS_LEFT_X, -1.0, 1)
+    _add_gamepad_axis("p2_right", JOY_AXIS_LEFT_X, 1.0, 1)
+    _add_gamepad_axis("p2_forward", JOY_AXIS_LEFT_Y, -1.0, 1)
+    _add_gamepad_axis("p2_back", JOY_AXIS_LEFT_Y, 1.0, 1)
+    _add_gamepad_button("p2_attack", JOY_BUTTON_A, 1)
+    _add_gamepad_button("p2_heavy", JOY_BUTTON_X, 1)
+    _add_gamepad_button("p2_block", JOY_BUTTON_LEFT_SHOULDER, 1)
+
+func _add_gamepad_axis(action: String, axis: JoyAxis, value: float, device_id: int) -> void:
+    var event := InputEventJoypadMotion.new()
+    event.axis = axis
+    event.axis_value = value
+    event.device = device_id
+    InputMap.action_add_event(action, event)
+
+func _add_gamepad_button(action: String, button: JoyButton, device_id: int) -> void:
+    var event := InputEventJoypadButton.new()
+    event.button_index = button
+    event.device = device_id
+    InputMap.action_add_event(action, event)
 
 func _build_arena() -> void:
     var floor_mesh := MeshInstance3D.new()
@@ -148,7 +189,7 @@ func _make_fighter(label_text: String, color: Color, spawn: Vector3) -> Dictiona
     name_tag.position = Vector3(0, 2.45, 0)
     name_tag.font_size = 30
     root.add_child(name_tag)
-    return {"root": root, "base_color": color, "body": body, "left_arm": left_arm, "right_arm": right_arm}
+    return {"root": root, "base_color": color, "body": body, "left_arm": left_arm, "right_arm": right_arm, "name_tag": name_tag}
 
 func _add_capsule(parent: Node3D, pos: Vector3, radius: float, height: float, material: Material, rotation := Vector3.ZERO) -> MeshInstance3D:
     var mesh := MeshInstance3D.new()
@@ -188,6 +229,22 @@ func _move_player(delta: float) -> void:
         _attack(p1, p2, true)
     p1["root"].scale = Vector3(0.92, 0.92, 0.92) if Input.is_action_pressed("block") else Vector3.ONE
 
+func _move_local_player2(delta: float) -> void:
+    var direction := Vector2(
+        float(Input.is_action_pressed("p2_right")) - float(Input.is_action_pressed("p2_left")),
+        float(Input.is_action_pressed("p2_back")) - float(Input.is_action_pressed("p2_forward"))
+    )
+    if direction.length() > 1.0:
+        direction = direction.normalized()
+    p2["root"].position.x += direction.x * MOVE_SPEED * delta
+    p2["root"].position.z += direction.y * MOVE_SPEED * delta
+    _clamp_fighter(p2)
+    if Input.is_action_just_pressed("p2_attack"):
+        _attack(p2, p1, false)
+    if Input.is_action_just_pressed("p2_heavy"):
+        _attack(p2, p1, true)
+    p2["root"].scale = Vector3(0.92, 0.92, 0.92) if Input.is_action_pressed("p2_block") else Vector3.ONE
+
 func _move_cpu(delta: float) -> void:
     var offset: Vector3 = p1["root"].position - p2["root"].position
     var distance := offset.length()
@@ -221,7 +278,7 @@ func _attack(attacker: Dictionary, defender: Dictionary, heavy: bool) -> void:
     var reach := HEAVY_RANGE if heavy else ATTACK_RANGE
     var damage := 18.0 if heavy else 9.0
     var defender_health := p1_health if defender == p1 else p2_health
-    var blocking := defender == p1 and Input.is_action_pressed("block")
+    var blocking := (defender == p1 and Input.is_action_pressed("block")) or (defender == p2 and p2_local and Input.is_action_pressed("p2_block"))
     var resolution: Dictionary
     if native_core != null:
         resolution = native_core.call("resolve_attack", distance, reach, damage, defender_health, blocking)
@@ -252,7 +309,7 @@ func _attack(attacker: Dictionary, defender: Dictionary, heavy: bool) -> void:
         status_label.text = "HEAVY HIT" if heavy else "HIT"
         if p1_health <= 0.0 or p2_health <= 0.0:
             match_over = true
-            var result_text := "CPU WINS" if p1_health <= 0.0 else "PLAYER WINS"
+            var result_text := "PLAYER 2 WINS" if p1_health <= 0.0 and p2_local else "CPU WINS" if p1_health <= 0.0 else "PLAYER 1 WINS" if p2_local else "PLAYER WINS"
             status_label.text = "KNOCKOUT — " + result_text
             _show_result_screen(result_text)
     else:
@@ -307,10 +364,10 @@ func _build_hud() -> void:
     var right := VBoxContainer.new()
     right.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     row.add_child(right)
-    var right_title := Label.new()
-    right_title.text = "CPU"
+    p2_title = Label.new()
+    p2_title.text = "CPU"
     right_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-    right.add_child(right_title)
+    right.add_child(p2_title)
     p2_bar = ProgressBar.new()
     p2_bar.max_value = 100
     p2_bar.value = 100
