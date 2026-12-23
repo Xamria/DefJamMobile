@@ -61,6 +61,23 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertTrue(candidate["all_matrix_words_finite_f32"])
                         self.assertTrue(candidate["all_matrix_word_15_values_equal_one"])
                         self.assertTrue(candidate["interstitial_word_11_is_permutation_1_to_n_minus_1"])
+                        self.assertTrue(candidate["parent_index_candidates_in_range"])
+                        parent_map = {
+                            item["bone_symbol"]: item["parent_symbol_candidate"]
+                            for item in candidate["parent_index_candidate_entries"]
+                        }
+                        self.assertEqual(
+                            parent_map["__Bone:::root.L_hipbone_eff"],
+                            "__Bone:::root.L_hipbone",
+                        )
+                        self.assertEqual(
+                            parent_map["__Bone:::root.L_leg_eff"],
+                            "__Bone:::root.L_leg2",
+                        )
+                        self.assertEqual(
+                            parent_map["__Bone:::root.Blink"],
+                            "__Bone:::root.HeadBones",
+                        )
                     if model["entry_name"] == "V2CM_B1_01A.o":
                         self.assertEqual(report["bone_table"]["status"], "verified")
                         self.assertEqual(report["bone_table"]["record_count"], 13)
@@ -74,6 +91,15 @@ class EAModelBatchProbeTests(unittest.TestCase):
                         self.assertEqual(candidate["matrix_size_bytes"], 64)
                         self.assertEqual(candidate["interstitial_record_count"], 12)
                         self.assertTrue(candidate["interstitial_word_11_is_permutation_1_to_n_minus_1"])
+                        self.assertTrue(candidate["parent_index_candidates_in_range"])
+                        parent_map = {
+                            item["bone_symbol"]: item["parent_symbol_candidate"]
+                            for item in candidate["parent_index_candidate_entries"]
+                        }
+                        self.assertEqual(
+                            parent_map["__Bone:::root.Head"],
+                            "__Bone:::root.Chest",
+                        )
                     data_path = output / report["source"]["data_section_file"]
                     data = data_path.read_bytes()
                     self.assertEqual(len(data), report["source"]["data_section_size"])
