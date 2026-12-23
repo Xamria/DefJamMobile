@@ -386,8 +386,6 @@ def emit_batch(batch: Batch, scale, half, mesh: Mesh, line_list: bool = False):
             mesh.indices.extend((a, b, c))
         else:
             mesh.indices.extend((b, a, c))
-    if len(mesh.indices) > before:
-        mesh.draws += 1
 
 
 def decode_draw(obj: EaglObject, chain: int, inline: bool, scale, half, mesh: Mesh):
@@ -441,10 +439,12 @@ def decode_program(obj: EaglObject, start: int, scale, half, mesh: Mesh, known_p
             break
         if word == 0x04000002 and obj.ptr(at + 4) is not None:
             decode_draw(obj, obj.ptr(at + 4), False, scale, half, mesh)
+            mesh.draws += 1
             at += 8
             continue
         if word == 0x14000004 and ((obj.word(at + 4) >> 28) & 7) in (3, 4):
             decode_draw(obj, at + 4, True, scale, half, mesh)
+            mesh.draws += 1
             at += 20
             continue
         at += 4
@@ -460,6 +460,7 @@ def decode_model(obj: EaglObject, model_symbol: Symbol) -> tuple[Mesh, dict]:
         return mesh, {"geometry_pointer": geometry, "parts_found": 0}
     programs: set[int] = set()
     parts = 0
+    ordered_programs: list[int] = []
     for part_index in range(1, 512):
         entry = obj.ptr(geometry + part_index * 4)
         if entry is None:
@@ -478,11 +479,12 @@ def decode_model(obj: EaglObject, model_symbol: Symbol) -> tuple[Mesh, dict]:
                 break
             if program not in programs:
                 programs.add(program)
+                ordered_programs.append(program)
                 part_programs.append(program)
         if part_programs:
             parts += 1
-            for program in part_programs:
-                decode_program(obj, program, scale, half, mesh, programs)
+    for program in ordered_programs:
+        decode_program(obj, program, scale, half, mesh, programs)
     mesh.parts = parts
     return mesh, {
         "geometry_pointer": geometry,
