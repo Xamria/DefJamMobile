@@ -95,12 +95,43 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
         }
         for item in parsed["sections"]
     ]
-    symbol_names = [item["name"] for item in parsed["symbols"] if item["name"]]
+    named_symbols = [
+        {
+            "name": item["name"],
+            "value": item["value"],
+            "size": item["size"],
+            "section_index": item["section_index"],
+            "binding": item["info"] >> 4,
+            "type": item["info"] & 15,
+        }
+        for item in parsed["symbols"] if item["name"]
+    ]
+    symbol_names = [item["name"] for item in named_symbols]
     relocation_types: dict[str, int] = {}
+    relocation_sections: dict[str, dict[str, Any]] = {}
+    referenced_symbols: dict[str, int] = {}
     for item in parsed["relocations"]:
         key = str(item["type"])
         relocation_types[key] = relocation_types.get(key, 0) + 1
+        section = item["section"]
+        summary = relocation_sections.setdefault(
+            section, {"count": 0, "minimum_offset": None, "maximum_offset": None}
+        )
+        summary["count"] += 1
+        summary["minimum_offset"] = (
+            item["offset"] if summary["minimum_offset"] is None
+            else min(summary["minimum_offset"], item["offset"])
+        )
+        summary["maximum_offset"] = (
+            item["offset"] if summary["maximum_offset"] is None
+            else max(summary["maximum_offset"], item["offset"])
+        )
+        if item["symbol"]:
+            referenced_symbols[item["symbol"]] = referenced_symbols.get(item["symbol"], 0) + 1
 
+    animation_bank_symbols = [
+        item for item in named_symbols if item["name"].startswith("__AnimationBank:::")
+    ]
     markers = {}
     for marker in (b".data", b".shstrtab", b".strtab", b".symtab", b".rel.data", b"__Bone:::", b"__Skeleton:::"):
         markers[marker.decode("ascii")] = orl_decoded.count(marker)
@@ -129,8 +160,16 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             "named_symbol_prefixes": sorted({
                 name.split(":::", 1)[0] + ":::" for name in symbol_names if ":::" in name
             }),
+            "named_symbols": named_symbols,
+            "animation_bank_symbols": animation_bank_symbols,
             "sample_named_symbols": symbol_names[:32],
             "relocation_type_counts": relocation_types,
+            "relocation_sections": relocation_sections,
+            "most_referenced_symbols": sorted(
+                ({"name": name, "count": count} for name, count in referenced_symbols.items()),
+                key=lambda item: (-item["count"], item["name"]),
+            )[:32],
+            "sample_relocations": parsed["relocations"][:32],
             "interpretation": "Validated ELF assembled by concatenating the decoded ORD and ORL payloads in that order.",
         },
         "orl": {
