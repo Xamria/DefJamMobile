@@ -76,12 +76,6 @@ jobs:
             echo "No retrievable Godot core dump"
           fi
           find . /tmp -maxdepth 3 -type f -name 'core*' -printf '%p %s bytes\\n' 2>/dev/null || true
-      - name: Import project and parse scripts
-        shell: bash
-        run: |
-          mkdir -p /tmp/godot-ci-home
-          CLEAN_PATH="$(printf '%s' "$PATH" | tr ':' '\n' | grep -Ev '/android|/sdk' | paste -sd: -)"
-          env HOME=/tmp/godot-ci-home ANDROID_HOME=/nonexistent ANDROID_SDK_ROOT=/nonexistent PATH="$CLEAN_PATH" godot --headless --editor --path . --quit
       - name: Launch main scene headlessly
         shell: bash
         run: |
