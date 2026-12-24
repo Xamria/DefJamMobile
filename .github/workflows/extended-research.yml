@@ -1,0 +1,39 @@
+name: Extended resource research
+on:
+  push:
+    branches: [feature/resource-import-pipeline]
+    paths: ['.github/workflows/extended-research.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          sparse-checkout: |
+            tools
+            tests
+            game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+            game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV
+            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents
+            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Research all BLAZIN motion objects
+        run: |
+          d=game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents
+          python tools/ea_motion_batch_probe.py "$d/blazin.mnl" "$d" --output build/research/blazin.json
+      - name: Probe model skeletons and VIF across libraries
+        run: |
+          python tools/ea_model_batch_probe.py build/research/models game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --max-candidates 1000 --max-models 100
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: extended-research
+          path: build/research/
+          if-no-files-found: warn
