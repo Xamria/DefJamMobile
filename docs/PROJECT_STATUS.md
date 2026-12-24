@@ -44,7 +44,7 @@ This file is the persistent project status source of truth. Update it when a mil
 
 1. Complete Godot import and Android ARM64 build of the textured static fighter; inspect the APK artifact.
 2. Verify texture orientation/material mapping and in-game scale/ground placement.
-3. Decode the 13-bone V2CM skeleton and VIF skin weights; export a valid skinned model.
+3. Verify candidate TRS records, matrix ordering and parent hierarchy, then decode VIF skin weights and export a valid skinned model.
 4. Decode and validate real motion clips against that skeleton before enabling animation playback.
 5. Expand from the base fighter to character-specific models and arena assets.
 6. Improve combat behavior and only then broaden multiplayer.
