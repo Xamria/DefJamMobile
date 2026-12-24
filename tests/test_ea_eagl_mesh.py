@@ -20,8 +20,10 @@ class EaglMeshAuxAttributeTests(unittest.TestCase):
             count=3,
         )
         mesh = Mesh()
-        emit_batch(batch, (1.0, 1.0, 1.0), (0.0, 0.0, 0.0), mesh)
+        emit_batch(batch, (1.0, 1.0, 1.0), (0.0, 0.0, 0.0), mesh,
+                   blend_table=[(1, 0, 0, 0), (0.5, 0.5, 0, 0)])
         self.assertEqual(mesh.vu_matrix_offsets, [0, 7, 14])
+        self.assertEqual(mesh.candidate_blend_weights, [(1, 0, 0, 0), (0.5, 0.5, 0, 0), (0, 0, 0, 0)])
         self.assertEqual(mesh.normals, [(0.0, 0.0, 1.0)] * 3)
         self.assertEqual(len(mesh.positions), 3)
         self.assertEqual(len(mesh.indices), 3)
@@ -32,6 +34,7 @@ class EaglMeshAuxAttributeTests(unittest.TestCase):
             uvs=[(0.0, 0.0)] * 3,
             normals=[(0.0, 0.0, 1.0)] * 3,
             vu_matrix_offsets=[0, 7, 14],
+            candidate_blend_weights=[(1, 0, 0, 0), (0.5, 0.5, 0, 0), (0, 1, 0, 0)],
             indices=[0, 1, 2],
         )
         with tempfile.TemporaryDirectory() as temp:
@@ -48,6 +51,8 @@ class EaglMeshAuxAttributeTests(unittest.TestCase):
         self.assertEqual(accessor["count"], 3)
         self.assertEqual(accessor["type"], "SCALAR")
         attrs = document["meshes"][0]["primitives"][0]["attributes"]
+        blend_accessor = document["accessors"][attrs["_EA_CANDIDATE_BLEND_WEIGHTS"]]
+        self.assertEqual((blend_accessor["count"], blend_accessor["type"]), (3, "VEC4"))
         slot_accessor = document["accessors"][attrs["_EA_VU_MATRIX_SLOT"]]
         self.assertEqual(slot_accessor["componentType"], 5125)
         self.assertEqual(slot_accessor["count"], 3)
