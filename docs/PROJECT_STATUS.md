@@ -45,7 +45,13 @@ This file is the persistent project status source of truth. Update it when a mil
   exercises the glTF skin structure; it is not evidence of real-game skinning.
   `tests/test_ea_eagl_mesh.py` verifies the real V2CM candidate export has no
   unverified skin. The local full test suite passes 55 tests; the new probe
-  changes have not yet run in GitHub Actions.
+  changes pass locally on `9f2072e84cbb69d6835ed7cb3a80f881fecf6ed8`.
+  Resource workflow runs `51535867946` (push) and `51535874102`
+  (pull_request) ended `action_required` before any job ran, so no remote test
+  result or probe artifact is claimed for this commit. Reproducible report
+  outputs were generated locally under
+  `/tmp/defjam-skin-binding-9f2072e8/`; the workflow's corresponding artifact
+  path is `build/skin-binding/`.
 - `tools/ea_motion_channel_probe.py` exposes reproducible candidate monotonic
   u16 arrays and bank-directory descriptors for real BLAZIN clips. A real
   `N0607_A` probe found five arrays (75 keys at offset 426 and 32 keys at offsets
@@ -56,14 +62,10 @@ This file is the persistent project status source of truth. Update it when a mil
   candidate array shape. Channel meaning, keyframe semantics, timebase,
   interpolation and bone transforms remain unconfirmed; there is no original
   animation playback.
-- Latest previously verified CI head: `a07fbd0d712ed8e4c755191d047ecb6308e4d466`;
-  resource run `51508412218` and Android run `51508412230` succeeded. The
-  APK SHA-256 recorded from the downloaded artifact was
-  `9ad531ae6e0e18c389a6854e2897461b8a0d61945c209ab947f3cff4bd56b1ff`.
-- New implementation head: `d4846e8cad1b572661b4976ad76feca117386cb4`.
-  Push-triggered resource run `51525372805` and extended-research run
-  `51525372621` ended in `action_required` before jobs started; no new APK or
-  new CI success is claimed for this head.
+- Previous implementation head `d4846e8cad1b572661b4976ad76feca117386cb4`:
+  resource tests `51525372805` and extended research `51525372621` succeeded.
+  A subsequent resource test run `51525488965` succeeded on
+  `b9bf5a23ad9323aaa2efd46432971f4937316be3`.
 - Android validation/build run `51533861518` succeeded on commit
   `b9bf5a23ad9323aaa2efd46432971f4937316be3`. Its ARM64 debug APK artifact
   (`DefJamMobile-Android-ARM64-debug`, artifact ID `17747352747`) was downloaded
@@ -72,6 +74,10 @@ This file is the persistent project status source of truth. Update it when a mil
   This verifies the then-current static fighter Android build only; it does not
   contain the uncommitted skin-probe/exporter corrections or working skinning
   and animation.
+- Current implementation commit is
+  `9f2072e84cbb69d6835ed7cb3a80f881fecf6ed8`. Android workflow run
+  `51535909788` was manually dispatched for this commit and is still running;
+  no result or APK hash is yet claimed.
 - Do not claim animation playback or physical-device combat from current evidence.
 
 ### Not implemented yet
