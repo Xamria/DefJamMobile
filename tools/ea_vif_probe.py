@@ -252,6 +252,24 @@ def inspect_entry(archive: Path, entry_name: str, archive_entries=None, command_
                     except ImportError:
                         from ea_vif_command_trace import trace
                     draw["command_trace"] = trace(vif)
+                    try:
+                        from .ea_dma_provenance import trace_dma, locate
+                    except ImportError:
+                        from ea_dma_provenance import trace_dma, locate
+                    try:
+                        traced, spans = trace_dma(obj, chain, inline)
+                        draw["dma_provenance"] = {
+                            "matches_existing_stream": traced == vif,
+                            "spans": [vars(span) for span in spans],
+                            "command_sources": [
+                                {"stream_offset": row["offset"],
+                                 "source_and_tag": locate(spans, row["offset"])}
+                                for row in parse_vif(vif)
+                            ] if traced == vif else [],
+                        }
+                    except ValueError as exc:
+                        draw["dma_provenance"] = {"error": str(exc)}
+
                 draws.append(draw)
         model_record = {"name": model.name, "program_count": len(programs), "draws": draws}
         model_record["vertex_aux_summary"] = summarize_vertex_aux(model_record)
