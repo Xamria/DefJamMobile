@@ -79,3 +79,59 @@ def infer_hierarchy(data, start, count, tolerance=1e-3):
     return {"status": "candidate_verified_by_matrix_relation",
             "root_matrix_index": 0, "parents_by_bone_index": [parents[i] for i in range(count)],
             "matches": matches, "interpretation": "Candidate hierarchy inferred from matrix relation; not yet validated against skin palette or animation."}
+
+def inverse(a):
+    """Invert a finite 4x4 matrix with pivoting."""
+    rows = [list(a[i]) + [float(i == j) for j in range(4)] for i in range(4)]
+    for i in range(4):
+        pivot = max(range(i, 4), key=lambda j: abs(rows[j][i]))
+        if abs(rows[pivot][i]) < 1e-12:
+            raise ValueError("singular matrix")
+        rows[i], rows[pivot] = rows[pivot], rows[i]
+        scale = rows[i][i]
+        rows[i] = [x / scale for x in rows[i]]
+        for j in range(4):
+            if j != i:
+                scale = rows[j][i]
+                rows[j] = [x - scale*y for x,y in zip(rows[j], rows[i])]
+    return [row[4:] for row in rows]
+
+
+def candidate_rest_pose(data, start, count, hierarchy):
+    """Return row-vector rest transforms in bone ordinal order, not skin weights."""
+    if hierarchy.get("status") != "candidate_verified_by_matrix_relation":
+        return {"status": "hierarchy_unavailable"}
+    if count < 1 or start < 0 or start+(count-1)*112+64 > len(data):
+        return {"status": "invalid_bounds"}
+    parents = hierarchy["parents_by_bone_index"]
+    if len(parents) != count:
+        return {"status": "invalid_hierarchy"}
+    matrices = {}
+    local = {}
+    try:
+        for k in range(count):
+            idx = 0 if k == 0 else struct.unpack_from("<I", data, start+(k-1)*112+108)[0]
+            if idx in matrices or idx >= count:
+                return {"status": "invalid_indices"}
+            v = struct.unpack_from("<16f", data, start+k*112)
+            if not all(math.isfinite(x) for x in v):
+                return {"status": "invalid_matrix"}
+            matrices[idx] = [list(v[i:i+4]) for i in range(0,16,4)]
+            if k:
+                local[idx] = local_matrix(struct.unpack_from("<12I", data, start+(k-1)*112+64))
+        global_rest = {i: inverse(matrices[i]) for i in range(count)}
+        local[0] = global_rest[0]
+        errors = []
+        for i in range(1,count):
+            p = parents[i]
+            if p is None or not 0 <= p < count:
+                return {"status": "invalid_hierarchy"}
+            reconstructed = mul(local[i], global_rest[p])
+            errors.append(max(abs(reconstructed[a][b]-global_rest[i][a][b])
+                              for a in range(4) for b in range(4)))
+    except (ValueError, struct.error):
+        return {"status": "invalid_matrix"}
+    return {"status": "candidate_rest_pose", "convention": "source row vectors; no axis or unit conversion",
+            "max_global_reconstruction_error": max(errors, default=0),
+            "bones": [{"index": i, "parent": parents[i], "local": local[i],
+                       "global": global_rest[i], "inverse_bind": matrices[i]} for i in range(count)]}
