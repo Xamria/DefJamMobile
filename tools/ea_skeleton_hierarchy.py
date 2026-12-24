@@ -50,18 +50,24 @@ def infer_hierarchy(data, start, count, tolerance=1e-3):
         return {"status": "invalid_indices"}
     parents = {0: None}
     matches = []
+    unresolved = []
     for k in range(1,count):
         expected = mul(matrices[k], locals_[k])
         errors = sorted((math.sqrt(sum((expected[a][b]-matrices[j][a][b])**2
                                       for a in range(4) for b in range(4))), j)
                         for j in range(count) if j != k)
-        if errors[0][0] > tolerance or (len(errors)>1 and errors[1][0] <= tolerance):
-            return {"status": "ambiguous_or_unmatched", "matrix_index": k,
-                    "best_error": errors[0][0]}
+        viable = [(error, j) for error, j in errors if error <= tolerance]
+        if len(viable) != 1:
+            unresolved.append({"bone_index": indices[k], "matrix_index": k,
+                               "best_error": errors[0][0],
+                               "candidate_parent_indices": [indices[j] for _, j in viable]})
+            continue
         error, j = errors[0]
         parents[indices[k]] = indices[j]
         matches.append({"bone_index": indices[k], "parent_index": indices[j],
                         "matrix_index": k, "error": error})
+    if unresolved:
+        return {"status": "partial_ambiguous", "matches": matches, "unresolved": unresolved}
     for i in range(count):
         seen = set()
         p = i
