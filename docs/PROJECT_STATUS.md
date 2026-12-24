@@ -71,13 +71,15 @@ This file is the persistent project status source of truth. Update it when a mil
   (`DefJamMobile-Android-ARM64-debug`, artifact ID `17747352747`) was downloaded
   and SHA-256 verified as
   `55da7ace8101fe64f166b327a6552da9f593a8583774e7431ec0b84ac46e35a0`.
-  This verifies the then-current static fighter Android build only; it does not
-  contain the uncommitted skin-probe/exporter corrections or working skinning
-  and animation.
-- Current implementation commit is
-  `9f2072e84cbb69d6835ed7cb3a80f881fecf6ed8`. Android workflow run
-  `51535909788` was manually dispatched for this commit and is still running;
-  no result or APK hash is yet claimed.
+  This verifies that commit's static fighter Android build only.
+- Current implementation commit
+  `9f2072e84cbb69d6835ed7cb3a80f881fecf6ed8` passed Godot validation and the
+  ARM64 build in workflow run `51535909788`. APK artifact
+  `DefJamMobile-Android-ARM64-debug` (artifact ID `17747751912`) was downloaded;
+  SHA-256 is
+  `1c49eabe0720ce0651cac78ce00ea01b777d6ebd09314bc59cd533d3f984421e`.
+  It still packages the static assembled fighter, not verified skinning or
+  original animation. The physical-device combat test remains unperformed.
 - Do not claim animation playback or physical-device combat from current evidence.
 
 ### Not implemented yet
