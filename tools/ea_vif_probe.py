@@ -180,7 +180,7 @@ def summarize_candidate_blend_tables(model: dict) -> list[dict]:
     return results
 
 
-def inspect_entry(archive: Path, entry_name: str, archive_entries=None) -> dict:
+def inspect_entry(archive: Path, entry_name: str, archive_entries=None, command_trace=False) -> dict:
     entries = archive_entries if archive_entries is not None else read_archive_index(archive)[1]
     matches = [entry for entry in entries if entry.name.lower() == entry_name.lower()]
     if len(matches) != 1:
@@ -244,8 +244,15 @@ def inspect_entry(archive: Path, entry_name: str, archive_entries=None) -> dict:
                 if chain is None:
                     continue
                 vif = flatten_dma(obj, chain, inline)
-                draws.append({"program_offset": program, "dma_offset": chain,
-                              "inline": inline, "unpacks": summarize_vif(vif)})
+                draw = {"program_offset": program, "dma_offset": chain,
+                        "inline": inline, "unpacks": summarize_vif(vif)}
+                if command_trace:
+                    try:
+                        from .ea_vif_command_trace import trace
+                    except ImportError:
+                        from ea_vif_command_trace import trace
+                    draw["command_trace"] = trace(vif)
+                draws.append(draw)
         model_record = {"name": model.name, "program_count": len(programs), "draws": draws}
         model_record["vertex_aux_summary"] = summarize_vertex_aux(model_record)
         model_record["candidate_blend_tables"] = summarize_candidate_blend_tables(model_record)
@@ -258,11 +265,12 @@ def main() -> int:
     parser.add_argument("--archive", type=Path, required=True)
     parser.add_argument("--entry", default="V2CP_120_0001_C.o")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--command-trace", action="store_true")
     args = parser.parse_args()
     try:
         if not args.archive.is_file():
             raise FileNotFoundError(args.archive)
-        result = inspect_entry(args.archive, args.entry)
+        result = inspect_entry(args.archive, args.entry, command_trace=args.command_trace)
         if args.output.exists():
             raise FileExistsError(f"Refusing to overwrite {args.output}")
         args.output.parent.mkdir(parents=True, exist_ok=True)
