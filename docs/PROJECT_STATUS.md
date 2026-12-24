@@ -145,6 +145,20 @@ This file is the persistent project status source of truth. Update it when a mil
 
 - Added `tools/ea_vif_context_compare.py` to compare candidate rows across draw contexts. On the four real reports, equal numeric slots have different candidate rows in 24/30 (B1_01A), 24/29 (M1_01A), 25/30 (B1_07A), and 25/30 (V2CP) cases, rounding rows to 4 decimal places. First-three-component sum error is at most 0.0000152. This rules out treating the numeric slot alone as a globally unique row of weights; it does not identify bone IDs or prove the rows are weights. Reproduce by extracting the artifact and running `python tools/ea_vif_context_compare.py <reports...>`. The script was run against the downloaded reports; no new Android build or skinning claim.
 
+### Temporal ordering caveat (supersedes earlier bounded-row interpretation)
+
+An additional audit of artifact 17766440494 found that the batch-only table
+selection can choose a table uploaded *after* the auxiliary command in the
+same batch. In V2CP_120_0001_C, 271 of 933 auxiliary records have no preceding
+candidate table within the same draw, and 171 more select a different table
+when ordered by (batch_index, stream_offset). All three V2CM samples have zero
+such records. These are static command-order observations, not proof of VU
+memory contents or absence of a prior upload across draws. The earlier
+V2CP row/weight conclusions must not be treated as verified. Investigate
+cross-draw state and VIF execution semantics before changing exporter binding.
+Reproduce with `tools/ea_vif_temporal_audit.py` on the four artifact JSONs.
+The script and synthetic tests are committed; no new CI result is claimed.
+
 ## Not implemented yet
 
 - Confirmed VIF slot-to-bone IDs, correct real-data skin weights, rest/deformed
