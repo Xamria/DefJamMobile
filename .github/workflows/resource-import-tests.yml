@@ -132,6 +132,17 @@ jobs:
           name: defjam-skin-binding-probes
           path: build/skin-binding/
           if-no-files-found: error
+      - name: Resolve candidate VIF table rows on four real models
+        run: |
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_B1_01A.o --output build/vif-slot-candidates/V2CM_B1_01A.json
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_B1_07A.o --output build/vif-slot-candidates/V2CM_B1_07A.json
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_M1_01A.o --output build/vif-slot-candidates/V2CM_M1_01A.json
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/vif-slot-candidates/V2CP_120_0001_C.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-vif-slot-candidate-references
+          path: build/vif-slot-candidates/
+          if-no-files-found: error
       - name: Assemble the first complete native Def Jam fighter body
         run: >-
           python tools/ea_eagl_assemble.py

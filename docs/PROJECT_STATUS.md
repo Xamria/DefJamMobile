@@ -38,6 +38,33 @@ This file is the persistent project status source of truth. Update it when a mil
   The 13-bone V2CM hierarchy has fewer bones than palette slots; the 94-bone
   V2CP hierarchy remains `partial_ambiguous`. None of these samples exposes
   confirmed joint IDs, so slot-to-bone binding and deformation are unresolved.
+- A separate structural check in `tools/ea_vif_probe.py` now resolves each
+  V4-32 UNPACK at VU address `0x7c` to the latest applicable V4-32 UNPACK at
+  address `0x04`, per VIF kick batch. On the four real models above, all 473,
+  487, 490 and 933 auxiliary records respectively have a fourth component
+  divisible by 7 and resolve to an in-bounds row of that candidate table.
+  `tests/test_ea_vif_probe.py::test_candidate_table_persists_across_batches_and_is_replaced`
+  verifies batch persistence/replacement, and
+  `test_real_models_have_bounded_vif_table_references` repeats the relation on
+  the original archives. The output retains each source VIF stream/payload
+  byte offset, raw qword offset, derived row, and row values. This confirms an
+  offset-to-table-row relationship only; it does **not** establish that the
+  table contains skin weights, that its rows are bone matrices, or which bones
+  any row denotes. The workflow now emits four detailed reports in the
+  `defjam-vif-slot-candidate-references` artifact; that artifact is awaiting a
+  run for the current changes.
+- Runtime cross-reference work on
+  `game_data/Def.Jam.Fight.for.NY_PS2/NORG_ENG.00` (SHA-256
+  `94699df30afb3a775ce1f51421d07f3b7e5f39110672121e38f1267a53d2b02d`)
+  found code references to `CAnimationBank::_InitData.m_pDynamicLoader`,
+  animation-bank null/missing-data errors, animation-zero-length errors and a
+  `CSkeleton ERROR : already initialized` label. The routine referencing the
+  skeleton error has three allocation paths sized as `count * 12 * 4` bytes
+  (48 bytes per element); this is a transform-storage candidate, not proof of
+  matrix meaning, bone ordering or a connection to VIF slots. `NORG_ENG.00` is
+  stripped, and its relation to the boot executable and the meaning of its
+  serializer/helper calls remain unresolved. No motion decoder or playback
+  semantics are claimed from these references.
 - The exporter was corrected: candidate hierarchy nodes and raw VIF
   matrix-slot/weight attributes may be exported, but real models do **not**
   receive glTF `skins`, `JOINTS_0` or `WEIGHTS_0` unless explicit validated

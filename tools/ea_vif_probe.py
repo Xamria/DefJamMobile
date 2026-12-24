@@ -45,7 +45,6 @@ def summarize_vif(vif: bytes) -> list[dict]:
             "vu_address": command["address"],
             "unsigned": command["unsigned"],
             "tops": command["tops"],
-            "tops": command["tops"],
             "payload_size": len(payload),
             "payload_sha256": hashlib.sha256(payload).hexdigest(),
             "payload_prefix_hex": payload[:32].hex(),
@@ -90,34 +89,93 @@ def summarize_vertex_aux(model: dict) -> dict:
 
 
 def summarize_candidate_blend_tables(model: dict) -> list[dict]:
-    """Compare pre-kick V4-32 uploads to per-vertex offsets, without assigning bones."""
+    """Resolve per-batch auxiliary offsets to candidate V4-32 table rows."""
     results = []
     for draw_index, draw in enumerate(model.get("draws", [])):
         rows = draw.get("unpacks", [])
         tables = [r for r in rows if r.get("format") == 0x0c
                   and r.get("vu_address") == 4 and not r.get("tops", False)]
         aux = [r for r in rows if r.get("format") == 0x0c and r.get("vu_address") == 0x7c]
-        for table in tables:
-            payload = bytes.fromhex(table.get("payload_hex", ""))
-            count = table.get("count", 0)
-            weights = [struct.unpack_from("<4f", payload, i*16)
-                       for i in range(min(count, len(payload)//16))]
-            offsets = []
-            for row in aux:
-                raw = bytes.fromhex(row.get("payload_hex", ""))
-                offsets.extend(struct.unpack_from("<I", raw, i*16+12)[0]
-                               for i in range(min(row.get("count", 0), len(raw)//16)))
-            aligned = bool(offsets) and all(x % 7 == 0 for x in offsets)
-            slots = [x//7 for x in offsets] if aligned else []
+        table_events = sorted(
+            tables,
+            key=lambda row: (row.get("batch_index", 0), row.get("stream_offset", 0)),
+        )
+        aux_by_batch: dict[int, list[dict]] = {}
+        for row in aux:
+            aux_by_batch.setdefault(row.get("batch_index", 0), []).append(row)
+
+        for batch_index, aux_rows in sorted(aux_by_batch.items()):
+            applicable = [
+                row for row in table_events
+                if row.get("batch_index", 0) <= batch_index
+            ]
+            table = applicable[-1] if applicable else None
+            table_payload = bytes.fromhex(table.get("payload_hex", "")) if table else b""
+            table_count = min(
+                table.get("count", 0), len(table_payload) // 16
+            ) if table else 0
+            candidate_rows = [
+                list(struct.unpack_from("<4f", table_payload, index * 16))
+                for index in range(table_count)
+            ]
+            references = []
+            for aux_row in sorted(
+                aux_rows,
+                key=lambda row: row.get("stream_offset", 0),
+            ):
+                payload = bytes.fromhex(aux_row.get("payload_hex", ""))
+                count = min(aux_row.get("count", 0), len(payload) // 16)
+                for vertex_index in range(count):
+                    offset = struct.unpack_from("<I", payload, vertex_index * 16 + 12)[0]
+                    aligned = offset % 7 == 0
+                    slot = offset // 7 if aligned else None
+                    table_index = (
+                        slot if slot is not None and slot < table_count else None
+                    )
+                    references.append({
+                        "vertex_aux_stream_offset": aux_row.get("stream_offset"),
+                        "vertex_aux_payload_offset": (
+                            aux_row.get("stream_offset", 0) + 4 + vertex_index * 16 + 12
+                        ),
+                        "vertex_index_in_command": vertex_index,
+                        "matrix_offset_qwords": offset,
+                        "matrix_offset_stride_qwords": 7,
+                        "candidate_slot": slot,
+                        "candidate_table_row": table_index,
+                        "candidate_table_values": (
+                            candidate_rows[table_index] if table_index is not None else None
+                        ),
+                    })
+            aligned = bool(references) and all(
+                row["candidate_slot"] is not None for row in references
+            )
+            bounded = bool(references) and all(
+                row["candidate_table_row"] is not None for row in references
+            )
+            slots = [
+                row["candidate_slot"] for row in references
+                if row["candidate_slot"] is not None
+            ]
             results.append({
-                "draw_index": draw_index, "table_count": count,
-                "decoded_table_count": len(weights), "aux_count": len(offsets),
+                "draw_index": draw_index,
+                "batch_index": batch_index,
+                "table_stream_offset": table.get("stream_offset") if table else None,
+                "table_batch_index": table.get("batch_index", 0) if table else None,
+                "table_count": table_count,
+                "decoded_table_count": len(candidate_rows),
+                "aux_count": len(references),
                 "all_offsets_aligned": aligned,
-                "all_slots_in_table": bool(slots) and all(x < len(weights) for x in slots),
+                "all_slots_in_table": bounded,
                 "slot_min": min(slots) if slots else None,
                 "slot_max": max(slots) if slots else None,
-                "candidate_weights": [list(w) for w in weights],
-                "interpretation": "Candidate blend table only; bone indices and microcode semantics unverified."
+                "candidate_table_rows": candidate_rows,
+                "vertex_references": references,
+                "interpretation": (
+                    "The 7-qword auxiliary offset indexes a bounded row in the "
+                    "latest applicable V4-32 table in these streams. The table's "
+                    "role as skin weights and all bone/joint identities remain "
+                    "unverified."
+                ),
             })
     return results
 
