@@ -173,6 +173,18 @@ confirmed by this observation. Next capture all VIF commands and DMA
 provenance, including omitted external references, and inspect the
 microcode/initialization path before interpreting VU memory.
 
+### VIF command trace tooling
+
+Added `tools/ea_vif_command_trace.py` to inventory all commands returned by
+the existing VIF parser, including non-UNPACK commands and kicks, with
+offsets and payload fingerprints. Added synthetic tests in
+`tests/test_ea_vif_command_trace.py`. This is a flattened-stream tool, not
+a DMA provenance tracer or VU emulator; it inherits the existing parser's
+limitations (including cycle/mask handling). It has not yet been run on
+real streams or verified by CI. The earlier candidate-table observations
+remain unconfirmed. Next: integrate trace with real DMA extraction, retain
+external references and execution ordering, then examine microcode.
+
 ## Not implemented yet
 
 - Confirmed VIF slot-to-bone IDs, correct real-data skin weights, rest/deformed
