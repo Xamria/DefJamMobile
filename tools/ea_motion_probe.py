@@ -11,9 +11,11 @@ from pathlib import Path
 from typing import Any
 
 try:
+    from .ea_motion_directory import bank_directory
     from .ea_model_inspect import ModelFormatError, parse_elf_object
     from .shps_extract import ShpsFormatError, decode_refpack
 except ImportError:
+    from ea_motion_directory import bank_directory
     from ea_model_inspect import ModelFormatError, parse_elf_object
     from shps_extract import ShpsFormatError, decode_refpack
 
@@ -318,6 +320,7 @@ def probe_motion_pair(mnl_path: Path, ord_path: Path, orl_path: Path) -> dict[st
             }),
             "named_symbols": named_symbols,
             "animation_bank_symbols": animation_bank_symbols,
+            "animation_bank_directory": bank_directory(data_bytes, animation_bank_symbols, parsed["relocations"]),
             "animation_bank_data_windows": animation_bank_windows,
             "sample_named_symbols": symbol_names[:32],
             "relocation_type_counts": relocation_types,
