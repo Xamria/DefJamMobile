@@ -56,6 +56,10 @@ def read_glb(path: Path) -> Mesh:
     uvs = read_accessor(attrs["TEXCOORD_0"], 2, "f") if "TEXCOORD_0" in attrs else []
     vu_matrix_offsets = ([row[0] for row in read_accessor(attrs["_EA_VU_MATRIX_OFFSET"], 1, "I")]
                          if "_EA_VU_MATRIX_OFFSET" in attrs else [0xffffffff] * len(positions))
+    blend_weights = (read_accessor(attrs["_EA_CANDIDATE_BLEND_WEIGHTS"], 4, "f")
+                     if "_EA_CANDIDATE_BLEND_WEIGHTS" in attrs else [(0.0, 0.0, 0.0, 0.0)] * len(positions))
+    if len(blend_weights) != len(positions):
+        raise ValueError(f"Blend attribute count mismatch in {path}")
     index_accessor = document["accessors"][primitive["indices"]]
     index_view = document["bufferViews"][index_accessor["bufferView"]]
     start = index_view.get("byteOffset", 0) + index_accessor.get("byteOffset", 0)
@@ -68,7 +72,7 @@ def read_glb(path: Path) -> Mesh:
         raise ValueError(f"Vertex attribute counts do not match in {path}")
     if any(i >= len(positions) for i in indices):
         raise ValueError(f"Index outside vertex buffer in {path}")
-    return Mesh(positions=positions, normals=normals, uvs=uvs, vu_matrix_offsets=vu_matrix_offsets, indices=indices, draws=1, parts=1)
+    return Mesh(positions=positions, normals=normals, uvs=uvs, vu_matrix_offsets=vu_matrix_offsets, candidate_blend_weights=blend_weights, indices=indices, draws=1, parts=1)
 
 
 def main() -> int:
@@ -86,6 +90,7 @@ def main() -> int:
         combined.normals.extend(component.normals)
         combined.uvs.extend(component.uvs)
         combined.vu_matrix_offsets.extend(component.vu_matrix_offsets)
+        combined.candidate_blend_weights.extend(component.candidate_blend_weights)
         combined.colors.extend([(1.0, 1.0, 1.0, 1.0)] * len(component.positions))
         combined.indices.extend(base + i for i in component.indices)
         combined.draws += component.draws
