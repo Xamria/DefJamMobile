@@ -62,6 +62,10 @@ class EAModelProbeTests(unittest.TestCase):
             self.assertEqual(trs["status"],"candidate_only")
             self.assertTrue(trs["finite"])
             self.assertTrue(trs["unit_quaternions"])
+            hierarchy=report["candidate_hierarchy"]
+            self.assertEqual(hierarchy["status"],"candidate_verified_by_matrix_relation")
+            self.assertEqual(hierarchy["parents_by_bone_index"],[None,0,1,0,0,4,0,0,7,7,9,7,11])
+            self.assertLess(max(m["error"] for m in hierarchy["matches"]),1e-3)
             self.assertTrue(trs["indices_permute_nonroot_bones"])
             self.assertEqual([e["candidate_index"] for e in trs["entries"]],list(range(1,13)))
             self.assertEqual(report["summary"]["relocation_count"],len(report["relocations"]))
