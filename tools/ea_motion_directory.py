@@ -36,7 +36,13 @@ def bank_directory(data, symbols, relocations):
                 if end < 0:
                     raise ValueError("unterminated name")
                 label = data[name:end].decode("ascii")
-                records.append({"name": label, "data_offset": entry, "name_offset": name})
+                if entry + 20 > len(data):
+                    raise ValueError("entry descriptor outside data")
+                descriptor = [word(entry + j*4) for j in range(5)]
+                references = [{"word_index": j, "target_offset": pointer(entry+j*4)}
+                              for j in range(5) if entry+j*4 in reloc]
+                records.append({"name": label, "data_offset": entry, "name_offset": name,
+                                "descriptor_words": descriptor, "descriptor_references": references})
             result.append({"symbol": sym["name"], "status": "relocation_backed_directory",
                            "header_words": header, "entries": records})
         except (ValueError, UnicodeDecodeError) as exc:
