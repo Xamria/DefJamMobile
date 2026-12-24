@@ -88,6 +88,39 @@ def summarize_vertex_aux(model: dict) -> dict:
     }
 
 
+def summarize_candidate_blend_tables(model: dict) -> list[dict]:
+    """Compare pre-kick V4-32 uploads to per-vertex offsets, without assigning bones."""
+    results = []
+    for draw_index, draw in enumerate(model.get("draws", [])):
+        rows = draw.get("unpacks", [])
+        tables = [r for r in rows if r.get("format") == 0x0c
+                  and r.get("vu_address") == 4 and not r.get("tops", False)]
+        aux = [r for r in rows if r.get("format") == 0x0c and r.get("vu_address") == 0x7c]
+        for table in tables:
+            payload = bytes.fromhex(table.get("payload_hex", ""))
+            count = table.get("count", 0)
+            weights = [struct.unpack_from("<4f", payload, i*16)
+                       for i in range(min(count, len(payload)//16))]
+            offsets = []
+            for row in aux:
+                raw = bytes.fromhex(row.get("payload_hex", ""))
+                offsets.extend(struct.unpack_from("<I", raw, i*16+12)[0]
+                               for i in range(min(row.get("count", 0), len(raw)//16)))
+            aligned = bool(offsets) and all(x % 7 == 0 for x in offsets)
+            slots = [x//7 for x in offsets] if aligned else []
+            results.append({
+                "draw_index": draw_index, "table_count": count,
+                "decoded_table_count": len(weights), "aux_count": len(offsets),
+                "all_offsets_aligned": aligned,
+                "all_slots_in_table": bool(slots) and all(x < len(weights) for x in slots),
+                "slot_min": min(slots) if slots else None,
+                "slot_max": max(slots) if slots else None,
+                "candidate_weights": [list(w) for w in weights],
+                "interpretation": "Candidate blend table only; bone indices and microcode semantics unverified."
+            })
+    return results
+
+
 def inspect_entry(archive: Path, entry_name: str, archive_entries=None) -> dict:
     entries = archive_entries if archive_entries is not None else read_archive_index(archive)[1]
     matches = [entry for entry in entries if entry.name.lower() == entry_name.lower()]
@@ -156,6 +189,7 @@ def inspect_entry(archive: Path, entry_name: str, archive_entries=None) -> dict:
                               "inline": inline, "unpacks": summarize_vif(vif)})
         model_record = {"name": model.name, "program_count": len(programs), "draws": draws}
         model_record["vertex_aux_summary"] = summarize_vertex_aux(model_record)
+        model_record["candidate_blend_tables"] = summarize_candidate_blend_tables(model_record)
         models.append(model_record)
     return {"schema": 1, "archive": archive.name, "entry": entry.name, "models": models}
 
