@@ -45,6 +45,7 @@ def summarize_vif(vif: bytes) -> list[dict]:
             "vu_address": command["address"],
             "unsigned": command["unsigned"],
             "tops": command["tops"],
+            "tops": command["tops"],
             "payload_size": len(payload),
             "payload_sha256": hashlib.sha256(payload).hexdigest(),
             "payload_prefix_hex": payload[:32].hex(),
