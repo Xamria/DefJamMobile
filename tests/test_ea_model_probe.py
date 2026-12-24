@@ -58,5 +58,11 @@ class EAModelProbeTests(unittest.TestCase):
             self.assertTrue(report["bone_table"]["skeleton_count_matches_bone_records"])
             self.assertEqual(report["bone_table"]["relocations_inside_bone_records"],0)
             self.assertEqual(report["bone_table"]["relocations_inside_skeleton_header_64_bytes"],0)
+            trs=report["candidate_trs"]
+            self.assertEqual(trs["status"],"candidate_only")
+            self.assertTrue(trs["finite"])
+            self.assertTrue(trs["unit_quaternions"])
+            self.assertTrue(trs["indices_permute_nonroot_bones"])
+            self.assertEqual([e["candidate_index"] for e in trs["entries"]],list(range(1,13)))
             self.assertEqual(report["summary"]["relocation_count"],len(report["relocations"]))
 if __name__=="__main__": unittest.main()
