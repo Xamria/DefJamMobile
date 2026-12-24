@@ -15,6 +15,7 @@ class TexturedAssemblyMetadataTests(unittest.TestCase):
             normals=[(0.0, 0.0, 1.0)] * 3,
             uvs=[(0.0, 0.0)] * 3,
             vu_matrix_offsets=[0, 7, 203],
+            candidate_blend_weights=[(1, 0, 0, 0), (0.5, 0.5, 0, 0), (0.25, 0.75, 0, 0)],
             indices=[0, 1, 2],
         )
         with tempfile.TemporaryDirectory() as temp:
@@ -37,6 +38,11 @@ class TexturedAssemblyMetadataTests(unittest.TestCase):
             accessor = document["accessors"][attrs[name]]
             view = document["bufferViews"][accessor["bufferView"]]
             return struct.unpack_from("<" + "I" * accessor["count"], binary, view.get("byteOffset", 0))
+        blend = document["accessors"][attrs["_EA_CANDIDATE_BLEND_WEIGHTS"]]
+        self.assertEqual((blend["type"], blend["count"]), ("VEC4", 3))
+        view = document["bufferViews"][blend["bufferView"]]
+        self.assertEqual(struct.unpack_from("<12f", binary, view.get("byteOffset", 0)),
+                         (1, 0, 0, 0, 0.5, 0.5, 0, 0, 0.25, 0.75, 0, 0))
         self.assertEqual(read_uints("_EA_VU_MATRIX_OFFSET"), (0, 7, 203))
         self.assertEqual(read_uints("_EA_VU_MATRIX_SLOT"), (0, 1, 29))
 
