@@ -48,6 +48,10 @@ This file is the persistent project status source of truth. Update it when a mil
 - Latest previously verified CI head: `a07fbd0d712ed8e4c755191d047ecb6308e4d466`;
   resource run `51508412218` and Android run `51508412230` succeeded. The
   previous APK SHA-256 was `9ad531ae6e0e18c389a6854e2897461b8a0d61945c209ab947f3cff4bd5d8cf6`.
+- New implementation head: `d4846e8cad1b572661b4976ad76feca117386cb4`.
+  Push-triggered resource run `51525372805` and extended-research run
+  `51525372621` ended in `action_required` before jobs started; no new APK or
+  new CI success is claimed for this head.
 - Do not claim animation playback or physical-device combat from current evidence.
 
 ### Not implemented yet
