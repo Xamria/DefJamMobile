@@ -9,6 +9,11 @@ try:
 except ImportError:
     from ea_model_inspect import ModelFormatError, parse_elf_object
 
+try:
+    from .ea_skeleton_hierarchy import infer_hierarchy
+except ImportError:
+    from ea_skeleton_hierarchy import infer_hierarchy
+
 def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
     parsed = parse_elf_object(data)
     shoff = struct.unpack_from("<I", data, 32)[0]
@@ -246,6 +251,9 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
             "entries": sorted(entries, key=lambda e: e["candidate_index"]),
             "interpretation": "Possible TRS records indexed by final word; coordinate space, quaternion convention, root transform and parent hierarchy remain unverified.",
         }
+    hierarchy = {"status": "not_available"}
+    if candidate_transform_table.get("status") == "repeatable_candidate_pattern":
+        hierarchy = infer_hierarchy(data_payload, candidate_transform_table["matrix_start_offset"], candidate_transform_table["matrix_count"])
     relocations = []
     for relsec in headers:
         if relsec["type"] not in (4,9): continue
@@ -331,7 +339,7 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
         symbol["next_named_symbol_delta"] = (
             next_value - symbol["value"] if next_value is not None else None
         )
-    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"data_symbol_count":len(data_symbols),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"data_symbols":data_symbols,"model_anchors":anchors,"bone_table":bone_table,"bone_entries":bone_entries,"skeleton_header":skeleton_header,"candidate_transform_table":candidate_transform_table,"candidate_trs":candidate_trs,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
+    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"data_symbol_count":len(data_symbols),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"data_symbols":data_symbols,"model_anchors":anchors,"bone_table":bone_table,"bone_entries":bone_entries,"skeleton_header":skeleton_header,"candidate_transform_table":candidate_transform_table,"candidate_trs":candidate_trs,"candidate_hierarchy":hierarchy,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
 
 def main() -> int:
     parser=argparse.ArgumentParser(description=__doc__)
