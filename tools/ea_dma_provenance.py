@@ -30,7 +30,7 @@ def trace_dma(obj, start, inline=False, variant=0, limit=100000):
         if not n:
             return
         if src < 0 or src + n > len(data) or len(out) + n > 64*1024*1024:
-            raise ValueError(f"Invalid DMA payload at {src:#x}, size {n}")
+            raise ValueError(f"Invalid DMA payload at {src:#x}, size {n}; tag {tag:#x}, id {ident}, stream {len(out):#x}, data size {len(data):#x}")
         spans.append(Span(len(out), src, n, tag, ident))
         out.extend(data[src:src+n])
     if inline:
