@@ -213,6 +213,39 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
                 "are not established."
             ),
         }
+    # The 48-byte gaps resemble scale, quaternion, translation and an
+    # integer index. Keep these as candidates, not a verified hierarchy.
+    candidate_trs = {"status": "not_verified"}
+    if candidate_transform_table.get("status") == "repeatable_candidate_pattern":
+        records = candidate_transform_table["interstitial_records"]
+        entries = []
+        for record in records:
+            words = record["words_u32"]
+            floats = struct.unpack("<12f", struct.pack("<12I", *words))
+            entries.append({
+                "gap_after_matrix": record["bone_index"],
+                "candidate_index": words[11],
+                "candidate_scale": list(floats[:3]),
+                "candidate_quaternion_xyzw": list(floats[4:8]),
+                "candidate_translation": list(floats[8:11]),
+                "raw_words_u32": words,
+            })
+        finite = all(math.isfinite(v) for e in entries
+                     for key in ("candidate_scale", "candidate_quaternion_xyzw", "candidate_translation")
+                     for v in e[key])
+        unit_quaternions = finite and all(
+            abs(sum(v*v for v in e["candidate_quaternion_xyzw"]) - 1.0) < 1e-4
+            for e in entries)
+        indices = sorted(e["candidate_index"] for e in entries)
+        permutation = indices == list(range(1, candidate_transform_table["matrix_count"]))
+        candidate_trs = {
+            "status": "candidate_only",
+            "finite": finite,
+            "unit_quaternions": unit_quaternions,
+            "indices_permute_nonroot_bones": permutation,
+            "entries": sorted(entries, key=lambda e: e["candidate_index"]),
+            "interpretation": "Possible TRS records indexed by final word; coordinate space, quaternion convention, root transform and parent hierarchy remain unverified.",
+        }
     relocations = []
     for relsec in headers:
         if relsec["type"] not in (4,9): continue
@@ -298,7 +331,7 @@ def probe_elf_object(data: bytes, window_size: int = 64) -> dict[str, Any]:
         symbol["next_named_symbol_delta"] = (
             next_value - symbol["value"] if next_value is not None else None
         )
-    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"data_symbol_count":len(data_symbols),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"data_symbols":data_symbols,"model_anchors":anchors,"bone_table":bone_table,"bone_entries":bone_entries,"skeleton_header":skeleton_header,"candidate_transform_table":candidate_transform_table,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
+    return {"schema":1,"format":"ELF32 little-endian MIPS ET_REL","summary":{"section_count":len(sections),"data_symbol_count":len(data_symbols),"model_anchor_count":sum(a["name"].startswith("__Model:::") for a in anchors),"bbox_anchor_count":sum(a["name"].startswith("__BBOX:::") for a in anchors),"bone_anchor_count":sum(a["name"].startswith("__Bone:::") for a in anchors),"skeleton_anchor_count":sum(a["name"].startswith("__Skeleton:::") for a in anchors),"shape_anchor_count":sum(a["name"].startswith("__EAGL::TAR:::") for a in anchors),"primitive_state_anchor_count":sum(a["name"].startswith("__EAGL::GeoPrimState:::") for a in anchors),"morph_anchor_count":sum(a["name"].startswith("__Morph:::") for a in anchors),"relocation_count":len(relocations),"relocations_resolved_to_named_symbols":resolved_count,"relocations_by_target_section":grouped},"sections":sections,"data_symbols":data_symbols,"model_anchors":anchors,"bone_table":bone_table,"bone_entries":bone_entries,"skeleton_header":skeleton_header,"candidate_transform_table":candidate_transform_table,"candidate_trs":candidate_trs,"relocations":relocations,"interpretation_boundary":"Metadata and relocation mapping only; vertex, index, UV, normal, skin-weight and primitive-topology layouts are not decoded."}
 
 def main() -> int:
     parser=argparse.ArgumentParser(description=__doc__)
