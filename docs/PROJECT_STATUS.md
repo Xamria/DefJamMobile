@@ -159,6 +159,20 @@ cross-draw state and VIF execution semantics before changing exporter binding.
 Reproduce with `tools/ea_vif_temporal_audit.py` on the four artifact JSONs.
 The script and synthetic tests are committed; no new CI result is claimed.
 
+### First-draw boundary check
+
+The first draw of V2CP_120_0001_C has its first V4-32 auxiliary
+stream before the first absolute V4-32 table upload: the latter begins
+at flattened stream offset 1204. In the three V2CM samples the first
+draw's first absolute table starts at offset 4. Thus carrying a table
+from a previous draw alone cannot explain the initial V2CP draw without
+additional evidence about initial VU state or the actual execution order.
+The JSON draw list is collected from object symbols, not a runtime trace;
+its order must not be assumed to be execution order. No skin binding is
+confirmed by this observation. Next capture all VIF commands and DMA
+provenance, including omitted external references, and inspect the
+microcode/initialization path before interpreting VU memory.
+
 ## Not implemented yet
 
 - Confirmed VIF slot-to-bone IDs, correct real-data skin weights, rest/deformed
