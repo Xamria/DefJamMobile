@@ -1,6 +1,6 @@
 import unittest
 
-from tools.ea_vif_probe import summarize_vif, summarize_vertex_aux
+from tools.ea_vif_probe import summarize_vif, summarize_vertex_aux, summarize_candidate_blend_tables
 
 
 class VifProbeTests(unittest.TestCase):
@@ -61,6 +61,23 @@ class VifProbeTests(unittest.TestCase):
         summary = summarize_vertex_aux(model)
         self.assertFalse(summary["all_fourth_components_divisible_by_7"])
         self.assertIsNone(summary["candidate_palette_slot_count"])
+
+    def test_candidate_blend_table_checks_offsets_and_top_flag(self):
+        import struct
+        table = struct.pack("<8f", 1, 0, 0, 0, 0.5, 0.5, 0, 0)
+        aux = struct.pack("<3fI3fI", 0, 0, 0, 0, 0, 0, 0, 7)
+        rows = [
+            {"format": 12, "vu_address": 4, "tops": False, "count": 2, "payload_hex": table.hex()},
+            {"format": 12, "vu_address": 4, "tops": True, "count": 2, "payload_hex": table.hex()},
+            {"format": 12, "vu_address": 124, "tops": True, "count": 2, "payload_hex": aux.hex()},
+        ]
+        result = summarize_candidate_blend_tables({"draws": [{"unpacks": rows}]})
+        self.assertEqual(len(result), 1)
+        self.assertTrue(result[0]["all_slots_in_table"])
+        self.assertEqual(result[0]["slot_max"], 1)
+        self.assertEqual(result[0]["candidate_weights"][1], [0.5, 0.5, 0, 0])
+        rows[-1]["payload_hex"] = struct.pack("<3fI3fI", 0, 0, 0, 0, 0, 0, 0, 14).hex()
+        self.assertFalse(summarize_candidate_blend_tables({"draws": [{"unpacks": rows}]})[0]["all_slots_in_table"])
 
     def test_non_unpack_commands_are_ignored(self):
         vif = (0x14000000).to_bytes(4, "little")
