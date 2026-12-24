@@ -207,6 +207,7 @@ class Mesh:
     uvs: list[tuple[float, float]] = field(default_factory=list)
     normals: list[tuple[float, float, float]] = field(default_factory=list)
     vu_matrix_offsets: list[int] = field(default_factory=list)
+    candidate_blend_weights: list[tuple[float, float, float, float]] = field(default_factory=list)
     colors: list[tuple[float, float, float, float]] = field(default_factory=list)
     indices: list[int] = field(default_factory=list)
     draws: int = 0
@@ -327,7 +328,7 @@ def flatten_dma(obj: EaglObject, start: int, inline: bool = False, variant: int 
     raise EaglFormatError("DMA chain did not terminate")
 
 
-def emit_batch(batch: Batch, scale, half, mesh: Mesh, line_list: bool = False):
+def emit_batch(batch: Batch, scale, half, mesh: Mesh, line_list: bool = False, blend_table=None):
     if batch.count < 3 or not any((batch.pos16, batch.pos3x16, batch.posf)):
         return
     n = batch.count
@@ -382,6 +383,9 @@ def emit_batch(batch: Batch, scale, half, mesh: Mesh, line_list: bool = False):
         else:
             mesh.normals.append((0.0, 0.0, 0.0))
         mesh.vu_matrix_offsets.append(matrix_offset)
+        slot = matrix_offset // 7 if matrix_offset != 0xffffffff and matrix_offset % 7 == 0 else -1
+        weights = blend_table[slot] if blend_table is not None and 0 <= slot < len(blend_table) else (0.0, 0.0, 0.0, 0.0)
+        mesh.candidate_blend_weights.append(weights)
 
     if line_list or not slots:
         return
@@ -410,12 +414,20 @@ def emit_batch(batch: Batch, scale, half, mesh: Mesh, line_list: bool = False):
 def decode_draw(obj: EaglObject, chain: int, inline: bool, scale, half, mesh: Mesh):
     vif = flatten_dma(obj, chain, inline)
     current = Batch()
+    blend_table = None
     for command in parse_vif(vif):
         if command["kick"]:
-            emit_batch(current, scale, half, mesh)
+            emit_batch(current, scale, half, mesh, blend_table=blend_table)
             current = Batch()
             continue
-        if not command["unpack"] or not command["tops"]:
+        if not command["unpack"]:
+            continue
+        if not command["tops"]:
+            if command["format"] == 0x0c and command["address"] == 4:
+                start = command["payload_offset"]
+                count = command["count"]
+                if command["payload_size"] >= count * 16:
+                    blend_table = list(struct.iter_unpack("<4f", vif[start:start+count*16]))
             continue
         size = command["payload_size"]
         expected = vif_unpack_size(command["cmd"], command["count"])
@@ -445,7 +457,7 @@ def decode_draw(obj: EaglObject, chain: int, inline: bool, scale, half, mesh: Me
             current.uvf = payload
         elif fmt == 0x0e and current.color is None:
             current.color = payload
-    emit_batch(current, scale, half, mesh)
+    emit_batch(current, scale, half, mesh, blend_table=blend_table)
 
 
 def decode_program(obj: EaglObject, start: int, scale, half, mesh: Mesh, known_programs: set[int]):
@@ -577,6 +589,9 @@ def write_glb(path: Path, mesh: Mesh, name: str):
     position_accessor = append_floats(mesh.positions, 3, "VEC3", True)
     normal_accessor = append_floats(normals, 3, "VEC3")
     uv_accessor = append_floats(uvs, 2, "VEC2")
+    blend_accessor = None
+    if len(mesh.candidate_blend_weights) == len(mesh.positions) and any(any(w) for w in mesh.candidate_blend_weights):
+        blend_accessor = append_floats(mesh.candidate_blend_weights, 4, "VEC4")
     matrix_offset_accessor = None
     matrix_slot_accessor = None
     valid_matrix_offsets = (
@@ -611,6 +626,7 @@ def write_glb(path: Path, mesh: Mesh, name: str):
                 "POSITION": position_accessor,
                 "NORMAL": normal_accessor,
                 "TEXCOORD_0": uv_accessor,
+                **({"_EA_CANDIDATE_BLEND_WEIGHTS": blend_accessor} if blend_accessor is not None else {}),
                 **({"_EA_VU_MATRIX_OFFSET": matrix_offset_accessor} if matrix_offset_accessor is not None else {}),
                 **({"_EA_VU_MATRIX_SLOT": matrix_slot_accessor} if matrix_slot_accessor is not None else {})
             },
