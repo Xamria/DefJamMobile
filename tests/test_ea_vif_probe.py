@@ -136,15 +136,33 @@ class VifProbeTests(unittest.TestCase):
     def test_real_models_have_bounded_vif_table_references(self):
         root = Path(__file__).resolve().parents[1]
         samples = (
-            ("V2CM.VIV", "V2CM_B1_01A.o", 473),
-            ("V2CM.VIV", "V2CM_B1_07A.o", 487),
-            ("V2CM.VIV", "V2CM_M1_01A.o", 490),
-            ("V2CP_2.VIV", "V2CP_120_0001_C.o", 933),
+            (
+                "V2CM.VIV", "V2CM_B1_01A.o", 473, 0,
+                (0.5000002384, 0.5, 0.0, 0.0),
+            ),
+            (
+                "V2CM.VIV", "V2CM_B1_07A.o", 487, 0,
+                (0.5000007153, 0.5000002384, 0.0, 0.0),
+            ),
+            (
+                "V2CM.VIV", "V2CM_M1_01A.o", 490, 7,
+                (0.5000004768, 0.5, 0.0, 0.0),
+            ),
+            (
+                "V2CP_2.VIV", "V2CP_120_0001_C.o", 933, 0,
+                (0.5000002384, 0.5000007153, 0.0, 0.0),
+            ),
         )
         assets = root / "game_data/Def.Jam.Fight.for.NY_PS2/ASSETS"
-        if not all((assets / archive).is_file() for archive, _, _ in samples):
+        if not all((assets / archive).is_file() for archive, _, _, _, _ in samples):
             self.skipTest("Original fighter VIV archives are not included")
-        for archive, entry, expected_vertices in samples:
+        for (
+            archive,
+            entry,
+            expected_vertices,
+            expected_first_offset,
+            expected_first_row,
+        ) in samples:
             with self.subTest(entry=entry):
                 report = inspect_entry(assets / archive, entry)
                 model = report["models"][0]
@@ -162,6 +180,13 @@ class VifProbeTests(unittest.TestCase):
                     and reference["candidate_table_values"] is not None
                     for reference in references
                 ))
+                self.assertEqual(
+                    references[0]["matrix_offset_qwords"], expected_first_offset
+                )
+                for actual, expected in zip(
+                    references[0]["candidate_table_values"], expected_first_row
+                ):
+                    self.assertAlmostEqual(actual, expected, places=6)
 
     def test_non_unpack_commands_are_ignored(self):
         vif = (0x14000000).to_bytes(4, "little")

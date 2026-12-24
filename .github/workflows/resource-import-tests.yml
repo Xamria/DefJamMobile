@@ -1,6 +1,7 @@
 name: Resource importer tests
 
 on:
+  workflow_dispatch:
   pull_request:
     paths:
       - "tools/resource_import.py"
