@@ -268,7 +268,15 @@ def inspect_entry(archive: Path, entry_name: str, archive_entries=None, command_
                             ] if traced == vif else [],
                         }
                     except ValueError as exc:
-                        draw["dma_provenance"] = {"error": str(exc)}
+                        draw["dma_provenance"] = {
+                            "error": str(exc),
+                            "chain_offset": chain,
+                            "first_tag_word": obj.word(chain),
+                            "first_tag_address_word": obj.word(chain + 4),
+                            "first_tag_relocation": obj.ptr(chain + 4),
+                            "first_tag_external": obj.external(chain + 4),
+                            "data_size": len(obj.data),
+                        }
 
                 draws.append(draw)
         model_record = {"name": model.name, "program_count": len(programs), "draws": draws}
