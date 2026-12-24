@@ -141,7 +141,11 @@ This file is the persistent project status source of truth. Update it when a mil
   still open and unmerged; its current status-check rollup is empty.
 - Do not claim animation playback or physical-device combat from current evidence.
 
-### Not implemented yet
+#### VIF context comparison (artifact 17766440494)
+
+- Added `tools/ea_vif_context_compare.py` to compare candidate rows across draw contexts. On the four real reports, equal numeric slots have different candidate rows in 24/30 (B1_01A), 24/29 (M1_01A), 25/30 (B1_07A), and 25/30 (V2CP) cases, rounding rows to 4 decimal places. First-three-component sum error is at most 0.0000152. This rules out treating the numeric slot alone as a globally unique row of weights; it does not identify bone IDs or prove the rows are weights. Reproduce by extracting the artifact and running `python tools/ea_vif_context_compare.py <reports...>`. The script was run against the downloaded reports; no new Android build or skinning claim.
+
+## Not implemented yet
 
 - Confirmed VIF slot-to-bone IDs, correct real-data skin weights, rest/deformed
   pose comparisons and runtime Skeleton3D/skin binding.
