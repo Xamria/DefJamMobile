@@ -50,9 +50,27 @@ This file is the persistent project status source of truth. Update it when a mil
   byte offset, raw qword offset, derived row, and row values. This confirms an
   offset-to-table-row relationship only; it does **not** establish that the
   table contains skin weights, that its rows are bone matrices, or which bones
-  any row denotes. The workflow now emits four detailed reports in the
-  `defjam-vif-slot-candidate-references` artifact; that artifact is awaiting a
-  run for the current changes.
+  any row denotes. The real-model test now also fixes representative first
+  offsets and table values: `0/[0.5000002384, 0.5, 0, 0]`,
+  `0/[0.5000007153, 0.5000002384, 0, 0]`,
+  `7/[0.5000004768, 0.5, 0, 0]` and
+  `0/[0.5000002384, 0.5000007153, 0, 0]` in sample order. These values look
+  like normalized pairs but remain unlabeled table data. Resource workflow
+  `51580860224` passed on commit
+  `e1387cd7b9ee4868982f08bf7488abbc05a98bdc` and emitted artifact ID
+  `17766440494`, `defjam-vif-slot-candidate-references`, from
+  `build/vif-slot-candidates/`.
+  Downloaded report SHA-256 values:
+  `V2CM_B1_01A.json` `42a1a7ffa7e43c4c1938399c1bb5fa8e26f05985e443865da257fa3c6cbb64a0`,
+  `V2CM_B1_07A.json` `9346eb3c8787a27cc1adec4a8279b17786e3a830499709ceecf127179fc2bc9d`,
+  `V2CM_M1_01A.json` `7d09d5535e7dd9db3c0215f4a49df0a8b95ed7da1b2092584a472171fb0682d7`,
+  `V2CP_120_0001_C.json` `ba8a5279f3751ce329b4c163b1820fbe1a9494a01d4bda708f654dd97c18832b`.
+- The same resource run `51580860224` passed the complete resource-import test
+  job and generated `defjam-skin-binding-probes` (artifact ID `17765472217`).
+  Those real-object reports again show 30, 30, 29 and 30 palette slots against
+  13, 13, 13 and 94 candidate bones, with every `binding_status` still
+  `unresolved_joint_ids`. The reports do not establish which actual bones the
+  candidate table values address.
 - Runtime cross-reference work on
   `game_data/Def.Jam.Fight.for.NY_PS2/NORG_ENG.00` (SHA-256
   `94699df30afb3a775ce1f51421d07f3b7e5f39110672121e38f1267a53d2b02d`)
@@ -107,6 +125,20 @@ This file is the persistent project status source of truth. Update it when a mil
   `1c49eabe0720ce0651cac78ce00ea01b777d6ebd09314bc59cd533d3f984421e`.
   It still packages the static assembled fighter, not verified skinning or
   original animation. The physical-device combat test remains unperformed.
+- A new manual Godot/Android workflow run `51580650591` built commit
+  `92b0e829c91fc7ba1aaa2ceb0dee37ad38bd18af`. Its `prepare-fighter` and
+  `android-arm64` jobs succeeded; APK artifact `17765867759`
+  (`DefJamMobile-Android-ARM64-debug`) was downloaded and SHA-256 verified as
+  `44ffd4b719a6c1019fcbb865ff05240f5546bde9ac162a9fd90f87bad3a57867`.
+  The Godot `validate` job also succeeded, so the complete run passed. The APK
+  contains the imported `DefJam_DefaultMale_TPose` scene asset, but remains a
+  static assembled fighter rather than a skinned or animated fighter. No
+  physical-device test was performed.
+- Automatic push/pull-request runs `51579786115`, `51579792651` and
+  `51579792593` ended `action_required` without jobs. Manual-dispatch resource
+  run `51580860224` passed and produced the VIF and skin-binding artifacts
+  above; manual-dispatch Godot/Android run `51580650591` also passed. PR #1 is
+  still open and unmerged; its current status-check rollup is empty.
 - Do not claim animation playback or physical-device combat from current evidence.
 
 ### Not implemented yet
