@@ -643,27 +643,12 @@ def write_glb(path: Path, mesh: Mesh, name: str, candidate_skeleton: dict | None
     skin_nodes = []
     if candidate_skeleton is not None:
         names = candidate_skeleton["names"]
-        slot_to_bone = candidate_skeleton["slot_to_bone"]
         parents = candidate_skeleton["parents"]
         locals_ = candidate_skeleton["local_matrices"]
         inverse_bind = candidate_skeleton["inverse_bind_matrices"]
         bone_count = len(names)
         if bone_count != len(parents) or bone_count != len(locals_) or bone_count != len(inverse_bind):
             raise EaglFormatError("Candidate skeleton dimensions do not match")
-        joint_rows = []
-        weight_rows = []
-        for offset, candidate_weights in zip(mesh.vu_matrix_offsets, mesh.candidate_blend_weights):
-            slot = offset // 7 if offset != 0xffffffff and offset % 7 == 0 else 0
-            bone = slot_to_bone.get(slot, 0)
-            if not 0 <= bone < bone_count:
-                bone = 0
-            joint_rows.append((bone, 0, 0, 0))
-            weights = tuple(float(value) for value in candidate_weights)
-            weight_rows.append(weights if len(weights) == 4 else (1.0, 0.0, 0.0, 0.0))
-        joints_accessor = append_uint16(joint_rows, 4)
-        weights_accessor = append_floats(weight_rows, 4, "VEC4")
-        inverse_bind_accessor = append_floats(inverse_bind, 16, "MAT4")
-
         bone_nodes = []
         for bone_index in range(bone_count):
             node = {"name": names[bone_index]}
@@ -686,12 +671,33 @@ def write_glb(path: Path, mesh: Mesh, name: str, candidate_skeleton: dict | None
         if root_children:
             root["children"] = root_children
         nodes = [root] + bone_nodes
-        skin = {
-            "inverseBindMatrices": inverse_bind_accessor,
-            "joints": skin_nodes,
-            "skeleton": root_children[0] if root_children else skin_nodes[0],
-            "name": f"{name}_candidate_skin",
-        }
+        influences = candidate_skeleton.get("vertex_influences")
+        if influences is not None:
+            if len(influences) != len(mesh.positions):
+                raise EaglFormatError("Vertex influence count does not match positions")
+            joint_rows = []
+            weight_rows = []
+            for joint_values, weight_values in influences:
+                if (
+                    len(joint_values) != 4 or len(weight_values) != 4
+                    or any(not isinstance(value, int) or not 0 <= value < bone_count
+                           for value in joint_values)
+                    or any(not math.isfinite(float(value)) or float(value) < 0
+                           for value in weight_values)
+                    or abs(sum(float(value) for value in weight_values) - 1.0) > 1e-4
+                ):
+                    raise EaglFormatError("Invalid vertex skin influences")
+                joint_rows.append(tuple(joint_values))
+                weight_rows.append(tuple(float(value) for value in weight_values))
+            joints_accessor = append_uint16(joint_rows, 4)
+            weights_accessor = append_floats(weight_rows, 4, "VEC4")
+            inverse_bind_accessor = append_floats(inverse_bind, 16, "MAT4")
+            skin = {
+                "inverseBindMatrices": inverse_bind_accessor,
+                "joints": skin_nodes,
+                "skeleton": root_children[0] if root_children else skin_nodes[0],
+                "name": f"{name}_verified_skin",
+            }
     else:
         nodes = [{"name": name, "mesh": 0}]
 
@@ -776,17 +782,9 @@ def export_entry(archive: Path, entry_name: str, output: Path) -> dict:
         ):
             bone_entries = probe["bone_entries"]
             bones = rest_pose["bones"]
-            slot_to_bone = {0: 0}
-            records = transform.get("interstitial_records", [])
-            if len(records) == 12:
-                for matrix_index, record in enumerate(records, start=1):
-                    bone_index = record["words_u32"][11]
-                    if 0 <= bone_index < 13:
-                        slot_to_bone[matrix_index] = bone_index
             names = [entry["symbol"].split(":::", 1)[-1] for entry in bone_entries]
             candidate_skeleton = {
                 "names": names,
-                "slot_to_bone": slot_to_bone,
                 "parents": [bone["parent"] for bone in bones],
                 "local_matrices": [bone["local"] for bone in bones],
                 "inverse_bind_matrices": [bone["inverse_bind"] for bone in bones],
@@ -818,12 +816,16 @@ def export_entry(archive: Path, entry_name: str, output: Path) -> dict:
         "details": details,
         "candidate_skeleton": (
             {
-                "status": "candidate_exported",
+                "status": "candidate_hierarchy_exported_no_skin",
                 "bone_count": len(candidate_skeleton["names"]),
                 "names": candidate_skeleton["names"],
-                "slot_to_bone": candidate_skeleton["slot_to_bone"],
+                "observed_palette_slots": sorted({
+                    value // 7 for value in mesh.vu_matrix_offsets
+                    if value != 0xffffffff and value % 7 == 0
+                }),
+                "vertex_joint_mapping": "unresolved",
                 "verification": candidate_skeleton["verification"],
-                "boundary": "Matrix/VIF slot mapping is candidate evidence; deformation and animation semantics are not yet confirmed.",
+                "boundary": "The skeleton hierarchy is a matrix-relation candidate; no JOINTS_0/WEIGHTS_0 skin is emitted until palette-to-bone influences are proven.",
             }
             if candidate_skeleton is not None else {"status": "not_exported"}
         ),

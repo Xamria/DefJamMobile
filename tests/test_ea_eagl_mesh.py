@@ -83,6 +83,11 @@ class EaglMeshAuxAttributeTests(unittest.TestCase):
                 [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 1, 0, 1]],
                 [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, -1, 0, 1]],
             ],
+            "vertex_influences": [
+                ((0, 0, 0, 0), (1.0, 0.0, 0.0, 0.0)),
+                ((1, 2, 0, 0), (0.5, 0.5, 0.0, 0.0)),
+                ((2, 0, 0, 0), (1.0, 0.0, 0.0, 0.0)),
+            ],
         }
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "skinned.glb"
@@ -102,7 +107,7 @@ class EaglMeshAuxAttributeTests(unittest.TestCase):
         joints_accessor = document["accessors"][attrs["JOINTS_0"]]
         self.assertEqual((joints_accessor["componentType"], joints_accessor["count"]), (5123, 3))
 
-    def test_real_v2cm_candidate_skin_and_v2cp_static_boundary(self):
+    def test_real_v2cm_candidate_skeleton_is_not_emitted_as_unverified_skin(self):
         root = Path(__file__).resolve().parents[1]
         v2cm = root / "game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV"
         v2cp = root / "game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV"
@@ -110,14 +115,30 @@ class EaglMeshAuxAttributeTests(unittest.TestCase):
             self.skipTest("Original PS2 VIV archives are not included")
         with tempfile.TemporaryDirectory() as temp:
             temp = Path(temp)
-            cm_summary = export_entry(v2cm, "V2CM_B1_01A.o", temp / "cm.glb")
-            cp_summary = export_entry(v2cp, "V2CP_120_0001_C.o", temp / "cp.glb")
+            cm_glb = temp / "cm.glb"
+            cp_glb = temp / "cp.glb"
+            cm_summary = export_entry(v2cm, "V2CM_B1_01A.o", cm_glb)
+            cp_summary = export_entry(v2cp, "V2CP_120_0001_C.o", cp_glb)
+            def document(path):
+                data = path.read_bytes()
+                json_size = struct.unpack_from("<I", data, 12)[0]
+                return json.loads(data[20:20 + json_size])
+            cm_document = document(cm_glb)
+            cp_document = document(cp_glb)
         cm = cm_summary["candidate_skeleton"]
         cp = cp_summary["candidate_skeleton"]
-        self.assertEqual(cm["status"], "candidate_exported")
+        self.assertEqual(cm["status"], "candidate_hierarchy_exported_no_skin")
         self.assertEqual(cm["bone_count"], 13)
         self.assertEqual(len(cm["names"]), 13)
+        self.assertEqual(len(cm["observed_palette_slots"]), 30)
+        self.assertEqual(cm["vertex_joint_mapping"], "unresolved")
+        self.assertNotIn("skins", cm_document)
+        self.assertNotIn("JOINTS_0", cm_document["meshes"][0]["primitives"][0]["attributes"])
+        self.assertNotIn("WEIGHTS_0", cm_document["meshes"][0]["primitives"][0]["attributes"])
         self.assertEqual(cp["status"], "not_exported")
+        self.assertNotIn("skins", cp_document)
+        self.assertNotIn("JOINTS_0", cp_document["meshes"][0]["primitives"][0]["attributes"])
+        self.assertNotIn("WEIGHTS_0", cp_document["meshes"][0]["primitives"][0]["attributes"])
 
 
 if __name__ == "__main__":

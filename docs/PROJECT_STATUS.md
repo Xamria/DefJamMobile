@@ -30,11 +30,22 @@ This file is the persistent project status source of truth. Update it when a mil
   reproducible `candidate_verified_by_matrix_relation` hierarchy and
   `candidate_rest_pose`. These are two real object reports, not proof of
   fighter-wide slot binding or confirmed deformation.
-- `tools/ea_eagl_mesh.py` can export that candidate as glTF `JOINTS_0`,
-  `WEIGHTS_0`, joints and inverse-bind matrices. This file format export is
-  tested, but the VIF palette-slot-to-bone mapping and moving deformation remain
-  unconfirmed. V2CP 94-bone hierarchy remains `partial_ambiguous`; V2CP exports
-  are deliberately not assigned a skin.
+- Real VIF palette/weight probes now cover `V2CM_B1_01A.o`,
+  `V2CM_B1_07A.o`, `V2CM_M1_01A.o` and `V2CP_120_0001_C.o`:
+  `tools/ea_skin_binding_probe.py` and
+  `tests/test_ea_skin_binding_probe.py` verify 30, 30, 29 and 30 observed
+  palette slots respectively, with finite, normalized candidate weight rows.
+  The 13-bone V2CM hierarchy has fewer bones than palette slots; the 94-bone
+  V2CP hierarchy remains `partial_ambiguous`. None of these samples exposes
+  confirmed joint IDs, so slot-to-bone binding and deformation are unresolved.
+- The exporter was corrected: candidate hierarchy nodes and raw VIF
+  matrix-slot/weight attributes may be exported, but real models do **not**
+  receive glTF `skins`, `JOINTS_0` or `WEIGHTS_0` unless explicit validated
+  per-vertex joint influences are supplied. A synthetic exporter test still
+  exercises the glTF skin structure; it is not evidence of real-game skinning.
+  `tests/test_ea_eagl_mesh.py` verifies the real V2CM candidate export has no
+  unverified skin. The local full test suite passes 55 tests; the new probe
+  changes have not yet run in GitHub Actions.
 - `tools/ea_motion_channel_probe.py` exposes reproducible candidate monotonic
   u16 arrays and bank-directory descriptors for real BLAZIN clips. A real
   `N0607_A` probe found five arrays (75 keys at offset 426 and 32 keys at offsets
@@ -42,21 +53,31 @@ This file is the persistent project status source of truth. Update it when a mil
   keyframe channel, interpolation mode or bone transformation.
 - Four real BLAZIN clips (`N0607_A`, `N0607_B`, `N0683_A`, `N0683_B`) pass the
   repeated-array test. The real BASE00 sample is also probed for the same
-  candidate array shape. The 54-test local suite passes, including real V2CM
-  candidate-skin export and V2CP static-only boundary checks. A fresh commit/CI/APK
-  is still pending after these implementation changes.
+  candidate array shape. Channel meaning, keyframe semantics, timebase,
+  interpolation and bone transforms remain unconfirmed; there is no original
+  animation playback.
 - Latest previously verified CI head: `a07fbd0d712ed8e4c755191d047ecb6308e4d466`;
   resource run `51508412218` and Android run `51508412230` succeeded. The
-  previous APK SHA-256 was `9ad531ae6e0e18c389a6854e2897461b8a0d61945c209ab947f3cff4bd5d8cf6`.
+  APK SHA-256 recorded from the downloaded artifact was
+  `9ad531ae6e0e18c389a6854e2897461b8a0d61945c209ab947f3cff4bd56b1ff`.
 - New implementation head: `d4846e8cad1b572661b4976ad76feca117386cb4`.
   Push-triggered resource run `51525372805` and extended-research run
   `51525372621` ended in `action_required` before jobs started; no new APK or
   new CI success is claimed for this head.
+- Android validation/build run `51533861518` succeeded on commit
+  `b9bf5a23ad9323aaa2efd46432971f4937316be3`. Its ARM64 debug APK artifact
+  (`DefJamMobile-Android-ARM64-debug`, artifact ID `17747352747`) was downloaded
+  and SHA-256 verified as
+  `55da7ace8101fe64f166b327a6552da9f593a8583774e7431ec0b84ac46e35a0`.
+  This verifies the then-current static fighter Android build only; it does not
+  contain the uncommitted skin-probe/exporter corrections or working skinning
+  and animation.
 - Do not claim animation playback or physical-device combat from current evidence.
 
 ### Not implemented yet
 
-- EAGL vertex skin weights and runtime Skeleton3D/skin binding.
+- Confirmed VIF slot-to-bone IDs, correct real-data skin weights, rest/deformed
+  pose comparisons and runtime Skeleton3D/skin binding.
 - Original motion clip decoding, keyframe/timebase/channel semantics and animation playback.
 - Character-specific complete outfits/heads and verified texture-to-material mapping beyond the current base model.
 - Original arena/environment import.
