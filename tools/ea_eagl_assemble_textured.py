@@ -62,6 +62,9 @@ def write_textured_glb(output: Path, parts: list[tuple[Path, Path | None]]):
         pos_accessor = float_accessor(mesh.positions, 3, "VEC3", True)
         norm_accessor = float_accessor(normals, 3, "VEC3")
         uv_accessor = float_accessor(uvs, 2, "VEC2")
+        blend_accessor = None
+        if len(mesh.candidate_blend_weights) == len(mesh.positions) and any(any(w) for w in mesh.candidate_blend_weights):
+            blend_accessor = float_accessor(mesh.candidate_blend_weights, 4, "VEC4")
         matrix_offset_accessor = None
         matrix_slot_accessor = None
         if len(mesh.vu_matrix_offsets) == len(mesh.positions) and any(v != 0xffffffff for v in mesh.vu_matrix_offsets):
@@ -121,6 +124,7 @@ def write_textured_glb(output: Path, parts: list[tuple[Path, Path | None]]):
                 "POSITION": pos_accessor,
                 "NORMAL": norm_accessor,
                 "TEXCOORD_0": uv_accessor,
+                **({"_EA_CANDIDATE_BLEND_WEIGHTS": blend_accessor} if blend_accessor is not None else {}),
                 **({"_EA_VU_MATRIX_OFFSET": matrix_offset_accessor} if matrix_offset_accessor is not None else {}),
                 **({"_EA_VU_MATRIX_SLOT": matrix_slot_accessor} if matrix_slot_accessor is not None else {})
             },
