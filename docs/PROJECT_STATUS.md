@@ -205,8 +205,16 @@ establish runtime draw order, VU state or bone mapping. Commits:
 7d5433e251252907d04483ceef137441a0aeffa9,
 db68ebd0dd6a025b6069f5ccf35789b814ce5b7b,
 7e5d0bd125174859870654a7e86f8ffe76fb1f47.
-Next: run resource CI, inspect provenance errors and stream equality on
-V2CP, then investigate actual microcode and VU state.
+Validation: resource CI run 51661642859 succeeded at commit
+6fb3ba9013d295af8f0bc38e79e31033eea61196. Artifact
+17798218868 (defjam-vif-command-trace) contains seven V2CP draws:
+four strict DMA streams match the existing flattening; three fail bounds
+checks (offsets 0x3cf0, 0xac70, 0xe180). These failures must not be
+treated as valid VIF streams. Added first-tag and relocation diagnostics
+in commit 48108e64498ab88afb43318572ff6a4a3ff2f769, pending CI.
+Next: determine whether the failing chains are false-positive draw
+discovery or unresolved runtime references; then inspect microcode and
+VU state on validated streams.
 
 ## Not implemented yet
 
