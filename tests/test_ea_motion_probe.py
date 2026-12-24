@@ -38,6 +38,12 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(base_symbols[0]["binding"], 0)
         self.assertEqual(base_symbols[0]["section_name"], ".data")
         self.assertTrue(result["combined_elf"]["animation_bank_symbols"])
+        directory = result["combined_elf"]["animation_bank_directory"][0]
+        self.assertEqual(directory["status"], "relocation_backed_directory")
+        self.assertEqual(directory["header_words"][:2], [28, 5])
+        self.assertEqual({r["name"] for r in directory["entries"]},
+                         {"N0607_A_" + s for s in "dfhst"})
+        self.assertTrue(all(0 <= r["data_offset"] < 10464 for r in directory["entries"]))
         self.assertEqual(len(result["combined_elf"]["animation_bank_data_windows"]), 1)
         self.assertGreater(result["combined_elf"]["animation_bank_data_windows"][0]["window_size"], 0)
         self.assertEqual(
