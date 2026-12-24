@@ -23,9 +23,11 @@ from typing import Optional
 try:
     from .resource_import import read_archive_index
     from .shps_extract import decode_refpack, ShpsFormatError
+    from .ea_model_probe import probe_elf_object
 except ImportError:  # direct execution: python tools/ea_eagl_mesh.py
     from resource_import import read_archive_index
     from shps_extract import decode_refpack, ShpsFormatError
+    from ea_model_probe import probe_elf_object
 
 
 class EaglFormatError(ValueError):
@@ -551,7 +553,7 @@ def compute_normals(mesh: Mesh):
     return result
 
 
-def write_glb(path: Path, mesh: Mesh, name: str):
+def write_glb(path: Path, mesh: Mesh, name: str, candidate_skeleton: dict | None = None):
     if not mesh.positions or not mesh.indices:
         raise EaglFormatError("Decoded EAGL model contains no drawable triangles")
     normals = compute_normals(mesh)
@@ -563,7 +565,12 @@ def write_glb(path: Path, mesh: Mesh, name: str):
         while len(binary) % 4:
             binary.append(0)
         offset = len(binary)
-        flat = [float(value) for row in rows for value in row]
+        flat = []
+        for row in rows:
+            if isinstance(row, (list, tuple)) and row and isinstance(row[0], (list, tuple)):
+                flat.extend(float(value) for matrix_row in row for value in matrix_row)
+            else:
+                flat.extend(float(value) for value in row)
         binary.extend(struct.pack("<" + "f" * len(flat), *flat))
         view = len(views)
         views.append({"buffer": 0, "byteOffset": offset, "byteLength": len(flat) * 4})
@@ -584,6 +591,18 @@ def write_glb(path: Path, mesh: Mesh, name: str):
         views.append({"buffer": 0, "byteOffset": offset, "byteLength": len(values) * 4})
         index = len(accessors)
         accessors.append({"bufferView": view, "componentType": 5125, "count": len(values), "type": "SCALAR"})
+        return index
+
+    def append_uint16(rows, width):
+        while len(binary) % 4:
+            binary.append(0)
+        offset = len(binary)
+        flat = [int(value) for row in rows for value in row]
+        binary.extend(struct.pack("<" + "H" * len(flat), *flat))
+        view = len(views)
+        views.append({"buffer": 0, "byteOffset": offset, "byteLength": len(flat) * 2})
+        index = len(accessors)
+        accessors.append({"bufferView": view, "componentType": 5123, "count": len(rows), "type": "VEC4"})
         return index
 
     position_accessor = append_floats(mesh.positions, 3, "VEC3", True)
@@ -616,11 +635,71 @@ def write_glb(path: Path, mesh: Mesh, name: str):
     index_accessor = len(accessors)
     accessors.append({"bufferView": index_view, "componentType": 5125, "count": len(mesh.indices), "type": "SCALAR"})
 
+    joints_accessor = None
+    weights_accessor = None
+    inverse_bind_accessor = None
+    skin = None
+    bone_nodes = []
+    skin_nodes = []
+    if candidate_skeleton is not None:
+        names = candidate_skeleton["names"]
+        slot_to_bone = candidate_skeleton["slot_to_bone"]
+        parents = candidate_skeleton["parents"]
+        locals_ = candidate_skeleton["local_matrices"]
+        inverse_bind = candidate_skeleton["inverse_bind_matrices"]
+        bone_count = len(names)
+        if bone_count != len(parents) or bone_count != len(locals_) or bone_count != len(inverse_bind):
+            raise EaglFormatError("Candidate skeleton dimensions do not match")
+        joint_rows = []
+        weight_rows = []
+        for offset, candidate_weights in zip(mesh.vu_matrix_offsets, mesh.candidate_blend_weights):
+            slot = offset // 7 if offset != 0xffffffff and offset % 7 == 0 else 0
+            bone = slot_to_bone.get(slot, 0)
+            if not 0 <= bone < bone_count:
+                bone = 0
+            joint_rows.append((bone, 0, 0, 0))
+            weights = tuple(float(value) for value in candidate_weights)
+            weight_rows.append(weights if len(weights) == 4 else (1.0, 0.0, 0.0, 0.0))
+        joints_accessor = append_uint16(joint_rows, 4)
+        weights_accessor = append_floats(weight_rows, 4, "VEC4")
+        inverse_bind_accessor = append_floats(inverse_bind, 16, "MAT4")
+
+        bone_nodes = []
+        for bone_index in range(bone_count):
+            node = {"name": names[bone_index]}
+            matrix = locals_[bone_index]
+            if isinstance(matrix, list) and len(matrix) == 4 and all(len(row) == 4 for row in matrix):
+                node["matrix"] = [
+                    matrix[column][row]
+                    for column in range(4)
+                    for row in range(4)
+                ]
+            bone_nodes.append(node)
+        skin_nodes = list(range(1, bone_count + 1))
+        for bone_index in range(bone_count):
+            parent = parents[bone_index]
+            if parent is not None:
+                bone_nodes[parent].setdefault("children", [])
+                bone_nodes[parent]["children"].append(bone_index + 1)
+        root_children = [bone_index + 1 for bone_index, parent in enumerate(parents) if parent is None]
+        root = {"name": name, "mesh": 0}
+        if root_children:
+            root["children"] = root_children
+        nodes = [root] + bone_nodes
+        skin = {
+            "inverseBindMatrices": inverse_bind_accessor,
+            "joints": skin_nodes,
+            "skeleton": root_children[0] if root_children else skin_nodes[0],
+            "name": f"{name}_candidate_skin",
+        }
+    else:
+        nodes = [{"name": name, "mesh": 0}]
+
     document = {
         "asset": {"version": "2.0", "generator": "DefJamMobile independent EAGL PS2 importer"},
         "scene": 0,
         "scenes": [{"nodes": [0]}],
-        "nodes": [{"name": name, "mesh": 0}],
+        "nodes": nodes,
         "meshes": [{"name": name, "primitives": [{
             "attributes": {
                 "POSITION": position_accessor,
@@ -628,15 +707,19 @@ def write_glb(path: Path, mesh: Mesh, name: str):
                 "TEXCOORD_0": uv_accessor,
                 **({"_EA_CANDIDATE_BLEND_WEIGHTS": blend_accessor} if blend_accessor is not None else {}),
                 **({"_EA_VU_MATRIX_OFFSET": matrix_offset_accessor} if matrix_offset_accessor is not None else {}),
-                **({"_EA_VU_MATRIX_SLOT": matrix_slot_accessor} if matrix_slot_accessor is not None else {})
+                **({"_EA_VU_MATRIX_SLOT": matrix_slot_accessor} if matrix_slot_accessor is not None else {}),
+                **({"JOINTS_0": joints_accessor} if joints_accessor is not None else {}),
+                **({"WEIGHTS_0": weights_accessor} if weights_accessor is not None else {})
             },
             "indices": index_accessor,
             "material": 0,
-            "mode": 4
+            "mode": 4,
+            **({"skin": 0} if skin is not None else {})
         }]}],
         "materials": [{"name": "Def Jam native material preview", "doubleSided": True,
                        "pbrMetallicRoughness": {"baseColorFactor": [0.72, 0.72, 0.72, 1.0],
                                                 "metallicFactor": 0.0, "roughnessFactor": 0.85}}],
+        **({"skins": [skin]} if skin is not None else {}),
         "buffers": [{"byteLength": len(binary)}],
         "bufferViews": views,
         "accessors": accessors
@@ -680,8 +763,39 @@ def export_entry(archive: Path, entry_name: str, output: Path) -> dict:
     if not candidates:
         raise EaglFormatError("No __Model symbols found in the selected EAGL object")
     mesh, symbol, details = max(candidates, key=lambda item: len(item[0].indices))
+    candidate_skeleton = None
+    try:
+        probe = probe_elf_object(elf)
+        hierarchy = probe.get("candidate_hierarchy", {})
+        rest_pose = probe.get("candidate_rest_pose", {})
+        transform = probe.get("candidate_transform_table", {})
+        if (
+            hierarchy.get("status") == "candidate_verified_by_matrix_relation"
+            and rest_pose.get("status") == "candidate_rest_pose"
+            and transform.get("matrix_count") == 13
+        ):
+            bone_entries = probe["bone_entries"]
+            bones = rest_pose["bones"]
+            slot_to_bone = {0: 0}
+            records = transform.get("interstitial_records", [])
+            if len(records) == 12:
+                for matrix_index, record in enumerate(records, start=1):
+                    bone_index = record["words_u32"][11]
+                    if 0 <= bone_index < 13:
+                        slot_to_bone[matrix_index] = bone_index
+            names = [entry["symbol"].split(":::", 1)[-1] for entry in bone_entries]
+            candidate_skeleton = {
+                "names": names,
+                "slot_to_bone": slot_to_bone,
+                "parents": [bone["parent"] for bone in bones],
+                "local_matrices": [bone["local"] for bone in bones],
+                "inverse_bind_matrices": [bone["inverse_bind"] for bone in bones],
+                "verification": "candidate_verified_by_matrix_relation",
+            }
+    except (EaglFormatError, KeyError, ValueError, struct.error):
+        candidate_skeleton = None
     output.parent.mkdir(parents=True, exist_ok=True)
-    write_glb(output, mesh, symbol.name.split(":::", 1)[-1])
+    write_glb(output, mesh, symbol.name.split(":::", 1)[-1], candidate_skeleton)
     summary = {
         "schema": 1,
         "archive": archive.name,
@@ -702,6 +816,17 @@ def export_entry(archive: Path, entry_name: str, output: Path) -> dict:
         "parts": mesh.parts,
         "textures_referenced": sorted(mesh.textures),
         "details": details,
+        "candidate_skeleton": (
+            {
+                "status": "candidate_exported",
+                "bone_count": len(candidate_skeleton["names"]),
+                "names": candidate_skeleton["names"],
+                "slot_to_bone": candidate_skeleton["slot_to_bone"],
+                "verification": candidate_skeleton["verification"],
+                "boundary": "Matrix/VIF slot mapping is candidate evidence; deformation and animation semantics are not yet confirmed.",
+            }
+            if candidate_skeleton is not None else {"status": "not_exported"}
+        ),
         "warnings": mesh.warnings
     }
     summary_path = output.with_suffix(".json")

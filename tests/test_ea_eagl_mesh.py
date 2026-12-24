@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tools.ea_eagl_mesh import Batch, Mesh, emit_batch, write_glb
+from tools.ea_eagl_mesh import Batch, Mesh, emit_batch, write_glb, export_entry
 
 
 class EaglMeshAuxAttributeTests(unittest.TestCase):
@@ -59,6 +59,65 @@ class EaglMeshAuxAttributeTests(unittest.TestCase):
         slot_view = document["bufferViews"][slot_accessor["bufferView"]]
         slot_values = struct.unpack_from("<3I", data[20 + json_size + 8:], slot_view.get("byteOffset", 0))
         self.assertEqual(slot_values, (0, 1, 2))
+
+    def test_glb_exports_candidate_skeleton_and_vertex_bindings(self):
+        mesh = Mesh(
+            positions=[(0.0, 0.0, 0.0), (1.0, 0.0, 0.0), (0.0, 1.0, 0.0)],
+            uvs=[(0.0, 0.0)] * 3,
+            normals=[(0.0, 0.0, 1.0)] * 3,
+            vu_matrix_offsets=[0, 7, 14],
+            candidate_blend_weights=[(1, 0, 0, 0), (0.5, 0.5, 0, 0), (0, 1, 0, 0)],
+            indices=[0, 1, 2],
+        )
+        skeleton = {
+            "names": ["root", "left_leg", "right_leg"],
+            "slot_to_bone": {0: 0, 1: 2, 2: 1},
+            "parents": [None, 0, 0],
+            "local_matrices": [
+                [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]],
+                [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, -1, 0, 1]],
+                [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 1, 0, 1]],
+            ],
+            "inverse_bind_matrices": [
+                [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]],
+                [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 1, 0, 1]],
+                [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, -1, 0, 1]],
+            ],
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "skinned.glb"
+            write_glb(path, mesh, "candidate_skin", skeleton)
+            data = path.read_bytes()
+        json_size, chunk_type = struct.unpack_from("<I4s", data, 12)
+        document = json.loads(data[20:20 + json_size])
+        primitive = document["meshes"][0]["primitives"][0]
+        attrs = primitive["attributes"]
+        self.assertIn("JOINTS_0", attrs)
+        self.assertIn("WEIGHTS_0", attrs)
+        self.assertEqual(len(document["skins"]), 1)
+        skin = document["skins"][0]
+        self.assertEqual(len(skin["joints"]), 3)
+        self.assertIn("inverseBindMatrices", skin)
+        self.assertEqual(len(document["nodes"]), 4)
+        joints_accessor = document["accessors"][attrs["JOINTS_0"]]
+        self.assertEqual((joints_accessor["componentType"], joints_accessor["count"]), (5123, 3))
+
+    def test_real_v2cm_candidate_skin_and_v2cp_static_boundary(self):
+        root = Path(__file__).resolve().parents[1]
+        v2cm = root / "game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV"
+        v2cp = root / "game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV"
+        if not v2cm.is_file() or not v2cp.is_file():
+            self.skipTest("Original PS2 VIV archives are not included")
+        with tempfile.TemporaryDirectory() as temp:
+            temp = Path(temp)
+            cm_summary = export_entry(v2cm, "V2CM_B1_01A.o", temp / "cm.glb")
+            cp_summary = export_entry(v2cp, "V2CP_120_0001_C.o", temp / "cp.glb")
+        cm = cm_summary["candidate_skeleton"]
+        cp = cp_summary["candidate_skeleton"]
+        self.assertEqual(cm["status"], "candidate_exported")
+        self.assertEqual(cm["bone_count"], 13)
+        self.assertEqual(len(cm["names"]), 13)
+        self.assertEqual(cp["status"], "not_exported")
 
 
 if __name__ == "__main__":

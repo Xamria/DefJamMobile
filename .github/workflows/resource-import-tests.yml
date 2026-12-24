@@ -13,6 +13,7 @@ on:
       - "tools/ea_motion_probe.py"
       - "tools/ea_motion_directory.py"
       - "tools/ea_motion_batch_probe.py"
+      - "tools/ea_motion_channel_probe.py"
       - "tools/ea_vif_probe.py"
       - "tools/ea_vif_batch_probe.py"
       - "tools/ea_eagl_mesh.py"
@@ -37,6 +38,7 @@ on:
       - "tools/ea_motion_probe.py"
       - "tools/ea_motion_directory.py"
       - "tools/ea_motion_batch_probe.py"
+      - "tools/ea_motion_channel_probe.py"
       - "tools/ea_eagl_mesh.py"
       - "tools/ea_eagl_batch_export.py"
       - "tools/ea_eagl_assemble.py"
@@ -78,6 +80,7 @@ jobs:
           tests.test_ea_model_batch_probe
           tests.test_ea_motion_probe
           tests.test_ea_motion_batch_probe
+          tests.test_ea_motion_channel_probe
           tests.test_ea_vif_probe
           tests.test_ea_vif_batch_probe
           tests.test_ea_eagl_mesh
@@ -151,6 +154,8 @@ jobs:
           python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_A.orl --output build/motion-probes/blazin-N06E4_A.json
           python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_B.orl --output build/motion-probes/blazin-N06E4_B.json
           python tools/ea_motion_batch_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents --output build/motion-probes/blazin-batch.json
+          python tools/ea_motion_channel_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.orl --output build/motion-probes/blazin-N0607_A-channels.json
+          python tools/ea_motion_channel_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.orl --output build/motion-probes/base00-channels.json
       - uses: actions/upload-artifact@v4
         with:
           name: defjam-ea-motion-probes

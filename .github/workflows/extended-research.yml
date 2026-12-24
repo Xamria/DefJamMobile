@@ -28,6 +28,9 @@ jobs:
         run: |
           d=game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents
           python tools/ea_motion_batch_probe.py "$d/blazin.mnl" "$d" --output build/research/blazin.json
+          python tools/ea_motion_channel_probe.py "$d/blazin.mnl" "$d/N0607_A.ord" "$d/N0607_A.orl" --output build/research/blazin-N0607_A-channels.json
+          d2=game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents
+          python tools/ea_motion_channel_probe.py "$d2/base00.mnl" "$d2/base00.ord" "$d2/base00.orl" --output build/research/base00-channels.json
       - name: Probe model skeletons and VIF across libraries
         run: |
           python tools/ea_model_batch_probe.py build/research/models game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --max-candidates 1000 --max-models 100
