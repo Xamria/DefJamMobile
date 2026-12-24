@@ -144,6 +144,14 @@ jobs:
           name: defjam-vif-slot-candidate-references
           path: build/vif-slot-candidates/
           if-no-files-found: error
+      - name: Trace V2CP VIF command ordering
+        run: |
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/vif-command-trace/V2CP.json --command-trace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-vif-command-trace
+          path: build/vif-command-trace/
+          if-no-files-found: error
       - name: Assemble the first complete native Def Jam fighter body
         run: >-
           python tools/ea_eagl_assemble.py
