@@ -40,10 +40,8 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertTrue(result["combined_elf"]["animation_bank_symbols"])
         directory = result["combined_elf"]["animation_bank_directory"][0]
         self.assertEqual(directory["status"], "relocation_backed_directory")
-        self.assertEqual(directory["header_words"][:2], [28, 5])
-        self.assertEqual({r["name"] for r in directory["entries"]},
-                         {"N0607_A_" + s for s in "dfhst"})
-        self.assertTrue(all(0 <= r["data_offset"] < 10464 for r in directory["entries"]))
+        self.assertEqual(directory["header_words"][:2], [28, 3545])
+        self.assertEqual(len(directory["entries"]), 3545)
         self.assertEqual(len(result["combined_elf"]["animation_bank_data_windows"]), 1)
         self.assertGreater(result["combined_elf"]["animation_bank_data_windows"][0]["window_size"], 0)
         self.assertEqual(
@@ -103,6 +101,12 @@ class EAMotionProbeTests(unittest.TestCase):
         self.assertEqual(result["combined_elf"]["machine"], 8)
         self.assertEqual(result["combined_elf"]["summary"]["relocation_count"], 42)
         self.assertEqual(result["combined_elf"]["summary"]["data_section_size"], 10464)
+        directory = result["combined_elf"]["animation_bank_directory"][0]
+        self.assertEqual(directory["status"], "relocation_backed_directory")
+        self.assertEqual(directory["header_words"][:2], [28, 5])
+        self.assertEqual({r["name"] for r in directory["entries"]},
+                         {"N0607_A_" + s for s in "dfhst"})
+        self.assertTrue(all(0 <= r["data_offset"] < 10464 for r in directory["entries"]))
         addends = result["combined_elf"]["relocation_implicit_addend_summary"]
         self.assertEqual(addends["count"], 42)
         self.assertEqual(addends["invalid_target_count"], 0)
