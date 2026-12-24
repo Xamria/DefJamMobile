@@ -190,13 +190,23 @@ external references and execution ordering, then examine microcode.
 The resource probe now accepts `--command-trace`, and the resource workflow
 requests a V2CP trace and uploads it as `defjam-vif-command-trace`. This
 includes command offsets, opcodes, immediates and payload fingerprints for
-commands recognized by the existing parser. It does not retain DMA provenance,
-simulate VU execution, or prove skinning. The workflow change is committed at
+commands recognized by the existing parser. It does not simulate VU execution or prove skinning. The workflow change is committed at
 `5ff8690cde02fff84a2680f9a2e7c3e43a0b9199`; no run was returned for
 that commit at the time of this check. Manual resource workflow dispatch may
 be needed. Next inspect the real trace for STCYCL, STMASK, STMOD, BASE/OFFSET
-and microcode calls, and preserve DMA source references before interpreting
-VU memory. Synthetic trace tests are present but not yet verified by CI.
+and microcode calls, and interpret VU memory only after validation. Synthetic trace tests are present but not yet verified by CI.
+
+### DMA provenance (unverified on real data)
+Added tools/ea_dma_provenance.py and synthetic tests. The opt-in VIF trace
+now compares the strict DMA reconstruction with the existing stream and
+records source offsets and tag offsets for commands. Unresolved relocations
+and invalid ranges are reported rather than silently skipped. This does not
+establish runtime draw order, VU state or bone mapping. Commits:
+7d5433e251252907d04483ceef137441a0aeffa9,
+db68ebd0dd6a025b6069f5ccf35789b814ce5b7b,
+7e5d0bd125174859870654a7e86f8ffe76fb1f47.
+Next: run resource CI, inspect provenance errors and stream equality on
+V2CP, then investigate actual microcode and VU state.
 
 ## Not implemented yet
 
