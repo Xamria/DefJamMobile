@@ -403,10 +403,23 @@ func _animate_attack(fighter: Dictionary, heavy: bool) -> void:
     var model: Node3D = fighter.get("model_instance")
     if model == null:
         return
-    var original_z := model.rotation.z
-    var lean := 0.12 if heavy else 0.07
-    tween.tween_property(model, "rotation:z", original_z + lean, 0.09)
-    tween.tween_property(model, "rotation:z", original_z, 0.18)
+    # Procedural whole-model strike until skeletal clips are available.
+    # Keep one tween per fighter so rapid inputs cannot accumulate offsets.
+    var previous: Tween = fighter.get("strike_tween")
+    if previous != null and previous.is_valid():
+        previous.kill()
+    tween.kill()
+    var strike := create_tween()
+    fighter["strike_tween"] = strike
+    model.position = Vector3.ZERO
+    model.rotation = Vector3.ZERO
+    var power := 1.0 if heavy else 0.65
+    strike.tween_property(model, "position:z", 0.12 * power, 0.07)
+    strike.parallel().tween_property(model, "rotation:x", -0.12 * power, 0.07)
+    strike.tween_property(model, "position:z", -0.48 * power, 0.10)
+    strike.parallel().tween_property(model, "rotation:x", 0.32 * power, 0.10)
+    strike.tween_property(model, "position:z", 0.0, 0.19)
+    strike.parallel().tween_property(model, "rotation:x", 0.0, 0.19)
 
 func _update_fighter_visual(fighter: Dictionary, flash: float) -> void:
     var body: MeshInstance3D = fighter.get("body")
