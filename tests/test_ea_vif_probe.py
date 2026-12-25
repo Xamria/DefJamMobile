@@ -46,7 +46,7 @@ class VifProbeTests(unittest.TestCase):
             struct.pack("<3fI", 0.0, 0.0, 0.0005, value)
             for value in (0, 7, 14, 203, 7)
         )
-        model = {"draws": [{"unpacks": [{
+        model = {"draws": [{"dma_provenance": {"matches_existing_stream": True}, "unpacks": [{
             "format": 0x0c, "vu_address": 0x07c, "count": 5,
             "payload_hex": payload.hex()
         }]}]}
@@ -60,7 +60,7 @@ class VifProbeTests(unittest.TestCase):
 
     def test_vertex_aux_summary_does_not_infer_slots_from_unaligned_values(self):
         payload = struct.pack("<3fI", 0.0, 0.0, 0.0005, 8)
-        model = {"draws": [{"unpacks": [{
+        model = {"draws": [{"dma_provenance": {"matches_existing_stream": True}, "unpacks": [{
             "format": 0x0c, "vu_address": 0x07c, "count": 1,
             "payload_hex": payload.hex()
         }]}]}
@@ -78,7 +78,7 @@ class VifProbeTests(unittest.TestCase):
             {"format": 12, "vu_address": 124, "tops": True, "count": 2, "payload_hex": aux.hex(),
              "batch_index": 0, "stream_offset": 0},
         ]
-        result = summarize_candidate_blend_tables({"draws": [{"unpacks": rows}]})
+        result = summarize_candidate_blend_tables({"draws": [{"dma_provenance": {"matches_existing_stream": True}, "unpacks": rows}]})
         self.assertEqual(len(result), 1)
         self.assertTrue(result[0]["all_slots_in_table"])
         self.assertEqual(result[0]["slot_max"], 1)
@@ -88,7 +88,7 @@ class VifProbeTests(unittest.TestCase):
         self.assertEqual(result[0]["vertex_references"][1]["vertex_aux_payload_offset"], 32)
         self.assertEqual(result[0]["vertex_references"][1]["candidate_table_row"], 1)
         rows[-1]["payload_hex"] = struct.pack("<3fI3fI", 0, 0, 0, 0, 0, 0, 0, 14).hex()
-        self.assertFalse(summarize_candidate_blend_tables({"draws": [{"unpacks": rows}]})[0]["all_slots_in_table"])
+        self.assertFalse(summarize_candidate_blend_tables({"draws": [{"dma_provenance": {"matches_existing_stream": True}, "unpacks": rows}]})[0]["all_slots_in_table"])
 
     def test_candidate_table_persists_across_batches_and_is_replaced(self):
         first_table = struct.pack("<8f", 1, 0, 0, 0, 0.25, 0.75, 0, 0)
@@ -114,7 +114,7 @@ class VifProbeTests(unittest.TestCase):
              "batch_index": 2, "stream_offset": 48, "payload_hex": second_table.hex()},
             aux(2, 52, 0),
         ]
-        result = summarize_candidate_blend_tables({"draws": [{"unpacks": rows}]})
+        result = summarize_candidate_blend_tables({"draws": [{"dma_provenance": {"matches_existing_stream": True}, "unpacks": rows}]})
         self.assertEqual([row["batch_index"] for row in result], [0, 1, 2])
         self.assertTrue(all(row["all_slots_in_table"] for row in result))
         self.assertEqual(
@@ -133,6 +133,15 @@ class VifProbeTests(unittest.TestCase):
         )
         self.assertEqual([row["table_stream_offset"] for row in result], [20, 20, 48])
 
+    def test_invalid_dma_excluded_from_summaries(self):
+        payload = struct.pack("<3fI", 0, 0, 0, 7)
+        row = {"format": 12, "vu_address": 124, "count": 1,
+               "payload_hex": payload.hex()}
+        model = {"draws": [{"dma_provenance": {"error": "invalid"},
+                            "unpacks": [row]}]}
+        self.assertEqual(summarize_vertex_aux(model)["record_count"], 0)
+        self.assertEqual(summarize_candidate_blend_tables(model), [])
+
     def test_real_models_have_bounded_vif_table_references(self):
         root = Path(__file__).resolve().parents[1]
         samples = (
@@ -149,7 +158,7 @@ class VifProbeTests(unittest.TestCase):
                 (0.5000004768, 0.5, 0.0, 0.0),
             ),
             (
-                "V2CP_2.VIV", "V2CP_120_0001_C.o", 933, 0,
+                "V2CP_2.VIV", "V2CP_120_0001_C.o", 801, 0,
                 (0.5000002384, 0.5000007153, 0.0, 0.0),
             ),
         )
