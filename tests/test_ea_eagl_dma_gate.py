@@ -28,7 +28,7 @@ class StrictDmaGateTests(unittest.TestCase):
         # CALL to a one-tag subchain ending in RET returns to offset 0x10.
         # That continuation contains ordinary data, not another DMA tag.
         obj = self.make_object(
-            [(0, 0x50000000, 64), (64, 0x60000000, 0)],
+            [(0, 0x50000000, 64), (16, 0x00000002, 250), (64, 0x60000000, 0)],
             {4: 64},
         )
         with self.assertRaises(ValueError):
