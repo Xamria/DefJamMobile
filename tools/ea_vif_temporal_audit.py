@@ -8,6 +8,8 @@ from pathlib import Path
 def audit(model):
     total = missing = changed = 0
     for draw in model["draws"]:
+        if not draw.get("dma_provenance", {}).get("matches_existing_stream", False):
+            continue
         rows = draw["unpacks"]
         tables = [r for r in rows if r["format"] == 12 and
                   r["vu_address"] == 4 and not r["tops"]]
