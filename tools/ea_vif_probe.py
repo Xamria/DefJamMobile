@@ -58,6 +58,8 @@ def summarize_vertex_aux(model: dict) -> dict:
     vectors = []
     fourth_components = []
     for draw in model.get("draws", []):
+        if not draw.get("dma_provenance", {}).get("matches_existing_stream", False):
+            continue
         for row in draw.get("unpacks", []):
             if row.get("format") != 0x0c or row.get("vu_address") != 0x07c:
                 continue
@@ -92,6 +94,8 @@ def summarize_candidate_blend_tables(model: dict) -> list[dict]:
     """Resolve per-batch auxiliary offsets to candidate V4-32 table rows."""
     results = []
     for draw_index, draw in enumerate(model.get("draws", [])):
+        if not draw.get("dma_provenance", {}).get("matches_existing_stream", False):
+            continue
         rows = draw.get("unpacks", [])
         tables = [r for r in rows if r.get("format") == 0x0c
                   and r.get("vu_address") == 4 and not r.get("tops", False)]
@@ -252,31 +256,32 @@ def inspect_entry(archive: Path, entry_name: str, archive_entries=None, command_
                     except ImportError:
                         from ea_vif_command_trace import trace
                     draw["command_trace"] = trace(vif)
-                    try:
-                        from .ea_dma_provenance import trace_dma, locate
-                    except ImportError:
-                        from ea_dma_provenance import trace_dma, locate
-                    try:
-                        traced, spans = trace_dma(obj, chain, inline)
-                        draw["dma_provenance"] = {
-                            "matches_existing_stream": traced == vif,
-                            "spans": [vars(span) for span in spans],
-                            "command_sources": [
-                                {"stream_offset": row["offset"],
-                                 "source_and_tag": locate(spans, row["offset"])}
-                                for row in parse_vif(vif)
-                            ] if traced == vif else [],
-                        }
-                    except ValueError as exc:
-                        draw["dma_provenance"] = {
-                            "error": str(exc),
-                            "chain_offset": chain,
-                            "first_tag_word": obj.word(chain),
-                            "first_tag_address_word": obj.word(chain + 4),
-                            "first_tag_relocation": obj.ptr(chain + 4),
-                            "first_tag_external": obj.external(chain + 4),
-                            "data_size": len(obj.data),
-                        }
+
+                try:
+                    from .ea_dma_provenance import trace_dma, locate
+                except ImportError:
+                    from ea_dma_provenance import trace_dma, locate
+                try:
+                    traced, spans = trace_dma(obj, chain, inline)
+                    draw["dma_provenance"] = {
+                        "matches_existing_stream": traced == vif,
+                        "spans": [vars(span) for span in spans],
+                        "command_sources": [
+                            {"stream_offset": row["offset"],
+                             "source_and_tag": locate(spans, row["offset"])}
+                            for row in parse_vif(vif)
+                        ] if traced == vif else [],
+                    }
+                except ValueError as exc:
+                    draw["dma_provenance"] = {
+                        "error": str(exc),
+                        "chain_offset": chain,
+                        "first_tag_word": obj.word(chain),
+                        "first_tag_address_word": obj.word(chain + 4),
+                        "first_tag_relocation": obj.ptr(chain + 4),
+                        "first_tag_external": obj.external(chain + 4),
+                        "data_size": len(obj.data),
+                    }
 
                 draws.append(draw)
         model_record = {"name": model.name, "program_count": len(programs), "draws": draws}
