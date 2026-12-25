@@ -242,3 +242,9 @@ VU state on validated streams.
 - Do not label a static T-pose as animated combat.
 - Do not merge PR #1 into `main` without explicit user approval.
 - Record workflow run IDs, artifact IDs, hashes and the exact tested commit when a build is verified.
+
+### Validated DMA geometry and VIF summaries (2026-12-25)
+
+- Resource run 51696069679 succeeded on 79f8a1b74687b9f31e6075a4d64b39f449f7ff56. Strict DMA validation rejects invalid candidate chains before geometry export. V2CP_120_0001_C now has 801 vertices, 808 triangles and 4 draws (previously 933/941/7). V2CP_121_0001_C and 121_0002_C have 1300/1254 and 1320/1240 vertices/triangles. V2CP_120_9999_C has no validated drawable chains. Artifact 17812358857.
+- Godot/Android run 51696069690 succeeded (prepare, validate, android-arm64). APK artifact 17813423351, DefJamMobile-debug.apk, 28011207 bytes, SHA-256 0a0d3c00a2b1d9c2738b3d4ca801c314ebfd30dcc19abae32c35c6e9352301a8. Static fighter, no device verification for this build.
+- Subsequent commits 6d192116c8d61884cb3f170fd00c35a8301c25a3, 10493922443e0db3f9e6ee94afb7d1109095e81f, 6487bfe8b3022c139faadccf72a967e2ce107f84 make DMA provenance unconditional and exclude invalid draws from VIF summaries and temporal audit. Expected validated V2CP_120 auxiliary count 801, with 189 lacking a preceding table and 171 differing from batch-only selection. New changes await CI verification. No confirmed bone mapping or animation.
