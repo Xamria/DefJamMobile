@@ -1,4 +1,7 @@
 name: Godot validation and Android build
+concurrency:
+  group: defjam-godot-${{ github.ref }}
+  cancel-in-progress: true
 
 on:
   push:
@@ -8,31 +11,165 @@ on:
   workflow_dispatch:
 
 jobs:
-  validate:
+  prepare-fighter:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 1
+          sparse-checkout: |
+            tools/resource_import.py
+            tools/shps_extract.py
+            tools/ea_eagl_mesh.py
+            tools/ea_vif_probe.py
+            tools/ea_vif_batch_probe.py
+            tools/ea_eagl_batch_export.py
+            tools/ea_eagl_assemble.py
+            tools/ea_eagl_assemble_textured.py
+            tools/ea_viv_texture_extract.py
+            tools/ea_texture_extract.py
+            game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+            game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Export original Def Jam body components and matching textures
+        run: |
+          python tools/ea_eagl_batch_export.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --output-dir build/eagl/V2CM_library --max-entries 100
+          python tools/ea_eagl_mesh.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/eagl/V2CP_120_0001_C.glb
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/eagl/V2CP_120_0001_C.vif.json
+          python tools/ea_vif_batch_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --all --max-entries 8 --output build/eagl/V2CP_2.vif-batch.json
+          python tools/ea_vif_batch_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --all --max-entries 8 --output build/eagl/V2CM.vif-batch.json
+          python tools/ea_viv_texture_extract.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --output-dir build/eagl/V2CM_textures --entry V2CM_M1.ssh --entry V2CM_M2.ssh --entry V2CM_M3.ssh --entry V2CM_M4.ssh
+          python tools/ea_viv_texture_extract.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --output-dir build/eagl/V2CP_textures --entry V2CP_120_0001_A01_01.ssh
+          python tools/ea_eagl_assemble_textured.py --output build/eagl/DefJam_DefaultMale_TPose.glb --part build/eagl/V2CM_library/00070_V2CM_M1_01A.glb --texture build/eagl/V2CM_textures/textures/00030_V2CM_M1/cm_m_00.png --part build/eagl/V2CP_120_0001_C.glb --texture build/eagl/V2CP_textures/textures/00000_V2CP_120_0001_A01_01/0000_00.png --part build/eagl/V2CM_library/00075_V2CM_M3_01A.glb --texture build/eagl/V2CM_textures/textures/00032_V2CM_M3/cm_m_00.png --part build/eagl/V2CM_library/00076_V2CM_M4_01A.glb --texture build/eagl/V2CM_textures/textures/00033_V2CM_M4/cm_m_00.png --part build/eagl/V2CM_library/00086_V2CM_M5_01A.glb --texture build/eagl/V2CM_textures/textures/00030_V2CM_M1/cm_m_00.png --part build/eagl/V2CM_library/00087_V2CM_M6_01A.glb --texture build/eagl/V2CM_textures/textures/00031_V2CM_M2/cm_m_00.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-vif-inventory
+          path: |
+            build/eagl/V2CP_120_0001_C.vif.json
+            build/eagl/V2CP_2.vif-batch.json
+            build/eagl/V2CM.vif-batch.json
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-fighter-model
+          path: build/eagl/DefJam_DefaultMale_TPose.glb
+          if-no-files-found: error
+          retention-days: 14
+
+  validate:
+    needs: prepare-fighter
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 1
+          sparse-checkout: |
+            project.godot
+            export_presets.cfg
+            SConstruct
+            assets
+            scenes
+            scripts
+            native
+          sparse-checkout-cone-mode: true
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: defjam-fighter-model
+          path: assets/imported
+      - name: Build Linux editor GDExtension
+        shell: bash
+        run: |
+          python3 -m pip install --user scons
+          git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp
+          export PATH="$HOME/.local/bin:$PATH"
+          scons -j2 platform=linux target=template_debug arch=x86_64
       - name: Install Godot 4.8
         shell: bash
         run: |
           curl -L --fail --retry 3 -o godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
           unzip -q godot.zip
           sudo install -m 0755 Godot_v4.8-stable_linux.x86_64 /usr/local/bin/godot
-      - name: Import project and parse scripts
-        run: godot --headless --editor --path . --quit
+      - name: Diagnose Godot headless startup
+        shell: bash
+        run: |
+          mkdir -p /tmp/godot-ci-home
+          CLEAN_PATH="$(printf '%s' "$PATH" | tr ':' '\n' | grep -Ev '/android|/sdk' | paste -sd: -)"
+          run_case() {
+            label="$1"
+            shift
+            echo "===== CASE: $label ====="
+            set +e
+            env HOME=/tmp/godot-ci-home ANDROID_HOME=/nonexistent ANDROID_SDK_ROOT=/nonexistent PATH="$CLEAN_PATH" "$@" >"/tmp/$label.log" 2>&1
+            code=$?
+            set -e
+            cat "/tmp/$label.log"
+            echo "CASE_EXIT_CODE=$code"
+          }
+          ulimit -c unlimited || true
+          run_case editor_with_extension godot --headless --editor --path . --quit-after 5
+          run_case runtime_with_extension godot --headless --path . --quit-after 2
+          if [ -f native/defjam.gdextension ]; then
+            mv native/defjam.gdextension /tmp/defjam.gdextension.disabled
+            run_case editor_without_extension godot --headless --editor --path . --quit-after 5
+            mv /tmp/defjam.gdextension.disabled native/defjam.gdextension
+          fi
+          echo "===== CORE DUMP STATUS ====="
+          command -v coredumpctl >/dev/null && coredumpctl --no-pager list godot || true
+          echo "===== CAPTURE CORE AND BACKTRACE ====="
+          sudo apt-get update
+          sudo apt-get install -y gdb
+          echo "===== INSTALL MATCHING GODOT 4.8 DEBUG SYMBOLS ====="
+          curl -L --fail --retry 3 -o /tmp/godot-debug-symbols.zip https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.debugsymbols.zip
+          unzip -p /tmp/godot-debug-symbols.zip Godot_v4.8-stable_linux.x86_64.debugsymbols > /usr/local/bin/Godot_v4.8-stable_linux.x86_64.debugsymbols
+          ls -lh /usr/local/bin/Godot_v4.8-stable_linux.x86_64.debugsymbols
+          if command -v coredumpctl >/dev/null && coredumpctl dump godot --output=/tmp/godot.core; then
+            gdb -batch -ex "set pagination off" -ex "info sharedlibrary" -ex "thread apply all bt full" /usr/local/bin/godot /tmp/godot.core || true
+          else
+            echo "No retrievable Godot core dump"
+          fi
+          find . /tmp -maxdepth 3 -type f -name 'core*' -printf '%p %s bytes\\n' 2>/dev/null || true
       - name: Launch main scene headlessly
-        run: godot --headless --path . --quit-after 5
+        shell: bash
+        run: |
+          CLEAN_PATH="$(printf '%s' "$PATH" | tr ':' '\n' | grep -Ev '/android|/sdk' | paste -sd: -)"
+          env HOME=/tmp/godot-ci-home ANDROID_HOME=/nonexistent ANDROID_SDK_ROOT=/nonexistent PATH="$CLEAN_PATH" godot --headless --path . --quit-after 5
 
   android-arm64:
-    needs: validate
+    needs: prepare-fighter
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 1
+          sparse-checkout: |
+            project.godot
+            export_presets.cfg
+            SConstruct
+            assets
+            scenes
+            scripts
+            native
+          sparse-checkout-cone-mode: true
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: defjam-fighter-model
+          path: assets/imported
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
       - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
       - name: Install Android SDK packages
         run: |
           yes | sdkmanager --licenses >/dev/null
@@ -44,7 +181,7 @@ jobs:
           git clone --depth 1 --branch 10.0.1-stable https://github.com/godotengine/godot-cpp.git native/godot-cpp
           export ANDROID_NDK_ROOT="$ANDROID_HOME/ndk/28.1.13356709"
           export PATH="$HOME/.local/bin:$PATH"
-          scons platform=android target=template_debug arch=arm64
+          scons -j2 platform=android target=template_debug arch=arm64
       - name: Install Godot 4.8 and Android export templates
         shell: bash
         run: |

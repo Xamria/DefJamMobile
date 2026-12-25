@@ -1,0 +1,224 @@
+name: Resource importer tests
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "tools/resource_import.py"
+      - "tools/shps_extract.py"
+      - "tools/ea_texture_extract.py"
+      - "tools/ea_model_inspect.py"
+      - "tools/ea_model_probe.py"
+      - "tools/ea_skeleton_hierarchy.py"
+      - "tools/ea_model_batch_probe.py"
+      - "tools/ea_motion_probe.py"
+      - "tools/ea_motion_directory.py"
+      - "tools/ea_motion_batch_probe.py"
+      - "tools/ea_motion_channel_probe.py"
+      - "tools/ea_skin_binding_probe.py"
+      - "tools/ea_vif_probe.py"
+      - "tools/ea_vif_batch_probe.py"
+      - "tools/ea_eagl_mesh.py"
+      - "tools/ea_eagl_batch_export.py"
+      - "tools/ea_eagl_assemble.py"
+      - "tools/ea_eagl_assemble_textured.py"
+      - "tools/ea_viv_texture_extract.py"
+      - "tests/**"
+      - ".github/workflows/resource-import-tests.yml"
+  push:
+    branches:
+      - main
+      - feature/resource-import-pipeline
+    paths:
+      - "tools/resource_import.py"
+      - "tools/shps_extract.py"
+      - "tools/ea_texture_extract.py"
+      - "tools/ea_model_inspect.py"
+      - "tools/ea_model_probe.py"
+      - "tools/ea_skeleton_hierarchy.py"
+      - "tools/ea_model_batch_probe.py"
+      - "tools/ea_motion_probe.py"
+      - "tools/ea_motion_directory.py"
+      - "tools/ea_motion_batch_probe.py"
+      - "tools/ea_motion_channel_probe.py"
+      - "tools/ea_skin_binding_probe.py"
+      - "tools/ea_eagl_mesh.py"
+      - "tools/ea_eagl_batch_export.py"
+      - "tools/ea_eagl_assemble.py"
+      - "tools/ea_viv_texture_extract.py"
+      - "tests/**"
+      - ".github/workflows/resource-import-tests.yml"
+
+concurrency:
+  group: resource-import-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 1
+          sparse-checkout: |
+            tools
+            tests
+            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded
+            game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+            game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV
+            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents
+            game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run importer and model-probe tests
+        run: >-
+          python -m unittest
+          tests.test_resource_import
+          tests.test_shps_extract
+          tests.test_ea_model_inspect
+          tests.test_ea_model_probe
+          tests.test_ea_model_batch_probe
+          tests.test_ea_motion_probe
+          tests.test_ea_motion_batch_probe
+          tests.test_ea_motion_channel_probe
+          tests.test_ea_skin_binding_probe
+          tests.test_ea_vif_probe
+          tests.test_ea_vif_batch_probe
+          tests.test_ea_eagl_mesh
+          tests.test_ea_eagl_assemble
+          tests.test_ea_eagl_assemble_textured
+          -v
+      - name: Export audited Def Jam texture samples
+        run: >-
+          python tools/ea_texture_extract.py
+          game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/reports/deep_pass_100/decoded
+          build/sample-textures
+      - name: Probe real EAGL models across V2CM and V2CP
+        run: >-
+          python tools/ea_model_batch_probe.py
+          build/eagl-model-probes
+          game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+          game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV
+          --max-candidates 1000
+          --max-models 4
+      - name: Export a real Def Jam PS2 EAGL fighter mesh
+        run: >-
+          python tools/ea_eagl_mesh.py
+          --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV
+          --entry V2CP_120_0001_C.o
+          --output build/eagl-model-export/V2CP_120_0001_C.glb
+      - name: Export a Def Jam common body component
+        run: >-
+          python tools/ea_eagl_mesh.py
+          --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+          --entry V2CM_B1_01A.o
+          --output build/eagl-model-export/V2CM_B1_01A.glb
+      - name: Scan and export the V2CM character model library
+        run: >-
+          python tools/ea_eagl_batch_export.py
+          --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV
+          --output-dir build/eagl-model-export/V2CM_library
+          --max-entries 100
+      - name: Probe candidate skin binding on multiple real fighter models
+        run: |
+          python tools/ea_skin_binding_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_B1_01A.o --output build/skin-binding/V2CM_B1_01A.json
+          python tools/ea_skin_binding_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_B1_07A.o --output build/skin-binding/V2CM_B1_07A.json
+          python tools/ea_skin_binding_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_M1_01A.o --output build/skin-binding/V2CM_M1_01A.json
+          python tools/ea_skin_binding_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/skin-binding/V2CP_120_0001_C.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-skin-binding-probes
+          path: build/skin-binding/
+          if-no-files-found: error
+      - name: Resolve candidate VIF table rows on four real models
+        run: |
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_B1_01A.o --output build/vif-slot-candidates/V2CM_B1_01A.json
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_B1_07A.o --output build/vif-slot-candidates/V2CM_B1_07A.json
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --entry V2CM_M1_01A.o --output build/vif-slot-candidates/V2CM_M1_01A.json
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/vif-slot-candidates/V2CP_120_0001_C.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-vif-slot-candidate-references
+          path: build/vif-slot-candidates/
+          if-no-files-found: error
+      - name: Trace V2CP VIF command ordering
+        run: |
+          python tools/ea_vif_probe.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry V2CP_120_0001_C.o --output build/vif-command-trace/V2CP.json --command-trace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-vif-command-trace
+          path: build/vif-command-trace/
+          if-no-files-found: error
+      - name: Assemble the first complete native Def Jam fighter body
+        run: >-
+          python tools/ea_eagl_assemble.py
+          --output build/eagl-model-export/DefJam_DefaultMale_TPose.glb
+          --part build/eagl-model-export/V2CM_library/00064_V2CM_B1_01A.glb
+          --part build/eagl-model-export/V2CM_library/00067_V2CM_B2_01A.glb
+          --part build/eagl-model-export/V2CM_library/00075_V2CM_M3_01A.glb
+          --part build/eagl-model-export/V2CM_library/00076_V2CM_M4_01A.glb
+          --part build/eagl-model-export/V2CM_library/00086_V2CM_M5_01A.glb
+          --part build/eagl-model-export/V2CM_library/00069_V2CM_B6_01A.glb
+      - name: Extract real body textures from V2CM and V2CP archives
+        run: |
+          python tools/ea_viv_texture_extract.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CM.VIV --output-dir build/eagl-model-export/V2CM_textures
+          python tools/ea_viv_texture_extract.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --output-dir build/eagl-model-export/V2CP_2_textures
+      - name: Export additional Def Jam fighter model variants
+        shell: bash
+        run: |
+          for entry in V2CP_120_9999_C.o V2CP_121_0001_C.o V2CP_121_0002_C.o; do
+            output="build/eagl-model-export/${entry%.o}.glb"
+            if result=$(python tools/ea_eagl_mesh.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry "$entry" --output "$output" 2>&1); then
+              printf '%s\n' "$result"
+            elif [[ "$result" == *"Decoded EAGL model contains no drawable triangles"* ]]; then
+              echo "::notice title=Non-drawable EAGL object::$entry has no validated drawable triangles; omitted from mesh exports."
+            else
+              printf '%s\n' "$result" >&2
+              exit 1
+            fi
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-eagl-model-preview
+          path: |
+            build/eagl-model-export/
+          if-no-files-found: error
+      - name: Probe split motion resources
+        run: |
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.orl --output build/motion-probes/base00.json
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.orl --output build/motion-probes/blazin-N0607_A.json
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_B.orl --output build/motion-probes/blazin-N0607_B.json
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_A.orl --output build/motion-probes/blazin-N0683_A.json
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_B.orl --output build/motion-probes/blazin-N0683_B.json
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_A.orl --output build/motion-probes/blazin-N06E4_A.json
+          python tools/ea_motion_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_B.orl --output build/motion-probes/blazin-N06E4_B.json
+          python tools/ea_motion_batch_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents --output build/motion-probes/blazin-batch.json
+          python tools/ea_motion_channel_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/blazin.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.orl --output build/motion-probes/blazin-N0607_A-channels.json
+          python tools/ea_motion_channel_probe.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.mnl game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.orl --output build/motion-probes/base00-channels.json
+      - name: Bound motion descriptor payloads
+        run: |
+          python tools/ea_motion_clip_ranges.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BASE00.VIV.contents/base00.orl --output build/motion-probes/base00-ranges.json
+          python tools/ea_motion_clip_ranges.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_A.orl --output build/motion-probes/N0607_A-ranges.json
+          python tools/ea_motion_clip_ranges.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0607_B.orl --output build/motion-probes/N0607_B-ranges.json
+          python tools/ea_motion_clip_ranges.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_A.orl --output build/motion-probes/N0683_A-ranges.json
+          python tools/ea_motion_clip_ranges.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N0683_B.orl --output build/motion-probes/N0683_B-ranges.json
+          python tools/ea_motion_clip_ranges.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_A.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_A.orl --output build/motion-probes/N06E4_A-ranges.json
+          python tools/ea_motion_clip_ranges.py game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_B.ord game_data/DEFJAM_STAGE02_FORMAT_ANALYSIS/extracted_big_containers/MOTION/BLAZIN.VIV.contents/N06E4_B.orl --output build/motion-probes/N06E4_B-ranges.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-ea-motion-probes
+          path: build/motion-probes/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-sample-textures
+          path: build/sample-textures/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: defjam-eagl-model-probes
+          path: build/eagl-model-probes/
+          if-no-files-found: error
