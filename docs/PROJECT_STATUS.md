@@ -253,3 +253,12 @@ VU state on validated streams.
 
 - Resource tests run 51726874605 and Godot/Android run 51726874537 succeeded on e47de63f1c77b77fd5bd35d47011e4945b99c336. Android artifact 17826475362 contains DefJamMobile-debug.apk (28011207 bytes), SHA-256 5e6f97c733813563acd66e92915bd1768cfdd6f10fc312fe6171772df03bf934. Device testing not yet performed.
 - Downloaded slot-reference artifact 17824669349. Verified strict provenance filtering yields V2CP_120: 801 records, 189 without preceding table, 171 different from batch-only selection. V2CM B1_01A, M1_01A, B1_07A: 473, 490, 487 records respectively, zero missing or changed. This is static ordering, not proven VU execution or bone binding. The three invalid V2CP draws remain in diagnostics, not summaries.
+
+### Motion payload range tracing
+
+Added tools/ea_motion_clip_ranges.py and a synthetic test. The tool bounds
+candidate descriptor targets by known relocation offsets and fingerprints
+those ranges. These are upper bounds, not confirmed clip lengths. Not yet
+run on original motion data or verified by CI. No original animation playback
+or new APK is established by this change. Next: run on BLAZIN motion pairs,
+compare candidate ranges and identify channel and skeleton semantics.
