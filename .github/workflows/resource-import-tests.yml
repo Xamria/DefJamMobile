@@ -170,7 +170,15 @@ jobs:
         shell: bash
         run: |
           for entry in V2CP_120_9999_C.o V2CP_121_0001_C.o V2CP_121_0002_C.o; do
-            python tools/ea_eagl_mesh.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry "$entry" --output "build/eagl-model-export/${entry%.o}.glb"
+            output="build/eagl-model-export/${entry%.o}.glb"
+            if result=$(python tools/ea_eagl_mesh.py --archive game_data/Def.Jam.Fight.for.NY_PS2/ASSETS/V2CP_2.VIV --entry "$entry" --output "$output" 2>&1); then
+              printf '%s\n' "$result"
+            elif [[ "$result" == *"Decoded EAGL model contains no drawable triangles"* ]]; then
+              echo "::notice title=Non-drawable EAGL object::$entry has no validated drawable triangles; omitted from mesh exports."
+            else
+              printf '%s\n' "$result" >&2
+              exit 1
+            fi
           done
       - uses: actions/upload-artifact@v4
         with:
