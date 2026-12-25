@@ -413,8 +413,31 @@ def emit_batch(batch: Batch, scale, half, mesh: Mesh, line_list: bool = False, b
             mesh.indices.extend((b, a, c))
 
 
-def decode_draw(obj: EaglObject, chain: int, inline: bool, scale, half, mesh: Mesh):
-    vif = flatten_dma(obj, chain, inline)
+def validated_dma_stream(obj: EaglObject, chain: int, inline: bool) -> bytes:
+    """Return a DMA stream only when strict provenance agrees with legacy flattening.
+
+    Program scans can encounter data words that resemble DMA entry points. A
+    candidate is not safe to decode merely because the permissive flattener
+    returns bytes: the complete chain must terminate in-bounds and its source
+    reconstruction must match the legacy stream exactly.
+    """
+    try:
+        from .ea_dma_provenance import trace_dma
+    except ImportError:
+        from ea_dma_provenance import trace_dma
+    strict_stream, _spans = trace_dma(obj, chain, inline)
+    legacy_stream = flatten_dma(obj, chain, inline)
+    if strict_stream != legacy_stream:
+        raise EaglFormatError(
+            f"Strict DMA provenance differs from legacy flattening at {chain:#x}"
+        )
+    return strict_stream
+
+
+def decode_draw(obj: EaglObject, chain: int, inline: bool, scale, half, mesh: Mesh,
+                vif: bytes | None = None):
+    if vif is None:
+        vif = flatten_dma(obj, chain, inline)
     current = Batch()
     blend_table = None
     for command in parse_vif(vif):
@@ -473,13 +496,29 @@ def decode_program(obj: EaglObject, start: int, scale, half, mesh: Mesh, known_p
         if (word >> 24) == 1 and at > start and (obj.external(at + 4) or "").endswith("__EAGLMicroCode") and at in known_programs:
             break
         if word == 0x04000002 and obj.ptr(at + 4) is not None:
-            decode_draw(obj, obj.ptr(at + 4), False, scale, half, mesh)
-            mesh.draws += 1
+            chain = obj.ptr(at + 4)
+            try:
+                vif = validated_dma_stream(obj, chain, False)
+            except (ValueError, EaglFormatError) as exc:
+                mesh.warnings.append(
+                    f"Skipped unverified DMA candidate at {chain:#x}: {exc}"
+                )
+            else:
+                decode_draw(obj, chain, False, scale, half, mesh, vif=vif)
+                mesh.draws += 1
             at += 8
             continue
         if word == 0x14000004 and ((obj.word(at + 4) >> 28) & 7) in (3, 4):
-            decode_draw(obj, at + 4, True, scale, half, mesh)
-            mesh.draws += 1
+            chain = at + 4
+            try:
+                vif = validated_dma_stream(obj, chain, True)
+            except (ValueError, EaglFormatError) as exc:
+                mesh.warnings.append(
+                    f"Skipped unverified inline DMA candidate at {chain:#x}: {exc}"
+                )
+            else:
+                decode_draw(obj, chain, True, scale, half, mesh, vif=vif)
+                mesh.draws += 1
             at += 20
             continue
         at += 4
